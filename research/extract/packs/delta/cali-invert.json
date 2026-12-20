@@ -1,0 +1,3121 @@
+{
+ "path": "cali",
+ "branch": "invert",
+ "evidence": {
+  "headstand": [
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Ded9QufuJLS",
+     "title": "Handstand variations ranked from beginner to elite",
+     "kind": "progression"
+    },
+    "notes": "List-only reel with no speech. The level labels are the creator's own ranking.",
+    "skill": "Elbow Stand",
+    "steps": [
+     {
+      "name": "Elbow stand",
+      "how": "Forearms on the floor, body inverted. Level: experienced.",
+      "target": null,
+      "t": "00:18"
+     }
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dd9MDKgsQHx",
+     "title": "Ranking of 22 calisthenics skills from beginner to elite",
+     "kind": "progression"
+    },
+    "notes": "List-only reel. Also lists a frog-to-handstand press, handstand push-up walk-off, high handstand press and shoulder-tap handstand push-up as hard skills. The audio line is unrelated.",
+    "skill": "Elbow Stand",
+    "steps": [
+     {
+      "name": "Elbow stand",
+      "how": "Level: advanced.",
+      "target": null,
+      "t": "00:26"
+     }
+    ]
+   }
+  ],
+  "pike-pushup": [
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dd1dAUrMiJG",
+     "title": "Twelve push-up variations from normal to handstand",
+     "kind": "progression"
+    },
+    "notes": "Also lists fingertip, Russian and superman push-ups with no description. No sets or reps given.",
+    "skill": "Pike Push-up",
+    "steps": [
+     {
+      "name": "Pike push-up",
+      "how": "Hips high, head moves toward the floor.",
+      "target": null,
+      "t": "00:21"
+     }
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DZrSaaVMmGL",
+     "title": "Zero-to-handstand-press ladder from push-ups to a high press",
+     "kind": "progression"
+    },
+    "notes": "No speech. The opening seconds are a motivation skit (low mood, first attempt), then the ladder: incline, knee, normal push-up, pike, elevated pike, wall handstand push-up, pike lift-off, pike press, handstand push-up, high press. No reps or sets stated.",
+    "skill": "Pike Push-up",
+    "steps": [
+     {
+      "name": "Pike push-up on the floor",
+      "how": "Hips high, head lowers toward the floor between the hands (51.3%).",
+      "target": null,
+      "t": "00:20"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "triceps",
+     "upper chest"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DZrSaaVMmGL",
+     "title": "Zero-to-handstand-press ladder from push-ups to a high press",
+     "kind": "progression"
+    },
+    "notes": "No speech. The opening seconds are a motivation skit (low mood, first attempt), then the ladder: incline, knee, normal push-up, pike, elevated pike, wall handstand push-up, pike lift-off, pike press, handstand push-up, high press. No reps or sets stated.",
+    "skill": "Elevated Pike Push-up",
+    "steps": [
+     {
+      "name": "Feet-elevated pike push-up",
+      "how": "Feet on a bench or table so the torso is more vertical (66.7%).",
+      "target": null,
+      "t": "00:25"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "triceps",
+     "upper traps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "box"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DZPbv2sseUP",
+     "title": "Handstand learning ladder from push-ups to freestanding holds",
+     "kind": "progression"
+    },
+    "notes": "No speech. The count thresholds are on-screen; the exact exercise identity for the 12 and 6 rungs is partly guessed from the frames.",
+    "skill": "Pike Push-up",
+    "steps": [
+     {
+      "name": "Hips-high pressing from a pike",
+      "how": "Move toward more vertical pressing.",
+      "target": "12 reps",
+      "t": "00:04"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "triceps"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "20 push-ups"
+    ],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DW6wC9xjH9Y",
+     "title": "Thirteen-level calisthenics push and handstand progression",
+     "kind": "progression"
+    },
+    "notes": "Text-only with level labels, no reps. I could not read levels 3, 7 from the frames, and the move names for 6, 8 and 9 are best guesses.",
+    "skill": "Pike Push-up",
+    "steps": [
+     {
+      "name": "Level 5 pike push-up",
+      "how": "Hips high, head lowers to the floor.",
+      "target": null,
+      "t": "00:14"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "triceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "QRZ0QOAahHQ",
+     "title": "I tried replacing these 5 gym machines with just calisthenics, here's what happened",
+     "kind": "tips"
+    },
+    "notes": "Machine swaps: chest press -> push-ups (decline, diamond, archer), lat pulldown -> pull-ups or inverted rows, leg press -> split squats and pistols, shoulder press -> pike and handstand push-ups, ab crunch -> hollow holds. Door pull-up bar sponsor.",
+    "skill": "Pike Push-up",
+    "steps": [
+     {
+      "name": "Pike push-up to wall handstand push-up",
+      "how": "From downward dog walk feet closer and press the head toward the floor; then progress to wall-supported handstand push-ups, eventually freestanding.",
+      "target": null,
+      "t": "03:51"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "triceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "wall"
+    ]
+   }
+  ],
+  "wall-handstand": [
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Ded9QufuJLS",
+     "title": "Handstand variations ranked from beginner to elite",
+     "kind": "progression"
+    },
+    "notes": "List-only reel with no speech. The level labels are the creator's own ranking.",
+    "skill": "Wall Handstand",
+    "steps": [
+     {
+      "name": "Wall handstand",
+      "how": "Level label: beginner.",
+      "target": null,
+      "t": "00:00"
+     }
+    ],
+    "equipment": [
+     "wall"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DZPbv2sseUP",
+     "title": "Handstand learning ladder from push-ups to freestanding holds",
+     "kind": "progression"
+    },
+    "notes": "No speech. The count thresholds are on-screen; the exact exercise identity for the 12 and 6 rungs is partly guessed from the frames.",
+    "skill": "Chest-to-wall Handstand",
+    "steps": [
+     {
+      "name": "Kick-ups to a pole/support",
+      "how": "Kick up with a pole next to you to catch the balance.",
+      "target": "10 reps",
+      "t": "00:11"
+     },
+     {
+      "name": "Chest-to-support handstand hold",
+      "how": "Hold the handstand facing the pole.",
+      "target": "8 s",
+      "t": "00:17"
+     },
+     {
+      "name": "Controlled kick-ups with light support",
+      "how": "Kick up with a pole just to touch or catch.",
+      "target": "6 reps",
+      "t": "00:24"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "upper traps",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "wall"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DZMh7eWMLd0",
+     "title": "Five-move beginner push workout with easier fallbacks",
+     "kind": "follow-along"
+    },
+    "notes": "Workout order: push-ups, scissor kicks 3x20 (bent-knee version if too hard), frog pose, pike push-ups, wall handstand. Text-only reel.",
+    "skill": "Wall Handstand",
+    "steps": [
+     {
+      "name": "Wall handstand holds",
+      "how": "Hold as long as possible against the wall.",
+      "target": "3 sets to max",
+      "t": "00:26"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "forearms"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "wall"
+    ]
+   }
+  ],
+  "freestanding-handstand": [
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "yt",
+     "id": "b9PNF0X-hoY",
+     "title": "My 18 Month Calisthenics Transformation",
+     "kind": "transformation"
+    },
+    "notes": "Mostly an on-screen timeline of dated clips (Jan 2025 to Aug 2026). Early frog stand 20 s and basic elbow lever at the start. Lessons stated: master basics first, ignore mobility excuses for the press, consistency. Also mentions one-arm elbow lever, V-sit and bent-arm planche reached late.",
+    "skill": "Freestanding Handstand",
+    "steps": [
+     {
+      "name": "Wall handstand first",
+      "how": "Spent hours on the wall, then slowly found the feel freestanding; a good kick-up came after about a month.",
+      "target": null,
+      "t": "00:18"
+     },
+     {
+      "name": "First 15 s hold",
+      "how": "Held a first 15 s handstand about 5 months in after working on the bent-arm handstand.",
+      "target": "15 s",
+      "t": "02:22"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "forearms",
+     "wrist flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "iCClMH3ZKyA",
+     "title": "Learn and Hold Handstand Easy - Secret Balance Front Roll Progression",
+     "kind": "progression"
+    },
+    "notes": "Handstand taught by keeping a roll as the safety net. Frames at 3:22-4:44 show the spread-leg hold and a straight-line hold with arrows marking the push direction.",
+    "skill": "Freestanding Handstand",
+    "steps": [
+     {
+      "name": "Front roll with firm hands",
+      "how": "Plant the hands firmly in front and do a front roll, then repeat from higher up and from higher again.",
+      "target": null,
+      "t": "00:12"
+     },
+     {
+      "name": "Pick a kicking leg",
+      "how": "Choose a kicking leg and practise the kick into a roll; do a few kicks keeping the other leg out toward the ground and both legs spread.",
+      "target": null,
+      "t": "01:02"
+     },
+     {
+      "name": "Kick higher but not into a roll",
+      "how": "Kick up higher without rolling; if you kick too hard, roll out.",
+      "target": null,
+      "t": "01:40"
+     },
+     {
+      "name": "Push back with the fingers",
+      "how": "Focus on the hands: press back with the fingertips so that when you kick up you return to your feet. Kick harder with the legs spread but push back instead of rolling.",
+      "target": null,
+      "t": "01:54"
+     },
+     {
+      "name": "Find the pause at the top",
+      "how": "Keep kicking slightly harder and pushing yourself back down; eventually you will pause at the top.",
+      "target": null,
+      "t": "02:24"
+     },
+     {
+      "name": "Hold the pause with legs spread",
+      "how": "Try to hold that pause with the legs spread, as they counterbalance each other.",
+      "target": null,
+      "t": "03:16"
+     },
+     {
+      "name": "Bring the legs together",
+      "how": "When ready bring the legs to the centre.",
+      "target": null,
+      "t": "03:38"
+     },
+     {
+      "name": "Balance with the fingers",
+      "how": "Keep pushing with the fingers while leaning slightly forward with the body; that is how you balance easily.",
+      "target": null,
+      "t": "04:10"
+     }
+    ],
+    "cues": [
+     "push back with your fingertips",
+     "lean slightly forward and keep pressing with the fingers",
+     "legs spread counterbalance each other"
+    ],
+    "faults": [
+     {
+      "fault": "cannot push back against a hard kick",
+      "why": "fingers not driving into the ground",
+      "fix": [
+       "bail out by rolling",
+       "let one arm step to the side"
+      ]
+     },
+     {
+      "fault": "falling forward out of the handstand",
+      "why": "too little fingertip pressure or leaning too far",
+      "fix": [
+       "roll out",
+       "let one arm step to the side",
+       "keep pushing with the fingers while leaning only slightly forward"
+      ]
+     }
+    ],
+    "muscles": [
+     "forearms",
+     "front deltoids",
+     "wrist flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "front roll"
+    ],
+    "safety": [
+     "roll out or sidestep an arm when you over- or under-balance"
+    ],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "yt",
+     "id": "CNUgJf0tN1Y",
+     "title": "HANDSTANDS From Level 1 To Level 100 (WHAT’S YOUR LEVEL?)",
+     "kind": "progression"
+    },
+    "notes": "Ranking is the creator's personal difficulty order, not a standard; he invites viewers to suggest a different order. Contact sheet is sparse for some levels, so only the OCR text is recorded.",
+    "skill": "Freestanding Handstand",
+    "steps": [
+     {
+      "name": "Level 1: back to wall",
+      "how": "Handstand with the back facing the wall.",
+      "target": null,
+      "t": "00:06"
+     },
+     {
+      "name": "Level 2: chest to wall",
+      "how": "Handstand facing the wall, chest toward it.",
+      "target": null,
+      "t": "00:12"
+     },
+     {
+      "name": "Level 8: bent-arm handstand",
+      "how": "Hold the handstand with elbows bent.",
+      "target": null,
+      "t": "00:18"
+     },
+     {
+      "name": "Level 12: normal handstand",
+      "how": "Standard straight handstand.",
+      "target": null,
+      "t": "00:24"
+     },
+     {
+      "name": "Level 17: one arm on the wall",
+      "how": "Handstand against the wall using one arm.",
+      "target": null,
+      "t": "00:32"
+     },
+     {
+      "name": "Level 21: straddle handstand",
+      "how": "Legs open in a straddle.",
+      "target": null,
+      "t": "00:38"
+     },
+     {
+      "name": "Level 25: prayer pose",
+      "how": "Handstand with the feet and legs pulled in a prayer-hands shape.",
+      "target": null,
+      "t": "00:46"
+     },
+     {
+      "name": "Level 28: splits handstand",
+      "how": "Legs split front and back.",
+      "target": null,
+      "t": "00:52"
+     },
+     {
+      "name": "Level 32: handstand walk",
+      "how": "Walk on the hands.",
+      "target": null,
+      "t": "00:58"
+     },
+     {
+      "name": "Level 35: tucked handstand",
+      "how": "Knees tucked in the handstand.",
+      "target": null,
+      "t": "01:04"
+     },
+     {
+      "name": "Level 38: diamond handstand",
+      "how": "Hands form a diamond shape.",
+      "target": null,
+      "t": "01:10"
+     },
+     {
+      "name": "Level 41: headstand",
+      "how": "Head-supported inversion.",
+      "target": null,
+      "t": "01:16"
+     },
+     {
+      "name": "Level 45: high parallettes",
+      "how": "Handstand on tall parallettes.",
+      "target": null,
+      "t": "01:22"
+     },
+     {
+      "name": "Level 50: the windmill",
+      "how": "Windmill-style handstand.",
+      "target": null,
+      "t": "01:28"
+     },
+     {
+      "name": "Level 54: elbow stand",
+      "how": "Inverted balance on the elbows.",
+      "target": null,
+      "t": "01:34"
+     },
+     {
+      "name": "Level 57: L-handstand",
+      "how": "Handstand with an L shape.",
+      "target": null,
+      "t": "01:40"
+     },
+     {
+      "name": "Level 60: arched handstand",
+      "how": "Deliberate back arch in the handstand.",
+      "target": null,
+      "t": "01:48"
+     },
+     {
+      "name": "Level 64: press to handstand",
+      "how": "Press up into the handstand.",
+      "target": null,
+      "t": "01:54"
+     },
+     {
+      "name": "Level 69: wide handstand",
+      "how": "Hands placed wide.",
+      "target": null,
+      "t": "02:00"
+     },
+     {
+      "name": "Level 75: one arm assisted",
+      "how": "One-arm handstand with some assistance.",
+      "target": null,
+      "t": "02:06"
+     },
+     {
+      "name": "Level 82: no-look handstand",
+      "how": "Hold the handstand without looking at the floor.",
+      "target": null,
+      "t": "02:14"
+     },
+     {
+      "name": "Level 87: on a bosu ball",
+      "how": "Handstand on a bosu ball.",
+      "target": null,
+      "t": "02:22"
+     },
+     {
+      "name": "Level 94: one arm handstand",
+      "how": "Full one-arm handstand.",
+      "target": null,
+      "t": "02:28"
+     },
+     {
+      "name": "Level 97: high press and hold",
+      "how": "High press into a held handstand.",
+      "target": null,
+      "t": "02:34"
+     },
+     {
+      "name": "Level 100: one arm on a bosu ball",
+      "how": "One-arm handstand on a bosu ball.",
+      "target": null,
+      "t": "02:46"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "triceps",
+     "forearms",
+     "core"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "wall",
+     "parallettes",
+     "box"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "hvXZ1hyjWFc",
+     "title": "Master Your Handstand - 6 Bodyweight Exercises - pigmie & Tapp Bros",
+     "kind": "progression"
+    },
+    "notes": "Guest-led drills by another channel; exercise-to-attempt ratio shifts gradually toward full handstand practice.",
+    "skill": "Freestanding Handstand",
+    "steps": [
+     {
+      "name": "Hollow body hold",
+      "how": "Lower back flat, chin slightly tucked, shoulders and straight legs lifted, arms by the ears.",
+      "target": "30 s, repeat",
+      "t": "00:22"
+     },
+     {
+      "name": "Hollow plank hold",
+      "how": "From push-up position lift into a hollow shape, shoulders stacked over wrists, pushing shoulders down.",
+      "target": "30 s",
+      "t": "01:06"
+     },
+     {
+      "name": "L-stand (pike) hold on wall or post",
+      "how": "Hold an L with wrists under elbows under shoulders, shrug tall, core on.",
+      "target": "15-30 s",
+      "t": "01:28"
+     },
+     {
+      "name": "Wall walks",
+      "how": "Feet to wall in push-up, walk feet up and hands in, hold vertical briefly, walk back.",
+      "target": "hold a few seconds",
+      "t": "02:36"
+     },
+     {
+      "name": "Chest-to-wall handstand holds facing away",
+      "how": "Hands close to the wall, kick up, stack joints, rely less on the wall over time.",
+      "target": "15-30 s",
+      "t": "03:22"
+     },
+     {
+      "name": "Headstand",
+      "how": "Three points of contact; stack over the base and hold.",
+      "target": "start 5 s, build to 20-30 s",
+      "t": "04:08"
+     }
+    ],
+    "cues": [
+     "stack wrists, elbows, shoulders, hips",
+     "push shoulders up toward ears"
+    ],
+    "faults": [
+     {
+      "fault": "falling with no safe exit",
+      "why": "balance not yet built",
+      "fix": [
+       "kick away from the wall and come down to feet",
+       "do exercises before attempts"
+      ]
+     }
+    ],
+    "muscles": [
+     "front deltoids",
+     "rectus abdominis",
+     "wrist flexors",
+     "triceps"
+    ],
+    "exercises": [
+     {
+      "name": "Hollow body hold",
+      "dose": "30 s",
+      "purpose": "body line and core"
+     },
+     {
+      "name": "Wall walks",
+      "dose": null,
+      "purpose": "shoulder strength and coordination"
+     },
+     {
+      "name": "Headstand",
+      "dose": "5 s up to 20-30 s",
+      "purpose": "balance over contact points"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [
+     "soft surface for headstand",
+     "fall away from the wall"
+    ],
+    "equipment": [
+     "wall",
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "sWPhF3_Syz4",
+     "title": "Handstand Help",
+     "kind": "tips"
+    },
+    "notes": "Older, informal handstand tips video.",
+    "skill": "Freestanding Handstand",
+    "steps": [
+     {
+      "name": "Kick-ups with one leg down",
+      "how": "Hands about shoulder width, one leg stays pointed; practise short balances.",
+      "target": null,
+      "t": "01:08"
+     },
+     {
+      "name": "Learn to bail",
+      "how": "Tuck the chin and roll forward when you fall; a bridge catch is uncomfortable.",
+      "target": null,
+      "t": "01:54"
+     },
+     {
+      "name": "Finger corrections",
+      "how": "Push back with the fingers when falling forward, or walk on hands to recover.",
+      "target": null,
+      "t": "03:03"
+     }
+    ],
+    "cues": [
+     "Tuck chin when rolling out"
+    ],
+    "faults": [
+     {
+      "fault": "Over-using the wall",
+      "why": "leaning in an unnatural way",
+      "fix": [
+       "use the wall for shoulder strength only",
+       "practise on the floor"
+      ]
+     }
+    ],
+    "muscles": [
+     "forearms",
+     "front deltoids"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "tuck the chin and roll, do not fall flat"
+    ],
+    "equipment": [
+     "wall"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "OjREMj0zuN0",
+     "title": "How To Do A Handstand - Tutorial (Plus Exercises)",
+     "kind": "tutorial"
+    },
+    "notes": "Emphasizes consistency and not giving up; handstand is stability, balance and some static strength.",
+    "skill": "Freestanding Handstand",
+    "steps": [
+     {
+      "name": "Push-up position hold",
+      "how": "Hold a straight push-up position with feet together as a check on arm stability; the push-off from here leads into the handstand.",
+      "target": null,
+      "t": "00:24"
+     },
+     {
+      "name": "Mini handstand attempts from a downward-dog shape",
+      "how": "Kick one leg up lightly and push off with the other, feeling load through the shoulders; keep legs apart so you are likely to come back to the foot, not onto your back.",
+      "target": null,
+      "t": "01:08"
+     },
+     {
+      "name": "Bring the legs together and hold longer",
+      "how": "Gradually try to bring the legs together and stay on the shoulders for longer.",
+      "target": null,
+      "t": "01:53"
+     },
+     {
+      "name": "Wall support to build stability",
+      "how": "Hands very close to the wall, repeat the kick up and rest on it, using as little wall as possible.",
+      "target": null,
+      "t": "02:15"
+     },
+     {
+      "name": "Go without wall, both legs overhead",
+      "how": "Progress to bringing both legs above the head, together or in a chosen shape.",
+      "target": null,
+      "t": "03:26"
+     }
+    ],
+    "cues": [
+     "Think of hands as feet: ground the fingers like soles and toes",
+     "Use fingers to push back if drifting over, and use core to adjust",
+     "Pull toward the head and push away from the head with the hands (without moving) to train shoulder stability"
+    ],
+    "faults": [
+     {
+      "fault": "Falling over backwards",
+      "why": "Kicking too hard or no control",
+      "fix": [
+       "Keep the pushing leg low; use a wall",
+       "Learn bailouts"
+      ]
+     },
+     {
+      "fault": "Short holds, tired triceps",
+      "why": "Narrow base",
+      "fix": [
+       "Tripod headstand / forearm stand with forearms and head evenly weighted for a wider base"
+      ]
+     },
+     {
+      "fault": "Losing stability on the wall",
+      "why": "Arm and shoulder fatigue",
+      "fix": [
+       "Bend a shoulder and put a leg down, or push off the wall with a leg",
+       "Never try to roll into the wall"
+      ]
+     }
+    ],
+    "muscles": [
+     "front deltoids",
+     "side deltoids",
+     "triceps",
+     "forearms",
+     "rectus abdominis"
+    ],
+    "exercises": [
+     {
+      "name": "Tripod headstand (forearm stand variant)",
+      "dose": null,
+      "purpose": "Wider base to build core and shoulder balance while sparing triceps"
+     }
+    ],
+    "prerequisites": [
+     "Stable push-up position"
+    ],
+    "safety": [
+     "Warm up and stretch wrists and shoulders first",
+     "Bail out by bending an arm, rolling, or sideways exit"
+    ],
+    "equipment": [
+     "wall",
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "EO3WqKgllzQ",
+     "title": "Learn How to Handstand In Your Room |  Chair Progression Exercises",
+     "kind": "progression"
+    },
+    "notes": "Advertises a 12-week bodyweight program; ignored.",
+    "skill": "Freestanding Handstand",
+    "steps": [
+     {
+      "name": "Chair knee-and-foot inversion",
+      "how": "Put knees and then one foot on the chair seat, hands on the floor, then bring the other foot up so you are inverted with a lot of support.",
+      "target": null,
+      "t": "00:23"
+     },
+     {
+      "name": "Walk out and stack the shoulders",
+      "how": "Walk hands further out so the arms angle, then push up toward 90 degrees at the hips with shoulders stacked over the body; hold.",
+      "target": null,
+      "t": "01:07"
+     },
+     {
+      "name": "Hands gripping the chair legs on carpet",
+      "how": "On carpet, grip the chair so you do not have to bend the wrists, then kick up and hold; riskier, so use a stable chair.",
+      "target": null,
+      "t": "01:29"
+     },
+     {
+      "name": "Forearm-assist: one forearm on chair, one hand on floor",
+      "how": "Even out the weight and work one arm at a time; more advanced.",
+      "target": null,
+      "t": "02:39"
+     },
+     {
+      "name": "Wall jump-ups and wall walks",
+      "how": "Jump up and rest the butt on the wall; walk up and down the wall to build shoulder endurance.",
+      "target": null,
+      "t": "04:09"
+     }
+    ],
+    "cues": [
+     "Lean slightly forward and use the fingers to push yourself back to balance, since hands have no heel behind them"
+    ],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "triceps",
+     "forearms"
+    ],
+    "exercises": [
+     {
+      "name": "Wall walks",
+      "dose": null,
+      "purpose": "Shoulder endurance and strength"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [
+     "The gripping-the-chair version only works if the chair is solid; it is a six-dollar chair so he skips a full handstand on it",
+     "Use carpet"
+    ],
+    "equipment": [
+     "chair",
+     "wall"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "HO3oNKqOrRU",
+     "title": "Learn Handstand Faster |One Secret Partner Hack",
+     "kind": "tutorial"
+    },
+    "notes": "Short video. The partner pulls the legs up so balance can be trained safely.",
+    "skill": "Freestanding Handstand",
+    "steps": [
+     {
+      "name": "Rope-assisted partner handstand",
+      "how": "Throw a rope or cable over a tree branch or soccer goal, place the feet in a padded loop (use a scarf, not bare cable), and let your partner pull the legs up as you hold balance.",
+      "target": null,
+      "t": "00:22"
+     }
+    ],
+    "cues": [
+     "Focus on balance while the partner takes the weight so you cannot fall"
+    ],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "Pad the ankles so the cable does not cut in",
+     "Make sure the support point is solid"
+    ],
+    "equipment": [
+     "partner",
+     "band"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "qjhBuuOn2QQ",
+     "title": "Teaching Girl How to Handstand",
+     "kind": "tips"
+    },
+    "notes": "Live coaching of a beginner.",
+    "skill": "Freestanding Handstand",
+    "steps": [
+     {
+      "name": "Stack the joints and keep the body tight",
+      "how": "Think of standing tall and sturdy so it is hard to push you over, but on your hands.",
+      "target": null,
+      "t": "00:24"
+     },
+     {
+      "name": "Fingers push when falling forward",
+      "how": "Lean slightly forward and use the fingers to push yourself back, since hands have no heels.",
+      "target": null,
+      "t": "00:45"
+     },
+     {
+      "name": "Walk backward when falling back",
+      "how": "If you overbalance backward, take quick walking steps with the hands.",
+      "target": null,
+      "t": "01:10"
+     },
+     {
+      "name": "Spread the legs wide",
+      "how": "A split-legged position spreads weight and holds longer.",
+      "target": null,
+      "t": "01:33"
+     }
+    ],
+    "cues": [
+     "tight like a pine cone, not straight like a pencil if wrists are tight"
+    ],
+    "faults": [
+     {
+      "fault": "noodly body, short hold",
+      "why": "loose body, weight stacked high",
+      "fix": [
+       "keep everything tight",
+       "legs spread wide",
+       "finger pressure and hand walking for balance"
+      ]
+     },
+     {
+      "fault": "limited wrist flexibility",
+      "why": "wrists cannot extend enough",
+      "fix": [
+       "fist the ground",
+       "let the feet hang over more",
+       "keep the body tight like a pine cone"
+      ]
+     }
+    ],
+    "muscles": [
+     "forearms",
+     "front deltoids",
+     "wrist flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DgUg16fotA5",
+     "title": "Five skills ranked by looks versus actual difficulty",
+     "kind": "tips"
+    },
+    "notes": "Creator's personal ratings out of 10.",
+    "skill": "Freestanding Handstand",
+    "steps": [],
+    "cues": [
+     "rated looks 8/10, actual difficulty 6/10"
+    ],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DfT3sOUuuk6",
+     "title": "Handstand with the head neutral, step by step (day 5)",
+     "kind": "progression"
+    },
+    "notes": "",
+    "skill": "Freestanding Handstand",
+    "steps": [
+     {
+      "name": "Stand with arms overhead",
+      "how": "Stand tall with arms up.",
+      "target": "10s",
+      "t": "00:09"
+     },
+     {
+      "name": "Shoulders above hands",
+      "how": "Spread the fingers and stack shoulders over wrists.",
+      "target": null,
+      "t": "00:16"
+     },
+     {
+      "name": "Lift one leg high, look between hands",
+      "how": "Raise one leg and keep gaze between hands.",
+      "target": null,
+      "t": "00:24"
+     },
+     {
+      "name": "Small kick with other leg",
+      "how": "Add a small kick.",
+      "target": null,
+      "t": "00:31"
+     },
+     {
+      "name": "Legs together, hold",
+      "how": "Bring legs together and hold.",
+      "target": "5s",
+      "t": "00:34"
+     },
+     {
+      "name": "Push down high",
+      "how": "Push the floor away as much as possible.",
+      "target": null,
+      "t": "00:41"
+     },
+     {
+      "name": "Slowly look up",
+      "how": "Gradually turn the head back.",
+      "target": null,
+      "t": "00:44"
+     }
+    ],
+    "cues": [
+     "shoulders above hands",
+     "push the floor away"
+    ],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "upper traps",
+     "rotator cuff"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DeoRfqqubaG",
+     "title": "Handstand, elbow lever and behind-the-back clap push-up (part 1)",
+     "kind": "progression"
+    },
+    "notes": "",
+    "skill": "Freestanding Handstand",
+    "steps": [
+     {
+      "name": "Practise being upside down",
+      "how": "Remove fear.",
+      "target": null,
+      "t": "00:08"
+     },
+     {
+      "name": "Practice attempts",
+      "how": "Attempt.",
+      "target": null,
+      "t": "00:14"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "wall",
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DelbGPKI1L4",
+     "title": "Eight-step handstand kick-up drill sequence, ending in a freestanding hold",
+     "kind": "progression"
+    },
+    "notes": "No speech or step descriptions on screen, only step numbers. Step names above are read from the frames and are approximate; the creator gives no reps or hold times.",
+    "skill": "Freestanding Handstand",
+    "steps": [
+     {
+      "name": "Low start with hands on the floor",
+      "how": "Begin crouched against a wall with both hands on the floor and the weight loaded onto the hands.",
+      "target": null,
+      "t": "00:00"
+     },
+     {
+      "name": "Weight shifts and hip circles",
+      "how": "Steps 2 and 3 show weight moving over the hands with a circular hip or shoulder movement, still close to the floor.",
+      "target": null,
+      "t": "00:03"
+     },
+     {
+      "name": "Hands down, hips high, one leg kicks",
+      "how": "Step 4 to 5: fold forward with hips high, then push one leg up while the other foot pushes off the floor.",
+      "target": null,
+      "t": "00:12"
+     },
+     {
+      "name": "Kick-up to the wall",
+      "how": "Step 6: kick up and let the heels settle on the wall.",
+      "target": null,
+      "t": "00:19"
+     },
+     {
+      "name": "Wall hold to freestanding balance",
+      "how": "Steps 7 and 8: stack the body in a line over the hands, then drift off the wall into a free balance.",
+      "target": null,
+      "t": "00:25"
+     }
+    ],
+    "cues": [
+     "keep the body in one line from hands to toes at the top"
+    ],
+    "equipment": [
+     "wall",
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Ded9QufuJLS",
+     "title": "Handstand variations ranked from beginner to elite",
+     "kind": "progression"
+    },
+    "notes": "List-only reel with no speech. The level labels are the creator's own ranking.",
+    "skill": "Freestanding Handstand",
+    "steps": [
+     {
+      "name": "Normal handstand",
+      "how": "Level label: intermediate.",
+      "target": null,
+      "t": "00:03"
+     },
+     {
+      "name": "Diamond handstand",
+      "how": "Hands placed close together in a diamond shape.",
+      "target": null,
+      "t": "00:05"
+     },
+     {
+      "name": "Bent-arm handstand",
+      "how": "Hold the handstand with elbows bent. Level: intermediate.",
+      "target": null,
+      "t": "00:08"
+     },
+     {
+      "name": "Wide handstand",
+      "how": "Hands placed wide. Level: experienced.",
+      "target": null,
+      "t": "00:13"
+     },
+     {
+      "name": "Arched handstand",
+      "how": "Back arched with feet toward the head. Level: experienced.",
+      "target": null,
+      "t": "00:16"
+     },
+     {
+      "name": "Parallettes handstand",
+      "how": "Handstand on parallettes. Level: advanced.",
+      "target": null,
+      "t": "00:21"
+     },
+     {
+      "name": "Butterfly handstand",
+      "how": "Legs moved into a butterfly shape. Level: advanced.",
+      "target": null,
+      "t": "00:23"
+     },
+     {
+      "name": "No-look handstand",
+      "how": "Head neutral and eyes not on the floor. Level: advanced.",
+      "target": null,
+      "t": "00:26"
+     },
+     {
+      "name": "Fist handstand",
+      "how": "Balance on closed fists. Level: advanced.",
+      "target": null,
+      "t": "00:29"
+     },
+     {
+      "name": "Scissor handstand",
+      "how": "Legs split in a scissor. Level: master.",
+      "target": null,
+      "t": "00:33"
+     },
+     {
+      "name": "High handstand",
+      "how": "Handstand on a raised surface. Level: master.",
+      "target": null,
+      "t": "00:37"
+     },
+     {
+      "name": "Bosu ball handstand",
+      "how": "Handstand on an unstable ball. Level: elite.",
+      "target": null,
+      "t": "00:49"
+     }
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dd9MDKgsQHx",
+     "title": "Ranking of 22 calisthenics skills from beginner to elite",
+     "kind": "progression"
+    },
+    "notes": "List-only reel. Also lists a frog-to-handstand press, handstand push-up walk-off, high handstand press and shoulder-tap handstand push-up as hard skills. The audio line is unrelated.",
+    "skill": "Freestanding Handstand",
+    "steps": [
+     {
+      "name": "Handstand hold",
+      "how": "Level: intermediate.",
+      "target": null,
+      "t": "00:10"
+     }
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DdmA-ThMVbu",
+     "title": "Rep-gated progression to a handstand",
+     "kind": "progression"
+    },
+    "notes": "Targets are quoted from on-screen text. Exact drills are not named; steps were matched to frames and are approximate. Ending phrase says the handstand is yours.",
+    "skill": "Freestanding Handstand",
+    "steps": [
+     {
+      "name": "Forearm plank hold",
+      "how": "Hold a plank on the forearms.",
+      "target": "30 s",
+      "t": "00:00"
+     },
+     {
+      "name": "Next hold",
+      "how": "Hold the next harder plank variation.",
+      "target": "15 s",
+      "t": "00:03"
+     },
+     {
+      "name": "Pike hold",
+      "how": "Hips high, feet on the floor.",
+      "target": "10 s",
+      "t": "00:07"
+     },
+     {
+      "name": "Pike or wall-walk reps",
+      "how": "Hips over shoulders, feet near the wall.",
+      "target": "5 reps",
+      "t": "00:11"
+     },
+     {
+      "name": "Chest-to-wall handstand",
+      "how": "Feet on the wall, hold.",
+      "target": "15 s",
+      "t": "00:15"
+     },
+     {
+      "name": "Same wall hold",
+      "how": "Keep the wall hold.",
+      "target": "15 s",
+      "t": "00:17"
+     },
+     {
+      "name": "Wall reps",
+      "how": "Repeat the wall drill.",
+      "target": "10 reps",
+      "t": "00:20"
+     },
+     {
+      "name": "Wall toe-tap or leg lifts",
+      "how": "Reduce wall contact.",
+      "target": "5 reps",
+      "t": "00:24"
+     },
+     {
+      "name": "Kick-ups",
+      "how": "Kick up and hold.",
+      "target": "3 reps",
+      "t": "00:28"
+     },
+     {
+      "name": "Freestanding attempts",
+      "how": "Attempt the free handstand.",
+      "target": "2 reps",
+      "t": "00:33"
+     }
+    ],
+    "equipment": [
+     "wall"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dc74WDvMuri",
+     "title": "Rep-gated drills to remove fear of the handstand kick-up",
+     "kind": "progression"
+    },
+    "notes": "Counts are from on-screen text; the drills are not named, and descriptions come from frames and are approximate.",
+    "skill": "Freestanding Handstand",
+    "steps": [
+     {
+      "name": "Hands down, leg swings",
+      "how": "Fold forward and swing a leg.",
+      "target": "10 reps",
+      "t": "00:00"
+     },
+     {
+      "name": "Next drill",
+      "how": "Step the legs through with the hands near the floor.",
+      "target": "8 reps",
+      "t": "00:07"
+     },
+     {
+      "name": "Next drill",
+      "how": "Practice the entry into a kick-up and bail.",
+      "target": "6 reps",
+      "t": "00:12"
+     },
+     {
+      "name": "Next drill",
+      "how": "Bring the leg higher.",
+      "target": "5 reps",
+      "t": "00:18"
+     },
+     {
+      "name": "Next drill",
+      "how": "Higher kick with a controlled bail.",
+      "target": "4 reps",
+      "t": "00:23"
+     },
+     {
+      "name": "Handstand kick-up",
+      "how": "Kick up with the fear removed.",
+      "target": null,
+      "t": "00:26"
+     }
+    ],
+    "faults": [
+     {
+      "fault": "fear of falling in the handstand kick-up",
+      "why": "unpractised bail",
+      "fix": [
+       "work the rep-gated drills to build control"
+      ]
+     }
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DcgOXZcMK-s",
+     "title": "Handstand preparation drills: wrist work, overhead reach and kick-up practice",
+     "kind": "tutorial"
+    },
+    "notes": "Mostly silent reel with garbled on-screen text; order and purpose of the drills are inferred from frames only, so treat as low confidence.",
+    "skill": "Freestanding Handstand",
+    "steps": [
+     {
+      "name": "Kneeling wrist and hand prep",
+      "how": "Kneel with hands on the floor and shift the weight over the wrists to prepare them.",
+      "target": null,
+      "t": "00:15"
+     },
+     {
+      "name": "Overhead shoulder reach",
+      "how": "Kneeling with both arms stretched straight overhead to open the shoulders.",
+      "target": null,
+      "t": "00:35"
+     },
+     {
+      "name": "Walk in towards a pike and kick-up",
+      "how": "Hands on the floor with the hips piked high, then kick up towards the handstand.",
+      "target": null,
+      "t": "00:50"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "wrist flexors",
+     "forearms",
+     "front deltoids",
+     "lower traps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "warm up the wrists before loading them"
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DcTVn2gMpaQ",
+     "title": "Suggested order of the first ten calisthenics skills for beginners",
+     "kind": "progression"
+    },
+    "notes": "Ordering list only, no coaching detail; his opinion on beginner sequencing.",
+    "skill": "Freestanding Handstand",
+    "steps": [
+     {
+      "name": "Skill 5 in the order",
+      "how": "Fifth skill.",
+      "target": null,
+      "t": "00:14"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DaPu2uSNgkV",
+     "title": "Timed freestanding handstand hold after one year of training",
+     "kind": "test-standards"
+    },
+    "notes": "The timer runs at about five times speed during the middle section and returns to real time near the end.",
+    "skill": "Freestanding Handstand",
+    "steps": [
+     {
+      "name": "Timed hold test",
+      "how": "Kick up outdoors, hold without wall support, stopwatch on screen.",
+      "target": "1:19",
+      "t": "00:28"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "triceps",
+     "wrist flexors",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DaM68CmsfJT",
+     "title": "Handstand variations ranked from 1 to 9.5 out of 10 in difficulty",
+     "kind": "other"
+    },
+    "notes": "Ranking only, no coaching. The 'no-looker' and 'extremely arched' variations are rated but not explained; archer hold is not in the skill vocabulary.",
+    "skill": "Freestanding Handstand",
+    "steps": [
+     {
+      "name": "Normal handstand (1/10)",
+      "how": "Standard shoulder-width handstand.",
+      "target": null,
+      "t": "00:00"
+     },
+     {
+      "name": "Archer hold (1.5/10)",
+      "how": "Hands in a wide-ish split; one arm straighter.",
+      "target": null,
+      "t": "00:01"
+     },
+     {
+      "name": "Diamond grip (2/10)",
+      "how": "Hands touching in a diamond under the chest.",
+      "target": null,
+      "t": "00:04"
+     },
+     {
+      "name": "Bent-arm hold (3/10)",
+      "how": "Handstand with bent elbows.",
+      "target": null,
+      "t": "00:06"
+     },
+     {
+      "name": "Wide handstand (4/10)",
+      "how": "Hands spread far apart.",
+      "target": null,
+      "t": "00:08"
+     },
+     {
+      "name": "High handstand (5.5/10)",
+      "how": "Handstand performed on a raised structure.",
+      "target": null,
+      "t": "00:15"
+     },
+     {
+      "name": "Extremely arched (6/10)",
+      "how": "Handstand with a very deep back arch.",
+      "target": null,
+      "t": "00:21"
+     },
+     {
+      "name": "No-looker (8/10)",
+      "how": "Handstand variation shown as a trick-level hold.",
+      "target": null,
+      "t": "00:34"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "triceps",
+     "wrist flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DZPbv2sseUP",
+     "title": "Handstand learning ladder from push-ups to freestanding holds",
+     "kind": "progression"
+    },
+    "notes": "No speech. The count thresholds are on-screen; the exact exercise identity for the 12 and 6 rungs is partly guessed from the frames.",
+    "skill": "Freestanding Handstand",
+    "steps": [
+     {
+      "name": "Free kick-ups away from support",
+      "how": "Kick up with no support and aim to hold the line.",
+      "target": "4 reps",
+      "t": "00:27"
+     },
+     {
+      "name": "Free handstand attempts",
+      "how": "Repeat with fewer touches to the support.",
+      "target": "3 reps",
+      "t": "00:33"
+     },
+     {
+      "name": "Freestanding handstands",
+      "how": "Final target: handstands without help.",
+      "target": "2 reps",
+      "t": "00:36"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "forearms",
+     "wrist flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "tIcDLLBY160",
+     "title": "Why every calisthenics athlete needs parallettes (and how to use them)",
+     "kind": "tips"
+    },
+    "notes": "Mostly product promotion for a parallette brand (three models by size and use).",
+    "skill": "Freestanding Handstand",
+    "steps": [
+     {
+      "name": "Handstand on parallettes",
+      "how": "Extra height raises difficulty and balance demand.",
+      "target": null,
+      "t": "01:33"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "parallettes"
+    ]
+   }
+  ],
+  "wall-hspu": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "pgOI9w_n05M",
+     "title": "5 Rare Bodyweight Exercises You Should Learn Now",
+     "kind": "tips"
+    },
+    "notes": "Also recommends jump switch lunges done explosively (after working up safely) for jump height and sprint speed, and simple neck range-of-motion work (side to side, up and down, light stretching) for posture and crash resilience.",
+    "skill": "Wall Handstand Push-up",
+    "steps": [
+     {
+      "name": "Build up with push-ups, then incline push-ups, then pike push-ups",
+      "how": "He could not do a wall handstand push-up at first; working through this ladder first made the wall version repeatable.",
+      "target": null,
+      "t": "01:09"
+     },
+     {
+      "name": "Strict wall handstand push-up, no kip",
+      "how": "Press up against a wall without kicking or kipping; the limited range still builds a lot of strength and shoulder stability.",
+      "target": null,
+      "t": "01:09"
+     },
+     {
+      "name": "Deeper range (optional)",
+      "how": "Stack plates or another solid surface at your sides so the head can travel lower, though he says this is not required.",
+      "target": null,
+      "t": "02:16"
+     }
+    ],
+    "cues": [
+     "no kipping",
+     "limited range of motion is still worth doing"
+    ],
+    "faults": [
+     {
+      "fault": "Wall handstand push-up feels impossible at the start",
+      "why": "pressing strength and shoulder strength not yet built",
+      "fix": [
+       "push-ups",
+       "incline push-ups",
+       "pike push-ups"
+      ]
+     }
+    ],
+    "muscles": [
+     "front deltoids",
+     "triceps",
+     "upper traps"
+    ],
+    "exercises": [
+     {
+      "name": "Pike push-up",
+      "dose": null,
+      "purpose": "bridge between push-ups and the wall handstand push-up"
+     }
+    ],
+    "prerequisites": [
+     "push-ups",
+     "pike push-ups"
+    ],
+    "safety": [
+     "work up to advanced versions gradually",
+     "get back into basic fitness first if out of shape"
+    ],
+    "equipment": [
+     "wall"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DgzKCOfIC4V",
+     "title": "Push-up to clapping handstand push-up ladder",
+     "kind": "progression"
+    },
+    "notes": "Negative push-up, floating pike push-up are the creator's labels.",
+    "skill": "Wall Handstand Push-up",
+    "steps": [
+     {
+      "name": "Wall push-up to incline push-up",
+      "how": "10 wall push-ups unlocks one incline push-up.",
+      "target": "10 reps",
+      "t": "00:00"
+     },
+     {
+      "name": "Incline to negative push-up",
+      "how": "8 incline push-ups unlocks one negative push-up.",
+      "target": "8 reps",
+      "t": "00:04"
+     },
+     {
+      "name": "Negative to full push-up",
+      "how": "6 negative push-ups unlocks one push-up.",
+      "target": "6 reps",
+      "t": "00:08"
+     },
+     {
+      "name": "Push-up to pike push-up",
+      "how": "12 push-ups unlocks one pike push-up.",
+      "target": "12 reps",
+      "t": "00:13"
+     },
+     {
+      "name": "Pike to floating pike push-up",
+      "how": "8 pike push-ups unlocks one floating (elevated) pike push-up.",
+      "target": "8 reps",
+      "t": "00:16"
+     },
+     {
+      "name": "Floating pike to press to handstand",
+      "how": "6 floating pike push-ups unlocks one press to handstand.",
+      "target": "6 reps",
+      "t": "00:21"
+     },
+     {
+      "name": "Press to handstand to handstand push-up",
+      "how": "4 presses to handstand twice unlocks one handstand push-up.",
+      "target": "2 x 4 presses",
+      "t": "00:26"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "triceps",
+     "upper chest"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "wall",
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dd9MDKgsQHx",
+     "title": "Ranking of 22 calisthenics skills from beginner to elite",
+     "kind": "progression"
+    },
+    "notes": "List-only reel. Also lists a frog-to-handstand press, handstand push-up walk-off, high handstand press and shoulder-tap handstand push-up as hard skills. The audio line is unrelated.",
+    "skill": "Wall Handstand Push-up",
+    "steps": [
+     {
+      "name": "Handstand push-up",
+      "how": "Level: advanced.",
+      "target": null,
+      "t": "00:29"
+     }
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dd1dAUrMiJG",
+     "title": "Twelve push-up variations from normal to handstand",
+     "kind": "progression"
+    },
+    "notes": "Also lists fingertip, Russian and superman push-ups with no description. No sets or reps given.",
+    "skill": "Wall Handstand Push-up",
+    "steps": [
+     {
+      "name": "Handstand push-up",
+      "how": "Push-up in a handstand.",
+      "target": null,
+      "t": "00:26"
+     }
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DaS1oC4McOb",
+     "title": "Rep-gated ladder from incline push-ups to a handstand push-up",
+     "kind": "progression"
+    },
+    "notes": "Rungs after 8 reps identified from limited frames; exact names for the 4, 3 and 2 stages are uncertain.",
+    "skill": "Wall Handstand Push-up",
+    "steps": [
+     {
+      "name": "Incline push-up on a rail",
+      "how": "Hands on a rail, body straight.",
+      "target": "20 reps",
+      "t": "00:00"
+     },
+     {
+      "name": "Easier ground push-up (knees down)",
+      "how": "Knees on the ground, chest lowered.",
+      "target": "12 reps",
+      "t": "00:04"
+     },
+     {
+      "name": "Push-up on the ground",
+      "how": "Full push-up from the floor; a slow low version is shown after.",
+      "target": "8 reps",
+      "t": "00:10"
+     },
+     {
+      "name": "Pike push-up",
+      "how": "Hips high, head lowers toward the ground.",
+      "target": "5 reps",
+      "t": "00:17"
+     },
+     {
+      "name": "Harder pike push-up (more weight on shoulders)",
+      "how": "Deeper pike with hips stacked high.",
+      "target": "4 reps",
+      "t": "00:24"
+     },
+     {
+      "name": "Head-to-floor pike push-up",
+      "how": "Pike with feet lifted and head reaching the floor.",
+      "target": "3 reps",
+      "t": "00:29"
+     },
+     {
+      "name": "Last step before the handstand push-up",
+      "how": "Final pike-based variation.",
+      "target": "2 reps",
+      "t": "00:36"
+     },
+     {
+      "name": "Handstand push-up",
+      "how": "Inverted push-up at a play structure.",
+      "target": null,
+      "t": "00:41"
+     }
+    ],
+    "cues": [
+     "if 8 reps is easy, move on to the pike progression"
+    ],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "triceps",
+     "upper traps",
+     "pecs"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "20 incline push-ups"
+    ],
+    "safety": [],
+    "equipment": [
+     "none",
+     "wall"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DZrSaaVMmGL",
+     "title": "Zero-to-handstand-press ladder from push-ups to a high press",
+     "kind": "progression"
+    },
+    "notes": "No speech. The opening seconds are a motivation skit (low mood, first attempt), then the ladder: incline, knee, normal push-up, pike, elevated pike, wall handstand push-up, pike lift-off, pike press, handstand push-up, high press. No reps or sets stated.",
+    "skill": "Wall Handstand Push-up",
+    "steps": [
+     {
+      "name": "Wall handstand push-up",
+      "how": "Handstand against a frame or wall, lower the head and press back up (71.3%).",
+      "target": null,
+      "t": "00:30"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "triceps",
+     "upper traps"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "elevated pike push-ups"
+    ],
+    "safety": [],
+    "equipment": [
+     "wall"
+    ]
+   }
+  ],
+  "handstand-walk": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "5rc9_sn9yUw",
+     "title": "Handhop Progression - 3 months",
+     "kind": "transformation"
+    },
+    "notes": "No speech. Only on-screen text gives the regimen (30 min a day, 4 days a week, May 5 to Aug 15) and a self-rule to stick to the schedule; the frames show one-arm hops on the floor improving over about 3 months. Technique details are not explained.",
+    "skill": "Handstand Hops",
+    "steps": [
+     {
+      "name": "Solo handhop practice block",
+      "how": "Practice one-arm handhops alone as a fixed routine; the creator logged dated clips from early May to mid August to show progress, moving from low, short hops toward higher, more controlled ones.",
+      "target": "30 min/day, 4 days/week",
+      "t": "00:14"
+     },
+     {
+      "name": "Practise anywhere",
+      "how": "Take the session to whatever surface is available (park, yard, gym floor) instead of waiting for ideal conditions.",
+      "target": null,
+      "t": "00:34"
+     }
+    ],
+    "cues": [
+     "keep the schedule even when a session feels worse than the last one"
+    ],
+    "faults": [],
+    "muscles": [
+     "forearms",
+     "wrist flexors",
+     "front deltoids",
+     "obliques"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   }
+  ],
+  "handstand-shapes": [
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DcTVn2gMpaQ",
+     "title": "Suggested order of the first ten calisthenics skills for beginners",
+     "kind": "progression"
+    },
+    "notes": "Ordering list only, no coaching detail; his opinion on beginner sequencing.",
+    "skill": "Bent-arm Handstand",
+    "steps": [
+     {
+      "name": "Skill 7 in the order",
+      "how": "Seventh skill.",
+      "target": null,
+      "t": "00:20"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   }
+  ],
+  "press-handstand": [
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "yt",
+     "id": "b9PNF0X-hoY",
+     "title": "My 18 Month Calisthenics Transformation",
+     "kind": "transformation"
+    },
+    "notes": "Mostly an on-screen timeline of dated clips (Jan 2025 to Aug 2026). Early frog stand 20 s and basic elbow lever at the start. Lessons stated: master basics first, ignore mobility excuses for the press, consistency. Also mentions one-arm elbow lever, V-sit and bent-arm planche reached late.",
+    "skill": "Press to Handstand",
+    "steps": [
+     {
+      "name": "Frog press attempts",
+      "how": "Tried frog press to handstand in April, again and again, still lacking overhead strength by July.",
+      "target": null,
+      "t": "01:28"
+     },
+     {
+      "name": "First press",
+      "how": "A casual first press to handstand came in late October after improving overhead strength; two in a row followed within days.",
+      "target": null,
+      "t": "06:20"
+     }
+    ],
+    "cues": [
+     "overhead strength was the limiter, not mobility, in the creator's experience"
+    ],
+    "faults": [
+     {
+      "fault": "frog press not reaching handstand",
+      "why": "not enough overhead strength",
+      "fix": [
+       "build overhead strength with handstand work and handstand push-ups"
+      ]
+     }
+    ],
+    "muscles": [
+     "front deltoids",
+     "triceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "yt",
+     "id": "CNUgJf0tN1Y",
+     "title": "HANDSTANDS From Level 1 To Level 100 (WHAT’S YOUR LEVEL?)",
+     "kind": "progression"
+    },
+    "notes": "Ranking is the creator's personal difficulty order, not a standard; he invites viewers to suggest a different order. Contact sheet is sparse for some levels, so only the OCR text is recorded.",
+    "skill": "Press to Handstand",
+    "steps": [
+     {
+      "name": "Level 64 press, level 97 high press and hold",
+      "how": "Press appears at level 64; a high press with a hold sits near the top of the ladder at 97.",
+      "target": null,
+      "t": "01:54"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dfgv3q-uLmp",
+     "title": "Handstand push-up style entry from knee push-ups and pike push-ups (day 1)",
+     "kind": "progression"
+    },
+    "notes": "Unsure exactly which skill the finale is; it looks like a press-style entry to handstand with a leg step.",
+    "skill": "Press to Handstand",
+    "steps": [
+     {
+      "name": "Knee push-ups, lowering only",
+      "how": "Slow down-only reps first.",
+      "target": "5 reps",
+      "t": "00:12"
+     },
+     {
+      "name": "Full push-ups",
+      "how": "Go to strict push-ups.",
+      "target": null,
+      "t": "00:20"
+     },
+     {
+      "name": "Walk feet up into pike push-ups",
+      "how": "Walk the feet in, then pike push-up.",
+      "target": null,
+      "t": "00:23"
+     },
+     {
+      "name": "Lean forward more, commit legs higher",
+      "how": "Lean over the hands and swing the legs higher.",
+      "target": null,
+      "t": "00:30"
+     },
+     {
+      "name": "Push into handstand",
+      "how": "Push up all the way.",
+      "target": "hold 5s",
+      "t": "00:36"
+     },
+     {
+      "name": "Full movement slowly",
+      "how": "Control the whole movement before speeding up.",
+      "target": null,
+      "t": "00:42"
+     },
+     {
+      "name": "Add a walk",
+      "how": "Add a step once control is there.",
+      "target": null,
+      "t": "00:45"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "triceps",
+     "upper traps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DaM68CmsfJT",
+     "title": "Handstand variations ranked from 1 to 9.5 out of 10 in difficulty",
+     "kind": "other"
+    },
+    "notes": "Ranking only, no coaching. The 'no-looker' and 'extremely arched' variations are rated but not explained; archer hold is not in the skill vocabulary.",
+    "skill": "Press to Handstand",
+    "steps": [
+     {
+      "name": "Press to handstand (4.5/10)",
+      "how": "Press up from standing or pike into a handstand.",
+      "target": null,
+      "t": "00:11"
+     },
+     {
+      "name": "High press (8.5/10)",
+      "how": "Same press performed on a raised structure.",
+      "target": null,
+      "t": "00:37"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "hip flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DZrSaaVMmGL",
+     "title": "Zero-to-handstand-press ladder from push-ups to a high press",
+     "kind": "progression"
+    },
+    "notes": "No speech. The opening seconds are a motivation skit (low mood, first attempt), then the ladder: incline, knee, normal push-up, pike, elevated pike, wall handstand push-up, pike lift-off, pike press, handstand push-up, high press. No reps or sets stated.",
+    "skill": "Press to Handstand",
+    "steps": [
+     {
+      "name": "Pike lift-off push-up",
+      "how": "From a pike push-up, lift the feet off the ground at the top as a bridge toward pressing (78.6%).",
+      "target": null,
+      "t": "00:35"
+     },
+     {
+      "name": "Pike push-up press",
+      "how": "Press the feet up and over from a pike push-up position (86.5%).",
+      "target": null,
+      "t": "00:44"
+     },
+     {
+      "name": "Free-standing handstand push-ups",
+      "how": "Handstand push-ups without a wall (93.4%).",
+      "target": null,
+      "t": "00:54"
+     },
+     {
+      "name": "High press to handstand",
+      "how": "Final rung: press up to a straight handstand from a high position (99.3%).",
+      "target": null,
+      "t": "01:05"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "triceps",
+     "upper traps",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   }
+  ],
+  "freestanding-hspu": [
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "yt",
+     "id": "654U9qnti1M",
+     "title": "I Tried to Do 100 Handstand Push-Ups in Under 20 Minutes",
+     "kind": "test-standards"
+    },
+    "notes": "Single unedited take. Reps are done freestanding with a kick-up each set and a visible timer. The creator says he did not reach perfectly deep reps near the end but notes the volume is rare. Outcome (99 vs 100) is unclear from OCR.",
+    "skill": "Freestanding Handstand Push-up",
+    "steps": [
+     {
+      "name": "Planned pace",
+      "how": "Aim for about 5 reps per minute to reach 100 inside 20 minutes, kicking up into a freestanding handstand for each set of reps. Minimum standard is half reps (not full shoulder-tap depth).",
+      "target": "100 reps in 20 min, about 5 per minute",
+      "t": "00:10"
+     }
+    ],
+    "cues": [],
+    "faults": [
+     {
+      "fault": "depth gets shallower late in the set",
+      "why": "fatigue after many reps; the creator says later reps stop being deep",
+      "fix": [
+       "accept a controlled half-rep standard in a volume test",
+       "rest between kick-ups instead of forcing extra reps"
+      ]
+     }
+    ],
+    "muscles": [
+     "front deltoids",
+     "triceps",
+     "upper chest",
+     "upper traps",
+     "serratus anterior",
+     "obliques"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "yt",
+     "id": "b9PNF0X-hoY",
+     "title": "My 18 Month Calisthenics Transformation",
+     "kind": "transformation"
+    },
+    "notes": "Mostly an on-screen timeline of dated clips (Jan 2025 to Aug 2026). Early frog stand 20 s and basic elbow lever at the start. Lessons stated: master basics first, ignore mobility excuses for the press, consistency. Also mentions one-arm elbow lever, V-sit and bent-arm planche reached late.",
+    "skill": "Freestanding Handstand Push-up",
+    "steps": [
+     {
+      "name": "Zero to first reps",
+      "how": "Max handstand push-ups went from 0 to 4 with good form over the first 3 months.",
+      "target": "0 to 4 reps",
+      "t": "04:24"
+     },
+     {
+      "name": "Consistent",
+      "how": "Handstand push-ups became consistent by month 10 and doable anywhere by month 15; later a full shoulder-tap range, 90-degree and straddle versions followed.",
+      "target": null,
+      "t": "07:46"
+     },
+     {
+      "name": "Clapping handstand push-up",
+      "how": "First clap landed around the 10th attempt in April; became consistent but shallow in May; later multi-rep claps.",
+      "target": null,
+      "t": "12:30"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "triceps",
+     "upper traps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dd9MDKgsQHx",
+     "title": "Ranking of 22 calisthenics skills from beginner to elite",
+     "kind": "progression"
+    },
+    "notes": "List-only reel. Also lists a frog-to-handstand press, handstand push-up walk-off, high handstand press and shoulder-tap handstand push-up as hard skills. The audio line is unrelated.",
+    "skill": "Clapping Handstand Push-up",
+    "steps": [
+     {
+      "name": "Clapping handstand push-up",
+      "how": "Level: elite.",
+      "target": null,
+      "t": "00:51"
+     }
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DbsrRZ8sqD2",
+     "title": "Twelve-step path to a clapping handstand push-up",
+     "kind": "progression"
+    },
+    "notes": "The list has 13 entries per the caption, but step 13 is only shown as the finished skill; no rep counts given.",
+    "skill": "Clapping Handstand Push-up",
+    "steps": [
+     {
+      "name": "Knee push-ups",
+      "how": "Base pressing strength.",
+      "target": null,
+      "t": "00:04"
+     },
+     {
+      "name": "Normal push-ups",
+      "how": "Full push-ups.",
+      "target": null,
+      "t": "00:07"
+     },
+     {
+      "name": "Wall walks",
+      "how": "Walk the feet up the wall into a pike-handstand.",
+      "target": null,
+      "t": "00:10"
+     },
+     {
+      "name": "Pike push-ups",
+      "how": "Hips high, press the head down and up.",
+      "target": null,
+      "t": "00:14"
+     },
+     {
+      "name": "Wall toe taps",
+      "how": "Belly to the wall, tap the toes against it to learn balance.",
+      "target": null,
+      "t": "00:18"
+     },
+     {
+      "name": "Elevated pike push-ups",
+      "how": "Feet on a raised surface to shift more weight onto the arms.",
+      "target": null,
+      "t": "00:22"
+     },
+     {
+      "name": "Back-to-wall toe taps",
+      "how": "Kick up with the back toward the wall and lightly tap.",
+      "target": null,
+      "t": "00:27"
+     },
+     {
+      "name": "Pike liftoffs",
+      "how": "From a pike, lift the feet off and get the body vertical.",
+      "target": null,
+      "t": "00:32"
+     },
+     {
+      "name": "Wall handstand push-ups",
+      "how": "Handstand push-up against the wall.",
+      "target": null,
+      "t": "00:37"
+     },
+     {
+      "name": "Pike press to handstand",
+      "how": "Press from pike up into a handstand.",
+      "target": null,
+      "t": "00:42"
+     },
+     {
+      "name": "Handstand push-ups",
+      "how": "Freestanding handstand push-ups.",
+      "target": null,
+      "t": "00:48"
+     },
+     {
+      "name": "Explosive clap attempts",
+      "how": "Push explosively enough to clap and land again.",
+      "target": null,
+      "t": "00:56"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "triceps",
+     "upper chest",
+     "lower traps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "wall",
+     "box"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DbIma_sMW43",
+     "title": "Max freestanding handstand push-up test after one year of training",
+     "kind": "test-standards"
+    },
+    "notes": "Pure demonstration of a personal max; counter reaches 13 with visible struggle from 12.",
+    "skill": "Freestanding Handstand Push-up",
+    "steps": [
+     {
+      "name": "Max-rep test, outdoors on flat ground",
+      "how": "Continuous freestanding handstand push-ups, head lowered toward the ground each rep, counted on screen up to 13.",
+      "target": "13 reps",
+      "t": "00:25"
+     }
+    ],
+    "cues": [],
+    "faults": [
+     {
+      "fault": "reps slow down and form struggles after about 12",
+      "why": "fatigue near the rep ceiling",
+      "fix": []
+     }
+    ],
+    "muscles": [
+     "front deltoids",
+     "triceps",
+     "upper traps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Da5bQa_MoHM",
+     "title": "Rep-gated progression from incline push-ups toward handstand push-ups and the clapping version",
+     "kind": "progression"
+    },
+    "notes": "Titled part 2 of a clapping handstand push-up tutorial, but the frames cover the foundation ladder up to the handstand push-up; clapping itself is not shown. Some rungs identified from limited frames.",
+    "skill": "Clapping Handstand Push-up",
+    "steps": [
+     {
+      "name": "Incline push-up on a wall",
+      "how": "Hands on a wall, body straight.",
+      "target": "20 reps",
+      "t": "00:00"
+     },
+     {
+      "name": "Easier ground push-up (kneeling, hands raised on a bed)",
+      "how": "Kneeling push-up with hands on a raised surface.",
+      "target": "12 reps",
+      "t": "00:02"
+     },
+     {
+      "name": "Push-up on the ground",
+      "how": "Standard push-up from the floor.",
+      "target": "8 reps",
+      "t": "00:08"
+     },
+     {
+      "name": "Low ground push-up variation",
+      "how": "A harder low push-up; exact variation is unclear in the frames.",
+      "target": "6 reps",
+      "t": "00:14"
+     },
+     {
+      "name": "Pike push-up",
+      "how": "Hips high, head lowers toward the floor.",
+      "target": "5 reps",
+      "t": "00:20"
+     },
+     {
+      "name": "Elevated pike push-up",
+      "how": "Feet on a step, hips stacked high over the shoulders.",
+      "target": "3 reps",
+      "t": "00:30"
+     },
+     {
+      "name": "Wall handstand push-up",
+      "how": "Handstand against a wall, lower the head and press.",
+      "target": "2 reps",
+      "t": "00:40"
+     },
+     {
+      "name": "Handstand push-up then clapping version",
+      "how": "Finish line for the series; clapping handstand push-up named as the goal.",
+      "target": null,
+      "t": "00:50"
+     }
+    ],
+    "cues": [
+     "only progress after the previous step reaches its rep target"
+    ],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "triceps",
+     "upper traps",
+     "pecs"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "20 wall incline push-ups"
+    ],
+    "safety": [],
+    "equipment": [
+     "wall",
+     "none",
+     "box"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DaM68CmsfJT",
+     "title": "Handstand variations ranked from 1 to 9.5 out of 10 in difficulty",
+     "kind": "other"
+    },
+    "notes": "Ranking only, no coaching. The 'no-looker' and 'extremely arched' variations are rated but not explained; archer hold is not in the skill vocabulary.",
+    "skill": "Freestanding Handstand Push-up",
+    "steps": [
+     {
+      "name": "Handstand push-up (6.5/10)",
+      "how": "Lower and press in a handstand.",
+      "target": null,
+      "t": "00:25"
+     },
+     {
+      "name": "Clapping variation (9.5/10)",
+      "how": "Handstand with a hand clap, ending in a bent-arm landing.",
+      "target": null,
+      "t": "00:47"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "triceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DYw-5HbsBCn",
+     "title": "Ladder toward a clapping handstand push-up",
+     "kind": "progression"
+    },
+    "notes": "Text-only; rung names are from the images because the screen text gives only counts. Rung boundaries are partly uncertain.",
+    "skill": "Freestanding Handstand Push-up",
+    "steps": [
+     {
+      "name": "Handstand push-ups",
+      "how": "Lower and press back up.",
+      "target": "3 reps, then 2 reps",
+      "t": "00:36"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "triceps",
+     "upper traps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DYw-5HbsBCn",
+     "title": "Ladder toward a clapping handstand push-up",
+     "kind": "progression"
+    },
+    "notes": "Text-only; rung names are from the images because the screen text gives only counts. Rung boundaries are partly uncertain.",
+    "skill": "Clapping Handstand Push-up",
+    "steps": [
+     {
+      "name": "Clapping handstand push-up",
+      "how": "Push explosively so the hands leave the ground.",
+      "target": null,
+      "t": "00:50"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "triceps",
+     "upper traps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DW6wC9xjH9Y",
+     "title": "Thirteen-level calisthenics push and handstand progression",
+     "kind": "progression"
+    },
+    "notes": "Text-only with level labels, no reps. I could not read levels 3, 7 from the frames, and the move names for 6, 8 and 9 are best guesses.",
+    "skill": "Freestanding Handstand Push-up",
+    "steps": [
+     {
+      "name": "Level 10 handstand",
+      "how": "Free handstand hold.",
+      "target": null,
+      "t": "00:28"
+     },
+     {
+      "name": "Level 11 handstand push-up",
+      "how": "Lower and press from handstand.",
+      "target": null,
+      "t": "00:31"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "triceps",
+     "upper traps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   }
+  ],
+  "one-arm-handstand": [
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "yt",
+     "id": "b9PNF0X-hoY",
+     "title": "My 18 Month Calisthenics Transformation",
+     "kind": "transformation"
+    },
+    "notes": "Mostly an on-screen timeline of dated clips (Jan 2025 to Aug 2026). Early frog stand 20 s and basic elbow lever at the start. Lessons stated: master basics first, ignore mobility excuses for the press, consistency. Also mentions one-arm elbow lever, V-sit and bent-arm planche reached late.",
+    "skill": "One-arm Handstand",
+    "steps": [
+     {
+      "name": "Training volume",
+      "how": "Started one-arm handstand training in October, up to 2 hours/day of attempts in December, later 2-3 h daily; assisted forms, balance work on a bosu ball.",
+      "target": "2-3 h/day",
+      "t": "05:14"
+     },
+     {
+      "name": "Result",
+      "how": "By August 5-second holds were consistent.",
+      "target": "4-5 s holds",
+      "t": "15:20"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "forearms",
+     "obliques",
+     "rotator cuff"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "yt",
+     "id": "CNUgJf0tN1Y",
+     "title": "HANDSTANDS From Level 1 To Level 100 (WHAT’S YOUR LEVEL?)",
+     "kind": "progression"
+    },
+    "notes": "Ranking is the creator's personal difficulty order, not a standard; he invites viewers to suggest a different order. Contact sheet is sparse for some levels, so only the OCR text is recorded.",
+    "skill": "One-arm Handstand",
+    "steps": [
+     {
+      "name": "Level 17 one arm on wall",
+      "how": "Wall-supported one-arm handstand.",
+      "target": null,
+      "t": "00:32"
+     },
+     {
+      "name": "Level 75 one arm assisted",
+      "how": "Assisted one-arm balance.",
+      "target": null,
+      "t": "02:06"
+     },
+     {
+      "name": "Level 94 one arm handstand",
+      "how": "Unassisted one-arm handstand.",
+      "target": null,
+      "t": "02:28"
+     },
+     {
+      "name": "Level 100 one arm on bosu ball",
+      "how": "Top of the ladder.",
+      "target": null,
+      "t": "02:46"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dgj8bvBM8-k",
+     "title": "One-arm handstand on a Bosu ball, short tutorial",
+     "kind": "progression"
+    },
+    "notes": "Creator quotes a personal best hold of 12 s on the Bosu.",
+    "skill": "One-arm Handstand",
+    "steps": [
+     {
+      "name": "Hand in the middle",
+      "how": "Make sure the hand sits in the middle.",
+      "target": null,
+      "t": "00:08"
+     },
+     {
+      "name": "Hips high, lift one leg",
+      "how": "Start with hips high, lift one leg and kick with the other.",
+      "target": null,
+      "t": "00:11"
+     },
+     {
+      "name": "Legs together, find balance",
+      "how": "Bring legs together and find balance.",
+      "target": null,
+      "t": "00:17"
+     },
+     {
+      "name": "Straddle, lean to one side",
+      "how": "Straddle the legs and lean sideways.",
+      "target": null,
+      "t": "00:21"
+     },
+     {
+      "name": "Fingertip assist then remove",
+      "how": "Use a fingertip assist, then take the hand away.",
+      "target": null,
+      "t": "00:25"
+     }
+    ],
+    "cues": [
+     "hand in the middle"
+    ],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DgUg16fotA5",
+     "title": "Five skills ranked by looks versus actual difficulty",
+     "kind": "tips"
+    },
+    "notes": "Creator's personal ratings out of 10.",
+    "skill": "One-arm Handstand",
+    "steps": [],
+    "cues": [
+     "rated looks 10/10, actual difficulty 8/10"
+    ],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DgHX0D_IfYB",
+     "title": "Handstand variations part 1: normal, one-arm and scorpion handstands",
+     "kind": "progression"
+    },
+    "notes": null,
+    "skill": "One-arm Handstand",
+    "steps": [
+     {
+      "name": "Lean to one side",
+      "how": "Lean to one side, other hand on fingertips, then 1 finger.",
+      "target": null,
+      "t": "00:22"
+     },
+     {
+      "name": "Practise attempts",
+      "how": "Practise attempts.",
+      "target": null,
+      "t": "00:30"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "De08DlJuLRX",
+     "title": "One-arm handstand in 80 seconds",
+     "kind": "progression"
+    },
+    "notes": "Seven steps, but no on-screen text or speech; only the pictures were available. Unsure about the exact steps.",
+    "skill": "One-arm Handstand",
+    "steps": [
+     {
+      "name": "Fingertip support handstand",
+      "how": "Handstand with helper hand on fingertips.",
+      "target": null,
+      "t": "00:45"
+     },
+     {
+      "name": "Straddle one-arm hold",
+      "how": "Straddle one-arm.",
+      "target": null,
+      "t": "01:08"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Ded9QufuJLS",
+     "title": "Handstand variations ranked from beginner to elite",
+     "kind": "progression"
+    },
+    "notes": "List-only reel with no speech. The level labels are the creator's own ranking.",
+    "skill": "One-arm Handstand",
+    "steps": [
+     {
+      "name": "One-arm assisted handstand",
+      "how": "One hand supported or lightly assisted. Level: experienced.",
+      "target": null,
+      "t": "00:10"
+     },
+     {
+      "name": "One-arm handstand",
+      "how": "Level: elite.",
+      "target": null,
+      "t": "00:43"
+     },
+     {
+      "name": "Candlestick one-arm handstand",
+      "how": "A one-arm variation listed last, hardest on the list.",
+      "target": null,
+      "t": "00:57"
+     }
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dd9MDKgsQHx",
+     "title": "Ranking of 22 calisthenics skills from beginner to elite",
+     "kind": "progression"
+    },
+    "notes": "List-only reel. Also lists a frog-to-handstand press, handstand push-up walk-off, high handstand press and shoulder-tap handstand push-up as hard skills. The audio line is unrelated.",
+    "skill": "One-arm Handstand",
+    "steps": [
+     {
+      "name": "One-arm handstand",
+      "how": "Level: elite.",
+      "target": null,
+      "t": "00:47"
+     },
+     {
+      "name": "Candlestick one-arm handstand",
+      "how": "Level: elite.",
+      "target": null,
+      "t": "00:54"
+     }
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DW6wC9xjH9Y",
+     "title": "Thirteen-level calisthenics push and handstand progression",
+     "kind": "progression"
+    },
+    "notes": "Text-only with level labels, no reps. I could not read levels 3, 7 from the frames, and the move names for 6, 8 and 9 are best guesses.",
+    "skill": "One-arm Handstand",
+    "steps": [
+     {
+      "name": "Level 12 one-arm handstand",
+      "how": "Balance on one hand with a wide split of the legs.",
+      "target": null,
+      "t": "00:35"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "forearms",
+     "obliques"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   }
+  ]
+ }
+}

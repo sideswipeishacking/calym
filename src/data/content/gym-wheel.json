@@ -1,0 +1,539 @@
+{
+  "cartwheel": {
+    "summary": "Turning sideways over your hands one at a time, hand, hand, foot, foot, in a straight line like the spokes of a wheel. It teaches you to pass your body over your hands and is the root of the round-off, the aerial and most side and twisting flips.",
+    "aka": ["Wheel"],
+    "equipment": ["none", "floor-mat"],
+    "muscles": { "primary": ["front-delts", "obliques", "triceps"], "secondary": ["serratus", "quads", "glutes", "hip-flexors", "adductors", "forearms"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "cartwheel/1",
+        "name": "Pick your side and hop over a line",
+        "how": "Choose a lead hand and the lead foot on the same side. Squat beside a line, plant both hands and hop your feet over to the other side and back, keeping your weight on your hands for a moment each time.",
+        "benchmark": { "kind": "clean", "target": 10, "sets": 1, "from": "calym", "note": "low, feet land on the other side of the line" }
+      },
+      {
+        "id": "cartwheel/2",
+        "name": "Side kicks, hips rising",
+        "how": "Hands on the floor, kick your legs from side to side over the line, getting the hips a little higher with each rep until they pass over your shoulders.",
+        "benchmark": { "kind": "clean", "target": 8, "sets": 1, "from": "calym", "note": "hips a little higher each time" },
+        "pose": "cartwheel"
+      },
+      {
+        "id": "cartwheel/3",
+        "name": "Sideways cartwheel",
+        "how": "Stand side-on to your line with arms up. Lean toward your lead hand, place it, then the second hand, let the legs go over one after the other and land foot, foot. A loose, bent-legged version is fine at this stage; the rhythm is what matters.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat or flat grass" },
+        "pose": "cartwheel"
+      },
+      {
+        "id": "cartwheel/4",
+        "name": "Lunge-entry cartwheel",
+        "how": "Face your direction of travel, front foot aimed straight ahead and rear foot angled out. Arms overhead, lunge forward, set the lead hand down in line with the lead foot, kick the rear leg up, then place the second hand, and land one foot at a time facing back where you came from.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "hands and feet land on one straight line" },
+        "pose": "cartwheel"
+      },
+      {
+        "id": "cartwheel/5",
+        "name": "Cartwheels on both sides",
+        "how": "Learn the mirror version with the other hand leading. It feels clumsy at first, but many later tricks and falls need both sides.",
+        "benchmark": { "kind": "clean", "target": 3, "sets": 1, "perSide": true, "from": "calym", "note": "lunge entry on each side" },
+        "pose": "cartwheel"
+      },
+      {
+        "id": "cartwheel/6",
+        "name": "Straight-line cartwheel with a hop",
+        "how": "Add a small hop off the lead leg into the lunge, pass over the top with straight legs wide apart and arms straight, pushing from the shoulders, and finish standing tall on the line. It should look and sound smooth, with no thump.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "legs straight over the top, quiet landing" },
+        "pose": "cartwheel"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "I'm scared to go over my hands",
+        "cause": "Being upside down is new, so your body keeps the hips low.",
+        "step": "cartwheel/2",
+        "fixes": [
+          { "name": "Start low and messy", "dose": "a few minutes each session", "why": "Just put the hands down and shift your weight across; kick a little higher every time." },
+          { "name": "Line hops", "dose": "2x10", "why": "Weight on the hands with no height to fear." }
+        ]
+      },
+      {
+        "problem": "I fold up and fall over backward",
+        "cause": "When nervous you sit back and fold instead of staying over your hands.",
+        "step": "cartwheel/3",
+        "fixes": [
+          { "name": "Stay forward", "dose": "every rep", "why": "Keep the chest over the hands and build height from that forward position, not by throwing the legs." },
+          { "name": "Side kicks", "dose": "2x8", "why": "Rebuild the shape at a height that feels safe." }
+        ]
+      },
+      {
+        "problem": "My cartwheel curves into a circle",
+        "cause": "Your hands land off the line or you turn too early, so the wheel bends.",
+        "step": "cartwheel/4",
+        "fixes": [
+          { "name": "Tape line", "dose": "every rep for a week", "why": "Both hands and both feet must touch the line." },
+          { "name": "First hand in line with the front foot", "dose": "every rep", "why": "Placing the first hand straight ahead of the front foot keeps the wheel straight." }
+        ]
+      },
+      {
+        "problem": "I mix up which hand and foot go first",
+        "cause": "Hand and foot leads do not match, so the kick fights the turn.",
+        "step": "cartwheel/1",
+        "fixes": [
+          { "name": "Same side rule", "dose": "say it before each rep", "why": "If you travel to your right, right foot steps forward and right hand goes down first." },
+          { "name": "Slow motion", "dose": "3x3", "why": "Walking through the order slowly fixes the sequence." }
+        ]
+      },
+      {
+        "problem": "My legs stay bent and low",
+        "cause": "A weak kick from the back leg, or the hips never reach above the hands.",
+        "step": "cartwheel/6",
+        "fixes": [
+          { "name": "Kick the back leg hard", "dose": "every rep", "why": "The back leg starts the wheel; the front leg pushes after it." },
+          { "name": "Wall kick-ups", "dose": "3x5", "why": "Builds comfort with the hips straight above the hands." },
+          { "name": "Straddle stretch", "dose": "2x30 s", "why": "Wider, straighter legs need open hips." }
+        ]
+      },
+      {
+        "problem": "My arms bend and I sink into my shoulders",
+        "cause": "You let the floor push you down instead of pushing it away.",
+        "step": "cartwheel/4",
+        "fixes": [
+          { "name": "Push from the shoulders", "dose": "every rep", "why": "Arms stay mostly straight with an active shoulder push." },
+          { "name": "Pike hold", "dose": "3x30 s", "why": "Builds the straight-arm push." }
+        ]
+      },
+      {
+        "problem": "Both hands land at the same time",
+        "cause": "Rushing, so the wheel turns into a hop.",
+        "step": "cartwheel/3",
+        "fixes": [
+          { "name": "Count the rhythm", "dose": "3x3, out loud", "why": "One, two, three, four: hand, hand, foot, foot." },
+          { "name": "Slow-motion cartwheels", "dose": "3x3", "why": "Deliberate hand placement before speed." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Pike hold", "dose": "3x30 s", "muscles": ["front-delts", "triceps", "upper-traps"], "why": "Straight-arm shoulder strength for the push." },
+      { "name": "Side plank", "dose": "3x20 s per side", "muscles": ["obliques", "deep-core"], "why": "The trunk holds the sideways line." },
+      { "name": "Wall kick-ups", "dose": "3x5", "muscles": ["front-delts", "triceps", "glutes"], "why": "Gets the hips used to passing over the hands." },
+      { "name": "Sideways leg swings", "dose": "2x10 per leg", "muscles": ["adductors", "hip-flexors", "glutes"], "why": "Opens the hips for a wide, straight-leg wheel." },
+      { "name": "Kneeling palm rocks", "dose": "2x10", "muscles": ["forearms", "wrist-flexors"], "why": "Prepares the wrists for one-at-a-time landings." }
+    ],
+    "cues": [
+      "Lead hand and lead foot on the same side",
+      "Arms by your ears, reach long",
+      "Hand, hand, foot, foot",
+      "Stay on one line like a wheel",
+      "Push the floor away from your shoulders",
+      "Smooth and quiet, no thump"
+    ],
+    "safety": [
+      "Warm up wrists and shoulders and progress gradually.",
+      "Use a mat or flat grass with nothing hard nearby.",
+      "Do not force a very wide, stretched wheel when you are cold; it can strain the groin.",
+      "Wrist or groin pain that stays: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "8yt0EDoK7nA", "title": "How to do A Cartwheel - Tutorial", "t": "01:09" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "wDCVnVpcWAs", "title": "Learn How to Cartwheel in Only 5 Minutes", "t": "01:04" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DeyY5_FOOgL", "title": "Bent-arm handstand, cartwheel and tuck planche (part 4)", "t": "00:26" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "fqf2obtYQa0", "title": "Fall Without Faceplant  - 3 Moves Everybody Should Know", "t": "03:30" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "Iq_EIj8x5ko", "title": "8 Flips Anyone Can Learn At Home - By Turning A CartWheel into The Flip", "t": "00:29" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "PurnfCdhcWg", "title": "How to Learn Flips For Beginners | What Order", "t": "02:39" },
+      { "creator": "yellowdude", "platform": "yt", "id": "u-k3gj6Rlhw", "title": "Most people learn handstands wrong", "t": "04:12" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "YFLTLb-coC8", "title": "This Flip Supposed to be Easy! Why I so Bad!?" }
+    ]
+  },
+
+  "round-off": {
+    "summary": "A cartwheel that brings the legs together at the top, turns a quarter more and snaps both feet down at once, so you land facing back the way you came. It turns forward running speed into a backward rebound and is the entry for back handsprings and round-off backflips.",
+    "aka": ["Roundoff"],
+    "equipment": ["floor-mat", "none"],
+    "muscles": { "primary": ["triceps", "front-delts", "obliques"], "secondary": ["serratus", "abs", "hip-flexors", "glutes", "quads", "calves"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "round-off/1",
+        "name": "Cartwheel landing on two feet",
+        "how": "Walk into your normal cartwheel, but bring the feet together at the top and land on both feet at once. Use the same lead foot and hand as your cartwheel.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "feet land together" },
+        "pose": "cartwheel"
+      },
+      {
+        "id": "round-off/2",
+        "name": "Round-off from a lunge",
+        "how": "Lunge, place the first hand turned slightly inward and the second turned in even more, with a little twist of the body. The hand placement forces the extra quarter turn so you land with both feet together facing back.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat, landing square facing back" },
+        "pose": "round-off"
+      },
+      {
+        "id": "round-off/3",
+        "name": "Handstand snap-down",
+        "how": "Kick to a handstand, then push hard through straight arms and open shoulders while you whip both feet down together to the floor. The elbows stay almost straight with a touch of give, never jammed, and the body stays tight.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "arms straight, feet land together just in front of the hips" },
+        "pose": "handstand"
+      },
+      {
+        "id": "round-off/4",
+        "name": "Round-off with a hop",
+        "how": "Take two or three running steps, a low hop into the lunge, and drive off the lead foot into the round-off. Speed comes from a long, low hop, not a high one.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat or grass" },
+        "pose": "round-off"
+      },
+      {
+        "id": "round-off/5",
+        "name": "Round-off rebound",
+        "how": "Land the round-off with your feet slightly in front of your hips and bounce straight into a tall jump with arms staying overhead. Do this many times with a calm mind before anyone mentions a flip.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "arms up, rebound travels slightly backward" },
+        "pose": "round-off"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "I land squashed into a ball",
+        "cause": "Your shoulders close and your arms bend, so the push from the floor is lost.",
+        "step": "round-off/3",
+        "fixes": [
+          { "name": "Push off the shoulders", "dose": "every rep", "why": "Arms long and straight, shoulders open; a slight bend is fine, a collapse is not." },
+          { "name": "Handstand snap-downs", "dose": "3x5", "why": "Trains the shoulder push in isolation." }
+        ]
+      },
+      {
+        "problem": "My rebound shoots out low instead of up",
+        "cause": "Your feet land under or behind your hips, so the speed carries you forward instead of being blocked into height.",
+        "step": "round-off/5",
+        "fixes": [
+          { "name": "Angled landing", "dose": "3x5", "why": "Feet meet the floor slightly in front of the hips at an angle, which turns horizontal speed into vertical." },
+          { "name": "Pogo jumps", "dose": "3x15", "why": "Stiff, springy ankles give a sharper rebound." }
+        ]
+      },
+      {
+        "problem": "My feet land apart, one after the other",
+        "cause": "The legs do not meet at the top, so it is still a cartwheel.",
+        "step": "round-off/1",
+        "fixes": [
+          { "name": "Feet-together cartwheel", "dose": "3x5", "why": "Join the feet in the middle of the cartwheel and punch the floor with both." }
+        ]
+      },
+      {
+        "problem": "I land sideways instead of facing back",
+        "cause": "The hands go down parallel and the body never adds the extra turn.",
+        "step": "round-off/2",
+        "fixes": [
+          { "name": "Turned-in second hand", "dose": "every rep", "why": "Turning the second hand in more than the first forces the body around." },
+          { "name": "Chalk or tape hand marks", "dose": "a week", "why": "Fixed hand marks make the turn consistent." }
+        ]
+      },
+      {
+        "problem": "I panic about the flip and the round-off falls apart",
+        "cause": "Every rep is treated as a flip attempt, so tension wrecks the basics.",
+        "step": "round-off/5",
+        "fixes": [
+          { "name": "Round-off to jump only", "dose": "many sessions", "why": "Practise the round-off with a calm mind until it is boring." }
+        ]
+      },
+      {
+        "problem": "My round-off turns the wrong way for the trick I add after",
+        "cause": "The round-off direction does not match the twist or flip you link next, so you have to redirect mid-air.",
+        "fixes": [
+          { "name": "Match the direction", "dose": "decide before you start", "why": "Set up the round-off to turn the same way as the twist you plan to add." }
+        ]
+      },
+      {
+        "problem": "I lose all my speed in the hop",
+        "cause": "A high, short hop stops your run.",
+        "step": "round-off/4",
+        "fixes": [
+          { "name": "Long, low hop", "dose": "3x5 hop-to-lunge", "why": "Travel forward through the hop so the speed carries into the hands." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Handstand snap-downs", "dose": "3x5", "muscles": ["front-delts", "triceps", "abs"], "why": "The shoulder push and feet snap of the round-off." },
+      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A tight body passes the push through." },
+      { "name": "Pogo jumps", "dose": "3x15", "muscles": ["calves", "quads"], "why": "Springy ankles for the rebound." },
+      { "name": "Pike push-up", "dose": "3x8", "muscles": ["front-delts", "triceps"], "why": "Overhead pushing strength." },
+      { "name": "Plank scapular push", "dose": "3x10", "muscles": ["serratus", "front-delts"], "why": "Teaches the shoulder blades to push the floor away." }
+    ],
+    "cues": [
+      "Same lead foot and hand as your cartwheel",
+      "Second hand turned in more than the first",
+      "Legs meet at the top",
+      "Push the floor away through your shoulders",
+      "Feet land together, a little in front of your hips",
+      "Arms stay up for the rebound"
+    ],
+    "safety": [
+      "Do not add a flip until the round-off and its rebound are solid.",
+      "Practise on a mat, sprung floor or grass; repeated landings on concrete are hard on heels and wrists.",
+      "Wrist or heel pain: rest and get it checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "s-2ukr2hPfw", "title": "How to RoundOff Tutorial", "t": "01:07" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "jeB-zGSyXHU", "title": "Roundoff Backflip In Only 5 Minutes", "t": "00:21" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "QxGOc0Iq3UE", "title": "Learn Round Off Backflip Easy - Turning a 360 into A Punch Backtuck", "t": "00:54" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "PlMHllm7e0Y", "title": "Learn Roundoff Backflip - In Home Parkour - No Fear Progression", "t": "05:07" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "VP5UPUSDC4M", "title": "Learn How to BACKHANDSPRING IN ONLY 5 MINUTES!", "t": "01:30" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "uhc7xJuraxA", "title": "Learning How to Backflip For The First Time - 3 of my Biggest Mistakes" }
+    ]
+  },
+
+  "one-handed-cartwheel": {
+    "summary": "A cartwheel on a single hand, either the first hand down or the second. It asks for a harder kick, a straighter line and a stronger push, and is the bridge from the cartwheel to the aerial and side flip.",
+    "aka": ["One-arm cartwheel"],
+    "equipment": ["floor-mat", "none"],
+    "muscles": { "primary": ["front-delts", "triceps", "obliques"], "secondary": ["serratus", "glutes", "hip-flexors", "adductors", "quads", "forearms"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "one-handed-cartwheel/1",
+        "name": "Fast straight-leg cartwheel",
+        "how": "Do your best cartwheel with straight legs and a quicker rhythm, kicking the back leg hard so you pass over the top with less weight on your hands.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "legs straight over the top" },
+        "pose": "cartwheel"
+      },
+      {
+        "id": "one-handed-cartwheel/2",
+        "name": "Fingertip second hand",
+        "how": "Same cartwheel, but let the second hand only brush the floor with the fingertips. The first arm and the kick do the work.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "second hand barely touches" },
+        "pose": "cartwheel"
+      },
+      {
+        "id": "one-handed-cartwheel/3",
+        "name": "First-hand cartwheel",
+        "how": "Place only the first hand, the one nearer the take-off, and keep the other arm up and out of the way. Lean into the arm, push from the shoulder and kick strongly so your legs get over the single hand.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat" },
+        "pose": "cartwheel"
+      },
+      {
+        "id": "one-handed-cartwheel/4",
+        "name": "Second-hand cartwheel",
+        "how": "Now keep the first hand up and reach past it to place only the second hand, turning around that arm. This version leads most directly to the aerial.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat" },
+        "pose": "cartwheel"
+      },
+      {
+        "id": "one-handed-cartwheel/5",
+        "name": "One-handed cartwheels on flat ground",
+        "how": "Do both versions on grass or a firm floor with straight legs and a quiet landing on a straight line.",
+        "benchmark": { "kind": "clean", "target": 3, "sets": 2, "from": "calym", "note": "one set with each hand version" },
+        "pose": "cartwheel"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My arm collapses on the single hand",
+        "cause": "The straight-arm push is not strong enough yet, or the hand lands too far from your foot.",
+        "step": "one-handed-cartwheel/3",
+        "fixes": [
+          { "name": "Straight-arm side plank", "dose": "3x20 s per side", "why": "Builds the one-arm push in a sideways position." },
+          { "name": "Hand close to the lead foot", "dose": "every rep", "why": "A shorter reach keeps your weight over the arm." }
+        ]
+      },
+      {
+        "problem": "My legs come down early and bent",
+        "cause": "Not enough kick to carry the legs over one hand.",
+        "step": "one-handed-cartwheel/1",
+        "fixes": [
+          { "name": "Harder back-leg kick", "dose": "every rep", "why": "With one hand there is less time on the floor; the legs need the speed." },
+          { "name": "Standing leg swings", "dose": "2x10 per leg", "why": "Freer hips let the legs stay straight and wide." }
+        ]
+      },
+      {
+        "problem": "I'm scared to take the second hand away",
+        "cause": "The second hand is your safety net.",
+        "step": "one-handed-cartwheel/2",
+        "fixes": [
+          { "name": "Fingertips, then hover", "dose": "a session of each", "why": "Make the second hand lighter step by step until it only hovers near the floor." },
+          { "name": "Keep it as your exit", "dose": "every rep", "why": "If a rep goes wrong, put the hand down; that is what it is there for." }
+        ]
+      },
+      {
+        "problem": "I drift off the line and land sideways",
+        "cause": "Leaning the trunk to one side or turning early.",
+        "step": "one-handed-cartwheel/4",
+        "fixes": [
+          { "name": "Tape line", "dose": "every rep for a week", "why": "Hand and feet on one line shows where it bends." },
+          { "name": "Free arm reaches up", "dose": "every rep", "why": "Dropping the free arm pulls you off the line." }
+        ]
+      },
+      {
+        "problem": "My wrist aches on the single hand",
+        "cause": "One wrist takes your whole bodyweight at an angle it is not used to.",
+        "fixes": [
+          { "name": "Wrist warm-up", "dose": "2x10 palm rocks before practice", "why": "Prepares the wrist for the load." },
+          { "name": "Spread fingers, slightly turned hand", "dose": "every rep", "why": "More contact and a comfortable angle spread the load; get it checked if the ache stays." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Straight-arm side plank", "dose": "3x20 s per side", "muscles": ["obliques", "front-delts", "serratus"], "why": "The one-arm support of the move." },
+      { "name": "Plank shoulder taps", "dose": "3x10 per side", "muscles": ["front-delts", "abs", "obliques"], "why": "Stability while weight moves onto one arm." },
+      { "name": "Wall kick-ups", "dose": "3x5", "muscles": ["front-delts", "triceps", "glutes"], "why": "Comfort with the hips over the hands." },
+      { "name": "Standing leg swings", "dose": "2x10 per leg", "muscles": ["hip-flexors", "hamstrings", "adductors"], "why": "A big, straight-leg kick needs open hips." }
+    ],
+    "cues": [
+      "Kick the back leg hard, push off the front",
+      "Straight arm, push the floor away",
+      "Free arm reaches up, not down",
+      "Legs straight and wide over the top",
+      "Stay on the line"
+    ],
+    "safety": [
+      "Stay on a mat until each version is clean.",
+      "Warm up the wrists; one wrist carries your full bodyweight here.",
+      "If a rep goes wrong, put the second hand down early."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "Iq_EIj8x5ko", "title": "8 Flips Anyone Can Learn At Home - By Turning A CartWheel into The Flip", "t": "02:28" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "CTQQ_nudKoA", "title": "Learn How to Backflip Side In 5 Minutes - Less Scary Back flip On Ground Tutorial", "t": "01:55" }
+    ]
+  },
+
+  "aerial": {
+    "summary": "A cartwheel with no hands: you swing your arms, drive the rear leg up and over and take off from the front leg, turning sideways through the air to land one foot after the other. It needs a strong one-handed cartwheel, leg drive and a clear view of the floor, and leads to the A-twist and other twisting tricks.",
+    "aka": ["No-handed cartwheel", "Side aerial"],
+    "equipment": ["floor-mat", "crash-mat", "trampoline"],
+    "muscles": { "primary": ["quads", "glutes", "hip-flexors", "obliques"], "secondary": ["hamstrings", "adductors", "calves", "abs", "front-delts"] },
+    "risk": "high",
+    "steps": [
+      {
+        "id": "aerial/1",
+        "name": "Lean and kick",
+        "how": "Work out which leg and arm lead in your cartwheel; the aerial turns the same way. Walk in, drop your chest toward your lead foot and send the rear leg high behind you, then step out. No flight yet.",
+        "benchmark": { "kind": "reps", "target": 10, "sets": 2, "from": "calym", "note": "chest stays low, back leg high" },
+        "pose": "cartwheel"
+      },
+      {
+        "id": "aerial/2",
+        "name": "Arm-swing jump off the lead leg",
+        "how": "Whip the arms down and behind you, drive the rear leg up and spring off the lead leg so you turn half way round in the air and land facing back. A small pivot on the lead foot right before take-off adds power.",
+        "benchmark": { "kind": "clean", "target": 8, "sets": 1, "from": "calym", "note": "on a mat" },
+        "pose": "aerial"
+      },
+      {
+        "id": "aerial/3",
+        "name": "Hands getting lighter",
+        "how": "Start from your one-handed cartwheel and keep leaning and kicking harder while the hand touches less and less, from a full push to a fingertip brush. Straighten the legs as they pass over.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "one fingertip at most, on a mat" },
+        "pose": "cartwheel"
+      },
+      {
+        "id": "aerial/4",
+        "name": "Aerial with help",
+        "how": "Take the hands away completely where a miss is harmless: on a trampoline, down a soft slope, or with a trained spotter supporting your hips. Drive the legs over aggressively once they pass above your upper body.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline, soft slope or spotter" },
+        "pose": "aerial"
+      },
+      {
+        "id": "aerial/5",
+        "name": "Aerial on a thick mat",
+        "how": "On a flat, thick mat, take a short walk-in or skip, lean, swing and kick into the aerial with no hands, landing one foot at a time with a soft knee.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "thick mat, nothing hard nearby" },
+        "pose": "aerial"
+      },
+      {
+        "id": "aerial/6",
+        "name": "Aerial on flat ground",
+        "how": "Move to grass or a sprung floor only once the mat version lands every time. Same entry, same lean, legs straight over the top, eyes on the floor until you land.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "grass or sprung floor, after the mat version is consistent" },
+        "pose": "aerial"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "I keep putting a hand down",
+        "cause": "Fear, or not enough lift, so the hand comes down to save you.",
+        "step": "aerial/3",
+        "fixes": [
+          { "name": "Lighten gradually", "dose": "every session", "why": "Go from a full hand to fingertips to hovering; never jump straight to no hands." },
+          { "name": "Trampoline aerials", "dose": "a few sessions", "why": "The extra air time shows you the full rotation safely." }
+        ]
+      },
+      {
+        "problem": "My legs lag behind and look sloppy",
+        "cause": "The lower body is not driven hard enough over the top.",
+        "step": "aerial/4",
+        "fixes": [
+          { "name": "Aggressive legs", "dose": "every rep on a trampoline or soft mat", "why": "Once the legs rise above your upper body, drive them over hard while the upper body stays calm." },
+          { "name": "Cartwheel-style leg setup", "dose": "try for a session", "why": "If you approach with butterfly-kick style legs, switch to the cartwheel order instead: drive the rear leg up strongly and take off from the front one, with a bit more speed." }
+        ]
+      },
+      {
+        "problem": "I don't get high enough and land on my side",
+        "cause": "Arm swing, kick and jump happen at different times, so no lift is produced.",
+        "step": "aerial/2",
+        "fixes": [
+          { "name": "Arm-swing jump drill", "dose": "3x8", "why": "Ties the arm swing, the back-leg kick and the front-leg jump into one action." },
+          { "name": "More lean", "dose": "every rep", "why": "Leaning further toward the lead leg combined with the swing gives the most power." }
+        ]
+      },
+      {
+        "problem": "My entry is messy and uncoordinated",
+        "cause": "The lean and leg swing have never been trained on their own.",
+        "step": "aerial/1",
+        "fixes": [
+          { "name": "Butterfly kick practice", "dose": "3x5", "why": "The leaning, swinging entry of the butterfly kick is a good warm-up for the aerial." },
+          { "name": "Film and review", "dose": "every one or two tries", "why": "You cannot feel what the legs are doing; video shows it." }
+        ]
+      },
+      {
+        "problem": "I can't make the hands-off version work at all",
+        "cause": "Lightening the hands from a cartwheel does not suit everyone.",
+        "step": "aerial/3",
+        "fixes": [
+          { "name": "Flat-twirl route", "dose": "3x5 per session", "why": "Spin through a flat, upright turn as though clearing a low barrier with your legs, then lower the head and raise the rear leg a little more each rep until it becomes the aerial." }
+        ]
+      },
+      {
+        "problem": "I land crooked and tweak a knee or ankle",
+        "cause": "You lose sight of the floor or land on a straight, locked leg.",
+        "step": "aerial/5",
+        "fixes": [
+          { "name": "Spot the floor", "dose": "every rep", "why": "Keep your eyes on the landing spot from the top of the rotation." },
+          { "name": "Soft first foot", "dose": "every rep", "why": "Land on the ball of the first foot with a bent knee, the second foot following." }
+        ]
+      },
+      {
+        "problem": "My groin pulls during the kick",
+        "cause": "A very wide, forced split in the air on cold hips.",
+        "fixes": [
+          { "name": "Warm hips first", "dose": "leg swings 2x10 per leg before practice", "why": "Loose hips handle the big kick." },
+          { "name": "Full recovery first", "dose": "after any groin strain", "why": "Wait until it feels fully healed before throwing aerials again; get it checked if it lingers." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Jump lunges", "dose": "3x8 per side", "muscles": ["quads", "glutes", "calves"], "why": "Single-leg power for the take-off." },
+      { "name": "Standing leg swings", "dose": "2x10 per leg, front to back", "muscles": ["hip-flexors", "hamstrings", "glutes"], "why": "A high, free back-leg kick." },
+      { "name": "Single-leg bounds", "dose": "3x6 per leg", "muscles": ["quads", "glutes", "calves"], "why": "Explosive push off one leg." },
+      { "name": "Front split and straddle stretching", "dose": "2x30 s each", "muscles": ["hamstrings", "adductors", "hip-flexors"], "why": "Room for straight legs over the top." },
+      { "name": "Side plank with top-leg lift", "dose": "3x10 per side", "muscles": ["obliques", "glutes"], "why": "Sideways trunk control in the air." }
+    ],
+    "cues": [
+      "Lean toward the toes of the lead leg",
+      "Arms swing down, back, then up",
+      "Kick the back leg, jump off the front",
+      "Chest stays down until the legs pass over",
+      "Eyes on the floor the whole way",
+      "Land one foot at a time, knees soft"
+    ],
+    "safety": [
+      "This is a high-risk skill: never skip steps, and stay on a trampoline, soft slope, thick mat or with a spotter until the no-hands version lands every time.",
+      "Do not try it on hard ground until the mat version is consistent.",
+      "Warm up the hips and groin before practice.",
+      "Knee, ankle or groin pain: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "nEU85MiT2dk", "title": "How to Aerial Fast by turning A 360 into a No Handed Cartwheel", "t": "01:52" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "V69jZQn5bYo", "title": "Learn 5 Easy Flips ASAP - How to Do Without Just Sending!", "t": "03:05" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "YFLTLb-coC8", "title": "This Flip Supposed to be Easy! Why I so Bad!?", "t": "00:46" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "Iq_EIj8x5ko", "title": "8 Flips Anyone Can Learn At Home - By Turning A CartWheel into The Flip", "t": "02:28" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "Es_0t6Mc7PQ", "title": "3 Easy Flips Anyone Can Hack and Learn Fast", "t": "03:33" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "R_7Bh1iwWXE", "title": "Learning Parkour - Teaching Myself How to: Wall Spin", "t": "06:08" }
+    ]
+  }
+}

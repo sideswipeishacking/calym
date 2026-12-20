@@ -1,0 +1,448 @@
+[
+  {
+    "source": "gravitydefiancex-ig", "id": "Dc1Imn2MBY6", "url": "https://www.instagram.com/p/Dc1Imn2MBY6/",
+    "title": "Rep-target ladder leading to the tuck planche push-up", "kind": "progression", "relevant": true,
+    "skills": [
+      {
+        "skill": "Tuck Planche Push-up", "path": "calisthenics",
+        "steps": [
+          {"name": "Stage 1: entry-level forward-leaning tuck push-up", "how": "Floor push-up variation with the knees tucked and the weight shifted forward over the hands; build it to 10 reps.", "target": "10 reps", "t": "00:00"},
+          {"name": "Stage 2: harder tuck-lean push-up", "how": "A more demanding variation of the same family; move on once 8 reps of the previous stage are clean.", "target": "8 reps", "t": "00:05"},
+          {"name": "Stage 3: harder variation", "how": "Next variation in the chain, trained to 6 reps.", "target": "6 reps", "t": "00:09"},
+          {"name": "Stage 4: harder variation", "how": "Trained to 5 reps before moving on.", "target": "5 reps", "t": "00:14"},
+          {"name": "Stage 5: harder variation", "how": "Trained to 4 reps before moving on.", "target": "4 reps", "t": "00:19"},
+          {"name": "Stage 6: last pre-requisite variation", "how": "Trained to 3 reps, after which the full move becomes possible.", "target": "3 reps", "t": "00:24"},
+          {"name": "Tuck planche push-up", "how": "Push-up performed in the tuck planche position with the feet off the floor.", "target": null, "t": "00:27"}
+        ],
+        "cues": ["each stage is only unlocked by hitting the previous stage's rep target"],
+        "faults": [], "muscles": ["front deltoids", "pecs", "triceps", "serratus anterior", "wrist flexors"], "exercises": [],
+        "prerequisites": ["10 reps of the first stage"], "safety": [], "equipment": ["floor-mat"]
+      }
+    ],
+    "warmup": [], "level_benchmarks": ["Rep ladder 10 / 8 / 6 / 5 / 4 / 3 across six stages gates the tuck planche push-up"],
+    "notes": "No speech; the contact sheet shows floor-based forward-lean tuck variations but the exact exercise at each stage could not be identified from frames, so stage names are generic."
+  },
+  {
+    "source": "gravitydefiancex-ig", "id": "DcyMt-vs_D_", "url": "https://www.instagram.com/p/DcyMt-vs_D_/",
+    "title": "Deep wide-legged push-up on parallettes, flexibility vs strength question", "kind": "other", "relevant": false,
+    "notes": "Single demo rep of a deep push-up with the legs spread wide, posted as an engagement prompt; no teaching."
+  },
+  {
+    "source": "gravitydefiancex-ig", "id": "Dcv7RZcs8gK", "url": "https://www.instagram.com/p/Dcv7RZcs8gK/",
+    "title": "Timed 100 freestanding handstand push-ups in 15 minutes attempt", "kind": "other", "relevant": true,
+    "skills": [
+      {
+        "skill": "Freestanding Handstand Push-up", "path": "calisthenics",
+        "steps": [
+          {"name": "Pacing the 100-rep challenge", "how": "Start with a controlled pace so energy is not wasted early; he logged 50 reps at 7:00 (the halfway pace) and was at 90 reps with 2 minutes left.", "target": "100 reps in 15:00", "t": "00:39"}
+        ],
+        "cues": ["keep early reps comfortable and save effort for the second half"],
+        "faults": [
+          {"fault": "reps get shallow and sloppy as fatigue builds", "why": "nervous system and shoulder fatigue make deep reps impossible after roughly 40 reps", "fix": ["spread the volume across several sets instead of one continuous block", "do not count reps that fail to reach full depth"]}
+        ],
+        "muscles": ["front deltoids", "triceps", "upper chest", "lower traps"], "exercises": [], "prerequisites": [], "safety": [], "equipment": ["floor-mat"]
+      }
+    ],
+    "warmup": [], "level_benchmarks": ["He finished 100 handstand push-ups about 4 seconds over the 15-minute limit (attempt failed narrowly)"],
+    "notes": "Rep counter progresses roughly 42 reps by 6:00, 70 by 10:00, 94 by 13:45. Time-limited volume challenge rather than a tutorial."
+  },
+  {
+    "source": "gravitydefiancex-ig", "id": "DctCowpsLIg", "url": "https://www.instagram.com/p/DctCowpsLIg/",
+    "title": "Pros of gym training versus calisthenics", "kind": "tips", "relevant": false,
+    "notes": "Opinion list comparing gym and calisthenics (isolation, measurable progress vs body control, anytime/anywhere); no technique taught."
+  },
+  {
+    "source": "gravitydefiancex-ig", "id": "Dcqewpru1CM", "url": "https://www.instagram.com/p/Dcqewpru1CM/",
+    "title": "Progress montage from crunches to handstands, weighted pull-ups and one-arm work", "kind": "transformation", "relevant": false,
+    "notes": "Motivation montage; mentions weighted pull-ups reaching +55 kg on a belt and wall-first handstand learning but no instruction."
+  },
+  {
+    "source": "gravitydefiancex-ig", "id": "DcoQ-3wMezX", "url": "https://www.instagram.com/p/DcoQ-3wMezX/",
+    "title": "Montage of bodyweight skills as reply to a skeptic", "kind": "motivation", "relevant": false,
+    "notes": "Montage of planche, elbow stand and weighted pull-up clips; no teaching."
+  },
+  {
+    "source": "gravitydefiancex-ig", "id": "Dclb_8ksAhB", "url": "https://www.instagram.com/p/Dclb_8ksAhB/",
+    "title": "Rep-target ladder to a first pull-up", "kind": "progression", "relevant": true,
+    "skills": [
+      {
+        "skill": "Pull-up", "path": "calisthenics",
+        "steps": [
+          {"name": "Stage 1: hang-based easiest exercise", "how": "Start from a hang on the bar with a small, controlled pull; build to 12 reps.", "target": "12 reps", "t": "00:00"},
+          {"name": "Stage 2: harder hang pull", "how": "Increase the range of pull; 10 reps unlocks the next stage.", "target": "10 reps", "t": "00:05"},
+          {"name": "Stage 3: harder pull", "how": "Pull higher still; 8 reps to move on.", "target": "8 reps", "t": "00:10"},
+          {"name": "Stage 4: pull to near chin height", "how": "Reps get closer to the full movement; 6 reps to move on.", "target": "6 reps", "t": "00:15"},
+          {"name": "Band-assisted pull-up", "how": "Full pull-up with a resistance band looped under the feet or knees to reduce the load.", "target": "5 reps", "t": "00:20"},
+          {"name": "Pull-up", "how": "Unassisted full pull-up.", "target": null, "t": "00:27"}
+        ],
+        "cues": [], "faults": [], "muscles": ["lats", "biceps", "rear deltoids", "forearms"], "exercises": [{"name": "Band-assisted pull-up", "dose": "5 reps", "purpose": "last bridge to the first unassisted rep"}],
+        "prerequisites": [], "safety": [], "equipment": ["bar", "band"]
+      }
+    ],
+    "warmup": [], "level_benchmarks": ["12 / 10 / 8 / 6 / 5 rep ladder, ending with band-assisted pull-ups, gates the first pull-up"],
+    "notes": "No speech; the first four stages are partial-range hang pulls, whose exact names could not be read from the frames."
+  },
+  {
+    "source": "gravitydefiancex-ig", "id": "DcgOXZcMK-s", "url": "https://www.instagram.com/p/DcgOXZcMK-s/",
+    "title": "Handstand preparation drills: wrist work, overhead reach and kick-up practice", "kind": "tutorial", "relevant": true,
+    "skills": [
+      {
+        "skill": "Freestanding Handstand", "path": "calisthenics",
+        "steps": [
+          {"name": "Kneeling wrist and hand prep", "how": "Kneel with hands on the floor and shift the weight over the wrists to prepare them.", "target": null, "t": "00:15"},
+          {"name": "Overhead shoulder reach", "how": "Kneeling with both arms stretched straight overhead to open the shoulders.", "target": null, "t": "00:35"},
+          {"name": "Walk in towards a pike and kick-up", "how": "Hands on the floor with the hips piked high, then kick up towards the handstand.", "target": null, "t": "00:50"}
+        ],
+        "cues": [], "faults": [], "muscles": ["wrist flexors", "forearms", "front deltoids", "lower traps"], "exercises": [], "prerequisites": [], "safety": ["warm up the wrists before loading them"], "equipment": ["floor-mat"]
+      }
+    ],
+    "warmup": ["kneeling wrist loading"], "level_benchmarks": [],
+    "notes": "Mostly silent reel with garbled on-screen text; order and purpose of the drills are inferred from frames only, so treat as low confidence."
+  },
+  {
+    "source": "gravitydefiancex-ig", "id": "Dcd8RctMBxG", "url": "https://www.instagram.com/p/Dcd8RctMBxG/",
+    "title": "Rep-target ladder to the floor L-sit", "kind": "progression", "relevant": true,
+    "skills": [
+      {
+        "skill": "L-sit", "path": "calisthenics",
+        "steps": [
+          {"name": "Stage 1: seated leg lift off the floor", "how": "Seated with hands pressed into the floor, lift the legs and hold position; build to 10.", "target": "10 reps", "t": "00:00"},
+          {"name": "Stage 2: harder lift with straighter legs", "how": "Same position with the legs straighter and higher; 8 reps to move on.", "target": "8 reps", "t": "00:06"},
+          {"name": "Stage 3: lift with bottom off the floor", "how": "Press up so the hips lift as well; 6 reps to move on.", "target": "6 reps", "t": "00:11"},
+          {"name": "Stage 4: near-full L-sit", "how": "Legs forward with the body supported on the hands; 5 reps to move on.", "target": "5 reps", "t": "00:16"},
+          {"name": "Stage 5: full-length hold", "how": "Held with straight legs; 4 reps to unlock the floor L-sit.", "target": "4 reps", "t": "00:20"},
+          {"name": "Floor L-sit", "how": "Straight legs held parallel above the floor, body supported on the palms.", "target": null, "t": "00:27"}
+        ],
+        "cues": [], "faults": [], "muscles": ["hip flexors", "rectus abdominis", "triceps", "front deltoids", "quads"], "exercises": [], "prerequisites": [], "safety": [], "equipment": ["floor-mat"]
+      }
+    ],
+    "warmup": [], "level_benchmarks": ["10 / 8 / 6 / 5 / 4 rep ladder to a floor L-sit"],
+    "notes": "No speech; stage descriptions are based on frames only, exact exercise names uncertain."
+  },
+  {
+    "source": "gravitydefiancex-ig", "id": "DcYbLgpu_D8", "url": "https://www.instagram.com/p/DcYbLgpu_D8/",
+    "title": "Five practice items for the press to handstand", "kind": "tips", "relevant": true,
+    "skills": [
+      {
+        "skill": "Press to Handstand", "path": "calisthenics",
+        "steps": [
+          {"name": "Seated leg raises", "how": "Sit with hands beside the hips and lift straight legs off the floor to build compression strength.", "target": null, "t": "00:03"},
+          {"name": "Pike push-ups", "how": "Hips high, press the head toward the floor and back up to build shoulder strength.", "target": null, "t": "00:06"},
+          {"name": "Handstand hold", "how": "Practise holding a stable handstand, since the press ends there.", "target": null, "t": "00:10"},
+          {"name": "Negatives", "how": "Come down slowly from handstand through the pressing path into pike.", "target": null, "t": "00:14"},
+          {"name": "Pressing", "how": "Attempt the full press once the four prep items are solid.", "target": null, "t": "00:24"}
+        ],
+        "cues": [], "faults": [], "muscles": ["front deltoids", "hip flexors", "rectus abdominis", "triceps"], "exercises": [{"name": "Seated leg raise", "dose": null, "purpose": "compression"}, {"name": "Pike push-up", "dose": null, "purpose": "shoulder strength"}, {"name": "Handstand negative", "dose": null, "purpose": "learn the press path under control"}], "prerequisites": [], "safety": [], "equipment": ["floor-mat"]
+      }
+    ],
+    "warmup": [], "level_benchmarks": [], "notes": "Order of the five items is his suggested progression; no rep counts given."
+  },
+  {
+    "source": "gravitydefiancex-ig", "id": "DcVYx8ds2ER", "url": "https://www.instagram.com/p/DcVYx8ds2ER/",
+    "title": "Rep-target ladder to the push-up walk-off", "kind": "progression", "relevant": true,
+    "skills": [
+      {
+        "skill": "Push-up Walk-off", "path": "calisthenics",
+        "steps": [
+          {"name": "Stage 1: incline push-up on furniture", "how": "Hands on a raised surface, body straight; reach 12 reps.", "target": "12 reps", "t": "00:00"},
+          {"name": "Stage 2: easier floor push-up", "how": "Floor-level push-up variation; 10 reps to move on.", "target": "10 reps", "t": "00:05"},
+          {"name": "Stage 3: full push-up", "how": "Standard floor push-up; 8 reps to move on.", "target": "8 reps", "t": "00:11"},
+          {"name": "Stage 4: deeper or slower push-up", "how": "Harder push-up variant with the chest lower; 6 reps to move on.", "target": "6 reps", "t": "00:17"},
+          {"name": "Stage 5: push-up with hand shift", "how": "Begin shifting weight to one hand at the top; 5 reps.", "target": "5 reps", "t": "00:23"},
+          {"name": "Stage 6", "how": "Push-up with a larger hand shift; 4 reps.", "target": "4 reps", "t": "00:31"},
+          {"name": "Stage 7", "how": "Push-up pushing off one hand with the other reaching out; 3 reps.", "target": "3 reps", "t": "00:38"},
+          {"name": "Stage 8", "how": "Near-final version, 2 reps unlocks the walk-off.", "target": "2 reps", "t": "00:46"},
+          {"name": "Push-up walk-off", "how": "Complete the push-up and walk the body off sideways and up to standing.", "target": null, "t": "00:49"}
+        ],
+        "cues": [], "faults": [], "muscles": ["pecs", "triceps", "front deltoids", "rectus abdominis"], "exercises": [], "prerequisites": [], "safety": [], "equipment": ["floor-mat"]
+      }
+    ],
+    "warmup": [], "level_benchmarks": ["Rep ladder 12 / 10 / 8 / 6 / 5 / 4 / 3 / 2"],
+    "notes": "Silent reel; what the walk-off exactly is and the middle stages are inferred from frames, so low confidence."
+  },
+  {
+    "source": "gravitydefiancex-ig", "id": "DcTVn2gMpaQ", "url": "https://www.instagram.com/p/DcTVn2gMpaQ/",
+    "title": "Suggested order of the first ten calisthenics skills for beginners", "kind": "progression", "relevant": true,
+    "skills": [
+      {"skill": "Crow Pose", "path": "calisthenics", "steps": [{"name": "Skill 1 in the order", "how": "First skill to learn.", "target": null, "t": "00:03"}], "cues": [], "faults": [], "muscles": [], "exercises": [], "prerequisites": [], "safety": [], "equipment": ["none"]},
+      {"skill": "Elbow Lever", "path": "calisthenics", "steps": [{"name": "Skill 2 in the order", "how": "Second skill.", "target": null, "t": "00:06"}], "cues": [], "faults": [], "muscles": [], "exercises": [], "prerequisites": ["Crow Pose"], "safety": [], "equipment": ["none"]},
+      {"skill": "L-sit", "path": "calisthenics", "steps": [{"name": "Skill 3 in the order", "how": "Third skill.", "target": null, "t": "00:09"}], "cues": [], "faults": [], "muscles": [], "exercises": [], "prerequisites": [], "safety": [], "equipment": ["none"]},
+      {"skill": "Pseudo Planche Push-up", "path": "calisthenics", "steps": [{"name": "Skill 4 in the order", "how": "Fourth skill.", "target": null, "t": "00:12"}], "cues": [], "faults": [], "muscles": [], "exercises": [], "prerequisites": [], "safety": [], "equipment": ["none"]},
+      {"skill": "Freestanding Handstand", "path": "calisthenics", "steps": [{"name": "Skill 5 in the order", "how": "Fifth skill.", "target": null, "t": "00:14"}], "cues": [], "faults": [], "muscles": [], "exercises": [], "prerequisites": [], "safety": [], "equipment": ["none"]},
+      {"skill": "Tuck Planche", "path": "calisthenics", "steps": [{"name": "Skill 6 in the order", "how": "Sixth skill.", "target": null, "t": "00:17"}], "cues": [], "faults": [], "muscles": [], "exercises": [], "prerequisites": [], "safety": [], "equipment": ["none"]},
+      {"skill": "Bent-arm Handstand", "path": "calisthenics", "steps": [{"name": "Skill 7 in the order", "how": "Seventh skill.", "target": null, "t": "00:20"}], "cues": [], "faults": [], "muscles": [], "exercises": [], "prerequisites": [], "safety": [], "equipment": ["none"]},
+      {"skill": "One-arm Push-up", "path": "calisthenics", "steps": [{"name": "Skill 8 in the order", "how": "Eighth skill; he specifies a strict, perfect-form version.", "target": null, "t": "00:23"}], "cues": [], "faults": [], "muscles": [], "exercises": [], "prerequisites": [], "safety": [], "equipment": ["none"]},
+      {"skill": "Crow Pose to Handstand", "path": "calisthenics", "steps": [{"name": "Skill 9 in the order", "how": "Ninth skill: press from crow into handstand.", "target": null, "t": "00:25"}], "cues": [], "faults": [], "muscles": [], "exercises": [], "prerequisites": [], "safety": [], "equipment": ["none"]},
+      {"skill": "One-arm Elbow Lever", "path": "calisthenics", "steps": [{"name": "Skill 10 in the order", "how": "Tenth skill.", "target": null, "t": "00:28"}], "cues": [], "faults": [], "muscles": [], "exercises": [], "prerequisites": [], "safety": [], "equipment": ["none"]}
+    ],
+    "warmup": [], "level_benchmarks": ["Order: crow, elbow lever, L-sit, pseudo push-up, handstand, tuck planche, bent-arm handstand, one-arm push-up, crow to handstand, one-arm elbow lever"],
+    "notes": "Ordering list only, no coaching detail; his opinion on beginner sequencing."
+  },
+  {
+    "source": "gravitydefiancex-ig", "id": "DcOdKbJsTl1", "url": "https://www.instagram.com/p/DcOdKbJsTl1/",
+    "title": "Three common handstand mistakes and their fixes", "kind": "tips", "relevant": true,
+    "skills": [
+      {
+        "skill": "Freestanding Handstand", "path": "calisthenics",
+        "steps": [], "cues": ["find the middle kick height", "legs straight, core braced"],
+        "faults": [
+          {"fault": "fear of falling over", "why": "no exit plan when the kick-up overbalances", "fix": ["learn to bail out by stepping one hand forward and turning out", "then kick up gradually higher over sessions"]},
+          {"fault": "kicking too little or too hard", "why": "inconsistent kick power", "fix": ["practise finding the sweet spot between under and over-kicking"]},
+          {"fault": "body too relaxed, legs bent or loose", "why": "no tension in the line", "fix": ["straighten the legs", "brace the core"]}
+        ],
+        "muscles": ["front deltoids", "rectus abdominis", "lower traps"], "exercises": [], "prerequisites": [], "safety": ["learn the turn-out bail before kicking high"], "equipment": ["floor-mat"]
+      }
+    ],
+    "warmup": [], "level_benchmarks": [], "notes": "Fixes are on-screen text; no numbers."
+  },
+  {
+    "source": "gravitydefiancex-ig", "id": "DcLF_18ufEx", "url": "https://www.instagram.com/p/DcLF_18ufEx/",
+    "title": "Meme about claiming to master handstand in one week", "kind": "other", "relevant": false,
+    "notes": "Joke clip of a handstand; no teaching."
+  },
+  {
+    "source": "gravitydefiancex-ig", "id": "DcJthQ4u9ng", "url": "https://www.instagram.com/p/DcJthQ4u9ng/",
+    "title": "Push-up variations ranked by percentage difficulty", "kind": "progression", "relevant": true,
+    "skills": [
+      {
+        "skill": "Push-up", "path": "calisthenics",
+        "steps": [
+          {"name": "Knee push-up (10%)", "how": "Easiest rung in his ranking.", "target": null, "t": "00:00"},
+          {"name": "Normal push-up (20%)", "how": "Standard push-up.", "target": null, "t": "00:03"},
+          {"name": "Clapping push-up (30%)", "how": "Explosive push-up with a clap.", "target": null, "t": "00:07"},
+          {"name": "Pike push-up (40%)", "how": "Hips high, head toward the floor.", "target": null, "t": "00:10"},
+          {"name": "One-hand push-up (50%)", "how": "Single-arm push-up.", "target": null, "t": "00:14"},
+          {"name": "Behind-back clap push-up (60%)", "how": "Explosive push-up clapping behind the back.", "target": null, "t": "00:17"},
+          {"name": "One-hand fingertip push-up (70%)", "how": "Single-arm push-up on the fingertips.", "target": null, "t": "00:21"},
+          {"name": "Handstand push-up (80%)", "how": "Freestanding handstand push-up.", "target": null, "t": "00:24"},
+          {"name": "Deep handstand push-up (90%)", "how": "Handstand push-up on parallettes for extra depth.", "target": null, "t": "00:28"},
+          {"name": "90-degree push-up (100%)", "how": "Handstand-to-horizontal push-up on parallettes.", "target": null, "t": "00:32"}
+        ],
+        "cues": [], "faults": [], "muscles": ["pecs", "triceps", "front deltoids"], "exercises": [], "prerequisites": [], "safety": [], "equipment": ["parallettes"]
+      }
+    ],
+    "warmup": [], "level_benchmarks": ["His 0-100% scale of push-up difficulty, from knee push-ups to the 90-degree push-up"],
+    "notes": "Opinion ranking, not a prescribed progression order."
+  },
+  {
+    "source": "gravitydefiancex-ig", "id": "DcGk_4QMk4J", "url": "https://www.instagram.com/p/DcGk_4QMk4J/",
+    "title": "Seven-level challenge ladder of poses inspired by martial-arts photos", "kind": "other", "relevant": false,
+    "notes": "Level 1 to 7 montage of poses (floor sit, planche-style lean, headstand and handstand variants); no instruction or numbers, and the exact poses were not clearly identifiable."
+  },
+  {
+    "source": "gravitydefiancex-ig", "id": "DcEovjzOOMq", "url": "https://www.instagram.com/p/DcEovjzOOMq/",
+    "title": "Handstand progress story from failures to one-arm attempts", "kind": "transformation", "relevant": false,
+    "notes": "Motivation montage of failed and successful handstands, wall to freestanding to one-arm; no teaching."
+  },
+  {
+    "source": "gravitydefiancex-ig", "id": "DcA4GhxOspC", "url": "https://www.instagram.com/p/DcA4GhxOspC/",
+    "title": "Rep-target ladder to the full one-arm elbow lever", "kind": "progression", "relevant": true,
+    "skills": [
+      {
+        "skill": "One-arm Elbow Lever", "path": "calisthenics",
+        "steps": [
+          {"name": "Stage 1: starting variation", "how": "Entry exercise performed with the body leaning forward over the hands; 10 reps.", "target": "10 reps", "t": "00:00"},
+          {"name": "Stage 2", "how": "Harder variation; 8 reps to move on.", "target": "8 reps", "t": "00:05"},
+          {"name": "Stage 3", "how": "Harder variation; 6 reps to move on.", "target": "6 reps", "t": "00:10"},
+          {"name": "Stage 4: one hand reaching out to the side", "how": "Weight shifts toward one arm; 4 reps.", "target": "4 reps", "t": "00:15"},
+          {"name": "Stage 5: more weight on one arm", "how": "3 reps to unlock the hold.", "target": "3 reps", "t": "00:21"},
+          {"name": "One-arm elbow lever short hold", "how": "Hold the position for the first time.", "target": "1 s", "t": "00:24"},
+          {"name": "One-arm elbow lever longer hold", "how": "Extend the hold.", "target": "6 s", "t": "00:26"},
+          {"name": "Full one-arm elbow lever", "how": "Body balanced on one arm braced against the hip.", "target": null, "t": "00:28"}
+        ],
+        "cues": [], "faults": [], "muscles": ["wrist flexors", "forearms", "obliques", "front deltoids"], "exercises": [], "prerequisites": [], "safety": ["warm up the wrists"], "equipment": ["none"]
+      }
+    ],
+    "warmup": [], "level_benchmarks": ["Ladder 10 / 8 / 6 / 4 / 3 reps, then 1 s hold, then 6 s hold"],
+    "notes": "Silent reel filmed on grass; early stages are push-up and lean variations that could not be named precisely."
+  },
+  {
+    "source": "gravitydefiancex-ig", "id": "Db9BHO7Ofxj", "url": "https://www.instagram.com/p/Db9BHO7Ofxj/",
+    "title": "Log of 100 handstand push-ups built from sets of 10 and 5", "kind": "other", "relevant": true,
+    "skills": [
+      {
+        "skill": "Freestanding Handstand Push-up", "path": "calisthenics",
+        "steps": [
+          {"name": "Sets of 10 for the first 80 or so reps", "how": "Perform sets of 10 handstand push-ups with rest between, counting the running total up to around 88.", "target": "10x per set", "t": "00:13"},
+          {"name": "Sets of 5 when tired", "how": "Drop to sets of 5 as fatigue rises, from around rep 88 to 100.", "target": "5x per set", "t": "01:04"}
+        ],
+        "cues": [], "faults": [], "muscles": ["front deltoids", "triceps", "lower traps"], "exercises": [], "prerequisites": [], "safety": [], "equipment": ["floor-mat"]
+      }
+    ],
+    "warmup": [], "level_benchmarks": ["100 handstand push-ups in one session, sets of 10 dropping to 5"],
+    "notes": "Time-lapse style challenge log; rest was taken seated on the floor between sets."
+  },
+  {
+    "source": "gravitydefiancex-ig", "id": "Db6DcMeMhR_", "url": "https://www.instagram.com/p/Db6DcMeMhR_/",
+    "title": "Rep-target ladder to the 90-degree handstand push-up", "kind": "progression", "relevant": true,
+    "skills": [
+      {
+        "skill": "90-degree Push-up", "path": "calisthenics",
+        "steps": [
+          {"name": "Incline push-up on a chair", "how": "Hands on the chair seat, body straight.", "target": "20 reps", "t": "00:00"},
+          {"name": "Floor push-up", "how": "Standard push-up after the incline reaches 20.", "target": "10 reps", "t": "00:04"},
+          {"name": "Pike push-up", "how": "Hips high, head lowering between the hands.", "target": "8 reps", "t": "00:10"},
+          {"name": "Deeper pike push-up", "how": "Head lowered further, shoulders pressing past the hands; move on once 8 reps feel easy.", "target": "6 reps", "t": "00:17"},
+          {"name": "Wall handstand push-up", "how": "Handstand facing the wall with a controlled lowering.", "target": "4 reps", "t": "00:24"},
+          {"name": "Deeper handstand push-up", "how": "Lower further toward the floor.", "target": "3 reps", "t": "00:29"},
+          {"name": "Deepest handstand push-up", "how": "Final prep level before the 90-degree version.", "target": "2 reps", "t": "00:36"},
+          {"name": "90-degree handstand push-up", "how": "Push-up from the handstand with the body rotating toward horizontal on parallettes.", "target": null, "t": "00:41"}
+        ],
+        "cues": [], "faults": [], "muscles": ["front deltoids", "triceps", "upper chest", "lower traps"], "exercises": [], "prerequisites": ["20 incline push-ups"], "safety": [], "equipment": ["chair", "wall", "parallettes"]
+      }
+    ],
+    "warmup": [], "level_benchmarks": ["Ladder 20 / 10 / 8 / 6 / 4 / 3 / 2 reps"],
+    "notes": "Frames for the middle stages are ambiguous between pike and wall-assisted work; stage names are low confidence."
+  },
+  {
+    "source": "gravitydefiancex-ig", "id": "Db4_MVzMv_X", "url": "https://www.instagram.com/p/Db4_MVzMv_X/",
+    "title": "Attempt at a cartoon-character push-up challenge", "kind": "other", "relevant": false,
+    "notes": "Entertainment challenge copying a TV clip with push-up variations and leg raises; no teaching."
+  },
+  {
+    "source": "gravitydefiancex-ig", "id": "Db0RL9vuUJl", "url": "https://www.instagram.com/p/Db0RL9vuUJl/",
+    "title": "Rep-target ladder to the elbow stand", "kind": "progression", "relevant": true,
+    "skills": [
+      {
+        "skill": "Elbow Stand", "path": "calisthenics",
+        "steps": [
+          {"name": "Forearm plank hold", "how": "Hold a plank on the forearms as the entry exercise.", "target": "10 s", "t": "00:00"},
+          {"name": "Forearm-based lowering rep", "how": "Forearms on the ground, chest lowering and rising.", "target": "8 reps", "t": "00:05"},
+          {"name": "Forearm pike", "how": "Hips lifted high with the head down between the forearms.", "target": "6 reps", "t": "00:11"},
+          {"name": "Feet-on-wall pike", "how": "Feet against a wall with the hips over the shoulders.", "target": "5 reps", "t": "00:15"},
+          {"name": "Wall-assisted elbow stand lift", "how": "Lift one or both legs up the wall into the stand.", "target": "4 reps", "t": "00:19"},
+          {"name": "Wall elbow stand", "how": "Inverted on the forearms, stabilising against the wall.", "target": "3 reps", "t": "00:23"},
+          {"name": "Free elbow stand", "how": "Hold the inverted position without the wall.", "target": null, "t": "00:26"}
+        ],
+        "cues": [], "faults": [], "muscles": ["front deltoids", "rotator cuff", "triceps", "rectus abdominis"], "exercises": [], "prerequisites": [], "safety": [], "equipment": ["wall", "floor-mat"]
+      }
+    ],
+    "warmup": [], "level_benchmarks": ["Starts at a 10 s forearm hold; reps 8 / 6 / 5 / 4 / 3 unlock the next stage"],
+    "notes": "Rep targets are mapped to stages by order only; exact exercise at each rung is uncertain."
+  },
+  {
+    "source": "gravitydefiancex-ig", "id": "DbyYU75sk7s", "url": "https://www.instagram.com/p/DbyYU75sk7s/",
+    "title": "One rep of a strict one-arm push-up", "kind": "other", "relevant": false,
+    "notes": "Single demo with no explanation: wide feet, free hand held away from the body."
+  },
+  {
+    "source": "gravitydefiancex-ig", "id": "Dbv1GtTs8O5", "url": "https://www.instagram.com/p/Dbv1GtTs8O5/",
+    "title": "Push-up variations rated from 1 to 10 in difficulty", "kind": "progression", "relevant": true,
+    "skills": [
+      {
+        "skill": "Push-up", "path": "calisthenics",
+        "steps": [
+          {"name": "Normal push-up (1/10)", "how": "Standard push-up.", "target": null, "t": "00:00"},
+          {"name": "Behind-back clap push-up (1.5/10)", "how": "Explosive push-up clapping behind the back.", "target": null, "t": "00:01"},
+          {"name": "One-handed push-up (2/10)", "how": "Single-arm push-up.", "target": null, "t": "00:04"},
+          {"name": "Triple clap push-up (3/10)", "how": "Explosive push-up with three claps in the air.", "target": null, "t": "00:06"},
+          {"name": "One-hand fingertip push-up (3.5/10)", "how": "Single-arm push-up on the fingers.", "target": null, "t": "00:09"},
+          {"name": "Handstand push-up (4/10)", "how": "Freestanding handstand push-up.", "target": null, "t": "00:13"},
+          {"name": "Tuck planche push-up (5/10)", "how": "Push-up in tuck planche.", "target": null, "t": "00:16"},
+          {"name": "Diamond handstand push-up (5.5/10)", "how": "Handstand push-up with hands close together.", "target": null, "t": "00:21"},
+          {"name": "Deep handstand push-up (6.5/10)", "how": "Handstand push-up on parallettes for extra depth.", "target": null, "t": "00:23"},
+          {"name": "Chair handstand push-up (7/10)", "how": "Handstand push-up with hands on the floor and a chair for the feet.", "target": null, "t": "00:28"},
+          {"name": "Super deep handstand push-up (7.5/10)", "how": "Even deeper version on parallettes.", "target": null, "t": "00:32"},
+          {"name": "Archer handstand push-up (8.5/10)", "how": "Handstand push-up shifting weight to one arm.", "target": null, "t": "00:37"},
+          {"name": "Clapping handstand push-up (9/10)", "how": "Explosive handstand push-up with a clap.", "target": null, "t": "00:42"},
+          {"name": "90-degree handstand push-up (9.5/10)", "how": "Handstand push-up rotating toward horizontal.", "target": null, "t": "00:48"},
+          {"name": "Handstand shoulder tap (10/10)", "how": "Handstand with alternating shoulder taps.", "target": null, "t": "00:54"}
+        ],
+        "cues": [], "faults": [], "muscles": ["pecs", "triceps", "front deltoids"], "exercises": [], "prerequisites": [], "safety": [], "equipment": ["parallettes", "chair"]
+      }
+    ],
+    "warmup": [], "level_benchmarks": ["His own 1/10 to 10/10 difficulty ranking of push-up variants"],
+    "notes": "Opinion ranking; the scale differs from his other percentage ranking."
+  },
+  {
+    "source": "gravitydefiancex-ig", "id": "DbsrRZ8sqD2", "url": "https://www.instagram.com/p/DbsrRZ8sqD2/",
+    "title": "Twelve-step path to a clapping handstand push-up", "kind": "progression", "relevant": true,
+    "skills": [
+      {
+        "skill": "Clapping Handstand Push-up", "path": "calisthenics",
+        "steps": [
+          {"name": "Knee push-ups", "how": "Base pressing strength.", "target": null, "t": "00:04"},
+          {"name": "Normal push-ups", "how": "Full push-ups.", "target": null, "t": "00:07"},
+          {"name": "Wall walks", "how": "Walk the feet up the wall into a pike-handstand.", "target": null, "t": "00:10"},
+          {"name": "Pike push-ups", "how": "Hips high, press the head down and up.", "target": null, "t": "00:14"},
+          {"name": "Wall toe taps", "how": "Belly to the wall, tap the toes against it to learn balance.", "target": null, "t": "00:18"},
+          {"name": "Elevated pike push-ups", "how": "Feet on a raised surface to shift more weight onto the arms.", "target": null, "t": "00:22"},
+          {"name": "Back-to-wall toe taps", "how": "Kick up with the back toward the wall and lightly tap.", "target": null, "t": "00:27"},
+          {"name": "Pike liftoffs", "how": "From a pike, lift the feet off and get the body vertical.", "target": null, "t": "00:32"},
+          {"name": "Wall handstand push-ups", "how": "Handstand push-up against the wall.", "target": null, "t": "00:37"},
+          {"name": "Pike press to handstand", "how": "Press from pike up into a handstand.", "target": null, "t": "00:42"},
+          {"name": "Handstand push-ups", "how": "Freestanding handstand push-ups.", "target": null, "t": "00:48"},
+          {"name": "Explosive clap attempts", "how": "Push explosively enough to clap and land again.", "target": null, "t": "00:56"}
+        ],
+        "cues": [], "faults": [], "muscles": ["front deltoids", "triceps", "upper chest", "lower traps"], "exercises": [], "prerequisites": [], "safety": [], "equipment": ["wall", "box"]
+      }
+    ],
+    "warmup": [], "level_benchmarks": [], "notes": "The list has 13 entries per the caption, but step 13 is only shown as the finished skill; no rep counts given."
+  },
+  {
+    "source": "gravitydefiancex-ig", "id": "DbqBcmBM-25", "url": "https://www.instagram.com/p/DbqBcmBM-25/",
+    "title": "Rep-target ladder to a frog-to-handstand press", "kind": "progression", "relevant": true,
+    "skills": [
+      {
+        "skill": "Frog to Handstand", "path": "calisthenics",
+        "steps": [
+          {"name": "Incline push-up on a bench", "how": "Hands on a bench, body straight.", "target": "5 reps", "t": "00:00"},
+          {"name": "Frog stand entry", "how": "Knees on the upper arms in a crouch with the weight forward.", "target": "4 reps", "t": "00:03"},
+          {"name": "Frog stand lean forward", "how": "Weight shifted further over the hands.", "target": "5 reps", "t": "00:11"},
+          {"name": "Frog stand with feet lifting", "how": "Feet float away from the ground.", "target": "6 reps", "t": "00:16"},
+          {"name": "Frog to tuck lift", "how": "Hips begin rising above the shoulders.", "target": "3 reps", "t": "00:22"},
+          {"name": "Frog-to-handstand attempt", "how": "Hips rise higher and the legs begin to straighten overhead.", "target": "2 reps", "t": "00:26"},
+          {"name": "Frog to handstand", "how": "Press from the frog position to a handstand.", "target": null, "t": "00:28"}
+        ],
+        "cues": [], "faults": [], "muscles": ["front deltoids", "wrist flexors", "rectus abdominis", "hip flexors"], "exercises": [], "prerequisites": [], "safety": ["warm up the wrists"], "equipment": ["low-bar", "floor-mat"]
+      }
+    ],
+    "warmup": [], "level_benchmarks": ["Ladder 5 / 4 / 5 / 6 / 3 / 2 reps"],
+    "notes": "Rep counts come from the on-screen text; the exercise per stage is inferred from frames and uncertain."
+  },
+  {
+    "source": "gravitydefiancex-ig", "id": "DbnXq79M65Z", "url": "https://www.instagram.com/p/DbnXq79M65Z/",
+    "title": "Why training every set to failure can slow progress", "kind": "tips", "relevant": true,
+    "skills": [],
+    "warmup": [], "level_benchmarks": [],
+    "notes": "Advice: constant failure builds fatigue more than skill, and each rep rehearses movement, so avoid practising your worst reps. Aim to execute every rep with control. Failure is fine occasionally, but should not be the goal of every set. No numbers given."
+  },
+  {
+    "source": "gravitydefiancex-ig", "id": "Dblr9qlOgYQ", "url": "https://www.instagram.com/p/Dblr9qlOgYQ/",
+    "title": "One-year progress montage across handstands and weighted dips", "kind": "transformation", "relevant": false,
+    "notes": "Time-lapse of progress in handstands, swings and weighted dips; no teaching."
+  },
+  {
+    "source": "gravitydefiancex-ig", "id": "DbjJmGhuuTK", "url": "https://www.instagram.com/p/DbjJmGhuuTK/",
+    "title": "Deep handstand push-up repetitions in a park", "kind": "other", "relevant": false,
+    "notes": "Short clip of handstand push-ups ending in a bail; caption invites ranking of hard push-ups, no teaching."
+  },
+  {
+    "source": "gravitydefiancex-ig", "id": "DbbGWvvMzJT", "url": "https://www.instagram.com/p/DbbGWvvMzJT/",
+    "title": "Simple five-exercise bodyweight circuit for beginners", "kind": "follow-along", "relevant": true,
+    "skills": [
+      {
+        "skill": "Push-up", "path": "calisthenics",
+        "steps": [{"name": "Circuit push-ups", "how": "Ten push-ups to start each round.", "target": "10 reps", "t": "00:00"}],
+        "cues": [], "faults": [], "muscles": ["pecs", "triceps", "front deltoids"], "exercises": [], "prerequisites": [], "safety": [], "equipment": ["none"]
+      },
+      {
+        "skill": "Squat", "path": "calisthenics",
+        "steps": [{"name": "Bodyweight squats", "how": "Fifteen squats after the push-ups.", "target": "15 reps", "t": "00:02"}],
+        "cues": [], "faults": [], "muscles": ["quads", "glutes"], "exercises": [], "prerequisites": [], "safety": [], "equipment": ["none"]
+      },
+      {
+        "skill": "Hollow Body Hold", "path": "calisthenics",
+        "steps": [{"name": "Hollow hold to finish each round", "how": "Hold the hollow position at the end.", "target": "30 s", "t": "00:09"}],
+        "cues": [], "faults": [], "muscles": ["rectus abdominis", "hip flexors"], "exercises": [], "prerequisites": [], "safety": [], "equipment": ["none"]
+      }
+    ],
+    "warmup": [], "level_benchmarks": [],
+    "notes": "Circuit: 10 push-ups, 15 bodyweight squats, 10 leg raises, 30 shoulder taps, 30 s hollow hold, repeated for 3 rounds."
+  },
+  {
+    "source": "gravitydefiancex-ig", "id": "DbP80mNMKC0", "url": "https://www.instagram.com/p/DbP80mNMKC0/",
+    "title": "One rep of a strict one-arm push-up outdoors", "kind": "other", "relevant": false,
+    "notes": "Single demo with no explanation; wide stance, free hand off the ground."
+  }
+]

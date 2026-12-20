@@ -1,0 +1,1662 @@
+{
+  "tuck-jump": {
+    "summary": "Jumping straight up and snapping your knees to your chest, then landing soft and balanced. It is the conditioning base for every flip on this branch: it trains the arm swing, the explosive take-off, a fast tight tuck and the landing mechanics that protect your knees and back.",
+    "aka": ["Flip conditioning", "Flip prep"],
+    "equipment": ["none", "floor-mat", "box"],
+    "muscles": { "primary": ["quads", "glutes", "calves", "abs"], "secondary": ["hip-flexors", "hamstrings", "front-delts", "deep-core", "tibialis"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "tuck-jump/1",
+        "name": "Deep squat hold",
+        "how": "Sit into a deep squat with your feet a little wider than your hips, heels down, chest up and lower back neutral, and rock gently forward and back. Early flips often land low, and this is the position that keeps a low landing safe.",
+        "benchmark": { "kind": "hold", "target": 60, "sets": 1, "from": "creator", "note": "rocking gently, back stays neutral at the bottom" },
+        "pose": "squat"
+      },
+      {
+        "id": "tuck-jump/2",
+        "name": "Jump and stick",
+        "how": "Do small two-foot jumps and land on the balls of your feet, sinking into a quarter squat with the knees pointing over the toes, then freeze for two seconds. Film a few jump squats from the front and side first: knees falling in, feet rolling inward or a tense lower back need fixing before you flip.",
+        "benchmark": { "kind": "clean", "target": 10, "sets": 2, "from": "calym", "note": "quiet landings, knees over toes" },
+        "pose": "squat"
+      },
+      {
+        "id": "tuck-jump/3",
+        "name": "Arm-swing power jumps",
+        "how": "Start with the arms behind you and the knees bent. Swing the arms down, forward and up past your ears, leave the floor as they rise and stop them sharply overhead so their momentum carries you up, with ankles, knees and hips pushing together.",
+        "benchmark": { "kind": "hold", "target": 15, "sets": 1, "from": "creator", "note": "continuous jumps, full arm swing every rep" },
+        "pose": "tuck-jump"
+      },
+      {
+        "id": "tuck-jump/4",
+        "name": "Max tuck jumps",
+        "how": "Jump as high as you can with the arm swing and pull your knees up into a tight ball near the top, then open and land softly before the next jump. Bring the knees up to the chest rather than folding the chest down to the knees.",
+        "benchmark": { "kind": "hold", "target": 30, "sets": 1, "from": "creator", "note": "on a mat or grass, every landing controlled" },
+        "pose": "tuck-jump"
+      },
+      {
+        "id": "tuck-jump/5",
+        "name": "Leg-swing back bounce",
+        "how": "Lie on your back on a bed or thick mat, legs pointing up. Whip the legs and brake them hard, with no help from your hands, so the sudden stop lifts your back off the surface. Only fast, precise swings do anything; lazy ones leave you flat. This trains the momentum control that turns a floppy flip into a snappy one.",
+        "benchmark": { "kind": "reps", "target": 10, "sets": 1, "from": "creator", "note": "on a bed or thick mat, each bounce a little higher" }
+      },
+      {
+        "id": "tuck-jump/6",
+        "name": "Blocking jumps",
+        "how": "Walk or jog in and plant both feet slightly ahead of your hips, so your forward speed is stopped and turned into height, then jump straight up with the arm swing and land close to where you took off. Every running flip starts with this block, so build lots of these before adding any rotation.",
+        "benchmark": { "kind": "clean", "target": 10, "sets": 1, "from": "calym", "note": "grass or mat, landing near the take-off spot" },
+        "pose": "jog"
+      },
+      {
+        "id": "tuck-jump/7",
+        "name": "Flip-ready tuck jumps",
+        "how": "Do ten tuck jumps in a row with the full arm swing, knees above your hips at the top and a quiet, balanced landing every time. When this feels easy and nothing hurts, your legs are ready for flip training.",
+        "benchmark": { "kind": "reps", "target": 10, "sets": 3, "from": "calym", "note": "no extra steps between jumps" },
+        "pose": "tuck-jump"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My landings are loud and my knees cave in",
+        "cause": "You land on flat feet with stiff legs, or weak hips and ankles let the knees drift inward, so the force goes straight into the joints.",
+        "step": "tuck-jump/2",
+        "fixes": [
+          { "name": "Jump and stick", "dose": "2x10", "why": "Freezing every landing for two seconds teaches ankles, knees and hips to absorb together." },
+          { "name": "Knees over toes", "dose": "every landing and every squat", "why": "Actively steering the knees in line with the toes keeps the knee stacked; a one to two second pause at the bottom of squats helps if they keep drifting." },
+          { "name": "Wall-sit calf raises", "dose": "3x15", "why": "The lower legs take the first hit of each landing; strong calves and ankles make it quieter." }
+        ]
+      },
+      {
+        "problem": "My arms and legs work at different times",
+        "cause": "The head goes first, then the legs, then the arms, so each part wastes the force of the others instead of adding to it.",
+        "step": "tuck-jump/3",
+        "fixes": [
+          { "name": "Arm-swing power jumps", "dose": "3x15 s", "why": "Swinging the arms up and stopping them sharply while the legs drive trains the whole body to fire as one." },
+          { "name": "Tight up-and-down jumps", "dose": "2x10", "why": "Small jumps with everything braced from head to toes, moving as one solid piece, build timing before you add height." }
+        ]
+      },
+      {
+        "problem": "My knees only come halfway up",
+        "cause": "Only the legs or only the upper body does the work, or the hip flexors and abs are still too slow.",
+        "step": "tuck-jump/4",
+        "fixes": [
+          { "name": "Whole-body tuck", "dose": "every rep", "why": "Pull knees and chest together through the core so the ball forms from both ends at once." },
+          { "name": "Lying tuck-ups", "dose": "3x10", "why": "Snapping from a long hollow position into a tuck builds the speed of the pull." }
+        ]
+      },
+      {
+        "problem": "My jumps travel forward instead of up",
+        "cause": "Your feet arrive under or behind your hips at take-off, so the run-up speed simply keeps going forward.",
+        "step": "tuck-jump/6",
+        "fixes": [
+          { "name": "Blocking jumps", "dose": "3x5", "why": "Feet planted ahead of the hips stop the body and redirect the speed upward." },
+          { "name": "Land on your take-off mark", "dose": "every rep", "why": "A mark on the ground shows at once whether the jump went up or out." }
+        ]
+      },
+      {
+        "problem": "I feel floppy and slow whenever I try to rotate",
+        "cause": "Momentum leaks out through a soft core and slow, sloppy leg and arm movements, so nothing snaps.",
+        "step": "tuck-jump/5",
+        "fixes": [
+          { "name": "Leg-swing back bounce", "dose": "10 reps, each one snappier", "why": "Shows you how a sharp stop of the legs passes momentum into the rest of the body." },
+          { "name": "Arm-swing jump with a tuck", "dose": "3x5", "why": "Jump, tuck and land under control to prove you still own your body once your feet leave the floor." }
+        ]
+      },
+      {
+        "problem": "I practise a lot but my form doesn't change",
+        "cause": "You cannot see yourself while moving, train without a clear picture of the target, or let weeks pass between sessions.",
+        "fixes": [
+          { "name": "Watch, picture, film", "dose": "before and during each session", "why": "Study a good demonstration twice, imagine doing it from the inside, then film your attempt and compare it with the example." },
+          { "name": "One fix per round", "dose": "each filmed attempt", "why": "Choose a single difference, for example how high the hips get or where the feet land, correct only that and film again." },
+          { "name": "Fixed schedule", "dose": "every skill at least once a week", "why": "Long gaps cost progress and focus; regular sessions keep the pattern alive." }
+        ]
+      },
+      {
+        "problem": "My jumps and flips fade after a break",
+        "cause": "Weeks without explosive work or time upside down, often over winter.",
+        "fixes": [
+          { "name": "Room-sized maintenance circuit", "dose": "4 tuck jumps, 4 jumping switch lunges, a set of assisted pistol squats, rest 2-3 min, repeat", "why": "Keeps the explosive legs going when you cannot flip." },
+          { "name": "Rolls and handstands", "dose": "a few minutes, several times a week", "why": "Small-space inversions keep the upside-down feeling familiar." },
+          { "name": "Ease back in", "dose": "first few sessions back", "why": "Skills return quickly, but the body needs time; keep effort at about 60 to 70 percent in an unfamiliar space or floor and build up." }
+        ]
+      },
+      {
+        "problem": "My lower back aches after jumping and flipping",
+        "cause": "Often a forward-tipped pelvis: tight hip flexors, quads and lower back with weaker abs and hamstrings, so take-offs and landings pile into the lower spine.",
+        "fixes": [
+          { "name": "Ab strength", "dose": "3x8 leg lifts or 3x15 s tuck holds", "why": "Strong abs keep the pelvis level under load." },
+          { "name": "Hill sprints", "dose": "4-6 short sprints, once a week", "why": "Build the glutes and hamstrings that balance the front of the hips." },
+          { "name": "Stretch afterwards", "dose": "hip flexors, quads and child's pose, 2x30 s each", "why": "Most ab work also tightens the hip flexors, so open them after training." },
+          { "name": "Brace before take-off", "dose": "every jump and flip", "why": "Tightening the core first stabilises the spine; get it checked if the ache stays." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Jump squats", "dose": "3x10", "muscles": ["quads", "glutes", "calves"], "why": "Explosive two-foot power for every take-off." },
+      { "name": "Box jumps", "dose": "3x8, step down", "muscles": ["quads", "glutes", "hamstrings", "calves"], "why": "Height with a soft landing on top; stepping down spares the knees." },
+      { "name": "Wall-sit calf raises", "dose": "3x15", "muscles": ["calves", "quads"], "why": "Strong calves and ankles finish the jump and absorb the landing." },
+      { "name": "Jumping switch lunges", "dose": "3x30 s", "muscles": ["quads", "glutes", "hip-flexors"], "why": "Single-leg power and knee control for one-foot take-offs." },
+      { "name": "Lying tuck-ups", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Speed of the tuck itself." },
+      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A braced trunk links arms and legs so jump and tuck happen as one." }
+    ],
+    "cues": [
+      "Arms back, then swing them up past your ears",
+      "Stop the arms sharply at the top",
+      "Jump up first, tuck second",
+      "Knees to chest, not chest to knees",
+      "Land on the balls of your feet and sink",
+      "Knees point where your toes point"
+    ],
+    "safety": [
+      "Train on grass, a mat or a sprung floor; indoors, jump with an arm up first and only flip where a full jump cannot touch the ceiling.",
+      "Never train jumps or flips when you are tired, sore or dizzy; skip the session instead.",
+      "After a long break, start at reduced intensity and rebuild over several sessions.",
+      "Knee, ankle or back pain that stays: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "E3cWeeRW-tw", "title": "Better Flips in 5 Minutes / In Home Workout", "t": "01:45" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "WxEavgk3jr4", "title": "The Secret to Learning Flips, Breakdance, Gymnastics - Good Momentum Control", "t": "02:16" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "uJLDpZ5edbw", "title": "How to Maintain Flips During Winter | In Your Room", "t": "01:55" },
+      { "creator": "yellowdude", "platform": "yt", "id": "W6F5rA4bNfE", "title": "Top 3 reasons you fail at leg gains in calisthenics", "t": "02:27" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "ltho8_PzC2U", "title": "Learn How to Backflip in 5 Minutes | ASAP", "t": "00:22" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "CLNJb3YK8pw", "title": "3 Huge Problems With Beginners Learning to do Flips & How to Fix", "t": "05:39" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "XSaNGiGXo-o", "title": "How I Would Learn to do a Front Flip Now...", "t": "01:55" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "JNwl-DJEWUg", "title": "The Ultimate Beginner How to Backflip Tutorial", "t": "02:06" },
+      { "creator": "yellowdude", "platform": "yt", "id": "8w3hGSDXmHY", "title": "The most ignored muscles in calisthenics leg day", "t": "03:07" },
+      { "creator": "yellowdude", "platform": "yt", "id": "pTZ3eji3i8Y", "title": "Fix your chicken legs with these 5 exercises", "t": "02:04" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "ZegzhnjT90Y", "title": "How to Land Your Flips Higher Immediately", "t": "03:29" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "zNwqcJZVdNE", "title": "Approach To Learning A Move - Swipes - Try To Feel The Example", "t": "04:06" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "zBBwWZWhVUs", "title": "Lower Back Pain From Doing Flips | How to Fix" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "yrOZAUPe8j4", "title": "How to Practice Flips (Without a Gym) - Winter Edition", "t": "02:15" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "rAVvxdV6Igg", "title": "I Spent 8 Years Learning Enhanced Body Awareness On The Trampoline - A Forgotten Skill", "t": "00:32" }
+    ]
+  },
+
+  "backflip": {
+    "summary": "Jumping straight up off two feet, tucking and rotating backward one full turn to land on your feet. It is the signature flip of the branch and the gateway to the round-off backflip, the gainers, the backward twists and the double.",
+    "aka": ["Back tuck", "Standing backflip"],
+    "equipment": ["floor-mat", "crash-mat", "trampoline", "partner"],
+    "muscles": { "primary": ["quads", "glutes", "abs", "hip-flexors"], "secondary": ["calves", "hamstrings", "front-delts", "lower-back", "obliques", "neck"] },
+    "risk": "high",
+    "steps": [
+      {
+        "id": "backflip/1",
+        "name": "Jumping back shoulder roll onto a mattress",
+        "how": "Pick the shoulder you naturally roll back over; it is the side you will flip over in the next steps. Stand with your back to a mattress or crash mat, make a small jump and sit back into a back shoulder roll onto it, the elbow on your side guiding you over. Then add a cushion or folded mat to roll over so you go upside down more boldly.",
+        "benchmark": { "kind": "clean", "target": 8, "sets": 1, "from": "calym", "note": "onto a mattress or crash mat, same shoulder every time" },
+        "pose": "backward-roll"
+      },
+      {
+        "id": "backflip/2",
+        "name": "Macaco onto a soft surface",
+        "how": "Squat with your back to the mattress, set the hand of your chosen side behind you with the fingers turned inward, drive the hips up and kick the opposite leg over so you turn over that hand. Make it more upside down each rep, then start from standing with a small hop. A soft, gentle slope works as well as a mattress.",
+        "benchmark": { "kind": "clean", "target": 8, "sets": 1, "from": "calym", "note": "mattress, crash mat or soft slope, hand turned in" },
+        "pose": "back-walkover"
+      },
+      {
+        "id": "backflip/3",
+        "name": "Over-the-shoulder flip onto a mattress",
+        "how": "From standing, swing both arms back and up, jump and whip over your chosen shoulder with the elbow on that side tucked in to protect your head, eyes on the mattress. Let the hand or elbow touch less each rep until nothing touches, landing on your knees at first and then on your feet. This rough sideways version is what the creators call a hack flip.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "onto a raised mattress or crash mat, knees first, then feet" },
+        "pose": "backflip"
+      },
+      {
+        "id": "backflip/4",
+        "name": "Backflip with help",
+        "how": "Learn the straight version where something helps you round. On a trampoline with a net, jump almost straight up, lean back only slightly, bring the knees in and look for the bed as your head passes over. Without a trampoline, work with a trained spotter who stands on the side away from your turn, one hand on your lower back to lift and the other ready to turn you over.",
+        "benchmark": { "kind": "clean", "target": 10, "sets": 1, "from": "calym", "note": "trampoline with a net, or a trained spotter on a mat" },
+        "pose": "backflip"
+      },
+      {
+        "id": "backflip/5",
+        "name": "Backflip without the bounce",
+        "how": "Take the spring away step by step: flip from the less bouncy area near the springs, staying planted until you actually jump, then from a bed deadened with a firm mat laid flat and tied down. Or flip from flat ground onto a crash mat. With no bounce you have to drive harder through the toes and use the arms more.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline edge, deadened bed or onto a crash mat" },
+        "pose": "backflip"
+      },
+      {
+        "id": "backflip/6",
+        "name": "Backflip on soft ground",
+        "how": "Move to soft, dry grass or a thick mat on flat ground. Warm up with a few over-the-shoulder flips, then turn each one a little more straight back. A hand brushing the floor on the first tries is fine; landing on your feet with control is what counts.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "soft dry grass or a thick mat" },
+        "pose": "backflip"
+      },
+      {
+        "id": "backflip/7",
+        "name": "Clean standing backflip",
+        "how": "Swing the arms, jump straight up with the chest lifted and the eyes forward, pull the tuck on the way up and look for the floor as it comes round, then open and land tall with soft knees and the chest up. Count only landings you would happily show a coach.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat grass or sprung floor, no hands, chest up on landing" },
+        "pose": "backflip"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "I throw my head back to look for the floor",
+        "cause": "Fear makes you search for the landing, which arches the back, flattens the jump and can drop you onto your neck.",
+        "step": "backflip/7",
+        "fixes": [
+          { "name": "Eyes forward at take-off", "dose": "every rep", "why": "Fix a spot at head height in front of you until your feet leave; the floor appears by itself as you turn." },
+          { "name": "Chin-in back rolls", "dose": "2x5", "why": "Rolling back over a cushion step that leaves a gap for your head trains the chin to stay in instead of reaching for the floor." },
+          { "name": "Over-the-shoulder flips", "dose": "2x5 onto a mattress", "why": "Going over a shoulder lets you see the landing early, so the urge to search for it fades." }
+        ]
+      },
+      {
+        "problem": "I lean back instead of jumping up",
+        "cause": "You start the rotation before your feet leave the floor, so you travel backward and low with too little time to turn.",
+        "step": "backflip/5",
+        "fixes": [
+          { "name": "Jump up first", "dose": "every rep", "why": "Drive the arms and hips straight up; a very slight lean is enough to start the turn, and a taller jump buys time." },
+          { "name": "Chest up", "dose": "every rep", "why": "Lifting the chest at take-off sends you up and back instead of down and back." },
+          { "name": "Jump to a high target", "dose": "3x5 arm-swing jumps", "why": "Reaching for a mark overhead makes height the first goal of every rep." }
+        ]
+      },
+      {
+        "problem": "I land short on my knees or seat",
+        "cause": "Under-rotation: the tuck is loose or comes too late, or the jump is too low for the speed you turn.",
+        "step": "backflip/6",
+        "fixes": [
+          { "name": "Tight whole-body tuck", "dose": "every rep", "why": "A tight ball spins faster; bring the knees and chest in together rather than just lifting the legs." },
+          { "name": "Earlier tuck", "dose": "while you keep landing short", "why": "Start pulling in just after your feet leave the floor instead of waiting for the top." },
+          { "name": "Find the speed-up point", "dose": "a few macacos per session", "why": "In the macaco, notice where the backward turn suddenly picks up speed, and tuck at that moment in the flip." },
+          { "name": "Back to the trampoline edge", "dose": "one session", "why": "A little extra air time lets you feel the full turn again before returning to the ground." }
+        ]
+      },
+      {
+        "problem": "I open late and land with my chest folded over my knees",
+        "cause": "Training for rep count instead of quality turns a chest-down landing into a habit that later blocks combinations.",
+        "step": "backflip/7",
+        "fixes": [
+          { "name": "Open when you see the floor", "dose": "every rep", "why": "Spot the ground, then reach the feet toward it so you arrive upright." },
+          { "name": "Technique time", "dose": "at least a fifth of every session", "why": "Set aside part of each session for landing tall instead of piling up reps." },
+          { "name": "Count good landings", "dose": "every session", "why": "Log only flips that land with the chest up; it changes what you aim for." }
+        ]
+      },
+      {
+        "problem": "I freeze or balk at the last moment",
+        "cause": "Your body does not yet trust that a bad landing is survivable, or you skipped a step.",
+        "fixes": [
+          { "name": "Step back one stage", "dose": "until it feels routine again", "why": "Return to the last step you could do calmly, such as the mattress hack flip, and take the hand away more slowly." },
+          { "name": "Cartwheel turned backward", "dose": "a session on a trampoline", "why": "Turning a loose cartwheel a little further away each rep until it becomes a sideways backflip keeps the floor in view the whole time." },
+          { "name": "Fall insurance", "dose": "a few minutes at the start of each session", "why": "Deep squats, curling into a ball, smooth rolls and catching yourself from a fall give your body a plan for when it goes wrong." },
+          { "name": "Picture it, then commit", "dose": "about 30 s before an attempt", "why": "Watch a clean example, imagine doing it from the inside, then go without negotiating; if you hesitate, rest and try later." }
+        ]
+      },
+      {
+        "problem": "My body arches or goes loose in the air",
+        "cause": "Throwing the head and hips back turns the tuck into a weak arch, and a loose trunk lets the rotation wobble or kink.",
+        "step": "backflip/4",
+        "fixes": [
+          { "name": "Hollow body hold", "dose": "3x20 s", "why": "Teaches the rounded, braced trunk of a good tuck." },
+          { "name": "Tight and light", "dose": "first attempts at every new stage", "why": "A tight body at lower intensity is safer than a loose, all-out throw." },
+          { "name": "Knees come to you", "dose": "every rep", "why": "Bring the knees up to the chest instead of reaching back with the head." }
+        ]
+      },
+      {
+        "problem": "I can backflip on a trampoline but not on the ground",
+        "cause": "The bed gives you height and hides weak leg drive; the ground gives nothing back.",
+        "step": "backflip/5",
+        "fixes": [
+          { "name": "Edge flips", "dose": "3x3, moving closer to the springs", "why": "Less bounce forces a real jump." },
+          { "name": "Stay planted", "dose": "every edge rep", "why": "Do not leave the bed until the flip itself starts." },
+          { "name": "More legs and arms", "dose": "every ground attempt", "why": "Push through the toes from a slight knee bend and drive the arms harder than you do on the bed." }
+        ]
+      },
+      {
+        "problem": "My backflip drifts sideways and I land twisted",
+        "cause": "You are still turning toward your shoulder from the early steps, or one foot sits ahead of the other at take-off.",
+        "step": "backflip/6",
+        "fixes": [
+          { "name": "Square up a little more each rep", "dose": "every rep", "why": "Face more straight back on each attempt until the shoulder turn is gone." },
+          { "name": "Feet level", "dose": "check before every attempt", "why": "Feet side by side at take-off keep the flip on line." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Arm-swing power jumps", "dose": "3x15 s", "muscles": ["quads", "glutes", "calves", "front-delts"], "why": "Height is the first ingredient of a safe backflip." },
+      { "name": "Lying tuck-ups", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "A fast, tight tuck turns you over sooner." },
+      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "Keeps the body tight and round in the air." },
+      { "name": "Bridge hold", "dose": "3x20 s", "muscles": ["lower-back", "front-delts", "glutes"], "why": "Back and shoulder mobility for the macaco drills and for falling backward." },
+      { "name": "Power back rolls", "dose": "30 s", "muscles": ["abs", "hip-flexors", "triceps"], "why": "Keeps the back roll, your exit when a flip goes wrong, automatic." },
+      { "name": "Neck isometrics", "dose": "3x10 s each direction, hand pressing gently", "muscles": ["neck"], "why": "A conditioned neck copes better with the odd bad landing." }
+    ],
+    "cues": [
+      "Arms back, then swing up past your ears",
+      "Jump up first; the flip happens at the top",
+      "Chest up, eyes forward as you leave the floor",
+      "Knees to your chest in a tight ball",
+      "See the floor, then open",
+      "Land tall with soft knees"
+    ],
+    "safety": [
+      "Learn Falling safely and the back roll first, and stay on a mattress, crash mat, trampoline with a net or with a trained spotter until step 6 takes you to the ground.",
+      "Never flip when tired, sore or dizzy; rest between attempts and end the session after a bad landing.",
+      "Choose open, dry ground with nothing hard nearby; indoors, only where a full jump cannot touch the ceiling.",
+      "A landing on the head or neck, or neck or back pain afterwards: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "JNwl-DJEWUg", "title": "The Ultimate Beginner How to Backflip Tutorial", "t": "13:19" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "VXmIyh1Rp3U", "title": "How I Would Learn to do A Backflip Now", "t": "01:56" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "wGOwD0qu7D0", "title": "How to: Learn Backflip Inside Your House", "t": "02:37" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "W17b5waw2hQ", "title": "How to Turn a Back Roll into a Backflip Fast", "t": "01:00" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "hHhdLcWiVzc", "title": "Learn Backflip Fast by Turning a 360 Upside Down", "t": "02:18" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "_tafSRb9bAg", "title": "Trampoline Hacks to Learn Backflip on Ground", "t": "02:00" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "AVpy2zHph3Y", "title": "Backflip After Watching This Video | First Person How to", "t": "02:26" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "Q_p4dybt94c", "title": "How To Backflip - Tutorial", "t": "03:30" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "zjMaK7qwgW8", "title": "Teach Your Friend to Teach YOU how to BACKFLIP! - 10 minutes or less!", "t": "02:11" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "ZegzhnjT90Y", "title": "How to Land Your Flips Higher Immediately", "t": "01:54" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "ltho8_PzC2U", "title": "Learn How to Backflip in 5 Minutes | ASAP", "t": "02:40" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "LEwwgCUGraQ", "title": "Learn How to Backflip On a Trampoline In 5 Minutes | ASAP", "t": "03:24" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "R566ij76q64", "title": "25 Trampoline Flips - Anyone Can Learn Easy!", "t": "00:22" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "nANsejnebbs", "title": "5 Things I Wish I Knew When I Started Learning Flips", "t": "01:09" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "uhc7xJuraxA", "title": "Learning How to Backflip For The First Time - 3 of my Biggest Mistakes", "t": "01:38" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "Sz5HNTo8rNE", "title": "I Re-Learned How to Flip on Ground! - (Part 1. Backflip)", "t": "12:20" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "bdYlxUcg0X0", "title": "Backflip Without Being Scared | Couch Cushion Hacks", "t": "01:13" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "0fcUI39gnKo", "title": "10 Hacks to Learn The BACKFLIP INSIDE your HOUSE", "t": "02:18" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "PlMHllm7e0Y", "title": "Learn Roundoff Backflip - In Home Parkour - No Fear Progression", "t": "05:30" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "DysmUVckuz4", "title": "Teaching My Wife How to Backflip", "t": "01:07" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "esOE9ADWh6U", "title": "Learn Backflip Fast by Turning a Cartwheel into A Back Tuck", "t": "01:08" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "Iplh6AL-HZo", "title": "3 Easy Hacks to Get Over Backflip Fear on Trampoline", "t": "00:23" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "CLNJb3YK8pw", "title": "3 Huge Problems With Beginners Learning to do Flips & How to Fix", "t": "01:30" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "aFxghkYvqtM", "title": "Backflip Fear - How I Got Over It", "t": "06:05" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "F0f8io_GLb4", "title": "How to Turn a Less Scary Frontflip into A Backflip", "t": "07:41" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "zNwqcJZVdNE", "title": "Approach To Learning A Move - Swipes - Try To Feel The Example", "t": "01:28" }
+    ]
+  },
+
+  "side-flip": {
+    "summary": "A flip that turns sideways, like a shoulder roll done in the air: you block off the lead foot, throw one arm down and the other up, tuck and land facing your direction of travel. Many people find it the least frightening first flip, and it leads to the cart full and other sideways twists.",
+    "aka": ["Side somersault"],
+    "equipment": ["floor-mat", "crash-mat", "trampoline"],
+    "muscles": { "primary": ["quads", "obliques", "calves", "abs"], "secondary": ["glutes", "hip-flexors", "front-delts", "hamstrings"] },
+    "risk": "high",
+    "steps": [
+      {
+        "id": "side-flip/1",
+        "name": "Side shoulder roll with the lead foot out",
+        "how": "Pick the shoulder you like to roll over; the foot on that side leads your side flip. Kneeling first, then standing with that foot forward, roll diagonally from the shoulder across the back to the opposite hip, popping the arm of that side up and in toward the lead foot. The side flip is this same roll done in the air.",
+        "benchmark": { "kind": "clean", "target": 8, "sets": 1, "from": "calym", "note": "on a mat, your flip side" },
+        "pose": "forward-roll"
+      },
+      {
+        "id": "side-flip/2",
+        "name": "Angled block and arm throw",
+        "how": "Walk or jog in and plant the lead foot ahead of you at about 45 degrees instead of stepping flat to the side. Punch the back arm up, pull the lead arm down and turn the shoulders while you jump straight up off the toes, then land on both feet without flipping.",
+        "benchmark": { "kind": "hold", "target": 60, "sets": 1, "from": "creator", "note": "a minute of continuous block jumps on grass or a mat" },
+        "pose": "jog"
+      },
+      {
+        "id": "side-flip/3",
+        "name": "Roll over a soft obstacle",
+        "how": "Stack cushions or a rolled crash mat to knee height in front of a mattress. Step in with the block, throw the arms and roll sideways over the stack with your back, landing on the mattress. Touch it more lightly each time, raise it toward hip height, then try to clear it and land on your feet.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "stable soft obstacle knee to hip high, mattress landing" },
+        "pose": "side-flip"
+      },
+      {
+        "id": "side-flip/4",
+        "name": "Two-hand assisted side flip",
+        "how": "Throw the lead hand down to the mat with the fingers turned in and keep the other hand by your hip as a catch, both elbows slightly bent. Jump high first, then throw the arm down and pop the hips over the hand. Use less hand each rep until it only brushes the mat.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat, arms never locked" },
+        "pose": "cartwheel"
+      },
+      {
+        "id": "side-flip/5",
+        "name": "Side flip on a trampoline",
+        "how": "On a trampoline with a net, begin with sideways rolls starting on your knees, then out of little bounces and up onto your feet. Next, drive the lead arm down as you rise, snap into a tight tuck while still travelling upward, at roughly four fifths of your height, and open to land. A small one-two step before the flip makes it behave more like the ground.",
+        "benchmark": { "kind": "clean", "target": 10, "sets": 1, "from": "calym", "note": "trampoline with a net" },
+        "pose": "side-flip"
+      },
+      {
+        "id": "side-flip/6",
+        "name": "Side flip onto a crash mat",
+        "how": "On flat ground, run in, block and flip onto a thick mattress or crash mat. When you land on your feet there every time, you are ready for the floor.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "onto a thick mattress or crash mat" },
+        "pose": "side-flip"
+      },
+      {
+        "id": "side-flip/7",
+        "name": "Side flip on flat ground",
+        "how": "Short run, one-two step onto the angled block, jump off the toes, punch and pull the arms, tuck tight, spot the ground and land with soft knees.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat grass or sprung floor" },
+        "pose": "side-flip"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My side flip stays flat like a barrel roll",
+        "cause": "You twist around the long axis of the body instead of rolling over a shoulder, or the roll goes horizontal before you can jump.",
+        "step": "side-flip/3",
+        "fixes": [
+          { "name": "Side shoulder rolls", "dose": "2x5", "why": "Feeling the shoulder-to-hip path on the floor shows you the shape the flip copies." },
+          { "name": "Upright axis first", "dose": "one or two sessions", "why": "Tilt the roll more upright at first and go slowly, then let it flatten as the jump gets bigger." },
+          { "name": "Dip the lead shoulder", "dose": "every rep", "why": "Driving the shoulder down into the jump is what takes you upside down." }
+        ]
+      },
+      {
+        "problem": "I don't get enough height",
+        "cause": "You step sideways onto a flat foot, so the run-up has nowhere to go but sideways.",
+        "step": "side-flip/2",
+        "fixes": [
+          { "name": "45-degree block", "dose": "3x5", "why": "An angled lead foot planted ahead turns the run into lift." },
+          { "name": "Jump off the toes", "dose": "every rep", "why": "The final push from the ankles replaces the height the trampoline gave you." }
+        ]
+      },
+      {
+        "problem": "I throw my arm down before I've left the floor",
+        "cause": "You dive into the rotation, so the throw drives you into the ground instead of over it.",
+        "step": "side-flip/4",
+        "fixes": [
+          { "name": "Pop, then turn", "dose": "every rep", "why": "Jump up first and only then throw the arm and shoulder down." },
+          { "name": "Hand-down version", "dose": "2x5", "why": "The hands catch you while you learn the order of jump and throw." }
+        ]
+      },
+      {
+        "problem": "I land turned too far backward or forward",
+        "cause": "One shoulder punches much harder than the other, tipping the flip off its line.",
+        "step": "side-flip/7",
+        "fixes": [
+          { "name": "Even punch", "dose": "every rep", "why": "Drive the back arm up as strongly as you pull the lead arm down." },
+          { "name": "Film from the front", "dose": "every few tries", "why": "Video shows which way you drift so you know which arm to adjust." }
+        ]
+      },
+      {
+        "problem": "I land low on my knees",
+        "cause": "Under-rotation from a loose tuck or a tuck that comes too late.",
+        "step": "side-flip/6",
+        "fixes": [
+          { "name": "Tight whole-body tuck", "dose": "every rep", "why": "Bring everything in together, not just the legs; a tighter ball turns faster, so open a touch sooner." },
+          { "name": "Earlier tuck", "dose": "while you are landing low", "why": "Start pulling in shortly after leaving the floor until the landings come up." },
+          { "name": "Soft landings first", "dose": "until you land on your feet", "why": "Keep practising into a crash mat, sand or soft grass." }
+        ]
+      },
+      {
+        "problem": "My trampoline side flip works but falls apart on the ground",
+        "cause": "The bounce hides a slow, floaty tuck and a weak take-off.",
+        "step": "side-flip/5",
+        "fixes": [
+          { "name": "Whip, don't float", "dose": "every trampoline rep", "why": "Make the trampoline version tight and snappy so it survives the lower ground jump." },
+          { "name": "One-two step on the bed", "dose": "3x3", "why": "Rehearsing the ground take-off on the trampoline bridges the gap." }
+        ]
+      },
+      {
+        "problem": "I lock my arms when my hands touch",
+        "cause": "Stiff arms send the shock straight into wrists, elbows and shoulders.",
+        "step": "side-flip/4",
+        "fixes": [
+          { "name": "Soft elbows", "dose": "every hand-down rep", "why": "A slight bend lets the arm cushion you and stay ready to catch." }
+        ]
+      },
+      {
+        "problem": "The roll drills don't click for me",
+        "cause": "Some people feel the sideways turn better from a spin than from a roll.",
+        "fixes": [
+          { "name": "360 into side flip", "dose": "3x5 per session", "why": "Spin a 360 jump and throw one arm from high to low through it, dip the upper body and lift the hips and knees a little more each rep, then grab the knees, until the spin tips over into a side flip." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Side plank with hip lifts", "dose": "3x10 per side", "muscles": ["obliques", "glutes"], "why": "Sideways trunk power for the shoulder drive." },
+      { "name": "Jumping switch lunges", "dose": "3x30 s", "muscles": ["quads", "glutes", "calves"], "why": "Leg power from a split stance like the block." },
+      { "name": "Lying tuck-ups", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "A fast, tight tuck." },
+      { "name": "Single-leg calf raises", "dose": "3x12 per side", "muscles": ["calves"], "why": "The toe push at take-off." },
+      { "name": "Blocking jumps", "dose": "3x5", "muscles": ["quads", "glutes", "calves"], "why": "Turns run-up speed into height." }
+    ],
+    "cues": [
+      "Lead foot out at 45 degrees",
+      "Jump first, then throw",
+      "Back arm up, lead arm down",
+      "Roll over your shoulder in the air",
+      "Tuck tight on the way up",
+      "Spot the ground, land soft"
+    ],
+    "safety": [
+      "Learn Falling safely first, and stay on mats, a crash mat or a trampoline with a net until step 7 takes you to flat ground.",
+      "Never train flips when tired; end the session after a bad landing.",
+      "Roll diagonally from a shoulder to the far hip, never straight over the neck, and keep the arms soft in every hand drill.",
+      "Use only stable, soft obstacles, and keep clear of furniture, walls and low ceilings."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "LWTpnU3AvkI", "title": "Learn How to Side Flip On Ground in 5 Minutes", "t": "00:22" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "ivHjn6e8sfQ", "title": "How to Sideflip After Watching This Video | First Person POV Tutorial", "t": "01:29" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "TekMwCjWV1Y", "title": "Learn Side flip On Trampoline So You can Sideflip On Ground", "t": "02:13" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "s3YS8u4xIgY", "title": "Learn to SideFlip Easiest way Fast Parkour- Turn a SideRoll into a Side Flip", "t": "02:22" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "zPbtlxD2dFk", "title": "How to Learn Side Flip Inside Your House!", "t": "01:08" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "cxu4C44SYGs", "title": "Learn Super Cool Parkour Flip Easy - Standing Side Flip", "t": "01:18" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "iE7GXwbYbRA", "title": "Learn Cart to SideFlip Easy - By Turning a Roll into Air Flip", "t": "01:08" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "ZegzhnjT90Y", "title": "How to Land Your Flips Higher Immediately", "t": "02:42" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "xbKYd9BSCxg", "title": "How to Side Flip in 5 Minutes | Learn ASAP With This One Simple Trick", "t": "00:22" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "zvGMibwh9R0", "title": "Learn 5 Easy Parkour Tricks - Inside The House ASAP", "t": "08:10" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "_UAMs7ssOjo", "title": "Easily Turn a 360 Into A Side Flip - Tutorial", "t": "01:04" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "CTQQ_nudKoA", "title": "Learn How to Backflip Side In 5 Minutes - Less Scary Back flip On Ground Tutorial", "t": "02:18" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "R566ij76q64", "title": "25 Trampoline Flips - Anyone Can Learn Easy!", "t": "00:00" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "MG1LMEx2oQg", "title": "Learn 5 Crazy Skills Fast Using Pillow Hacks - Gymnastics & Calisthenics In Home", "t": "03:37" }
+    ]
+  },
+
+  "front-flip": {
+    "summary": "A forward flip from a running block: you jump up, throw the arms down while the hips pop up, tuck and land on your feet facing forward. The rotation is hard to feel and the landing comes in hard, so many people find it tougher to land than the backflip; it leads to the Webster and the forward twisting flips.",
+    "aka": ["Front tuck"],
+    "equipment": ["floor-mat", "crash-mat", "box", "trampoline"],
+    "muscles": { "primary": ["quads", "glutes", "abs", "hip-flexors"], "secondary": ["calves", "front-delts", "hamstrings", "lower-back", "triceps"] },
+    "risk": "high",
+    "steps": [
+      {
+        "id": "front-flip/1",
+        "name": "Block jumps with an arm throw",
+        "how": "Run in a few steps and plant both feet ahead of you at about 45 degrees, then jump off the toes with the arms going up overhead and land. Go gently on grass at first. The block turns your run into height instead of carrying you far forward.",
+        "benchmark": { "kind": "hold", "target": 30, "sets": 1, "from": "creator", "note": "30 s of block jumps on grass or a mat" },
+        "pose": "jog"
+      },
+      {
+        "id": "front-flip/2",
+        "name": "Hip pop",
+        "how": "Hands on a stable waist-high box, jump so that the hips lift while your chest and arms stay where they are. Then do it with no box: jump, drive the arms down and send the hips toward the sky, so the effort goes up and around rather than into the floor.",
+        "benchmark": { "kind": "hold", "target": 45, "sets": 1, "from": "creator", "note": "start with hands on a waist-high box" }
+      },
+      {
+        "id": "front-flip/3",
+        "name": "Block into a hip-pop dive roll",
+        "how": "Run, block and pop the hips as the arms come down, then roll forward onto a mattress and come straight up into a squat. Rolls straight over the back belong on soft surfaces only.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "onto a mattress or crash mat" },
+        "pose": "forward-roll"
+      },
+      {
+        "id": "front-flip/4",
+        "name": "Two-hand assisted front flip",
+        "how": "Place one hand ahead of you and the other at your side near the hip, both elbows soft and the fingers relaxed, and turn over the front hand while the side hand cushions the landing. Add a run and the block, and get lighter on the hands until they barely touch.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat, never grip the floor or lock the arms" },
+        "pose": "front-flip"
+      },
+      {
+        "id": "front-flip/5",
+        "name": "Front tuck on a trampoline",
+        "how": "On a trampoline with a net, jump, take the arms up and then down, pop the hips, tuck tight and open about 45 degrees before upright to land. Then add a small step into it and work toward the edge where the bed is less springy, until the landings there are on your feet.",
+        "benchmark": { "kind": "clean", "target": 10, "sets": 1, "from": "calym", "note": "trampoline with a net, then near the edge" },
+        "pose": "front-flip"
+      },
+      {
+        "id": "front-flip/6",
+        "name": "Front flip onto a crash mat",
+        "how": "Run, block, throw the arms, pop the hips and tuck over a soft roll or cushion stack in front of a mattress. Thin the padding out gradually until your feet meet the mattress itself.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "onto a raised mattress or crash mat" },
+        "pose": "front-flip"
+      },
+      {
+        "id": "front-flip/7",
+        "name": "Front flip on flat ground",
+        "how": "Keep the run short and finish with a hop into the block. Throw the arms, pop the hips, tuck and open as the floor comes into view, landing in a squat with the feet apart. Expect the first landings to be low and be ready to absorb them.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat grass or sprung floor" },
+        "pose": "front-flip"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "I land on my seat or very low",
+        "cause": "Under-rotation: you throw the arms down harder than you jump, which pushes you into the floor, and without a hip pop the rotation runs out.",
+        "step": "front-flip/6",
+        "fixes": [
+          { "name": "Hip pop at the box", "dose": "a few good reps every session", "why": "Teaches the hips to rise while the arms go down." },
+          { "name": "Hip-pop dive rolls", "dose": "3x5 onto a mattress", "why": "Joins the pop to the forward turn." },
+          { "name": "Block for height", "dose": "every run-in", "why": "More height gives the rotation time to finish." }
+        ]
+      },
+      {
+        "problem": "I shoot far forward and land low",
+        "cause": "A long run-up and no block keep your speed going forward instead of up.",
+        "step": "front-flip/1",
+        "fixes": [
+          { "name": "Short run and a hop", "dose": "every attempt", "why": "A few steps and a hop into the block lift you instead of carrying you away." },
+          { "name": "Block jumps", "dose": "3x5", "why": "Feet ahead of the hips at an angle stop the forward travel." }
+        ]
+      },
+      {
+        "problem": "I dive head-first and nearly face-plant",
+        "cause": "You throw the head and arms down before you have jumped, so the force goes into the ground.",
+        "step": "front-flip/3",
+        "fixes": [
+          { "name": "Jump, then throw", "dose": "every rep", "why": "Leave the floor first; the arms come down only as the hips go up." },
+          { "name": "Tuck on the hip pop", "dose": "every rep", "why": "Starting the turn when the hips rise, not before, fixes most timing problems." }
+        ]
+      },
+      {
+        "problem": "My landings jar my knees and back",
+        "cause": "You open late or land on straight, narrow legs, and a stiff squat cannot absorb a low landing.",
+        "step": "front-flip/7",
+        "fixes": [
+          { "name": "Deep squat hold", "dose": "about 1 min at a time, rocking", "why": "A comfortable deep squat with a neutral back makes low landings safe." },
+          { "name": "Land wide in a squat", "dose": "every rep", "why": "Feet apart and knees bending spread the impact." },
+          { "name": "Roll to a squat pop-up", "dose": "2x5", "why": "Rehearsing a low landing takes the shock out of it." }
+        ]
+      },
+      {
+        "problem": "I lose track of where I am in the air",
+        "cause": "Forward rotation is hard to feel and the landing stays hidden until late.",
+        "step": "front-flip/5",
+        "fixes": [
+          { "name": "Side flip first", "dose": "if you have it", "why": "A gentler flip builds air awareness and practises the block." },
+          { "name": "Trampoline reps", "dose": "short sessions", "why": "Many soft reps teach you when the world comes back the right way up." }
+        ]
+      },
+      {
+        "problem": "My rotation is slow even when I tuck",
+        "cause": "The knees go straight to the chest in a loose ball.",
+        "step": "front-flip/5",
+        "fixes": [
+          { "name": "Tighter tuck, knees slightly apart", "dose": "every rep", "why": "Pulling the knees in tight and a little to the sides speeds the turn when the jump is low." }
+        ]
+      },
+      {
+        "problem": "My fingers or elbows jam in the hand drills",
+        "cause": "You grip the floor or lock the elbows as your weight arrives.",
+        "step": "front-flip/4",
+        "fixes": [
+          { "name": "Soft hands", "dose": "every rep", "why": "Fingers lightly flexed, elbows a little bent, and never grab the ground." }
+        ]
+      },
+      {
+        "problem": "I'm too scared to commit on the ground",
+        "cause": "The rotation is unfamiliar and a hard, low landing feels likely.",
+        "fixes": [
+          { "name": "Step-in front flips on a trampoline", "dose": "a session", "why": "A small step into the flip on the bed teaches a faster whip and a lower landing." },
+          { "name": "Softer ground first", "dose": "until you trust the landing", "why": "Sand, wood chips, deep leaves or a mattress take the fear of a seat landing away." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Deep squat hold", "dose": "about 1 min, rocking", "muscles": ["quads", "glutes", "adductors"], "why": "The landing position of every early front flip." },
+      { "name": "Block jumps", "dose": "3x5", "muscles": ["quads", "glutes", "calves"], "why": "Turns the run into height." },
+      { "name": "Hanging knee raises", "dose": "3x10", "muscles": ["abs", "hip-flexors", "forearms"], "why": "Speed and strength of the tuck." },
+      { "name": "Hollow rocks", "dose": "3x15", "muscles": ["abs", "deep-core"], "why": "A tight, round trunk in the air." },
+      { "name": "Slow-lowering push-up", "dose": "3x5, 3 s down", "muscles": ["triceps", "pecs", "front-delts"], "why": "Soft, strong arms for the hand drills." }
+    ],
+    "cues": [
+      "Short run, hop, block",
+      "Arms up, then down as the hips go up",
+      "Jump first, then turn",
+      "Tuck into a tight ball",
+      "Open as the floor comes into view",
+      "Land wide in a squat and absorb"
+    ],
+    "safety": [
+      "Learn Falling safely and the dive roll first, and stay on a mattress, crash mat or trampoline with a net until step 7 takes you to flat ground.",
+      "Roll straight over the back only on soft surfaces; on harder ground use a shoulder roll.",
+      "Never flip when tired; end the session after a hard or crooked landing.",
+      "Knee, back or neck pain after landing: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "_Z7ekwI7oMI", "title": "How to Front Flip Tutorial | Only 5 Minutes to Learn", "t": "01:11" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "C6tXvEan46A", "title": "How to Front Flip - Learn Inside the House Now", "t": "01:56" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "NGZF9Kypr1w", "title": "Why You Can't Land A Front Flip | How to Fix It Immediately", "t": "01:35" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "93p3S-TbNtc", "title": "Learn How to Front Flip | In Only 5 Minutes II", "t": "02:03" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "XSaNGiGXo-o", "title": "How I Would Learn to do a Front Flip Now...", "t": "00:24" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "mWXzZV8pmRA", "title": "How to Front Flip | First Person POV Tutorial", "t": "03:06" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "AgtqhoFyyAY", "title": "Learn Front Flip on Ground But First On The Trampoline", "t": "01:33" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "MaBv9c7fIIE", "title": "How Jaclyn Landed The Front Flip Her First Try (On Ground)", "t": "02:21" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "ndeU6Wii4eg", "title": "Learn to FrontFlip - At Home Parkour - Turn a ground Roll Up in Air Secret", "t": "01:08" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "z8bP6vAzmDg", "title": "Learn to Front Flip Fast by Turning a 360 into a Forward Tuck", "t": "04:12" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "Op5WxSUyZms", "title": "25 Ways to Learn How to Front Flip!", "t": "03:18" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "R566ij76q64", "title": "25 Trampoline Flips - Anyone Can Learn Easy!", "t": "00:22" }
+    ]
+  },
+
+  "flash-kick": {
+    "summary": "A backflip in which the legs split on the way down: the kicking leg comes over and lands first while the other trails behind. It keeps the backflip's rotation, adds a kick shape, and teaches you to open part of the body while the rest stays tight; it is one of the first variations worth adding once the backflip is solid.",
+    "equipment": ["floor-mat", "crash-mat", "trampoline"],
+    "muscles": { "primary": ["quads", "hip-flexors", "abs", "glutes"], "secondary": ["hamstrings", "obliques", "calves", "adductors"] },
+    "risk": "high",
+    "steps": [
+      {
+        "id": "flash-kick/1",
+        "name": "Kicking-foot macaco",
+        "how": "Decide which leg kicks; it is usually the leg that goes over first in your macaco or the kicking leg of a cheat gainer. Do a macaco with the hand down and land on that kicking foot first, like a cartwheel over the hand.",
+        "benchmark": { "kind": "hold", "target": 60, "sets": 1, "from": "creator", "note": "a minute of reps on a mat" },
+        "pose": "back-walkover"
+      },
+      {
+        "id": "flash-kick/2",
+        "name": "Two-foot macaco",
+        "how": "From the same set-up throw both feet over together and land on both, the shape of the macaco you used on the way to your first backflip.",
+        "benchmark": { "kind": "hold", "target": 60, "sets": 1, "from": "creator", "note": "a minute of reps on a mat" },
+        "pose": "back-walkover"
+      },
+      {
+        "id": "flash-kick/3",
+        "name": "Split-leg macaco",
+        "how": "Now touch down on the kicking foot while the other leg stays behind, so the legs are apart in the air while the hand is still on the floor. Make the macaco higher and the hand lighter each rep.",
+        "benchmark": { "kind": "hold", "target": 60, "sets": 1, "from": "creator", "note": "a minute of reps on a mat, hand lighter each rep" },
+        "pose": "back-walkover"
+      },
+      {
+        "id": "flash-kick/4",
+        "name": "Small split in a backflip, soft landing",
+        "how": "On a trampoline with a net, or flipping onto a crash mat, do backflips with the upper body tight and let only the legs separate a little on the way down; the kicking foot touches first and the other one follows.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a net or onto a crash mat" },
+        "pose": "backflip"
+      },
+      {
+        "id": "flash-kick/5",
+        "name": "Flash kick on soft ground",
+        "how": "Move to soft grass or a thick mat and bring the front leg a little further forward each attempt, keeping the split late and the top half tight.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "soft dry grass or a thick mat" },
+        "pose": "backflip"
+      },
+      {
+        "id": "flash-kick/6",
+        "name": "Flash kick on flat ground",
+        "how": "Full backflip height first, then the split on the way down: the kicking foot lands first and the trailing foot follows under your hips.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat grass or sprung floor" },
+        "pose": "backflip"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "I open my legs too early and land short",
+        "cause": "Spreading on the way up slows the rotation before you are round.",
+        "step": "flash-kick/4",
+        "fixes": [
+          { "name": "Split on the way down", "dose": "every rep", "why": "Hold the tuck until you are already coming down, then let the legs part." },
+          { "name": "Split-leg macaco", "dose": "a minute per session", "why": "Shows where in the turn the split belongs." }
+        ]
+      },
+      {
+        "problem": "My whole body goes loose when the legs open",
+        "cause": "Relaxing everything to let the legs move loses control of the rotation.",
+        "step": "flash-kick/4",
+        "fixes": [
+          { "name": "Tight top half", "dose": "every rep", "why": "Only the legs loosen; trunk, arms and head stay as in a normal backflip." },
+          { "name": "Hollow body hold", "dose": "3x20 s", "why": "Trains the braced upper body." }
+        ]
+      },
+      {
+        "problem": "I mix up which leg opens",
+        "cause": "The kicking leg has not been chosen and drilled, so it changes from rep to rep.",
+        "step": "flash-kick/1",
+        "fixes": [
+          { "name": "Kicking-foot macaco", "dose": "a minute per session", "why": "Landing on the same foot every rep makes the choice automatic." }
+        ]
+      },
+      {
+        "problem": "I land on both feet or on the trailing foot",
+        "cause": "You think about kicking something in the air instead of where you land.",
+        "step": "flash-kick/5",
+        "fixes": [
+          { "name": "Think landing foot", "dose": "every rep", "why": "Aim the kicking foot at the floor; the kick shape follows by itself." }
+        ]
+      },
+      {
+        "problem": "My front leg barely moves",
+        "cause": "Tight hamstrings and hips limit the split.",
+        "step": "flash-kick/6",
+        "fixes": [
+          { "name": "Front split stretch", "dose": "2x30 s per side", "why": "More range lets the leg come further forward." },
+          { "name": "Standing leg swings", "dose": "2x10 per leg", "why": "Dynamic range for a free kick." }
+        ]
+      },
+      {
+        "problem": "My backflip loses height when I add the kick",
+        "cause": "Your attention moves to the legs and the take-off gets lazy.",
+        "fixes": [
+          { "name": "Alternate", "dose": "one plain backflip, one flash kick", "why": "Keeps the jump identical so only the legs change." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Standing leg swings", "dose": "2x10 per leg, front to back", "muscles": ["hip-flexors", "hamstrings", "glutes"], "why": "A free, high kicking leg." },
+      { "name": "Front split stretch", "dose": "2x30 s per side", "muscles": ["hamstrings", "hip-flexors", "adductors"], "why": "Room for the split." },
+      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A tight upper body while the legs open." },
+      { "name": "Jump squats", "dose": "3x10", "muscles": ["quads", "glutes", "calves"], "why": "Extra height to pay for the slower, open shape." },
+      { "name": "Hanging knee raises", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "A fast tuck before the legs open." }
+    ],
+    "cues": [
+      "Full backflip height before anything opens",
+      "Tight upper body, loose legs",
+      "Split on the way down",
+      "Kicking foot lands first",
+      "Trailing foot comes under your hips"
+    ],
+    "safety": [
+      "Add the kick only once your standing backflip lands clean every time on flat ground, and stay on a trampoline with a net or a crash mat until step 5.",
+      "Never train it tired; end the session after a bad landing.",
+      "Warm up the hamstrings and hips before kicking.",
+      "Hamstring, groin or neck pain: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "gS6zPunGKZk", "title": "How to Flash Kick Flip / In Only 5 Minutes ASAP", "t": "03:48" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "uhc7xJuraxA", "title": "Learning How to Backflip For The First Time - 3 of my Biggest Mistakes", "t": "07:11" }
+    ]
+  },
+
+  "round-off-backflip": {
+    "summary": "A round-off whose rebound flows straight into a backflip, so the speed of the run powers the rotation. It is the classic tumbling pass and the entry to the round-off double backflip and the back full.",
+    "aka": ["Round-off back tuck"],
+    "equipment": ["floor-mat", "crash-mat", "partner"],
+    "muscles": { "primary": ["quads", "glutes", "abs", "front-delts"], "secondary": ["hip-flexors", "calves", "triceps", "obliques", "lower-back"] },
+    "risk": "high",
+    "steps": [
+      {
+        "id": "round-off-backflip/1",
+        "name": "Round-off rebound and side check",
+        "how": "Run in and land your round-off with the feet together slightly in front of your hips, then rebound into a tall jump with the arms up. Decide your flip side now: you usually go over the shoulder of the first hand in your cartwheel, and the round-off and the flip must turn the same way.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "mat or grass, rebound goes up and slightly back" },
+        "pose": "round-off"
+      },
+      {
+        "id": "round-off-backflip/2",
+        "name": "Round-off into a macaco",
+        "how": "Cartwheel or round-off to two feet and go straight into a macaco on your flip side, keeping the backward momentum moving instead of stopping between the two.",
+        "benchmark": { "kind": "hold", "target": 30, "sets": 1, "from": "creator", "note": "30 s of reps on a mat" },
+        "pose": "back-walkover"
+      },
+      {
+        "id": "round-off-backflip/3",
+        "name": "Round-off to an over-the-shoulder flip onto a raised mattress",
+        "how": "Mark where your round-off lands and put a raised mattress or crash mat behind that spot. Out of the round-off, send both arms up and pull the elbow of your flip side in close to steer you over onto it, arriving on your knees at first and leaning further back each rep. Clean knee landings every time mean you are ready to move on.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "onto a raised mattress or crash mat, knees first" },
+        "pose": "backflip"
+      },
+      {
+        "id": "round-off-backflip/4",
+        "name": "Round-off backflip onto thick pads",
+        "how": "On thick gym mats, into a foam pit or with a trained spotter, do the full round-off backflip. A short pause after the round-off is fine at first; then snap straight out of it.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "thick pads, foam pit or a trained spotter" },
+        "pose": "backflip"
+      },
+      {
+        "id": "round-off-backflip/5",
+        "name": "Round-off backflip on flat ground",
+        "how": "Shorten the gap until round-off and flip feel like one whip: the rebound goes up and slightly back, the chest lifts, the knees come in and you open as the floor appears.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "grass or sprung floor, after the pad version lands every time" },
+        "pose": "backflip"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "I stop after the round-off before I flip",
+        "cause": "Fear of the backward momentum makes you pause, and the pause kills the rebound.",
+        "step": "round-off-backflip/4",
+        "fixes": [
+          { "name": "Pads first, ground later", "dose": "spread over several days", "why": "Many repeats on soft mats rebuild the confidence to keep moving." },
+          { "name": "Shrink the pause", "dose": "a little each session", "why": "Pause on purpose at first, then shorten it until the rebound and flip merge." },
+          { "name": "Round-off into a macaco", "dose": "3x3", "why": "Practises carrying the round-off straight into a backward movement." }
+        ]
+      },
+      {
+        "problem": "My flip goes sideways or twists",
+        "cause": "The round-off turns one way and you flip over the other shoulder, so the momentum has to be redirected in the air.",
+        "step": "round-off-backflip/1",
+        "fixes": [
+          { "name": "Match the sides", "dose": "decide before every pass", "why": "Flip over the shoulder that the round-off is already turning toward." },
+          { "name": "Lean over gradually", "dose": "3x5 round-off to hand-down 360", "why": "Going over the shoulder a little more each rep turns the sloppy first versions into a straight flip." }
+        ]
+      },
+      {
+        "problem": "I fly backward low and land short",
+        "cause": "The feet land under or behind the hips, so the speed carries you back instead of up.",
+        "step": "round-off-backflip/5",
+        "fixes": [
+          { "name": "Feet ahead of the hips", "dose": "every round-off", "why": "An angled landing blocks the speed and turns it into height." },
+          { "name": "Round-off rebounds", "dose": "3x5", "why": "Train the upward rebound before you ask it to flip." }
+        ]
+      },
+      {
+        "problem": "I arch into the flip like a back handspring",
+        "cause": "Throwing the head and arms back off the round-off turns the rebound into a reach instead of a jump.",
+        "step": "round-off-backflip/5",
+        "fixes": [
+          { "name": "Arms up, eyes forward", "dose": "every rebound", "why": "A tall rebound with the head neutral gives height before rotation." },
+          { "name": "Knees come to you", "dose": "every rep", "why": "Pull the knees up rather than reaching back with the head." }
+        ]
+      },
+      {
+        "problem": "I land leaning forward and stumble",
+        "cause": "The round-off adds rotation, and opening at standing-flip timing leaves you turning past your feet.",
+        "step": "round-off-backflip/5",
+        "fixes": [
+          { "name": "Open as soon as you see the floor", "dose": "every rep", "why": "With extra speed the floor arrives sooner." },
+          { "name": "Chest up on landing", "dose": "every rep", "why": "A tall finish stops the forward stumble." }
+        ]
+      },
+      {
+        "problem": "I go over but don't land the right way up",
+        "cause": "There is no reliable standing backflip underneath the pass yet.",
+        "fixes": [
+          { "name": "Standing backflip first", "dose": "until it lands every time on flat ground", "why": "The round-off only adds power; the flip itself has to be there already." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Handstand snap-downs", "dose": "3x5", "muscles": ["front-delts", "triceps", "abs"], "why": "The shoulder push and feet snap of the round-off." },
+      { "name": "Pogo jumps", "dose": "3x15", "muscles": ["calves", "quads"], "why": "Springy ankles for a sharp rebound." },
+      { "name": "Lying tuck-ups", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "A fast tuck off the rebound." },
+      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "Passes the round-off power through a tight body." }
+    ],
+    "cues": [
+      "Same side for the round-off and the flip",
+      "Feet land a little in front of your hips",
+      "No pause: rebound straight into the flip",
+      "Arms up and chest lifted off the rebound",
+      "Knees in, see the floor, open"
+    ],
+    "safety": [
+      "You need a clean standing backflip and a solid round-off rebound first; stay on thick pads, in a foam pit or with a trained spotter until step 5.",
+      "Practise in a gym or on open grass, never indoors or in a cramped garden, and not on wet or muddy ground.",
+      "Never train it tired; end the session after a bad landing.",
+      "Neck, back or wrist pain: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "jeB-zGSyXHU", "title": "Roundoff Backflip In Only 5 Minutes", "t": "02:42" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "PlMHllm7e0Y", "title": "Learn Roundoff Backflip - In Home Parkour - No Fear Progression", "t": "05:30" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "OWov3kDlWYs", "title": "Learning Round Off to Backflip For The First Time - Full Progression", "t": "00:45" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "QxGOc0Iq3UE", "title": "Learn Round Off Backflip Easy - Turning a 360 into A Punch Backtuck", "t": "02:20" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "uhc7xJuraxA", "title": "Learning How to Backflip For The First Time - 3 of my Biggest Mistakes" }
+    ]
+  },
+
+  "cheat-gainer": {
+    "summary": "A backward flip taken off one leg from a stepping entry: the free leg kicks up over the opposite shoulder, the body turns over on a slanted axis and you land facing the way you came. It is a core tricking flip and the base for the corkscrew and other gainer-style tricks.",
+    "equipment": ["floor-mat", "crash-mat", "trampoline"],
+    "muscles": { "primary": ["quads", "hip-flexors", "glutes", "obliques"], "secondary": ["calves", "abs", "hamstrings", "adductors"] },
+    "risk": "high",
+    "steps": [
+      {
+        "id": "cheat-gainer/1",
+        "name": "Jump, kick and arms together",
+        "how": "Choose which leg jumps and which kicks. Standing still, push off the jumping leg while the kicking leg swings up and both arms lift, so all three rise at the same moment.",
+        "benchmark": { "kind": "hold", "target": 60, "sets": 1, "from": "creator", "note": "a minute of reps on flat ground" },
+        "pose": "kick"
+      },
+      {
+        "id": "cheat-gainer/2",
+        "name": "Step-in with a flat twirl",
+        "how": "Step forward onto the kicking leg with the arms reaching ahead, then plant the take-off foot turned about 45 degrees as the arms swing back, turning from the hip rather than the knee. Swing the kicking leg and arms up and spin an upright turn to land facing where you started.",
+        "benchmark": { "kind": "clean", "target": 8, "sets": 1, "from": "calym", "note": "flat ground, land facing the start" },
+        "pose": "kick"
+      },
+      {
+        "id": "cheat-gainer/3",
+        "name": "Kick over the opposite shoulder",
+        "how": "Keep the same entry but send the kick and the arms over the shoulder on the take-off side, and lean the hips back a little more each rep. Your body tilts from upright toward flat; stay with this slanted version until it feels easy.",
+        "benchmark": { "kind": "clean", "target": 8, "sets": 1, "from": "calym", "note": "flat ground, a little more tilt each session" },
+        "pose": "kick"
+      },
+      {
+        "id": "cheat-gainer/4",
+        "name": "Hand-down cheat gainer onto a mattress",
+        "how": "With your back to a mattress, do the same step-in and kick, plant the take-off side's hand behind you, fingers pointing in as in a macaco, and turn over onto the mattress. Lighten the hand each rep.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "onto a mattress or crash mat" },
+        "pose": "back-walkover"
+      },
+      {
+        "id": "cheat-gainer/5",
+        "name": "Cheat gainer onto a soft landing",
+        "how": "Take the hand away and lean back further until you turn all the way over, spotting the landing and coming down on the kicking foot. Do it on a trampoline with a net, or onto a crash mat.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a net or onto a crash mat" },
+        "pose": "backflip"
+      },
+      {
+        "id": "cheat-gainer/6",
+        "name": "Cheat gainer on flat ground",
+        "how": "Step, plant, swing and kick over the shoulder with the chest up and the hips back, abs tight in the air; the kicking foot touches down first and the other follows.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat grass or sprung floor" },
+        "pose": "backflip"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "I get little height and land on my face or hands",
+        "cause": "Jump, kick and arm swing happen one after another, so by the time the leg swings the push from the ground is already spent.",
+        "step": "cheat-gainer/1",
+        "fixes": [
+          { "name": "Sync drill", "dose": "3x5 standing", "why": "Everything rises at the same moment, so the swing lifts the rest of the body." },
+          { "name": "Arms back on the plant, up with the kick", "dose": "every rep", "why": "Loading the arms on the step adds lift and guides the flip." }
+        ]
+      },
+      {
+        "problem": "My knee twists in the step",
+        "cause": "You turn on the planted knee instead of from the hip.",
+        "step": "cheat-gainer/2",
+        "fixes": [
+          { "name": "Turn from the hip", "dose": "every rep", "why": "The foot lands already angled and the hip does the turning, so the knee stays in line." }
+        ]
+      },
+      {
+        "problem": "It turns into a 360 or a back tuck instead",
+        "cause": "The kick direction is off: too far to the side gives a spin, straight up over your own kicking-side shoulder gives a backward tuck.",
+        "step": "cheat-gainer/3",
+        "fixes": [
+          { "name": "Aim the kick", "dose": "every rep", "why": "Jumping off the left foot, kick the right leg toward the left shoulder, and mirror it for the other side." }
+        ]
+      },
+      {
+        "problem": "I'm scared to lean back",
+        "cause": "Turning upside down backward off one leg is a new feeling.",
+        "step": "cheat-gainer/4",
+        "fixes": [
+          { "name": "Low macaco from all fours", "dose": "about a minute, starting low", "why": "Hand turned in, hips pop and the arm throws over, so going backward stops being strange." },
+          { "name": "Roll back over a cushion stack", "dose": "2x5", "why": "A pile at seat height onto a mattress gives you the upside-down feeling with a soft landing." },
+          { "name": "A little more tilt each rep", "dose": "every session", "why": "Never jump from upright to fully inverted; add lean in small steps." }
+        ]
+      },
+      {
+        "problem": "My kick runs out of range and I panic",
+        "cause": "Tight hips stop the kicking leg before the body has turned over.",
+        "step": "cheat-gainer/3",
+        "fixes": [
+          { "name": "Active kicks to the opposite hand", "dose": "2x10 per leg", "why": "Dynamic range for the swing." },
+          { "name": "Wide-leg stretch", "dose": "3 holds of 10-20 s", "why": "More hip range lets the leg travel further over the shoulder." }
+        ]
+      },
+      {
+        "problem": "My body drags behind the kick",
+        "cause": "Leading with the wrong leg or swinging late.",
+        "step": "cheat-gainer/2",
+        "fixes": [
+          { "name": "Swing leg leads", "dose": "every rep", "why": "The kicking leg swings through ahead of the rest of the body like a pendulum." }
+        ]
+      },
+      {
+        "problem": "I turn over too suddenly and lose control",
+        "cause": "You went fully upside down before the slanted version was comfortable.",
+        "step": "cheat-gainer/5",
+        "fixes": [
+          { "name": "Stay with the slant", "dose": "until it feels easy", "why": "The flatter version builds the pattern before the full inversion." },
+          { "name": "Film and adjust", "dose": "every few reps", "why": "Small changes are easier to judge on video." }
+        ]
+      },
+      {
+        "problem": "My ankle rolls on the trampoline",
+        "cause": "One-foot landings on a moving bed are unstable.",
+        "step": "cheat-gainer/5",
+        "fixes": [
+          { "name": "One-foot bouncing first", "dose": "about 30 s before you start", "why": "Gets the ankle used to the bed." },
+          { "name": "Slow the lean", "dose": "every rep", "why": "Leaning back gradually keeps the landing under you." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Active kicks to the opposite hand", "dose": "2x10 per leg", "muscles": ["hip-flexors", "hamstrings", "obliques"], "why": "The swing that drives the flip." },
+      { "name": "Wide-leg stretch", "dose": "3x10-20 s", "muscles": ["adductors", "hamstrings"], "why": "Range for the kick." },
+      { "name": "Single-leg bounds", "dose": "3x6 per leg", "muscles": ["quads", "glutes", "calves"], "why": "One-leg take-off power." },
+      { "name": "Single-leg calf raises", "dose": "2x12 per side", "muscles": ["calves"], "why": "The take-off calf and Achilles take a lot of force." },
+      { "name": "Side plank with top-leg lift", "dose": "3x10 per side", "muscles": ["obliques", "glutes"], "why": "Control on the slanted axis." }
+    ],
+    "cues": [
+      "Kick over the opposite shoulder",
+      "Turn from the hip, never the knee",
+      "Jump, kick and arms rise together",
+      "Chest up, hips back",
+      "Look where you are going",
+      "Land on the kicking foot"
+    ],
+    "safety": [
+      "Your backflip should be solid first; stay on a mattress, crash mat or trampoline with a net until step 6.",
+      "Warm up the calves, Achilles tendons and hamstrings; the take-off leg takes a lot of force.",
+      "Check the ceiling indoors, never train it tired, and end the session after a bad landing.",
+      "Knee or ankle pain: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "V2SHp6A2Ink", "title": "How to Cheat Gainer / First Person POV Tricking Tutorial", "t": "01:06" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "YZWBPTaahHU", "title": "How to Cheat Gainer Flip Tutorial", "t": "01:09" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "NpKYvL5hjF0", "title": "Learn How to Cheat Gainer in 5 Minutes / ASAP", "t": "00:00" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "-MxYY2lC3Q4", "title": "How to: Learn Cheat Gainer Inside the House", "t": "01:31" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "39psPLyjPKU", "title": "How To Cheat Gainer By Turning A 360 into A Flip", "t": "00:42" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "V69jZQn5bYo", "title": "Learn 5 Easy Flips ASAP - How to Do Without Just Sending!", "t": "01:10" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "FGsox-84uUg", "title": "Cheat Gainer Help - Height/ Timing" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "c7e_8m5J3ks", "title": "How to Cheat Gainer FLIP - FOR TRIPODS - Tutorial", "t": "03:06" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "W6SsNs5IyZc", "title": "How to Turn a Backroll into a Cheat Gainer Easy", "t": "02:16" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "-C1y2BecVog", "title": "Learn The Cheat Gainer to Learn The Backflip On The Trampoline", "t": "01:11" }
+    ]
+  },
+
+  "webster": {
+    "summary": "A forward flip off one leg: the free leg and arms swing back and up, the hips pop and you turn over in a tuck to land facing forward. It shares the front flip's rotation but takes off from a running step instead of a two-foot block, and is a staple of parkour and tricking.",
+    "aka": ["One-foot front flip"],
+    "equipment": ["floor-mat", "crash-mat"],
+    "muscles": { "primary": ["quads", "glutes", "hip-flexors", "abs"], "secondary": ["hamstrings", "calves", "triceps", "front-delts"] },
+    "risk": "high",
+    "steps": [
+      {
+        "id": "webster/1",
+        "name": "One-foot jump with a back kick",
+        "how": "Find your take-off foot; your swing foot is the one that naturally leaves the floor first. Jump off the take-off foot while the arms swing back and down and the swing leg kicks up behind you, leaning a little forward.",
+        "benchmark": { "kind": "hold", "target": 30, "sets": 1, "from": "creator", "note": "30 s of reps on flat ground" },
+        "pose": "kick"
+      },
+      {
+        "id": "webster/2",
+        "name": "Webster roll",
+        "how": "Use the same take-off, then roll forward onto a mattress and come straight up into a squat with ankle, knee and shoulder lined up.",
+        "benchmark": { "kind": "hold", "target": 60, "sets": 1, "from": "creator", "note": "a minute of rolls onto a mattress" },
+        "pose": "forward-roll"
+      },
+      {
+        "id": "webster/3",
+        "name": "Over-the-hand Webster",
+        "how": "Set the hand on your swing-foot side down beside you and the other hand above your head. Take off, kick and go over the top hand while the side hand waits to catch you, elbows a little bent. Add speed, lighter hands and more jump each rep.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat" },
+        "pose": "front-handspring"
+      },
+      {
+        "id": "webster/4",
+        "name": "Light-hand Webster with a hip pop",
+        "how": "Turn it into a one-arm front handspring on the take-off side and spring off the hand as the hips pop, until the hand barely touches.",
+        "benchmark": { "kind": "hold", "target": 30, "sets": 1, "from": "creator", "note": "30 s of reps on a mat" },
+        "pose": "front-handspring"
+      },
+      {
+        "id": "webster/5",
+        "name": "Webster onto a cushion ramp",
+        "how": "Build a ramp of couch cushions or a sloped crash mat in front of a mattress. Take off and try to get your head above its peak, driving the arms and swing leg up while the head goes down, tuck just after leaving the floor and land on the mattress.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "cushion ramp or crash mat onto a mattress" },
+        "pose": "front-flip"
+      },
+      {
+        "id": "webster/6",
+        "name": "Webster on flat ground",
+        "how": "One step, take off from the comfortable foot, swing leg and arms back and up, hips pop, tuck right after leaving the floor and open to land solidly on the balls of the feet.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat grass or sprung floor" },
+        "pose": "front-flip"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My Webster stays a flat spin instead of a flip",
+        "cause": "The take-off leg pushes too little and the body does not pass over the middle, so it turns around instead of over.",
+        "step": "webster/3",
+        "fixes": [
+          { "name": "Drive the take-off leg", "dose": "every rep", "why": "A harder push lets the body travel over the hand." },
+          { "name": "Kick higher, arm down and back", "dose": "every rep", "why": "A high back kick and a strong arm swing turn the spin into a flip." }
+        ]
+      },
+      {
+        "problem": "I still lean on the hand",
+        "cause": "You are still leaning on the hand the way you did in the early drills.",
+        "step": "webster/4",
+        "fixes": [
+          { "name": "Lighter every rep", "dose": "every session", "why": "Add jump and shift weight off the hand gradually until you no longer need it." }
+        ]
+      },
+      {
+        "problem": "My elbows jar when my hand lands",
+        "cause": "Locked arms take the impact straight into the joint.",
+        "step": "webster/3",
+        "fixes": [
+          { "name": "Bent arms always", "dose": "every hand contact", "why": "A slight, controlled bend absorbs the landing." },
+          { "name": "Catch with the other hand", "dose": "whenever the impact grows", "why": "The second hand shares the load." }
+        ]
+      },
+      {
+        "problem": "I land low on my knees",
+        "cause": "Early attempts land short, and your legs are not used to a low forward landing.",
+        "step": "webster/6",
+        "fixes": [
+          { "name": "Squat landing drill", "dose": "3x10", "why": "Hips back, then knees, so the ankle and shoulder line up; practise sitting into it." },
+          { "name": "Roll to squat", "dose": "2x5", "why": "Gets you used to arriving on your feet after a full turnover." }
+        ]
+      },
+      {
+        "problem": "My head dives and I get no lift",
+        "cause": "The head drops before the arms and swing leg have lifted you.",
+        "step": "webster/5",
+        "fixes": [
+          { "name": "Cushion ramp", "dose": "3x5 onto a mattress", "why": "Aiming the head above the ramp's peak forces you to rise first." },
+          { "name": "Arms and swing leg up", "dose": "every rep", "why": "They counter the head going down." }
+        ]
+      },
+      {
+        "problem": "My legs buckle on landing",
+        "cause": "You land passively instead of meeting the floor.",
+        "step": "webster/6",
+        "fixes": [
+          { "name": "Land solid on the toes", "dose": "every rep", "why": "Expect the floor and press into it with braced legs." }
+        ]
+      },
+      {
+        "problem": "A straight Webster feels wrong but side flips feel natural",
+        "cause": "Your body prefers the sideways roll path.",
+        "fixes": [
+          { "name": "Side Webster first", "dose": "a few sessions", "why": "Approach from a slight angle and tuck around to the side, then straighten it over time." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Single-leg bounds", "dose": "3x6 per leg", "muscles": ["quads", "glutes", "calves"], "why": "Explosive one-leg take-off." },
+      { "name": "Jumping switch lunges", "dose": "3x30 s", "muscles": ["quads", "glutes", "hip-flexors"], "why": "Leg power and knee control." },
+      { "name": "Standing leg swings", "dose": "2x10 per leg, front to back", "muscles": ["hip-flexors", "hamstrings", "glutes"], "why": "A high back kick." },
+      { "name": "Bodyweight squat to a stick", "dose": "3x10", "muscles": ["quads", "glutes"], "why": "Landing mechanics." },
+      { "name": "Hanging knee raises", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "A fast tuck." }
+    ],
+    "cues": [
+      "Arms and swing leg go back, then up",
+      "Hips pop as the head goes down",
+      "Tuck right after you leave the floor",
+      "Elbows soft in every hand drill",
+      "Land solid on the balls of your feet"
+    ],
+    "safety": [
+      "Your front flip should be solid first; stay on a mattress, cushion ramp or crash mat until step 6.",
+      "Never train it tired; end the session after a bad landing.",
+      "Keep the elbows bent whenever the hands touch.",
+      "Knee or back pain after landing: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "k9hym5zbBcY", "title": "How to: Webster Flip (Learn Inside)", "t": "03:43" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "CACi20cQMfI", "title": "Learn to Webster Flip Fast by Turning a 360 Into A One Foot Frontflip", "t": "02:08" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "L41ktcugmRU", "title": "How to Webster Flip Easy - Learn Parkour at Home - Front Roll Becomes Flip", "t": "02:30" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "jnmIwqqYTF8", "title": "Do A Webster In Only 5 Minutes | Learn ASAP", "t": "00:43" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "V69jZQn5bYo", "title": "Learn 5 Easy Flips ASAP - How to Do Without Just Sending!", "t": "10:18" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "Es_0t6Mc7PQ", "title": "3 Easy Flips Anyone Can Hack and Learn Fast", "t": "02:23" }
+    ]
+  },
+
+  "cody": {
+    "summary": "A backflip started from a stomach landing on a trampoline: you drop flat onto your front, use the rebound and a small flick of the feet to rotate backward, and land on your feet. It is a trampoline skill with no ground version, and it teaches you to create rotation from an unusual take-off.",
+    "equipment": ["trampoline"],
+    "muscles": { "primary": ["abs", "hip-flexors", "front-delts"], "secondary": ["triceps", "pecs", "glutes", "quads", "neck"] },
+    "risk": "high",
+    "steps": [
+      {
+        "id": "cody/1",
+        "name": "Bounce to back roll",
+        "how": "On a trampoline with a net, bounce lightly, land on your back and roll the legs over to your feet. It reminds you where you are when you go backward from lying down.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a net, small bounces" },
+        "pose": "backward-roll"
+      },
+      {
+        "id": "cody/2",
+        "name": "Stomach drop to feet",
+        "how": "From a small bounce, land flat on your front with the forearms down, then push with the forearms and bend the legs up to bounce back to your feet. Chest, stomach and thighs land together, never knees first.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "centre of the bed, small bounces" }
+      },
+      {
+        "id": "cody/3",
+        "name": "Stomach drop to back drop",
+        "how": "Land on your front, use the rebound to go to your back, then bounce from your back to your feet. Keep the feet light once the stomach touches so they lift clear of the bed.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a net" },
+        "pose": "backward-roll"
+      },
+      {
+        "id": "cody/4",
+        "name": "Stomach-drop spin",
+        "how": "Bounce from your knees and forearms into a flat 360 turn to your feet, then do the same from your stomach and forearms. The spin teaches you to leave the bed feet first from a front landing.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "from the knees first, then the stomach" }
+      },
+      {
+        "id": "cody/5",
+        "name": "Over-the-shoulder Cody",
+        "how": "From the stomach drop, give a small flick of the feet as you leave the bed and go backward over your backflip shoulder, landing on your feet. Turn a little more straight back each rep.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a net" },
+        "pose": "backflip"
+      },
+      {
+        "id": "cody/6",
+        "name": "Cody",
+        "how": "Stomach drop, small foot flick, then tuck as soon as you are off the bed and rotate straight back to your feet in the middle of the bed.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a net, landing in the centre" },
+        "pose": "backflip"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My neck whips on the stomach landing",
+        "cause": "Your knees and legs hit first and the upper body slaps down after them.",
+        "step": "cody/2",
+        "fixes": [
+          { "name": "Flat landing", "dose": "every drop", "why": "Chest and stomach meet the bed almost at once, with a slight roll through the body." },
+          { "name": "Smaller drops", "dose": "until it is flat every time", "why": "Low bounces let you get the landing shape right before adding height." }
+        ]
+      },
+      {
+        "problem": "My rotation is slow and my legs stay straight",
+        "cause": "Nothing starts the turn after the stomach landing.",
+        "step": "cody/5",
+        "fixes": [
+          { "name": "Foot flick", "dose": "every rep", "why": "A quick flick with a slight knee bend sets the rotation going." },
+          { "name": "Sync the tuck", "dose": "every rep", "why": "Tuck right after the flick so the two work together." }
+        ]
+      },
+      {
+        "problem": "I flick too hard and fly off line",
+        "cause": "A big kick throws you backward instead of up.",
+        "step": "cody/5",
+        "fixes": [
+          { "name": "Small flick, then feet in", "dose": "every rep", "why": "A short flick followed by pulling the feet in keeps you over the bed." }
+        ]
+      },
+      {
+        "problem": "My tuck is weak and I barely make it round",
+        "cause": "The pull is slow and the jump off the stomach is low.",
+        "step": "cody/6",
+        "fixes": [
+          { "name": "Tuck harder", "dose": "every rep", "why": "A sharper, tighter pull gives a snappier turn." },
+          { "name": "Lying tuck-ups", "dose": "3x10", "why": "Builds the speed of the pull." }
+        ]
+      },
+      {
+        "problem": "I'm afraid of landing on my head",
+        "cause": "Going straight back from a stomach drop feels blind.",
+        "step": "cody/5",
+        "fixes": [
+          { "name": "Over the shoulder first", "dose": "until it feels routine", "why": "Going over your backflip shoulder keeps the bed in view, just as when you learned the backflip." },
+          { "name": "Take your time", "dose": "every session", "why": "Turn a little more straight back each rep instead of forcing it." }
+        ]
+      },
+      {
+        "problem": "I drift toward the edge of the bed",
+        "cause": "Pushing backward with the forearms or leaning away at take-off.",
+        "step": "cody/6",
+        "fixes": [
+          { "name": "Push straight down", "dose": "every drop", "why": "The forearms press into the bed, not away from you." },
+          { "name": "Mark the centre", "dose": "every session", "why": "A target shows at once if you are travelling." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Lying tuck-ups", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "A fast tuck off the bed." },
+      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A tight body in the air." },
+      { "name": "Push-up", "dose": "3x10", "muscles": ["pecs", "triceps", "front-delts"], "why": "The forearm push off the stomach drop." },
+      { "name": "Neck isometrics", "dose": "3x10 s each direction, hand pressing gently", "muscles": ["neck"], "why": "Prepares the neck for front landings." }
+    ],
+    "cues": [
+      "Land flat: chest, stomach and thighs together",
+      "Small flick of the feet",
+      "Pull the feet in as soon as you leave the bed",
+      "Over the shoulder first, straight back later",
+      "Spot the bed, then open"
+    ],
+    "safety": [
+      "The Cody is a trampoline skill: train it only on a trampoline with a net, never on the ground, and only once your trampoline backflip is solid.",
+      "One person on the bed at a time; never train it tired or dizzy, and end the session after a bad landing.",
+      "Avoid low, head-skimming variations and flips started from the knees; keep the neck tight.",
+      "Neck or back pain: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "s3lNe9NwtEU", "title": "Learn to Cody Easy - Turn a Backroll into A Cody", "t": "01:00" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "VKSHGb-Oe54", "title": "Learn to Cody on Trampoline Fast by Turning A 360 into a Flip off Stomach", "t": "01:30" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "d-91WGkwBVQ", "title": "Learning How to Backflip to Cody", "t": "05:55" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "GDd6fajOh6s", "title": "Finally Learning How to Trampoline Cody Right!", "t": "00:48" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "R566ij76q64", "title": "25 Trampoline Flips - Anyone Can Learn Easy!", "t": "07:01" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "LcCPtOrAkxU", "title": "25 Easy Trampoline Flips Anyone Can Learn", "t": "07:01" }
+    ]
+  },
+
+  "hack-flip": {
+    "summary": "A backward flip thrown on a diagonal over one shoulder, so you can keep your eyes on the floor almost the whole way round. Rough versions of it are a stepping stone on the way to the backflip; this skill is the clean, controlled version on both sides, which feeds links, whips and backward twisting tricks.",
+    "aka": ["Over-the-shoulder backflip"],
+    "equipment": ["floor-mat", "crash-mat", "trampoline"],
+    "muscles": { "primary": ["obliques", "quads", "hip-flexors", "abs"], "secondary": ["glutes", "calves", "front-delts", "triceps"] },
+    "risk": "high",
+    "steps": [
+      {
+        "id": "hack-flip/1",
+        "name": "Hand-down pop around",
+        "how": "Squat with the hand of your flip side planted behind you, fingers turned in so the wrist is not forced, and pop the hips up and around it while you toss the other arm over that shoulder.",
+        "benchmark": { "kind": "clean", "target": 8, "sets": 1, "from": "calym", "note": "on a mat" },
+        "pose": "back-walkover"
+      },
+      {
+        "id": "hack-flip/2",
+        "name": "Wheel turned away",
+        "how": "Do a loose sideways cartwheel on that hand and turn the line of travel a little further away from your facing direction each rep, until the wheel travels backward over the shoulder.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat or a trampoline with a net" },
+        "pose": "cartwheel"
+      },
+      {
+        "id": "hack-flip/3",
+        "name": "Feet first, hand last",
+        "how": "Jump so your feet leave the floor before the hand touches, hand turned in and arm soft. Press less each rep while staying ready to catch, until there is no contact at all.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat" },
+        "pose": "backflip"
+      },
+      {
+        "id": "hack-flip/4",
+        "name": "Hack flip on a trampoline",
+        "how": "On a trampoline with a net, keep your eyes on the bed throughout and whip the legs over your chosen shoulder using the bounce, landing on your feet.",
+        "benchmark": { "kind": "clean", "target": 10, "sets": 1, "from": "calym", "note": "trampoline with a net" },
+        "pose": "backflip"
+      },
+      {
+        "id": "hack-flip/5",
+        "name": "Hack flip onto a crash mat",
+        "how": "From standing on flat ground, swing the arms and flip over your shoulder onto a raised mattress or crash mat, landing on your feet.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "onto a raised mattress or crash mat" },
+        "pose": "backflip"
+      },
+      {
+        "id": "hack-flip/6",
+        "name": "Clean hack flip on flat ground",
+        "how": "Swing, jump, whip over the shoulder in a tight shape with the floor in view, and land on both feet with control and the chest up.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat grass or sprung floor" },
+        "pose": "backflip"
+      },
+      {
+        "id": "hack-flip/7",
+        "name": "Hack flip on both sides",
+        "how": "Learn the mirror side, restarting it on the trampoline and the crash mat before flat ground. One strong side and one new side make links and combinations far easier.",
+        "benchmark": { "kind": "clean", "target": 3, "sets": 1, "perSide": true, "from": "calym", "note": "flat grass or sprung floor, each side" },
+        "pose": "backflip"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My wrist hurts in the hand-down drills",
+        "cause": "Fingers pointing outward twist the wrist as you turn over it.",
+        "step": "hack-flip/1",
+        "fixes": [
+          { "name": "Fingers turned in", "dose": "check before every rep", "why": "The body turns around the hand without wrenching the wrist." }
+        ]
+      },
+      {
+        "problem": "It stays a cartwheel",
+        "cause": "The hand lands before the feet leave the floor, so you wheel over the arm instead of flipping.",
+        "step": "hack-flip/3",
+        "fixes": [
+          { "name": "Jump before the hand", "dose": "every rep", "why": "Feet leave first; the hand only arrives as a safety touch." }
+        ]
+      },
+      {
+        "problem": "I lock my arm when I touch down",
+        "cause": "A stiff arm sends the impact into elbow and shoulder.",
+        "step": "hack-flip/3",
+        "fixes": [
+          { "name": "Soft, ready arm", "dose": "every hand contact", "why": "Keep a bend and stay ready to catch, never locked." }
+        ]
+      },
+      {
+        "problem": "I lose sight of the floor",
+        "cause": "You turn the head straight back too soon, so the flip becomes blind.",
+        "step": "hack-flip/4",
+        "fixes": [
+          { "name": "Eyes on the floor", "dose": "every rep", "why": "Looking over the shoulder at the ground the whole way is what makes this flip calm." }
+        ]
+      },
+      {
+        "problem": "It drifts into a straight backflip or a sideways spin",
+        "cause": "The angle over the shoulder changes from rep to rep.",
+        "step": "hack-flip/6",
+        "fixes": [
+          { "name": "Same line every rep", "dose": "a tape line or mat seam", "why": "Taking off and landing on a line shows whether the angle is consistent." },
+          { "name": "Film it", "dose": "every few reps", "why": "The angle is hard to feel but easy to see." }
+        ]
+      },
+      {
+        "problem": "My body goes loose and kinks in the air",
+        "cause": "Throwing hard while relaxed lets the hips and neck bend at odd angles.",
+        "step": "hack-flip/6",
+        "fixes": [
+          { "name": "Stay tight", "dose": "every rep", "why": "Brace and go lighter rather than throwing loose." },
+          { "name": "Hollow body hold", "dose": "3x20 s", "why": "Trains the braced shape." }
+        ]
+      },
+      {
+        "problem": "My second side won't come",
+        "cause": "Years of throwing one side make the mirror feel foreign.",
+        "step": "hack-flip/7",
+        "fixes": [
+          { "name": "Restart the ladder", "dose": "steps 1 to 5 on the new side", "why": "The weak side needs the soft-surface stages too." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Side plank with hip lifts", "dose": "3x10 per side", "muscles": ["obliques", "glutes"], "why": "Power for the diagonal whip." },
+      { "name": "Arm-swing power jumps", "dose": "3x15 s", "muscles": ["quads", "glutes", "calves"], "why": "Height before the whip." },
+      { "name": "Lying tuck-ups", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "A quick, tight tuck." },
+      { "name": "Kneeling palm rocks", "dose": "2x10", "muscles": ["forearms", "wrist-flexors"], "why": "Wrist prep for the hand-down drills." }
+    ],
+    "cues": [
+      "Pick a shoulder and stay with it",
+      "Hand turned in, arm soft",
+      "Feet leave before the hand lands",
+      "Eyes on the floor the whole way",
+      "Tight shape, chest up on landing"
+    ],
+    "safety": [
+      "Your backflip should be solid first; stay on mats, a crash mat or a trampoline with a net until step 6.",
+      "Never train it tired; end the session after a bad landing.",
+      "Keep the hand turned in and the arm soft in every hand-down drill.",
+      "Wrist, neck or back pain: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "L3EObKYmDdk", "title": "Learn How to HackFlip in 5 Minutes | ASAP", "t": "01:31" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "Es_0t6Mc7PQ", "title": "3 Easy Flips Anyone Can Hack and Learn Fast", "t": "00:26" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "R566ij76q64", "title": "25 Trampoline Flips - Anyone Can Learn Easy!", "t": "01:09" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "LcCPtOrAkxU", "title": "25 Easy Trampoline Flips Anyone Can Learn", "t": "01:09" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "BOL2mX8knV4", "title": "Learn Backflip On Trampoline - Easiest Way Ever - Turning a 360 Upside down", "t": "03:56" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "wGOwD0qu7D0", "title": "How to: Learn Backflip Inside Your House", "t": "02:37" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "Iplh6AL-HZo", "title": "3 Easy Hacks to Get Over Backflip Fear on Trampoline", "t": "00:23" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "F0f8io_GLb4", "title": "How to Turn a Less Scary Frontflip into A Backflip", "t": "07:41" }
+    ]
+  },
+
+  "double-backflip": {
+    "summary": "Two full backward rotations in one jump, usually out of a round-off, landing on your feet. It is the top skill of the branch: it needs a big, high single backflip, a very fast tuck and the air awareness to know where you are in both turns, so it is learned in a gym with a coach.",
+    "aka": ["Double back", "Double back tuck"],
+    "equipment": ["trampoline", "crash-mat", "air-track", "partner"],
+    "muscles": { "primary": ["quads", "glutes", "abs", "hip-flexors"], "secondary": ["calves", "front-delts", "hamstrings", "lower-back", "neck"] },
+    "risk": "high",
+    "steps": [
+      {
+        "id": "double-backflip/1",
+        "name": "High, tight trampoline backflips",
+        "how": "On a trampoline with a net, do single backflips that rise high, turn fast and land on the same spot every time with the chest up.",
+        "benchmark": { "kind": "clean", "target": 10, "sets": 1, "from": "calym", "note": "trampoline with a net, landing on the take-off spot" },
+        "pose": "backflip"
+      },
+      {
+        "id": "double-backflip/2",
+        "name": "Back one-and-a-half to a front drop",
+        "how": "Throw a backflip and keep turning another half, landing flat on your stomach and chest at the same moment with the arms in front. It teaches you to stay tucked past your normal landing point.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a net, coach recommended" },
+        "pose": "backflip"
+      },
+      {
+        "id": "double-backflip/3",
+        "name": "Low double to a soft landing",
+        "how": "With a coach and a spotting rig or a landing mat on the bed, throw a low double on purpose and let it land on your back or seat. The goal is to feel where you are through both turns, not yet to land on your feet.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline, coach with a spotting rig or landing mat" },
+        "pose": "double-backflip"
+      },
+      {
+        "id": "double-backflip/4",
+        "name": "Double backflip on a trampoline",
+        "how": "Add height, tuck as hard as you can, see the bed after the first turn and again at the end, then open and land on your feet.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a net, coach present" },
+        "pose": "double-backflip"
+      },
+      {
+        "id": "double-backflip/5",
+        "name": "Round-off double into a foam pit",
+        "how": "From a round-off on a tumble track or air track, throw the double into a foam pit or onto a thick landing mat until you land on your feet every time.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "tumble track or air track into a foam pit or landing mat" },
+        "pose": "double-backflip"
+      },
+      {
+        "id": "double-backflip/6",
+        "name": "Round-off double backflip on a sprung floor",
+        "how": "When the pit landings are consistent and on your feet, take it to a sprung floor with a coach spotting the first attempts.",
+        "benchmark": { "kind": "clean", "target": 3, "sets": 1, "from": "calym", "note": "sprung floor in a gym, coach present" },
+        "pose": "double-backflip"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "I can't commit to the second turn",
+        "cause": "Fear of landing on your head, not a lack of height, is usually what blocks it.",
+        "step": "double-backflip/3",
+        "fixes": [
+          { "name": "Low first", "dose": "until it feels routine", "why": "Low doubles to a soft landing before any high ones." },
+          { "name": "Net and coach", "dose": "every session", "why": "A safety net and a coach's spotting rig give you the calm needed to commit; homemade padding is no substitute." },
+          { "name": "Double side flip into a hack flip", "dose": "a few tries on a padded trampoline", "why": "Rolling a single side flip on into a second one, then raising the opposite arm so the second turn becomes an over-the-shoulder flip, lets you feel two rotations; the creator offers it as a fear breaker, not as technique." }
+        ]
+      },
+      {
+        "problem": "I don't know where I am in the air",
+        "cause": "Without a sense of the halfway point you open at the wrong moment.",
+        "step": "double-backflip/3",
+        "fixes": [
+          { "name": "Low doubles to the back", "dose": "a few per session", "why": "Repeating them until you can feel halfway gives you a map of the two turns." },
+          { "name": "Two sightings", "dose": "every rep", "why": "See the bed or floor once after the first turn and once before opening." }
+        ]
+      },
+      {
+        "problem": "I open early and land short",
+        "cause": "Opening before the second sighting of the floor leaves you without rotation.",
+        "step": "double-backflip/4",
+        "fixes": [
+          { "name": "Stay tucked until the second sighting", "dose": "every rep", "why": "The first glimpse of the floor is not the landing." },
+          { "name": "Back one-and-a-half reps", "dose": "3x3", "why": "Trains holding the tuck past the point where a single would open." }
+        ]
+      },
+      {
+        "problem": "I don't get enough height or rotation",
+        "cause": "Leaning back on the set or a loose tuck wastes the jump.",
+        "step": "double-backflip/4",
+        "fixes": [
+          { "name": "Set tall", "dose": "every rep", "why": "Jump straight up with the chest lifted before you turn." },
+          { "name": "Hanging knee raises", "dose": "3x10", "why": "A faster, tighter tuck." }
+        ]
+      },
+      {
+        "problem": "My flips get lower as the week goes on",
+        "cause": "Stacking hard flip, tricking and gym sessions without recovery.",
+        "fixes": [
+          { "name": "Planned rest days", "dose": "at least two a week", "why": "Alternate hard flip days with lighter training so the legs and nerves recover." }
+        ]
+      },
+      {
+        "problem": "I want to try it on a surface I don't know",
+        "cause": "Unfamiliar floors, low ceilings and slippery surfaces remove your margin for error.",
+        "fixes": [
+          { "name": "Only in a gym set up for it", "dose": "always", "why": "Doubles belong on equipment you know, with a pit and a coach, not in an ordinary gym, a backyard or on wet ground." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Box jumps", "dose": "3x8, step down", "muscles": ["quads", "glutes", "calves"], "why": "Height for two rotations." },
+      { "name": "Hanging knee raises", "dose": "3x10", "muscles": ["abs", "hip-flexors", "forearms"], "why": "Tuck speed." },
+      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "A tight body through both turns." },
+      { "name": "Single-leg bounds", "dose": "3x6 per leg", "muscles": ["quads", "glutes", "calves"], "why": "Run and round-off power." },
+      { "name": "Neck isometrics", "dose": "3x10 s each direction, hand pressing gently", "muscles": ["neck"], "why": "A stronger neck for the odd bad landing." }
+    ],
+    "cues": [
+      "Set tall before you turn",
+      "Tuck as hard as you can",
+      "See the floor twice",
+      "Open only after the second sighting",
+      "Land chest up"
+    ],
+    "safety": [
+      "Learn it in a gym with a coach, a foam pit and a sprung floor; never on grass, hard ground or an unsupervised backyard trampoline.",
+      "Your round-off backflip must be high and consistent first, plus a back one-and-a-half on the trampoline.",
+      "Never train it tired; one bad landing ends the session.",
+      "Any landing on the head or neck, or neck pain: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "C5sginkUUkk", "title": "Way Less Scared on Trampoline After This...", "t": "07:28" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "4jnfqBUw6gg", "title": "Finally The Double Backflip Breakthrough...", "t": "00:45" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "Syrd0aAKIdc", "title": "Getting Higher Flips", "t": "01:48" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "GWpFxWRQShI", "title": "How to Trick Yourself into Doing A DOUBLE BACKFLIP with No Fear", "t": "03:00" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "yrOZAUPe8j4", "title": "How to Practice Flips (Without a Gym) - Winter Edition", "t": "02:15" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "d-91WGkwBVQ", "title": "Learning How to Backflip to Cody", "t": "02:10" }
+    ]
+  }
+}

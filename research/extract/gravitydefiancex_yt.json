@@ -1,0 +1,516 @@
+[
+  {
+    "source": "gravitydefiancex-yt",
+    "id": "654U9qnti1M",
+    "url": "https://www.youtube.com/watch?v=654U9qnti1M",
+    "title": "I Tried to Do 100 Handstand Push-Ups in Under 20 Minutes",
+    "kind": "other",
+    "relevant": false,
+    "notes": "Transcript is only background music and lyrics, no spoken instruction, so nothing usable could be extracted."
+  },
+  {
+    "source": "gravitydefiancex-yt",
+    "id": "C0cZrMRjmgI",
+    "url": "https://www.youtube.com/watch?v=C0cZrMRjmgI",
+    "title": "Why You’re Not Progressing in Calisthenics",
+    "kind": "tips",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Pull-up",
+        "path": "calisthenics",
+        "steps": [
+          {"name": "Build pull-up reps to about 10", "how": "Once ten clean reps are easy, more plain reps only train endurance and progress stalls quickly.", "target": "10 reps", "t": "02:36"},
+          {"name": "Move to a harder variation", "how": "Make the pull-up harder with added weight, one-arm-assisted reps, archer pull-ups, or explosive reps that turn into muscle-ups.", "target": null, "t": "02:59"}
+        ],
+        "cues": ["train endurance if you want endurance, weighted and explosive pulls if you want strength"],
+        "faults": [
+          {"fault": "Staying on the same exercise for months once it is easy", "why": "no new stimulus, so the body stops adapting", "fix": ["add weight", "one-arm-assisted pull-ups", "archer pull-ups", "explosive pull-ups toward muscle-ups"]}
+        ],
+        "muscles": ["lats", "biceps"],
+        "exercises": [
+          {"name": "Weighted pull-up", "dose": null, "purpose": "progressive overload once bodyweight reps are high"},
+          {"name": "Archer pull-up", "dose": null, "purpose": "shift load toward one arm"}
+        ],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["bar"]
+      },
+      {
+        "skill": "Push-up",
+        "path": "calisthenics",
+        "steps": [
+          {"name": "Reach about 10 push-ups", "how": "At roughly ten reps there is little reason to chase more; progress to a harder variation instead.", "target": "10 reps", "t": "03:21"},
+          {"name": "Progress to harder pushing skills", "how": "Next rungs he names: one-arm push-up, or pike push-ups turning into handstand push-ups and later clapping handstand push-ups.", "target": null, "t": "03:21"}
+        ],
+        "cues": [],
+        "faults": [],
+        "muscles": ["pecs", "triceps", "front deltoids"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": ["About 10 pull-ups or 10 push-ups is the point where he says to move on to a harder variation rather than add reps"],
+    "notes": "Reasons for stalling: random workouts with no structure, not progressing exercises, always training to failure (avoiding failure allows more volume and frequency, and frequency drives adaptation), not tracking progress, chasing too many skills at once (he says never more than about three, and fewer for neurological skills like one-arm handstand), poor recovery and nutrition, and expecting progress every session. Track progress with video plus session notes: longest holds, best sets, how they felt, personal bests, updated each time they are beaten."
+  },
+  {
+    "source": "gravitydefiancex-yt",
+    "id": "CNUgJf0tN1Y",
+    "url": "https://www.youtube.com/watch?v=CNUgJf0tN1Y",
+    "title": "HANDSTANDS From Level 1 To Level 100 (WHAT’S YOUR LEVEL?)",
+    "kind": "progression",
+    "relevant": false,
+    "notes": "Level ladder is shown visually only; the transcript has one spoken sentence plus song lyrics, so no levels, steps or targets could be extracted from it."
+  },
+  {
+    "source": "gravitydefiancex-yt",
+    "id": "GnIS8tnoytM",
+    "url": "https://www.youtube.com/watch?v=GnIS8tnoytM",
+    "title": "The 10 Calisthenics MISTAKES Destroying YOUR Progress",
+    "kind": "tips",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Pull-up",
+        "path": "calisthenics",
+        "steps": [
+          {"name": "Grease the groove pull-ups", "how": "He started at 5 max pull-ups and did 1-2 easy reps about every hour, roughly 10 times a day, for 2 weeks. He then hit 15, which he credits to efficiency rather than new strength.", "target": "1-2 reps, about 10 times per day for 2 weeks", "t": "04:32"}
+        ],
+        "cues": ["stop far from your limit so no fatigue builds up"],
+        "faults": [],
+        "muscles": ["lats", "biceps"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["bar"]
+      },
+      {
+        "skill": "Dip",
+        "path": "calisthenics",
+        "steps": [
+          {"name": "Build a weighted dip base", "how": "Before chasing elite skills, work up to multiple reps of dips with about half your bodyweight added.", "target": "multiple reps at about 50% bodyweight added", "t": "01:28"}
+        ],
+        "cues": [],
+        "faults": [],
+        "muscles": ["triceps", "pecs", "front deltoids"],
+        "exercises": [{"name": "Weighted dip", "dose": null, "purpose": "strength base for planche, handstand push-up and muscle-up"}],
+        "prerequisites": [],
+        "safety": ["a weak base raises injury risk on joints and tendons when jumping straight to muscle-up or planche"],
+        "equipment": ["dip-bars", "weights"]
+      },
+      {
+        "skill": "Freestanding Handstand",
+        "path": "calisthenics",
+        "steps": [],
+        "cues": ["use many easy technique attempts spread through the day instead of a few hard sessions"],
+        "faults": [],
+        "muscles": [],
+        "exercises": [{"name": "Grease the groove handstand attempts", "dose": null, "purpose": "high frequency, low intensity practice builds balance efficiency"}],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      },
+      {
+        "skill": "Full Planche",
+        "path": "calisthenics",
+        "steps": [],
+        "cues": ["protract the scapula", "depress the shoulders", "posterior pelvic tilt"],
+        "faults": [
+          {"fault": "Diving into planche or muscle-up work with no strength base", "why": "joints and tendons are loaded before they are ready", "fix": ["weighted pull-ups", "weighted dips", "learn planche principles first"]}
+        ],
+        "muscles": ["serratus anterior", "front deltoids"],
+        "exercises": [],
+        "prerequisites": ["weighted dips near half bodyweight", "weighted pull-ups near half bodyweight"],
+        "safety": [],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": ["keep a consistent warm-up routine every session"],
+    "level_benchmarks": ["Strong base = weighted pull-ups and weighted dips with close to half bodyweight added for multiple reps (not just 20 push-ups and 10 pull-ups)"],
+    "notes": "Ten mistakes and fixes: no video analysis (film every session and compare to yourself and to elite form); skipping basics; no plan or structure; comparing to social media highlights; no written goals (pick 2-3 realistic but ambitious goals for the next year and build the plan from them); not using grease the groove; poor sleep; inconsistency in training, sleep, diet and warm-up; not learning technique and progressions (study several creators and look for common points); not enjoying the process. He says he went from no wall handstand to clapping handstand push-ups in about a year."
+  },
+  {
+    "source": "gravitydefiancex-yt",
+    "id": "KsbF26jOkic",
+    "url": "https://www.youtube.com/watch?v=KsbF26jOkic",
+    "title": "How To Learn A Handstand Push-Up",
+    "kind": "tutorial",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Push-up",
+        "path": "calisthenics",
+        "steps": [
+          {"name": "Tucked-elbow push-ups", "how": "Keep elbows pinned in so the shoulders end up ahead of the hands at the bottom, which loads shoulders and triceps the way a handstand push-up does.", "target": "about 8 reps", "t": "01:11"}
+        ],
+        "cues": ["elbows do not flare at all"],
+        "faults": [],
+        "muscles": ["triceps", "front deltoids", "pecs"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      },
+      {
+        "skill": "Pike Push-up",
+        "path": "calisthenics",
+        "steps": [
+          {"name": "Pike push-up", "how": "Walk the feet in close to lift the hips high, bending the legs slightly if needed, shoulders directly over the hands. Lower down and forward on a diagonal, then press back up on the same path.", "target": "6 clean reps", "t": "01:56"}
+        ],
+        "cues": ["feet as close to hands as possible", "shoulders stacked over hands", "go down and forward on a diagonal", "forearms barely move", "one consistent path, no arching on the way up"],
+        "faults": [
+          {"fault": "Elbows flaring out", "why": "breaks the path that matches the handstand push-up", "fix": ["tuck elbows", "keep forearms nearly vertical"]},
+          {"fault": "Arching while pushing back up", "why": "path differs from the real movement", "fix": ["keep one consistent diagonal path"]}
+        ],
+        "muscles": ["front deltoids", "triceps"],
+        "exercises": [],
+        "prerequisites": ["about 8 tucked-elbow push-ups"],
+        "safety": [],
+        "equipment": ["none"]
+      },
+      {
+        "skill": "Elevated Pike Push-up",
+        "path": "calisthenics",
+        "steps": [
+          {"name": "Feet on a chair or raised surface", "how": "Same technique as the pike push-up but the raised feet shift more bodyweight onto the shoulders.", "target": "5-6 full reps", "t": "02:46"}
+        ],
+        "cues": [],
+        "faults": [],
+        "muscles": ["front deltoids", "triceps"],
+        "exercises": [],
+        "prerequisites": ["6 clean pike push-ups"],
+        "safety": [],
+        "equipment": ["chair", "box"]
+      },
+      {
+        "skill": "Wall Handstand Push-up",
+        "path": "calisthenics",
+        "steps": [
+          {"name": "Strict wall handstand push-ups", "how": "Same technique as the pike push-up, now pressing the whole bodyweight overhead with full range of motion.", "target": "5 strict reps", "t": "03:08"},
+          {"name": "Slow negatives", "how": "From a handstand, push into the floor while lowering as slowly as possible; ignore the press back up for now. You can also pause at the bottom.", "target": null, "t": "03:56"},
+          {"name": "Mini reps", "how": "Only lower as far as you can still press back up and add a little more depth each day. Do them often through the day and stop before failure.", "target": null, "t": "04:18"},
+          {"name": "First full rep, then chain reps", "how": "Keep drilling the earlier steps until the rep is consistent, then link 2, 3, 4 reps in a row, always stopping when quality drops.", "target": "5-10 reps in a row", "t": "05:09"}
+        ],
+        "cues": ["handstand push-up needs both strength and balance", "do not train mini reps to failure"],
+        "faults": [
+          {"fault": "Training to failure on handstand push-up practice", "why": "teaches the nervous system to move less efficiently", "fix": ["stop while reps are still clean", "spread short sets through the day"]},
+          {"fault": "Doing low-quality reps when tired", "why": "builds sloppy movement pattern", "fix": ["stop the set", "keep every rep high quality"]}
+        ],
+        "muscles": ["front deltoids", "triceps", "upper traps"],
+        "exercises": [
+          {"name": "Negative handstand push-up", "dose": null, "purpose": "builds strength in the lowering phase; he calls it a cheat code"},
+          {"name": "Bottom-position hold", "dose": null, "purpose": "builds strength at the bottom of the range"},
+          {"name": "Mini-range handstand push-up", "dose": null, "purpose": "learn the press in a small range, deepen daily"}
+        ],
+        "prerequisites": ["a few seconds of solid handstand", "5-6 reps of elevated pike push-ups"],
+        "safety": [],
+        "equipment": ["wall"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": ["Ready for the handstand push-up work when you hold a solid handstand for a few seconds and can do about 5 strict wall handstand push-ups", "5 to 10 in a row = handstand push-up learned"],
+    "notes": "Key concepts he lists: posterior pelvic tilt, range of motion and bent-arm shoulder depression. Next-level skills he names after this: clapping handstand push-up, 90-degree handstand push-up, plyometric and high-surface handstand push-ups."
+  },
+  {
+    "source": "gravitydefiancex-yt",
+    "id": "VZaIFhWdwfA",
+    "url": "https://www.youtube.com/watch?v=VZaIFhWdwfA",
+    "title": "PUSH UPS From Level 1 To Level 100 (WHAT’S YOUR LEVEL?)",
+    "kind": "progression",
+    "relevant": false,
+    "notes": "Level ladder is shown visually only; the transcript has two spoken sentences and no level names, so no steps or targets could be extracted."
+  },
+  {
+    "source": "gravitydefiancex-yt",
+    "id": "VzKqegEnGIg",
+    "url": "https://www.youtube.com/watch?v=VzKqegEnGIg",
+    "title": "ABS From Level 1 To Level 100 (WHAT’S YOUR LEVEL?)",
+    "kind": "progression",
+    "relevant": false,
+    "notes": "Transcript is only song lyrics with no spoken content, so no abs levels could be extracted."
+  },
+  {
+    "source": "gravitydefiancex-yt",
+    "id": "XyiF6Peg1aE",
+    "url": "https://www.youtube.com/watch?v=XyiF6Peg1aE",
+    "title": "The Perfect Push-Up | Do it right!",
+    "kind": "tutorial",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Push-up",
+        "path": "calisthenics",
+        "steps": [
+          {"name": "Set feet and hands", "how": "Put the feet together rather than apart; place hands directly under the shoulders at about shoulder width.", "target": null, "t": "00:24"},
+          {"name": "Brace the body", "how": "Squeeze core and glutes so the legs stay straight and the body is one line.", "target": null, "t": "01:35"},
+          {"name": "Control the elbows", "how": "Keep elbows tucked up to about 45 degrees from the body.", "target": null, "t": "01:58"},
+          {"name": "Full range of motion", "how": "Take the whole body to the floor, then press until the arms are fully straight before the next rep.", "target": null, "t": "02:22"}
+        ],
+        "cues": ["feet together makes it harder but more efficient", "hands exactly below shoulders", "core and glutes on, body in one line", "elbows tucked to 45 degrees at most", "chest to floor, lock out at top"],
+        "faults": [
+          {"fault": "Feet spread apart", "why": "makes it easier by widening the base, hides weak balance", "fix": ["bring the feet together"]},
+          {"fault": "Hands too wide or too narrow", "why": "too wide risks the shoulders and shifts load to chest; too close shifts to triceps", "fix": ["hands exactly below the shoulders"]},
+          {"fault": "Lower back arch and bent legs", "why": "lower-body tension neglected", "fix": ["engage core and glutes", "keep legs straight in one line"]},
+          {"fault": "Elbows flared out toward 90 degrees", "why": "puts the shoulders in a dangerous position and nearly always leads to injury", "fix": ["tuck elbows", "stay within 45 degrees"]},
+          {"fault": "Half reps: not locking out, or not reaching the floor", "why": "chasing quantity over quality", "fix": ["whole body to the floor", "arms fully straight at the top"]}
+        ],
+        "muscles": ["pecs", "triceps", "front deltoids", "rectus abdominis", "glutes"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": ["do not flare elbows to 90 degrees"],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "He says doing it this strictly will lower your max reps, and that is fine since quality comes before quantity. Closer hands lean triceps, wider hands lean chest."
+  },
+  {
+    "source": "gravitydefiancex-yt",
+    "id": "b9PNF0X-hoY",
+    "url": "https://www.youtube.com/watch?v=b9PNF0X-hoY",
+    "title": "My 18 Month Calisthenics Transformation",
+    "kind": "transformation",
+    "relevant": false,
+    "notes": "Transcript is only background music and lyrics, no spoken content to extract. See the companion video b9aosg9Cgzk for his explanation of how it was done."
+  },
+  {
+    "source": "gravitydefiancex-yt",
+    "id": "b9aosg9Cgzk",
+    "url": "https://www.youtube.com/watch?v=b9aosg9Cgzk",
+    "title": "How I ACTUALLY Did it (MY FAST TRANSFORMATION)",
+    "kind": "transformation",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Wall Handstand",
+        "path": "calisthenics",
+        "steps": [
+          {"name": "Master the wall first", "how": "He stayed on the wall until it was fully mastered before going freestanding, and never held past 30 s even when he could do 60 s on the wall.", "target": "stop at about 30 s when capable of 60 s", "t": "00:22"}
+        ],
+        "cues": ["treat it as skill practice, not a grind; stop when it starts feeling hard"],
+        "faults": [],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["wall"]
+      },
+      {
+        "skill": "Freestanding Handstand",
+        "path": "calisthenics",
+        "steps": [
+          {"name": "High-frequency daily practice", "how": "He practiced handstands about 3 hours per day, every day, kept easy so fatigue never built up.", "target": "about 3 h/day", "t": "03:48"}
+        ],
+        "cues": ["first goal was a 10-second handstand and everything was aimed at that"],
+        "faults": [],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": ["mastery of the wall handstand"],
+        "safety": [],
+        "equipment": ["none"]
+      },
+      {
+        "skill": "Tuck Planche",
+        "path": "calisthenics",
+        "steps": [
+          {"name": "Planche leans as the base", "how": "About 80 percent of his planche work was plain planche leans; he also did tuck planche attempts and banded holds.", "target": null, "t": "01:31"}
+        ],
+        "cues": [],
+        "faults": [],
+        "muscles": [],
+        "exercises": [{"name": "Planche lean", "dose": null, "purpose": "foundation for the planche"}],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["floor-mat", "band"]
+      },
+      {
+        "skill": "Muscle-up",
+        "path": "calisthenics",
+        "steps": [],
+        "cues": [],
+        "faults": [],
+        "muscles": ["lats"],
+        "exercises": [{"name": "Weighted pull-up", "dose": null, "purpose": "base strength for the muscle-up"}],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["bar", "weights"]
+      },
+      {
+        "skill": "Wall Handstand Push-up",
+        "path": "calisthenics",
+        "steps": [],
+        "cues": [],
+        "faults": [],
+        "muscles": ["triceps", "front deltoids"],
+        "exercises": [{"name": "Weighted dip", "dose": null, "purpose": "base for handstand push-up and explosive power"}],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["dip-bars", "weights"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Five factors: not training hard (never to failure, treat skills like practice), mastering the basic layer (weighted basics protect joints and tendons), linking training tightly to a specific goal, recording everything for technique and motivation, and very high frequency. The high-frequency approach only works with no failure and no hypertrophy goal; otherwise injury risk rises."
+  },
+  {
+    "source": "gravitydefiancex-yt",
+    "id": "hGpRwdmceh8",
+    "url": "https://www.youtube.com/watch?v=hGpRwdmceh8",
+    "title": "How to do a Handstand",
+    "kind": "tutorial",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Wall Handstand",
+        "path": "calisthenics",
+        "steps": [
+          {"name": "Learn the hand and arm technique", "how": "Spread fingers wide for a bigger base, grip the floor with the fingertips, keep arms fully straight, and push the floor away to shrug the shoulders up.", "target": null, "t": "00:22"},
+          {"name": "Back-to-wall walk-up", "how": "Start from pike, walk one foot then the other up the wall, then walk the hands in as close as practical. Squeeze the core and push the floor away. This is about getting used to being upside down.", "target": "comfortable 30 s", "t": "01:07"},
+          {"name": "Balance drill on the wall", "how": "Move the hands slightly further from the wall, then lift one leg off and alternate. Eventually try both feet off for a few seconds, using micro-adjustments with the fingers.", "target": "a few seconds with both feet off", "t": "01:53"}
+        ],
+        "cues": ["spread fingers", "claw into the floor", "arms straight", "push the floor away, shoulders shrugged"],
+        "faults": [],
+        "muscles": ["front deltoids", "triceps", "wrist flexors", "forearms", "rectus abdominis"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["wall"]
+      },
+      {
+        "skill": "Chest-to-wall Handstand",
+        "path": "calisthenics",
+        "steps": [
+          {"name": "Kick-up facing the wall", "how": "Hands close to the wall, shoulders directly over the hands. In pike, raise the hips as high as possible, then kick the hips up with one leg behind; the legs follow.", "target": "5 kick-ups in a row", "t": "02:39"}
+        ],
+        "cues": ["shoulders fully above the hands", "lift the hips, not the legs"],
+        "faults": [
+          {"fault": "Kicking up from the legs only", "why": "hips stay low and the kick fails", "fix": ["get hips high in pike first", "kick the hips up so the legs follow"]}
+        ],
+        "muscles": ["front deltoids", "hip flexors"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["wall"]
+      },
+      {
+        "skill": "Freestanding Handstand",
+        "path": "calisthenics",
+        "steps": [
+          {"name": "Learn to bail out of a forward fall", "how": "Kick up only halfway where falling forward is no risk. With the feet in the air, step one hand forward and turn out to the side. Go higher bit by bit.", "target": "10 bails from handstand height", "t": "03:27"},
+          {"name": "Free attempts without the wall", "how": "Attempt with correct technique, hundreds of falls, and be patient.", "target": "10 s, then 11, 12, up to 30 s", "t": "04:15"}
+        ],
+        "cues": ["balance with finger pressure the way toes do when you lean forward standing"],
+        "faults": [
+          {"fault": "Fear of falling forward", "why": "no learned escape", "fix": ["practice halfway kick-ups with the hand-step turn-out", "build up to handstand height"]}
+        ],
+        "muscles": ["wrist flexors", "forearms", "front deltoids"],
+        "exercises": [],
+        "prerequisites": ["5 kick-ups in a row", "30 s comfortable on the wall"],
+        "safety": ["learn to bail out before leaving the wall"],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": ["generic warm-up to get blood flowing and prepare joints and tendons (no specifics given)"],
+    "level_benchmarks": ["30 seconds free handstand = handstand learned; progress to handstand push-up or one-arm handstand after"],
+    "notes": "He recommends a warm-up before every handstand session and keeps technique cues (finger spread, straight arms, shoulder shrug) in place through every stage."
+  },
+  {
+    "source": "gravitydefiancex-yt",
+    "id": "tgGAhFAPKkU",
+    "url": "https://www.youtube.com/watch?v=tgGAhFAPKkU",
+    "title": "Answering YOUR Questions (About ME and CALISTHENICS)",
+    "kind": "tips",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Dip",
+        "path": "calisthenics",
+        "steps": [
+          {"name": "Add weight cautiously", "how": "Get about 5-8 bodyweight reps first, then start with a small load such as 2.5 kg and add slowly.", "target": "5-8 reps then +2.5 kg", "t": "10:41"},
+          {"name": "Strength standard for planche and 90-degree handstand push-up", "how": "One-rep max dip with strict form at about half bodyweight added as a minimum; ideally close to full bodyweight added for the 90-degree handstand push-up.", "target": "50% bodyweight (minimum); 100% (ideal for 90-degree HSPU)", "t": "12:17"}
+        ],
+        "cues": ["strict form, as if judged in a streetlifting competition"],
+        "faults": [
+          {"fault": "Ego lifting with bad form to move more weight", "why": "reps would not count and risks joints", "fix": ["keep reps strict", "add small increments"]}
+        ],
+        "muscles": ["triceps", "pecs", "front deltoids"],
+        "exercises": [{"name": "Weighted dip", "dose": "3 sets of 3 reps (his own heavy workout)", "purpose": "max strength"}],
+        "prerequisites": ["5-8 bodyweight reps"],
+        "safety": ["do not jump straight to a heavy load"],
+        "equipment": ["dip-bars", "weights"]
+      },
+      {
+        "skill": "Pull-up",
+        "path": "calisthenics",
+        "steps": [
+          {"name": "Add weight cautiously", "how": "Same rule as dips: 5-8 clean bodyweight reps, then begin with small loads.", "target": "5-8 reps then +2.5 kg", "t": "10:41"}
+        ],
+        "cues": [],
+        "faults": [],
+        "muscles": ["lats", "biceps"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["bar", "weights"]
+      },
+      {
+        "skill": "Front Lever",
+        "path": "calisthenics",
+        "steps": [],
+        "cues": ["straight-arm skill, so weighted pull-ups transfer only loosely"],
+        "faults": [],
+        "muscles": ["lats"],
+        "exercises": [],
+        "prerequisites": ["pull-up with about half bodyweight added is a good strength base"],
+        "safety": [],
+        "equipment": ["bar"]
+      },
+      {
+        "skill": "Muscle-up",
+        "path": "calisthenics",
+        "steps": [],
+        "cues": ["weighted pull-ups give the explosive power to get over the bar"],
+        "faults": [],
+        "muscles": ["lats", "triceps"],
+        "exercises": [],
+        "prerequisites": ["pull-up with about half bodyweight added means clean muscle-ups are realistic"],
+        "safety": [],
+        "equipment": ["bar"]
+      },
+      {
+        "skill": "One-arm Handstand",
+        "path": "calisthenics",
+        "steps": [],
+        "cues": ["much more a neurological and frequency skill than a strength one", "falls in every direction, not just forward and back"],
+        "faults": [],
+        "muscles": ["front deltoids", "wrist flexors", "forearms"],
+        "exercises": [],
+        "prerequisites": ["a mastered two-arm handstand, around 60 s"],
+        "safety": [],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [
+      "Before planche or 90-degree handstand push-up: strict weighted dip 1RM of at least half bodyweight added",
+      "Ideal for 90-degree handstand push-up: dip with about full bodyweight added",
+      "Front lever and muscle-up base: pull-up with about half bodyweight added",
+      "His own bests: strict weighted pull-up 35 kg, weighted dip 60 kg at about 71 kg bodyweight",
+      "One-arm handstand: about 20 times harder than a two-arm handstand; from a 60 s handstand, about 1-2 years of near-daily hour-long practice to hold 10 s"
+    ],
+    "notes": "He trains about 3 hours a day at low intensity with high volume rather than going to failure; his heavy weighted work was 3 sets of 3 reps. For hypertrophy he suggests 10-15 reps per set close to limit, each muscle group twice per week, and enough protein and recovery. Weighted work is safe at any age if form is strict, reps are 10+, and load rises in small steps. He mostly drifted away from the planche after a 15 s tuck planche, then got stuck on advanced tuck. Starting advice: first decide what you want to achieve, then find the progressions. Training plans should be specific to goals."
+  },
+  {
+    "source": "gravitydefiancex-yt",
+    "id": "wHsNauG9MBg",
+    "url": "https://www.youtube.com/watch?v=wHsNauG9MBg",
+    "title": "100 Reasons to Start Calisthenics",
+    "kind": "motivation",
+    "relevant": false,
+    "notes": "List of motivational reasons to train calisthenics (no gym needed, track progress, patience, flexibility); no technique, progression or dosing content."
+  }
+]

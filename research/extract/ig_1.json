@@ -1,0 +1,2115 @@
+[
+ {
+  "source": "gravitydefiancex-ig",
+  "id": "DhIIYqdo-l_",
+  "url": "https://www.instagram.com/p/DhIIYqdo-l_/",
+  "title": "Personal transformation story from untrained to handstand and calisthenics skills",
+  "kind": "transformation",
+  "relevant": false,
+  "notes": "Personal story told in on-screen text; no technique, doses or progressions taught."
+ },
+ {
+  "source": "gravitydefiancex-ig",
+  "id": "DhGklavoCYO",
+  "url": "https://www.instagram.com/p/DhGklavoCYO/",
+  "title": "Horizontal one-arm support hold on a push-up handle, claimed as a world first",
+  "kind": "other",
+  "relevant": false,
+  "notes": "Short showcase clip of a one-armed horizontal hold with a bottle on the floor; no steps or cues given, and the exact skill name is unclear."
+ },
+ {
+  "source": "gravitydefiancex-ig",
+  "id": "DhFMFqbIn3C",
+  "url": "https://www.instagram.com/p/DhFMFqbIn3C/",
+  "title": "Bar muscle-up progression from hang to first rep",
+  "kind": "progression",
+  "relevant": true,
+  "skills": [
+   {
+    "skill": "Muscle-up",
+    "path": "calisthenics",
+    "steps": [
+     {
+      "name": "Hang from the bar",
+      "how": "Grab the bar and hang with straight arms.",
+      "target": null,
+      "t": "00:09"
+     },
+     {
+      "name": "Single-foot then both-feet lift",
+      "how": "Lift one foot off the floor, then both, to get used to hanging your full weight.",
+      "target": null,
+      "t": "00:13"
+     },
+     {
+      "name": "Push shoulders down",
+      "how": "From the hang, pull the shoulders down away from the ears (active hang).",
+      "target": null,
+      "t": "00:20"
+     },
+     {
+      "name": "Jump up and lower under control",
+      "how": "Jump to the top position and lower yourself slowly.",
+      "target": null,
+      "t": "00:24"
+     },
+     {
+      "name": "Jump and hold the top",
+      "how": "Jump up and hold the top position of the pull.",
+      "target": null,
+      "t": "00:28"
+     },
+     {
+      "name": "Reduce the jump",
+      "how": "Use less and less leg drive on each attempt.",
+      "target": null,
+      "t": "00:32"
+     },
+     {
+      "name": "Add a small swing",
+      "how": "Introduce a small swing and pull as the body swings forward.",
+      "target": null,
+      "t": "00:36"
+     },
+     {
+      "name": "Over-grip, one elbow over the bar",
+      "how": "Switch to a grip with the hands over the bar and aim to get one elbow over first.",
+      "target": null,
+      "t": "00:42"
+     },
+     {
+      "name": "Add power",
+      "how": "Once one elbow gets over, build more explosive pulling power to finish the rep.",
+      "target": null,
+      "t": "00:49"
+     }
+    ],
+    "cues": [
+     "pull at the front of the swing",
+     "keep shoulders pushed down before pulling"
+    ],
+    "faults": [],
+    "muscles": [
+     "lats",
+     "biceps",
+     "triceps",
+     "lower traps"
+    ],
+    "exercises": [
+     {
+      "name": "Jump-and-lower negatives",
+      "dose": null,
+      "purpose": "learn to control the pulling path"
+     },
+     {
+      "name": "Active hang",
+      "dose": null,
+      "purpose": "shoulder depression"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   }
+  ],
+  "warmup": [],
+  "level_benchmarks": [],
+  "notes": "Fast visual ladder with no rep targets given; the closing text says the progression is meant to be followed step by step."
+ },
+ {
+  "source": "gravitydefiancex-ig",
+  "id": "DhCmpYxIZhA",
+  "url": "https://www.instagram.com/p/DhCmpYxIZhA/",
+  "title": "One-arm handstand on a Bosu ball, step-by-step tutorial",
+  "kind": "progression",
+  "relevant": true,
+  "skills": [
+   {
+    "skill": "One-arm Handstand",
+    "path": "calisthenics",
+    "steps": [
+     {
+      "name": "Get used to unstable surfaces",
+      "how": "Practise on an unstable surface, then stack a second one such as books, to build comfort.",
+      "target": null,
+      "t": "00:07"
+     },
+     {
+      "name": "Bail-out practice",
+      "how": "Practise exiting the handstand safely first so fear is gone before you commit.",
+      "target": null,
+      "t": "00:14"
+     },
+     {
+      "name": "Place hand in the middle",
+      "how": "Put the working hand in the centre of the Bosu.",
+      "target": null,
+      "t": "00:21"
+     },
+     {
+      "name": "Hips high, kick up under control",
+      "how": "Start with hips high and kick up while staying in control.",
+      "target": null,
+      "t": "00:31"
+     },
+     {
+      "name": "Straddle and lean to one side",
+      "how": "Straddle the legs and shift weight toward the working hand.",
+      "target": null,
+      "t": "00:40"
+     },
+     {
+      "name": "Fingertip assist",
+      "how": "Keep the other hand on the fingertips as a light assist.",
+      "target": null,
+      "t": "00:47"
+     },
+     {
+      "name": "Remove the assisting hand",
+      "how": "Lift the free hand off completely.",
+      "target": null,
+      "t": "00:50"
+     }
+    ],
+    "cues": [
+     "hand in the middle of the Bosu",
+     "hips high before the kick"
+    ],
+    "faults": [
+     {
+      "fault": "fear of falling stops commitment",
+      "why": "unstable base feels risky",
+      "fix": [
+       "practise bailing out first",
+       "start on a smaller instability surface"
+      ]
+     }
+    ],
+    "muscles": [
+     "forearms",
+     "side deltoids",
+     "obliques"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "a stable freestanding handstand"
+    ],
+    "safety": [
+     "warm up the wrists first"
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   }
+  ],
+  "warmup": [
+   "wrist warm-up"
+  ],
+  "level_benchmarks": [],
+  "notes": "Uses a Bosu ball as the unstable surface; no hold times given."
+ },
+ {
+  "source": "gravitydefiancex-ig",
+  "id": "DhABtFEI0hi",
+  "url": "https://www.instagram.com/p/DhABtFEI0hi/",
+  "title": "Push-up ladder from wall push-up to triple-clap push-up",
+  "kind": "progression",
+  "relevant": true,
+  "skills": [
+   {
+    "skill": "Clapping Push-up",
+    "path": "calisthenics",
+    "steps": [
+     {
+      "name": "Wall push-up to knee push-up",
+      "how": "Reach 5 wall push-ups, then try one knee push-up.",
+      "target": "5 wall reps",
+      "t": "00:00"
+     },
+     {
+      "name": "Knee push-up to push-up",
+      "how": "Reach 6 knee push-ups, then try one full push-up.",
+      "target": "6 reps",
+      "t": "00:04"
+     },
+     {
+      "name": "Push-up to explosive push-up",
+      "how": "Reach 8 push-ups, then try one explosive push-up.",
+      "target": "8 reps",
+      "t": "00:08"
+     },
+     {
+      "name": "Explosive to clapping push-up",
+      "how": "Reach 6 explosive push-ups, then try one clap.",
+      "target": "6 reps",
+      "t": "00:13"
+     },
+     {
+      "name": "Clapping to chest-tap push-up",
+      "how": "Reach 5 clap push-ups, then try one chest tap.",
+      "target": "5 reps",
+      "t": "00:18"
+     },
+     {
+      "name": "Chest tap to hands-to-hip push-up",
+      "how": "Reach 6 chest-tap push-ups, then try one hands-to-hip.",
+      "target": "6 reps",
+      "t": "00:23"
+     },
+     {
+      "name": "Hands-to-hip to behind-the-back clap",
+      "how": "Reach 8 hands-to-hip push-ups, then try one behind-the-back clap.",
+      "target": "8 reps",
+      "t": "00:27"
+     },
+     {
+      "name": "Behind-the-back clap to triple clap",
+      "how": "Reach 8 behind-the-back claps, then try a triple clap.",
+      "target": "8 reps",
+      "t": "00:33"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "pecs",
+     "triceps",
+     "front deltoids"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "wall",
+     "none"
+    ]
+   }
+  ],
+  "warmup": [],
+  "level_benchmarks": [
+   "5 wall push-ups unlocks a knee push-up",
+   "8 push-ups unlocks an explosive push-up",
+   "5 clapping push-ups unlocks a chest-tap push-up"
+  ],
+  "notes": "Rep gates between rungs are the creator's numbers; chest-tap, hands-to-hip and triple-clap are not in the skill vocabulary."
+ },
+ {
+  "source": "gravitydefiancex-ig",
+  "id": "Dg9d7sQI43E",
+  "url": "https://www.instagram.com/p/Dg9d7sQI43E/",
+  "title": "Tilted elbow lever on parallettes, step-by-step tutorial",
+  "kind": "progression",
+  "relevant": true,
+  "skills": [
+   {
+    "skill": "Elbow Lever",
+    "path": "calisthenics",
+    "steps": [
+     {
+      "name": "Hands together, turned slightly",
+      "how": "Place the hands together on the floor and rotate them slightly outward.",
+      "target": null,
+      "t": "00:06"
+     },
+     {
+      "name": "Legs together, elbows under belly",
+      "how": "Keep legs together and set the elbows under the stomach.",
+      "target": null,
+      "t": "00:15"
+     },
+     {
+      "name": "Head up, lean forward",
+      "how": "Lift the head and lean forward until the feet lift.",
+      "target": "hold 5 s",
+      "t": "00:21"
+     },
+     {
+      "name": "Move to high parallettes",
+      "how": "Once comfortable on the floor, repeat on tall parallettes.",
+      "target": null,
+      "t": "00:29"
+     }
+    ],
+    "cues": [
+     "lift the head up",
+     "lean forward until the feet come off"
+    ],
+    "faults": [],
+    "muscles": [
+     "forearms",
+     "wrist flexors",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat",
+     "parallettes"
+    ]
+   },
+   {
+    "skill": "Tilted Elbow Lever",
+    "path": "calisthenics",
+    "steps": [
+     {
+      "name": "Turn grips 45 degrees outward",
+      "how": "On parallettes rotate the handles roughly 45 degrees outward.",
+      "target": "45 degrees",
+      "t": "00:35"
+     },
+     {
+      "name": "Tilt the handles upward",
+      "how": "Angle the parallette handles so they tilt up.",
+      "target": null,
+      "t": "00:38"
+     },
+     {
+      "name": "Squeeze hard and tuck elbows",
+      "how": "Squeeze the elbows in as hard as possible.",
+      "target": null,
+      "t": "00:42"
+     },
+     {
+      "name": "Lean forward",
+      "how": "Tuck the elbows in and lean forward to float.",
+      "target": null,
+      "t": "00:48"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "forearms",
+     "wrist flexors",
+     "obliques"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "Elbow Lever hold for 5 s"
+    ],
+    "safety": [],
+    "equipment": [
+     "parallettes"
+    ]
+   }
+  ],
+  "warmup": [],
+  "level_benchmarks": [],
+  "notes": "Tilted elbow lever uses angled parallettes; wording on screen says the 5 s hold gates the move to parallettes."
+ },
+ {
+  "source": "gravitydefiancex-ig",
+  "id": "Dg63TmKIA67",
+  "url": "https://www.instagram.com/p/Dg63TmKIA67/",
+  "title": "Learning the full push-up from a wall push-up",
+  "kind": "progression",
+  "relevant": true,
+  "skills": [
+   {
+    "skill": "Push-up",
+    "path": "calisthenics",
+    "steps": [
+     {
+      "name": "Wall push-up",
+      "how": "Start by pressing from a wall.",
+      "target": null,
+      "t": "00:06"
+     },
+     {
+      "name": "Incline push-up on chair or stool",
+      "how": "After 5 wall reps, move to an elevated chair or stool and squeeze the core.",
+      "target": "5 wall reps",
+      "t": "00:09"
+     },
+     {
+      "name": "Knee push-up",
+      "how": "After a first push-up from the elevated surface, remove it and work from the knees with hands shoulder-width and shoulders over the hands.",
+      "target": null,
+      "t": "00:18"
+     },
+     {
+      "name": "Slow negatives",
+      "how": "Push into the floor and only lower, slowly, with elbows tucked in.",
+      "target": null,
+      "t": "00:30"
+     },
+     {
+      "name": "Hold the bottom",
+      "how": "Engage core and glutes and pause at the bottom.",
+      "target": null,
+      "t": "00:41"
+     },
+     {
+      "name": "Full push-up",
+      "how": "After 5 strict knee reps the full push-up is ready.",
+      "target": "5 strict knee reps",
+      "t": "00:46"
+     }
+    ],
+    "cues": [
+     "shoulders above hands",
+     "push into the ground",
+     "keep elbows tucked",
+     "squeeze core and glutes"
+    ],
+    "faults": [],
+    "muscles": [
+     "pecs",
+     "triceps",
+     "front deltoids",
+     "rectus abdominis",
+     "glutes"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "wall",
+     "chair",
+     "none"
+    ]
+   }
+  ],
+  "warmup": [],
+  "level_benchmarks": [
+   "5 strict knee push-ups before attempting the full push-up"
+  ],
+  "notes": null
+ },
+ {
+  "source": "gravitydefiancex-ig",
+  "id": "Dg4f6yKoOCA",
+  "url": "https://www.instagram.com/p/Dg4f6yKoOCA/",
+  "title": "One-arm handstand tutorial from hands-on-floor position",
+  "kind": "progression",
+  "relevant": true,
+  "skills": [
+   {
+    "skill": "One-arm Handstand",
+    "path": "calisthenics",
+    "steps": [
+     {
+      "name": "Hands on floor, arms straight",
+      "how": "Place hands on the floor with straight arms, shoulders above hands and fingers spread.",
+      "target": null,
+      "t": "00:08"
+     },
+     {
+      "name": "Knees off the floor",
+      "how": "Lift the knees from the floor into a piked position.",
+      "target": null,
+      "t": "00:25"
+     },
+     {
+      "name": "Practise bailing out",
+      "how": "Rehearse exits to remove the fear.",
+      "target": null,
+      "t": "00:29"
+     },
+     {
+      "name": "Hips high, kick hips up",
+      "how": "Start with hips high and kick up.",
+      "target": null,
+      "t": "00:33"
+     },
+     {
+      "name": "Find balance",
+      "how": "Find balance over both hands.",
+      "target": null,
+      "t": "00:39"
+     },
+     {
+      "name": "Shift weight to one side",
+      "how": "Move weight onto the working hand.",
+      "target": null,
+      "t": "00:42"
+     },
+     {
+      "name": "Fingertip assist",
+      "how": "Keep the free hand on its fingertips to assist.",
+      "target": null,
+      "t": "00:45"
+     },
+     {
+      "name": "Finger taps",
+      "how": "Do 10 finger taps with the assisting hand.",
+      "target": "10 taps",
+      "t": "00:48"
+     }
+    ],
+    "cues": [
+     "shoulders above hands",
+     "spread fingers",
+     "hips high before kicking"
+    ],
+    "faults": [],
+    "muscles": [
+     "forearms",
+     "side deltoids",
+     "obliques"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "freestanding handstand"
+    ],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   }
+  ],
+  "warmup": [],
+  "level_benchmarks": [],
+  "notes": "Ending text claims the full one-arm handstand follows once 10 finger taps are done."
+ },
+ {
+  "source": "gravitydefiancex-ig",
+  "id": "Dg16PjDoNV2",
+  "url": "https://www.instagram.com/p/Dg16PjDoNV2/",
+  "title": "Elbow stand tutorial from plank position",
+  "kind": "progression",
+  "relevant": true,
+  "skills": [
+   {
+    "skill": "Elbow Stand",
+    "path": "calisthenics",
+    "steps": [
+     {
+      "name": "Hands shoulder width, forearms up",
+      "how": "Place hands shoulder-width and bend the elbows to 90 degrees with forearms on the floor.",
+      "target": "90 degrees",
+      "t": "00:07"
+     },
+     {
+      "name": "Plank on forearms, walk feet closer",
+      "how": "Get into plank position and walk the feet closer, head in the centre.",
+      "target": null,
+      "t": "00:17"
+     },
+     {
+      "name": "Practise bailing out",
+      "how": "Practise exiting first to remove fear.",
+      "target": null,
+      "t": "00:29"
+     },
+     {
+      "name": "Hips high, one leg high",
+      "how": "Lift the hips, then raise one leg high.",
+      "target": null,
+      "t": "00:34"
+     },
+     {
+      "name": "Small kick, press fingers to balance",
+      "how": "Add a small kick from the other leg and press fingers into the floor for balance.",
+      "target": null,
+      "t": "00:41"
+     },
+     {
+      "name": "Legs together",
+      "how": "Bring both legs together overhead.",
+      "target": null,
+      "t": "00:48"
+     }
+    ],
+    "cues": [
+     "head in the centre",
+     "press fingers to balance"
+    ],
+    "faults": [],
+    "muscles": [
+     "triceps",
+     "front deltoids",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   }
+  ],
+  "warmup": [],
+  "level_benchmarks": [],
+  "notes": "Elbow stand here is a forearm-on-floor inversion; closest vocabulary match is Elbow Stand."
+ },
+ {
+  "source": "gravitydefiancex-ig",
+  "id": "DgzKCOfIC4V",
+  "url": "https://www.instagram.com/p/DgzKCOfIC4V/",
+  "title": "Push-up to clapping handstand push-up ladder",
+  "kind": "progression",
+  "relevant": true,
+  "skills": [
+   {
+    "skill": "Wall Handstand Push-up",
+    "path": "calisthenics",
+    "steps": [
+     {
+      "name": "Wall push-up to incline push-up",
+      "how": "10 wall push-ups unlocks one incline push-up.",
+      "target": "10 reps",
+      "t": "00:00"
+     },
+     {
+      "name": "Incline to negative push-up",
+      "how": "8 incline push-ups unlocks one negative push-up.",
+      "target": "8 reps",
+      "t": "00:04"
+     },
+     {
+      "name": "Negative to full push-up",
+      "how": "6 negative push-ups unlocks one push-up.",
+      "target": "6 reps",
+      "t": "00:08"
+     },
+     {
+      "name": "Push-up to pike push-up",
+      "how": "12 push-ups unlocks one pike push-up.",
+      "target": "12 reps",
+      "t": "00:13"
+     },
+     {
+      "name": "Pike to floating pike push-up",
+      "how": "8 pike push-ups unlocks one floating (elevated) pike push-up.",
+      "target": "8 reps",
+      "t": "00:16"
+     },
+     {
+      "name": "Floating pike to press to handstand",
+      "how": "6 floating pike push-ups unlocks one press to handstand.",
+      "target": "6 reps",
+      "t": "00:21"
+     },
+     {
+      "name": "Press to handstand to handstand push-up",
+      "how": "4 presses to handstand twice unlocks one handstand push-up.",
+      "target": "2 x 4 presses",
+      "t": "00:26"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "triceps",
+     "upper chest"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "wall",
+     "none"
+    ]
+   },
+   {
+    "skill": "Clapping Handstand Push-up",
+    "path": "calisthenics",
+    "steps": [
+     {
+      "name": "Handstand push-ups to clapping handstand push-up",
+      "how": "10 handstand push-ups unlocks a clapping handstand push-up.",
+      "target": "10 reps",
+      "t": "00:31"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "triceps"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "10 handstand push-ups"
+    ],
+    "safety": [],
+    "equipment": [
+     "wall"
+    ]
+   }
+  ],
+  "warmup": [],
+  "level_benchmarks": [
+   "10 wall push-ups = start incline",
+   "12 push-ups = start pike",
+   "10 handstand push-ups = clap"
+  ],
+  "notes": "Negative push-up, floating pike push-up are the creator's labels."
+ },
+ {
+  "source": "gravitydefiancex-ig",
+  "id": "DgwnrLmI5y4",
+  "url": "https://www.instagram.com/p/DgwnrLmI5y4/",
+  "title": "One-arm elbow lever tutorial",
+  "kind": "progression",
+  "relevant": true,
+  "skills": [
+   {
+    "skill": "One-arm Elbow Lever",
+    "path": "calisthenics",
+    "steps": [
+     {
+      "name": "Hands together, spread fingers, arms straight",
+      "how": "Start with hands together, fingers spread and arms straight, legs in a straddle.",
+      "target": null,
+      "t": "00:07"
+     },
+     {
+      "name": "Turn one hand",
+      "how": "Rotate one hand, squeeze the core fully, and place the other hand in front.",
+      "target": null,
+      "t": "00:20"
+     },
+     {
+      "name": "Elbow under belly, lean forward",
+      "how": "Set the working elbow under the stomach and lean forward.",
+      "target": null,
+      "t": "00:30"
+     },
+     {
+      "name": "Assist with fingertips, legs together",
+      "how": "Keep the assisting hand on its fingertips and bring the legs together.",
+      "target": null,
+      "t": "00:37"
+     },
+     {
+      "name": "Lean more, remove assist",
+      "how": "Lean further forward, then lift the assisting hand off.",
+      "target": null,
+      "t": "00:43"
+     }
+    ],
+    "cues": [
+     "squeeze the core fully",
+     "elbow under the stomach"
+    ],
+    "faults": [],
+    "muscles": [
+     "forearms",
+     "wrist flexors",
+     "obliques",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "Elbow Lever"
+    ],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   }
+  ],
+  "warmup": [],
+  "level_benchmarks": [],
+  "notes": null
+ },
+ {
+  "source": "gravitydefiancex-ig",
+  "id": "DguAWBYolhN",
+  "url": "https://www.instagram.com/p/DguAWBYolhN/",
+  "title": "L-sit tutorial using stacked books",
+  "kind": "progression",
+  "relevant": true,
+  "skills": [
+   {
+    "skill": "L-sit",
+    "path": "calisthenics",
+    "steps": [
+     {
+      "name": "Hands on a few books",
+      "how": "Put hands shoulder-width on stacked books.",
+      "target": null,
+      "t": "00:07"
+     },
+     {
+      "name": "Sit, arms straight, tuck both legs",
+      "how": "Sit with straight arms and tuck both legs.",
+      "target": null,
+      "t": "00:14"
+     },
+     {
+      "name": "Push into ground, lift one leg",
+      "how": "Press down strongly and lift one leg alone.",
+      "target": null,
+      "t": "00:22"
+     },
+     {
+      "name": "Straighten the leg",
+      "how": "Straighten the lifted leg, then lift and straighten the other.",
+      "target": null,
+      "t": "00:31"
+     },
+     {
+      "name": "Remove 2 books, hold 5 s again",
+      "how": "Take two books away and rebuild a 5 s hold.",
+      "target": "5 s",
+      "t": "00:39"
+     },
+     {
+      "name": "Remove all assistance",
+      "how": "Take away every book, press harder into the floor.",
+      "target": null,
+      "t": "00:46"
+     }
+    ],
+    "cues": [
+     "push into the ground",
+     "straight arms"
+    ],
+    "faults": [],
+    "muscles": [
+     "hip flexors",
+     "rectus abdominis",
+     "triceps",
+     "quads"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   }
+  ],
+  "warmup": [],
+  "level_benchmarks": [],
+  "notes": null
+ },
+ {
+  "source": "gravitydefiancex-ig",
+  "id": "DgrbqEdI4WQ",
+  "url": "https://www.instagram.com/p/DgrbqEdI4WQ/",
+  "title": "One-arm push-up ladder from 20 s plank",
+  "kind": "progression",
+  "relevant": true,
+  "skills": [
+   {
+    "skill": "One-arm Push-up",
+    "path": "calisthenics",
+    "steps": [
+     {
+      "name": "Hold push-up position",
+      "how": "Hold 20 seconds to unlock an incline push-up.",
+      "target": "20 s",
+      "t": "00:00"
+     },
+     {
+      "name": "Incline push-up",
+      "how": "8 reps unlocks a knee push-up.",
+      "target": "8 reps",
+      "t": "00:05"
+     },
+     {
+      "name": "Knee push-up",
+      "how": "10 reps unlocks a negative push-up.",
+      "target": "10 reps",
+      "t": "00:09"
+     },
+     {
+      "name": "Negative push-up",
+      "how": "5 reps unlocks a push-up.",
+      "target": "5 reps",
+      "t": "00:13"
+     },
+     {
+      "name": "Push-up",
+      "how": "6 reps unlocks a diamond push-up.",
+      "target": "6 reps",
+      "t": "00:16"
+     },
+     {
+      "name": "Diamond push-up",
+      "how": "8 reps unlocks an archer push-up.",
+      "target": "8 reps",
+      "t": "00:20"
+     },
+     {
+      "name": "Archer push-up",
+      "how": "6 per arm unlocks an assisted one-arm push-up.",
+      "target": "6 per arm",
+      "t": "00:23"
+     },
+     {
+      "name": "Assisted one-arm push-up",
+      "how": "4 reps unlocks the one-arm push-up.",
+      "target": "4 reps",
+      "t": "00:28"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "pecs",
+     "triceps",
+     "front deltoids",
+     "obliques"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   }
+  ],
+  "warmup": [],
+  "level_benchmarks": [
+   "20 s plank unlocks incline push-up",
+   "6 archer push-ups per arm unlock an assisted one-arm push-up"
+  ],
+  "notes": null
+ },
+ {
+  "source": "gravitydefiancex-ig",
+  "id": "Dgo25I5IDYA",
+  "url": "https://www.instagram.com/p/Dgo25I5IDYA/",
+  "title": "Press to handstand tutorial from push-up position",
+  "kind": "progression",
+  "relevant": true,
+  "skills": [
+   {
+    "skill": "Press to Handstand",
+    "path": "calisthenics",
+    "steps": [
+     {
+      "name": "Hands shoulder width, fingers spread",
+      "how": "Set hands shoulder-width apart with spread fingers.",
+      "target": null,
+      "t": "00:08"
+     },
+     {
+      "name": "Push-up position, arms straight",
+      "how": "Hold push-up position and keep the arms straight.",
+      "target": null,
+      "t": "00:16"
+     },
+     {
+      "name": "Walk feet up",
+      "how": "Walk feet closer; practise with one hand forward to remove fear.",
+      "target": null,
+      "t": "00:23"
+     },
+     {
+      "name": "Lift hips, shoulders lean forward",
+      "how": "Raise the hips and lean shoulders forward over the hands.",
+      "target": null,
+      "t": "00:31"
+     },
+     {
+      "name": "Swing legs for momentum",
+      "how": "Swing the legs fast for momentum to find the line.",
+      "target": null,
+      "t": "00:39"
+     },
+     {
+      "name": "Slow it down",
+      "how": "Once consistent, slow the movement to a real press.",
+      "target": null,
+      "t": "00:48"
+     }
+    ],
+    "cues": [
+     "shoulders over hands",
+     "arms straight"
+    ],
+    "faults": [
+     {
+      "fault": "fear of falling when hands are forward",
+      "why": "weight over hands feels unstable",
+      "fix": [
+       "practise with one hand forward to remove the fear"
+      ]
+     }
+    ],
+    "muscles": [
+     "front deltoids",
+     "rectus abdominis",
+     "hip flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   }
+  ],
+  "warmup": [],
+  "level_benchmarks": [],
+  "notes": null
+ },
+ {
+  "source": "gravitydefiancex-ig",
+  "id": "DgmbrzloRmc",
+  "url": "https://www.instagram.com/p/DgmbrzloRmc/",
+  "title": "Baki pose tutorial with finger assist",
+  "kind": "progression",
+  "relevant": true,
+  "skills": [
+   {
+    "skill": "Baki Pose",
+    "path": "calisthenics",
+    "steps": [
+     {
+      "name": "Arms straight, hands shoulder width",
+      "how": "Spread fingers, straight arms, hands shoulder-width, knees off floor.",
+      "target": null,
+      "t": "00:07"
+     },
+     {
+      "name": "Legs sideways",
+      "how": "Turn legs sideways and bend arms slightly.",
+      "target": null,
+      "t": "00:18"
+     },
+     {
+      "name": "Knees on elbows, feet forward",
+      "how": "Place knees on the elbows and bring feet forward.",
+      "target": null,
+      "t": "00:24"
+     },
+     {
+      "name": "Push into ground, feet off floor",
+      "how": "Press into the floor until the feet leave it.",
+      "target": null,
+      "t": "00:30"
+     },
+     {
+      "name": "Fingertips assist",
+      "how": "Lift down to fingertips, then a single finger.",
+      "target": null,
+      "t": "00:37"
+     },
+     {
+      "name": "Finger taps",
+      "how": "Aim for 5 finger taps before removing.",
+      "target": "5 taps",
+      "t": "00:46"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "forearms",
+     "rectus abdominis",
+     "obliques"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "Crow Pose"
+    ],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   }
+  ],
+  "warmup": [],
+  "level_benchmarks": [],
+  "notes": "Baki pose is a sideways crow-like balance with fingertip or one-finger assist; the exact variation could not be confirmed from the frames."
+ },
+ {
+  "source": "gravitydefiancex-ig",
+  "id": "Dgj8bvBM8-k",
+  "url": "https://www.instagram.com/p/Dgj8bvBM8-k/",
+  "title": "One-arm handstand on a Bosu ball, short tutorial",
+  "kind": "progression",
+  "relevant": true,
+  "skills": [
+   {
+    "skill": "One-arm Handstand",
+    "path": "calisthenics",
+    "steps": [
+     {
+      "name": "Hand in the middle",
+      "how": "Make sure the hand sits in the middle.",
+      "target": null,
+      "t": "00:08"
+     },
+     {
+      "name": "Hips high, lift one leg",
+      "how": "Start with hips high, lift one leg and kick with the other.",
+      "target": null,
+      "t": "00:11"
+     },
+     {
+      "name": "Legs together, find balance",
+      "how": "Bring legs together and find balance.",
+      "target": null,
+      "t": "00:17"
+     },
+     {
+      "name": "Straddle, lean to one side",
+      "how": "Straddle the legs and lean sideways.",
+      "target": null,
+      "t": "00:21"
+     },
+     {
+      "name": "Fingertip assist then remove",
+      "how": "Use a fingertip assist, then take the hand away.",
+      "target": null,
+      "t": "00:25"
+     }
+    ],
+    "cues": [
+     "hand in the middle"
+    ],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   }
+  ],
+  "warmup": [],
+  "level_benchmarks": [],
+  "notes": "Creator quotes a personal best hold of 12 s on the Bosu."
+ },
+ {
+  "source": "gravitydefiancex-ig",
+  "id": "DghKVd2IvFd",
+  "url": "https://www.instagram.com/p/DghKVd2IvFd/",
+  "title": "Bent-arm planche tutorial",
+  "kind": "progression",
+  "relevant": true,
+  "skills": [
+   {
+    "skill": "Bent-arm Planche",
+    "path": "calisthenics",
+    "steps": [
+     {
+      "name": "Turn wrists 45 degrees",
+      "how": "Rotate the hands 45 degrees outward and lift the knees.",
+      "target": "45 degrees",
+      "t": "00:08"
+     },
+     {
+      "name": "Bend arms, shoulders back",
+      "how": "Bend the arms, pull shoulders back and push into the ground.",
+      "target": null,
+      "t": "00:11"
+     },
+     {
+      "name": "Tuck knees, hold 5 s",
+      "how": "Tuck knees and hold 5 s.",
+      "target": "5 s",
+      "t": "00:17"
+     },
+     {
+      "name": "Straddle legs, lean forward",
+      "how": "Straddle the legs, lean forward.",
+      "target": null,
+      "t": "00:22"
+     },
+     {
+      "name": "Legs together, lean more",
+      "how": "Bring legs together and lean further.",
+      "target": null,
+      "t": "00:28"
+     }
+    ],
+    "cues": [
+     "pull shoulders back",
+     "push into the ground"
+    ],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "wrist flexors",
+     "rectus abdominis",
+     "pecs"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   }
+  ],
+  "warmup": [],
+  "level_benchmarks": [],
+  "notes": null
+ },
+ {
+  "source": "gravitydefiancex-ig",
+  "id": "DgekM7uIEJ1",
+  "url": "https://www.instagram.com/p/DgekM7uIEJ1/",
+  "title": "12 tips for easier handstand training",
+  "kind": "tips",
+  "relevant": true,
+  "skills": [
+   {
+    "skill": "Freestanding Handstand",
+    "path": "calisthenics",
+    "steps": [],
+    "cues": [
+     "spread fingers fully (00:08)",
+     "do not skip wall progressions (00:11)",
+     "start with hips high before kicking up (00:15)",
+     "claw the fingers for a stronger grip (00:20)",
+     "look between the hands instead of in front (00:24)",
+     "keep arms completely straight (00:29)",
+     "once balanced, bring legs together to reduce momentum (00:32)",
+     "warm up the wrists first (00:37)",
+     "film sets from the side to check alignment (00:43)",
+     "practise bailing out to remove fear (00:48)",
+     "push into the ground (00:53)"
+    ],
+    "faults": [
+     {
+      "fault": "fear of kicking up",
+      "why": "fear of falling",
+      "fix": [
+       "practise bailing out"
+      ]
+     },
+     {
+      "fault": "overbalancing with legs apart",
+      "why": "excess momentum",
+      "fix": [
+       "bring legs together after balance"
+      ]
+     }
+    ],
+    "muscles": [
+     "forearms",
+     "front deltoids",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "warm up wrists first"
+    ],
+    "equipment": [
+     "wall",
+     "floor-mat"
+    ]
+   }
+  ],
+  "warmup": [
+   "wrist warm-up"
+  ],
+  "level_benchmarks": [],
+  "notes": "Twelve numbered tips; the last one is a follow request."
+ },
+ {
+  "source": "gravitydefiancex-ig",
+  "id": "Dgb_y2eow0v",
+  "url": "https://www.instagram.com/p/Dgb_y2eow0v/",
+  "title": "Comedy skit promoting daily calisthenics tutorials",
+  "kind": "other",
+  "relevant": false,
+  "notes": "Skit showing handstand variations including one-arm; no instruction."
+ },
+ {
+  "source": "gravitydefiancex-ig",
+  "id": "DgZZWHjonoK",
+  "url": "https://www.instagram.com/p/DgZZWHjonoK/",
+  "title": "Tuck planche tutorial (part 2)",
+  "kind": "progression",
+  "relevant": true,
+  "skills": [
+   {
+    "skill": "Tuck Planche",
+    "path": "calisthenics",
+    "steps": [
+     {
+      "name": "High plank, tuck knees in",
+      "how": "Start in high plank and tuck the knees in.",
+      "target": null,
+      "t": "00:07"
+     },
+     {
+      "name": "Fingers spread, arms straight, hands 45 degrees out",
+      "how": "Spread fingers, straighten arms, turn hands 45 degrees outward.",
+      "target": "45 degrees",
+      "t": "00:13"
+     },
+     {
+      "name": "Pull shoulders back, push into ground",
+      "how": "Pull shoulders back, push into ground, engage core and glutes.",
+      "target": null,
+      "t": "00:27"
+     },
+     {
+      "name": "Lean forward slightly",
+      "how": "Lean forward slightly to float the feet.",
+      "target": null,
+      "t": "00:34"
+     }
+    ],
+    "cues": [
+     "warm up 5 minutes first",
+     "engage core and glutes"
+    ],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "wrist flexors",
+     "rectus abdominis",
+     "glutes"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "warm up for 5 minutes first"
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   }
+  ],
+  "warmup": [
+   "5 minutes"
+  ],
+  "level_benchmarks": [],
+  "notes": null
+ },
+ {
+  "source": "gravitydefiancex-ig",
+  "id": "DgW1143ocFn",
+  "url": "https://www.instagram.com/p/DgW1143ocFn/",
+  "title": "One-arm handstand tutorial (part 1)",
+  "kind": "progression",
+  "relevant": true,
+  "skills": [
+   {
+    "skill": "One-arm Handstand",
+    "path": "calisthenics",
+    "steps": [
+     {
+      "name": "Hands shoulder width, hips high",
+      "how": "Spread fingers, lift hips high with straight arms.",
+      "target": null,
+      "t": "00:07"
+     },
+     {
+      "name": "One leg high, small kick",
+      "how": "Raise one leg and kick with the other.",
+      "target": null,
+      "t": "00:15"
+     },
+     {
+      "name": "Legs together, lean to one side",
+      "how": "Bring legs together and lean to one side.",
+      "target": null,
+      "t": "00:20"
+     },
+     {
+      "name": "Straddle, fingertip assist",
+      "how": "Straddle the legs and assist with 3 fingers, then 1 fingertip.",
+      "target": "3 fingers then 1",
+      "t": "00:26"
+     },
+     {
+      "name": "Push into ground, small finger taps",
+      "how": "Practise small taps.",
+      "target": null,
+      "t": "00:38"
+     }
+    ],
+    "cues": [
+     "push into the ground"
+    ],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   }
+  ],
+  "warmup": [],
+  "level_benchmarks": [],
+  "notes": null
+ },
+ {
+  "source": "gravitydefiancex-ig",
+  "id": "DgUg16fotA5",
+  "url": "https://www.instagram.com/p/DgUg16fotA5/",
+  "title": "Five skills ranked by looks versus actual difficulty",
+  "kind": "tips",
+  "relevant": true,
+  "skills": [
+   {
+    "skill": "Elbow Lever",
+    "path": "calisthenics",
+    "steps": [],
+    "cues": [
+     "rated looks 7/10, actual difficulty 2/10"
+    ],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "skill": "Crow Pose",
+    "path": "calisthenics",
+    "steps": [],
+    "cues": [
+     "rated looks 4/10, actual difficulty 1/10"
+    ],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "skill": "L-sit",
+    "path": "calisthenics",
+    "steps": [],
+    "cues": [
+     "rated looks 6/10, actual difficulty 3/10"
+    ],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "skill": "Freestanding Handstand",
+    "path": "calisthenics",
+    "steps": [],
+    "cues": [
+     "rated looks 8/10, actual difficulty 6/10"
+    ],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "skill": "One-arm Handstand",
+    "path": "calisthenics",
+    "steps": [],
+    "cues": [
+     "rated looks 10/10, actual difficulty 8/10"
+    ],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   }
+  ],
+  "warmup": [],
+  "level_benchmarks": [],
+  "notes": "Creator's personal ratings out of 10."
+ },
+ {
+  "source": "gravitydefiancex-ig",
+  "id": "DgRw5wlIENv",
+  "url": "https://www.instagram.com/p/DgRw5wlIENv/",
+  "title": "Personal transformation story ending with one-arm handstand",
+  "kind": "transformation",
+  "relevant": false,
+  "notes": "Story told in on-screen text; no technique taught."
+ },
+ {
+  "source": "gravitydefiancex-ig",
+  "id": "DgPGb41IqHC",
+  "url": "https://www.instagram.com/p/DgPGb41IqHC/",
+  "title": "Handstand variations part 4: fingertip, parallette and wide handstands",
+  "kind": "progression",
+  "relevant": true,
+  "skills": [
+   {
+    "skill": "Fingertip Handstand",
+    "path": "calisthenics",
+    "steps": [
+     {
+      "name": "Fingertip push-ups",
+      "how": "Build strength with fingertip push-ups.",
+      "target": null,
+      "t": "00:09"
+     },
+     {
+      "name": "Crow pose to balance",
+      "how": "Hold crow pose 15 s to learn balance.",
+      "target": "15 s",
+      "t": "00:12"
+     },
+     {
+      "name": "Freestanding attempts",
+      "how": "Try freestanding attempts.",
+      "target": null,
+      "t": "00:17"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "skill": "Parallette Handstand",
+    "path": "calisthenics",
+    "steps": [
+     {
+      "name": "Crow pose 20 s",
+      "how": "Hold crow pose to understand balance.",
+      "target": "20 s",
+      "t": "00:23"
+     },
+     {
+      "name": "Hips high, one leg up",
+      "how": "Keep hips as high as possible, one leg high.",
+      "target": null,
+      "t": "00:25"
+     },
+     {
+      "name": "Small kick, legs together",
+      "how": "Kick from the other leg, bring legs together.",
+      "target": null,
+      "t": "00:31"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "parallettes"
+    ]
+   },
+   {
+    "skill": "Wide Handstand",
+    "path": "calisthenics",
+    "steps": [
+     {
+      "name": "Normal handstand first",
+      "how": "Hold a normal handstand 30 s first.",
+      "target": "30 s",
+      "t": "00:41"
+     },
+     {
+      "name": "Wide planks, wrists forward",
+      "how": "Practise wide planks and turn wrists forward.",
+      "target": null,
+      "t": "00:44"
+     },
+     {
+      "name": "Hips above hands, kick up",
+      "how": "Keep hips above hands then kick up and push into ground.",
+      "target": null,
+      "t": "00:50"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   }
+  ],
+  "warmup": [],
+  "level_benchmarks": [],
+  "notes": null
+ },
+ {
+  "source": "gravitydefiancex-ig",
+  "id": "DgMlJobIYcn",
+  "url": "https://www.instagram.com/p/DgMlJobIYcn/",
+  "title": "Handstand variations part 3: Bosu, bent-arm and diamond handstands",
+  "kind": "progression",
+  "relevant": true,
+  "skills": [
+   {
+    "skill": "Bosu Handstand",
+    "path": "calisthenics",
+    "steps": [
+     {
+      "name": "Hands wide",
+      "how": "Hands as wide as possible on the Bosu.",
+      "target": null,
+      "t": "00:09"
+     },
+     {
+      "name": "One leg up, shift weight",
+      "how": "Raise one leg, shift weight to other side, small kick.",
+      "target": null,
+      "t": "00:12"
+     },
+     {
+      "name": "Legs together",
+      "how": "Bring legs together.",
+      "target": null,
+      "t": "00:17"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "skill": "Bent-arm Handstand",
+    "path": "calisthenics",
+    "steps": [
+     {
+      "name": "Into pike, bend arms forward",
+      "how": "Pike, bend arms forward, lift hips to float.",
+      "target": null,
+      "t": "00:24"
+     },
+     {
+      "name": "Raise legs until vertical",
+      "how": "Raise legs until vertical.",
+      "target": null,
+      "t": "00:31"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "skill": "Diamond Handstand",
+    "path": "calisthenics",
+    "steps": [
+     {
+      "name": "Diamond grip",
+      "how": "Hands into diamond grip with arms straight.",
+      "target": null,
+      "t": "00:38"
+     },
+     {
+      "name": "Push into ground, small kick",
+      "how": "Push high, small kick, legs together.",
+      "target": null,
+      "t": "00:45"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   }
+  ],
+  "warmup": [],
+  "level_benchmarks": [],
+  "notes": null
+ },
+ {
+  "source": "gravitydefiancex-ig",
+  "id": "DgKAhv9oT1O",
+  "url": "https://www.instagram.com/p/DgKAhv9oT1O/",
+  "title": "Handstand variations part 2: elbow stand, straddle and candlestick one-arm",
+  "kind": "progression",
+  "relevant": true,
+  "skills": [
+   {
+    "skill": "Elbow Stand",
+    "path": "calisthenics",
+    "steps": [
+     {
+      "name": "Lift hips from plank",
+      "how": "Raise hips from plank, one leg up as high as possible.",
+      "target": null,
+      "t": "00:09"
+     },
+     {
+      "name": "Small kick, legs together",
+      "how": "Small kick, then legs together.",
+      "target": null,
+      "t": "00:14"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "skill": "Straddle Handstand",
+    "path": "calisthenics",
+    "steps": [
+     {
+      "name": "Claw fingers, normal kickups",
+      "how": "Claw fingers for grip, practise normal kickups.",
+      "target": null,
+      "t": "00:23"
+     },
+     {
+      "name": "Consistent 5 s holds then straddle slowly",
+      "how": "Reach consistent 5 s holds, then straddle legs slowly.",
+      "target": "5 s",
+      "t": "00:30"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "skill": "Candlestick One-arm Handstand",
+    "path": "calisthenics",
+    "steps": [
+     {
+      "name": "Lean and shift weight to one side",
+      "how": "Lean and shift weight to one side.",
+      "target": null,
+      "t": "00:38"
+     },
+     {
+      "name": "Assist hand on fingertips",
+      "how": "Assisting hand on fingertips, push high into the ground, practise lifting hand to hip.",
+      "target": null,
+      "t": "00:42"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   }
+  ],
+  "warmup": [],
+  "level_benchmarks": [],
+  "notes": null
+ },
+ {
+  "source": "gravitydefiancex-ig",
+  "id": "DgHX0D_IfYB",
+  "url": "https://www.instagram.com/p/DgHX0D_IfYB/",
+  "title": "Handstand variations part 1: normal, one-arm and scorpion handstands",
+  "kind": "progression",
+  "relevant": true,
+  "skills": [
+   {
+    "skill": "Wall Handstand",
+    "path": "calisthenics",
+    "steps": [
+     {
+      "name": "Get used to being upside down on the wall",
+      "how": "Spend time inverted on the wall and learn bailing out.",
+      "target": null,
+      "t": "00:09"
+     },
+     {
+      "name": "Practise attempts",
+      "how": "Keep practising attempts.",
+      "target": null,
+      "t": "00:16"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "wall"
+    ]
+   },
+   {
+    "skill": "One-arm Handstand",
+    "path": "calisthenics",
+    "steps": [
+     {
+      "name": "Lean to one side",
+      "how": "Lean to one side, other hand on fingertips, then 1 finger.",
+      "target": null,
+      "t": "00:22"
+     },
+     {
+      "name": "Practise attempts",
+      "how": "Practise attempts.",
+      "target": null,
+      "t": "00:30"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "skill": "Scorpion Handstand",
+    "path": "calisthenics",
+    "steps": [
+     {
+      "name": "Bridge for mobility",
+      "how": "Use bridge to improve mobility.",
+      "target": null,
+      "t": "00:37"
+     },
+     {
+      "name": "Bend legs at handstand",
+      "how": "Bend legs while in handstand.",
+      "target": null,
+      "t": "00:40"
+     },
+     {
+      "name": "Relax core and lean back",
+      "how": "Relax the core and lean back.",
+      "target": null,
+      "t": "00:44"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   }
+  ],
+  "warmup": [],
+  "level_benchmarks": [],
+  "notes": null
+ },
+ {
+  "source": "gravitydefiancex-ig",
+  "id": "DgEyvgLowIc",
+  "url": "https://www.instagram.com/p/DgEyvgLowIc/",
+  "title": "Frog stand tutorial using a pillow",
+  "kind": "progression",
+  "relevant": true,
+  "skills": [
+   {
+    "skill": "Frog Stand",
+    "path": "calisthenics",
+    "steps": [
+     {
+      "name": "Pillow in front",
+      "how": "Place a pillow in front, hands shoulder-width.",
+      "target": null,
+      "t": "00:07"
+     },
+     {
+      "name": "High tuck, bend arms slightly",
+      "how": "High tuck position with slightly bent arms.",
+      "target": null,
+      "t": "00:12"
+     },
+     {
+      "name": "Inner thighs on elbows",
+      "how": "Rest inner thighs on elbows, head on pillow.",
+      "target": null,
+      "t": "00:17"
+     },
+     {
+      "name": "Lift feet, head up",
+      "how": "Lift feet and raise head.",
+      "target": null,
+      "t": "00:23"
+     },
+     {
+      "name": "Remove pillow",
+      "how": "Take the pillow away.",
+      "target": null,
+      "t": "00:27"
+     }
+    ],
+    "cues": [
+     "inner thighs on elbows"
+    ],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   }
+  ],
+  "warmup": [],
+  "level_benchmarks": [],
+  "notes": null
+ },
+ {
+  "source": "gravitydefiancex-ig",
+  "id": "DgCcG1HM8hX",
+  "url": "https://www.instagram.com/p/DgCcG1HM8hX/",
+  "title": "Motivational reel: if you can do a wall push-up, a squat or a plank, you are ahead",
+  "kind": "motivation",
+  "relevant": false,
+  "notes": "Mentions 1 wall push-up, a bodyweight squat and a 10 second plank as starting points; no instruction."
+ },
+ {
+  "source": "gravitydefiancex-ig",
+  "id": "Df_kgoyo2F2",
+  "url": "https://www.instagram.com/p/Df_kgoyo2F2/",
+  "title": "Two weighted exercises for strength: pull-ups and dips",
+  "kind": "tips",
+  "relevant": true,
+  "skills": [
+   {
+    "skill": "Pull-up",
+    "path": "calisthenics",
+    "steps": [],
+    "cues": [
+     "weighted pull-ups listed among the most effective strength builders"
+    ],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar",
+     "weights"
+    ]
+   },
+   {
+    "skill": "Dip",
+    "path": "calisthenics",
+    "steps": [],
+    "cues": [
+     "weighted dips listed among the most effective strength builders"
+    ],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "dip-bars",
+     "weights"
+    ]
+   }
+  ],
+  "warmup": [],
+  "level_benchmarks": [],
+  "notes": "Creator picks weighted pull-ups and weighted dips as the two lifts that built his strength; no doses."
+ },
+ {
+  "source": "gravitydefiancex-ig",
+  "id": "Df9EUyrO5rF",
+  "url": "https://www.instagram.com/p/Df9EUyrO5rF/",
+  "title": "Elbow lever tutorial using a pillow",
+  "kind": "progression",
+  "relevant": true,
+  "skills": [
+   {
+    "skill": "Elbow Lever",
+    "path": "calisthenics",
+    "steps": [
+     {
+      "name": "Push-up position, hands together",
+      "how": "Hands close together and wrists turned around.",
+      "target": null,
+      "t": "00:09"
+     },
+     {
+      "name": "Pillow in front, head into pillow",
+      "how": "Place a pillow and lower the head in, then lift the head.",
+      "target": null,
+      "t": "00:15"
+     },
+     {
+      "name": "Remove pillow, toe taps",
+      "how": "Remove pillow, do 10 toe taps.",
+      "target": "10 toe taps",
+      "t": "00:21"
+     },
+     {
+      "name": "Lean forward",
+      "how": "Lean forward.",
+      "target": null,
+      "t": "00:26"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   }
+  ],
+  "warmup": [],
+  "level_benchmarks": [],
+  "notes": null
+ }
+]

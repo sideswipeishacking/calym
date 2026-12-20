@@ -1,0 +1,307 @@
+.pathpage {
+  position: relative;
+}
+
+.pathpage__map {
+  position: relative;
+  height: calc(100dvh - var(--nav-h));
+  min-height: 520px;
+}
+.pathpage__hint {
+  position: absolute;
+  left: 50%;
+  bottom: var(--s-4);
+  transform: translateX(-50%);
+  font-size: var(--t-xs);
+  color: var(--ink-4);
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+/* HUD readout, floating over the map */
+.pathpage__hud {
+  position: absolute;
+  z-index: 5;
+  top: var(--s-4);
+  left: var(--s-4);
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: var(--s-2) var(--s-5);
+  width: min(360px, calc(100% - 2 * var(--s-4)));
+  padding: var(--s-4) var(--s-5);
+}
+.pathpage__rank {
+  display: grid;
+}
+.pathpage__name {
+  font-size: var(--t-xs);
+  color: var(--path);
+}
+.pathpage__title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: var(--t-xl);
+  line-height: 1.1;
+  font-variation-settings: 'wdth' 110;
+}
+.pathpage__lvl {
+  display: grid;
+  justify-items: end;
+  align-content: start;
+}
+.pathpage__lvl-n {
+  font-size: var(--t-3xl);
+  font-weight: 600;
+  line-height: 0.9;
+  color: var(--path);
+  text-shadow: 0 0 18px var(--path-glow);
+}
+.pathpage__lvl-l {
+  font-size: var(--t-xs);
+  color: var(--ink-3);
+}
+.pathpage__xp {
+  grid-column: 1 / -1;
+  display: grid;
+  gap: 6px;
+  font-size: 11px;
+  color: var(--ink-3);
+}
+.pathpage__xpbar {
+  height: 3px;
+  background: var(--space-3);
+}
+.pathpage__xpbar span {
+  display: block;
+  height: 100%;
+  background: var(--path);
+  box-shadow: 0 0 8px var(--path);
+}
+
+.pathpage__tools {
+  position: absolute;
+  z-index: 5;
+  top: var(--s-4);
+  right: var(--s-4);
+  display: grid;
+  justify-items: end;
+  gap: var(--s-3);
+}
+.seg {
+  display: inline-flex;
+  border: 1px solid var(--line-2);
+  border-radius: var(--r-control);
+  overflow: hidden;
+  background: var(--glass-strong);
+}
+.seg button {
+  min-height: 38px;
+  padding: 0 16px;
+  border: 0;
+  background: transparent;
+  color: var(--ink-3);
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: var(--t-sm);
+}
+.seg button[aria-pressed='true'] {
+  background: color-mix(in srgb, var(--path) 16%, transparent);
+  color: var(--ink);
+}
+.legend {
+  display: flex;
+  gap: 12px;
+  margin: 0;
+  padding: 6px 12px;
+  list-style: none;
+  font-size: 11px;
+  color: var(--ink-3);
+  background: var(--glass);
+  border: 1px solid var(--line);
+  border-radius: var(--r-control);
+}
+.legend li {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.legend li::before {
+  content: '';
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: 1.4px solid var(--ink-4);
+}
+.legend .is-locked::before {
+  border-style: dashed;
+}
+.legend .is-available::before {
+  border-color: var(--ready);
+}
+.legend .is-active::before {
+  border-color: var(--path);
+  background: color-mix(in srgb, var(--path) 30%, transparent);
+}
+.legend .is-mastered::before {
+  border-color: var(--path);
+  background: var(--path);
+  box-shadow: 0 0 6px var(--path);
+}
+
+/* list view */
+.pathlist {
+  padding-top: calc(var(--s-9) + var(--s-7));
+  display: grid;
+  gap: var(--s-7);
+}
+.pathlist__branch {
+  display: grid;
+  grid-template-columns: minmax(200px, 1fr) 2fr;
+  gap: var(--s-5);
+}
+.pathlist__head h2 {
+  font-size: var(--t-xl);
+}
+.pathlist__head p {
+  color: var(--ink-3);
+  font-size: var(--t-sm);
+  margin-top: var(--s-2);
+}
+.pathlist__skills {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 4px;
+}
+.pathlist__skill {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 14px 1fr auto;
+  align-items: center;
+  gap: var(--s-3);
+  min-height: 46px;
+  padding: 0 var(--s-4);
+  border: 1px solid var(--line);
+  border-radius: var(--r-panel);
+  background: var(--space-1);
+  text-align: left;
+}
+.pathlist__skill:hover {
+  border-color: var(--path);
+}
+.pathlist__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1.4px dashed var(--ink-4);
+}
+.pathlist__skill.is-available .pathlist__dot {
+  border: 1.4px solid var(--ready);
+}
+.pathlist__skill.is-active .pathlist__dot {
+  border: 1.4px solid var(--path);
+  background: color-mix(in srgb, var(--path) 30%, transparent);
+}
+.pathlist__skill.is-mastered .pathlist__dot {
+  border: 1.4px solid var(--path);
+  background: var(--path);
+}
+.pathlist__skill.is-locked .pathlist__nm {
+  color: var(--ink-3);
+}
+.pathlist__meta {
+  font-size: 11px;
+  color: var(--ink-3);
+}
+
+/* drawer */
+.drawer {
+  position: fixed;
+  z-index: 60;
+  top: calc(var(--nav-h) + var(--s-3));
+  right: var(--s-3);
+  bottom: var(--s-3);
+  width: min(500px, calc(100% - 2 * var(--s-3)));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: var(--glass-strong);
+  border: 1px solid var(--line-2);
+  border-radius: var(--r-panel);
+  backdrop-filter: blur(16px);
+  box-shadow: -30px 0 80px -30px rgb(0 0 0 / 0.8);
+}
+.drawer__scrim {
+  position: fixed;
+  inset: 0;
+  z-index: 55;
+  background: rgb(3 5 12 / 0.6);
+}
+.drawer__grip {
+  width: 44px;
+  height: 4px;
+  margin: 10px auto 0;
+  border-radius: 2px;
+  background: var(--line-2);
+}
+
+@media (max-width: 899px) {
+  .drawer {
+    top: auto;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    max-height: 88dvh;
+    border-radius: 14px 14px 0 0;
+    border-bottom: 0;
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
+
+@media (max-width: 760px) {
+  .pathpage__map {
+    height: calc(100dvh - var(--nav-h) - 64px - env(safe-area-inset-bottom));
+    min-height: 420px;
+  }
+  .pathpage__hud {
+    top: var(--s-3);
+    left: var(--s-3);
+    width: calc(100% - 2 * var(--s-3));
+    grid-template-columns: 1fr auto;
+    padding: var(--s-3) var(--s-4);
+  }
+  .pathpage__title {
+    font-size: var(--t-lg);
+  }
+  .pathpage__lvl-n {
+    font-size: var(--t-2xl);
+  }
+  .pathpage__tools {
+    top: auto;
+    right: auto;
+    left: var(--s-3);
+    bottom: var(--s-3);
+    justify-items: start;
+  }
+  /* in the list the toggle stays reachable above the tab bar */
+  .pathpage__tools.is-list {
+    position: fixed;
+    bottom: calc(64px + env(safe-area-inset-bottom) + var(--s-3));
+  }
+  .legend {
+    display: none;
+  }
+  .pathpage__hint {
+    display: none;
+  }
+  .pathlist {
+    padding-top: 150px;
+    /* room for the floating map/list toggle */
+    padding-bottom: 72px;
+  }
+  .pathlist__branch {
+    grid-template-columns: 1fr;
+    gap: var(--s-3);
+  }
+}

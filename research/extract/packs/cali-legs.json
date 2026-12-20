@@ -1,0 +1,2280 @@
+{
+ "path": "cali",
+ "branch": "legs",
+ "nodes": [
+  {
+   "id": "squat",
+   "name": "Squat",
+   "tier": 0,
+   "prereqs": [],
+   "pose": "squat",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "split-squat",
+   "name": "Bulgarian split squat",
+   "tier": 1,
+   "prereqs": [
+    "squat"
+   ],
+   "pose": "squat",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "pistol-squat",
+   "name": "Pistol squat",
+   "tier": 3,
+   "prereqs": [
+    "split-squat"
+   ],
+   "pose": "pistol",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "nordic-curl",
+   "name": "Nordic curl",
+   "tier": 4,
+   "prereqs": [
+    "split-squat"
+   ],
+   "pose": "squat",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "dragon-squat",
+   "name": "Dragon squat",
+   "tier": 5,
+   "prereqs": [
+    "pistol-squat"
+   ],
+   "pose": "pistol",
+   "risk": null,
+   "aka": null
+  }
+ ],
+ "evidence": {
+  "squat": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "Uall-ZtRr7w",
+     "title": "Learn 5 Hard Flexible Stretches Easy - by Combining Simple Stretches",
+     "kind": "progression"
+    },
+    "notes": "Stretch compilation: shoulders, deep squat, bridge, lateral twist (revolved side angle) and splits, each built from easier stretches. Repeated rule: mild stretch only, never sharp pain.",
+    "skill": "Deep Ball Squat",
+    "steps": [
+     {
+      "name": "Calf stretch on wall, straight then bent knee",
+      "how": "Foot angled up a wall; straight knee hits the big calf muscle, bent knee hits the deeper soleus.",
+      "target": null,
+      "t": "03:24"
+     },
+     {
+      "name": "Child's pose and plow pose",
+      "how": "Open back, hips and shoulders; in plow try to bring the pelvis over the head.",
+      "target": null,
+      "t": "03:47"
+     },
+     {
+      "name": "Wide deep squat, then narrow gradually",
+      "how": "Sit low with toes out and elbows inside the knees, rocking gently; bring feet closer over time until the compact ball squat is possible.",
+      "target": null,
+      "t": "04:10"
+     }
+    ],
+    "cues": [],
+    "faults": [
+     {
+      "fault": "cannot reach deep squat",
+      "why": "ankle mobility is the usual limiter",
+      "fix": [
+       "wall calf stretch straight and bent knee",
+       "wide deep squat rocking"
+      ]
+     }
+    ],
+    "muscles": [
+     "calves",
+     "hip flexors",
+     "adductors"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "wall"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "fqf2obtYQa0",
+     "title": "Fall Without Faceplant  - 3 Moves Everybody Should Know",
+     "kind": "tips"
+    },
+    "notes": "Framed around surviving trips and shoves in daily life; the three picks are rolls both ways, a deep squat and a cartwheel-style weight shift.",
+    "skill": "Squat",
+    "steps": [
+     {
+      "name": "Deep squat with heels down and joints stacked",
+      "how": "Sink all the way down comfortably with heels flat and knees not buckling inward; the extra range gives a longer path for deceleration and helps avoid injury.",
+      "target": null,
+      "t": "02:02"
+     },
+     {
+      "name": "Harder: sit on the butt and stand with no hands",
+      "how": "From a deep squat sit down, then get back up without hands, playing with momentum to do it.",
+      "target": null,
+      "t": "03:08"
+     }
+    ],
+    "cues": [],
+    "faults": [
+     {
+      "fault": "Cannot get all the way down",
+      "why": "tight calves and hips; knees collapse inward",
+      "fix": [
+       "work on mobility and flexibility",
+       "use his 25-stretch routine"
+      ]
+     }
+    ],
+    "muscles": [
+     "quads",
+     "glutes",
+     "calves",
+     "adductors"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dei7uKaOQx8",
+     "title": "Sixteen squat variations from basic to pistol and upside-down",
+     "kind": "progression"
+    },
+    "notes": "List-only reel with no speech; the creator ranks types roughly by difficulty and gives no sets or reps. The dragon squat and upside-down squat were read from labels only.",
+    "skill": "Squat",
+    "steps": [
+     {
+      "name": "Normal squat",
+      "how": "Standard bodyweight squat.",
+      "target": null,
+      "t": "00:00"
+     },
+     {
+      "name": "Archer squat",
+      "how": "Squat sideways onto one leg while the other leg stays long.",
+      "target": null,
+      "t": "00:03"
+     },
+     {
+      "name": "Explosive squat",
+      "how": "Drive up fast into a jump.",
+      "target": null,
+      "t": "00:05"
+     },
+     {
+      "name": "Feet-together squat",
+      "how": "Narrow stance squat.",
+      "target": null,
+      "t": "00:08"
+     },
+     {
+      "name": "Lunge squat",
+      "how": "Split-stance squat.",
+      "target": null,
+      "t": "00:10"
+     },
+     {
+      "name": "Deep squat",
+      "how": "Squat to the lowest comfortable depth.",
+      "target": null,
+      "t": "00:13"
+     },
+     {
+      "name": "Pulse squat",
+      "how": "Small repeated bounces at the bottom.",
+      "target": null,
+      "t": "00:18"
+     },
+     {
+      "name": "Wide squat",
+      "how": "Wide-stance squat.",
+      "target": null,
+      "t": "00:21"
+     },
+     {
+      "name": "Jumping lunge",
+      "how": "Switch legs in the air from a lunge position.",
+      "target": null,
+      "t": "00:27"
+     },
+     {
+      "name": "Sissy squat",
+      "how": "Knees travel forward while the torso leans back.",
+      "target": null,
+      "t": "00:32"
+     },
+     {
+      "name": "Dragon squat",
+      "how": "A harder single-leg style squat with the free leg crossing behind.",
+      "target": null,
+      "t": "00:41"
+     },
+     {
+      "name": "Upside-down squat",
+      "how": "A squat done in a handstand, bending the elbows.",
+      "target": null,
+      "t": "00:47"
+     }
+    ],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Ddbj14OMN8S",
+     "title": "Four-exercise beginner starter routine",
+     "kind": "follow-along"
+    },
+    "notes": "Exercise doses are quoted from on-screen text.",
+    "skill": "Squat",
+    "steps": [
+     {
+      "name": "Explosive squats",
+      "how": "Jump on the way up; if too hard, normal squats.",
+      "target": "3x12",
+      "t": "00:11"
+     }
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DbbGWvvMzJT",
+     "title": "Simple five-exercise bodyweight circuit for beginners",
+     "kind": "follow-along"
+    },
+    "notes": "Circuit: 10 push-ups, 15 bodyweight squats, 10 leg raises, 30 shoulder taps, 30 s hollow hold, repeated for 3 rounds.",
+    "skill": "Squat",
+    "steps": [
+     {
+      "name": "Bodyweight squats",
+      "how": "Fifteen squats after the push-ups.",
+      "target": "15 reps",
+      "t": "00:02"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "quads",
+     "glutes"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DY6oaY3smDC",
+     "title": "Ladder to a pistol squat ending on an unstable surface",
+     "kind": "progression"
+    },
+    "notes": "Text-only ladder. The early-rung exercise names are my interpretation of the frames and are uncertain.",
+    "skill": "Squat",
+    "steps": [
+     {
+      "name": "Base lower-body hold",
+      "how": "Time-based hold to start.",
+      "target": "20 s",
+      "t": "00:00"
+     },
+     {
+      "name": "Sit to a bench and stand",
+      "how": "Box-squat style reps.",
+      "target": "15 reps",
+      "t": "00:03"
+     },
+     {
+      "name": "Wide squats",
+      "how": "Wide-stance squats.",
+      "target": "12 reps",
+      "t": "00:07"
+     },
+     {
+      "name": "Deeper wide squat",
+      "how": "Go lower in the wide stance.",
+      "target": "10 reps",
+      "t": "00:11"
+     },
+     {
+      "name": "Side-to-side shifts on one leg",
+      "how": "Single-leg weight-shifting as hold, both legs.",
+      "target": "10 s each leg",
+      "t": "00:15"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "quads",
+     "glutes",
+     "adductors"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none",
+     "box"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "8w3hGSDXmHY",
+     "title": "The most ignored muscles in calisthenics leg day",
+     "kind": "tips"
+    },
+    "notes": "Lower-leg trio supports jumps, balance and landings. Jump rope brand sponsor.",
+    "skill": "Squat",
+    "steps": [
+     {
+      "name": "Jump rope",
+      "how": "Feet together, small bounces staying light on toes.",
+      "target": null,
+      "t": "01:10"
+     },
+     {
+      "name": "Wall-sit calf raises",
+      "how": "Hold a wall sit with knees at 90 degrees and raise heels slowly, pausing at top.",
+      "target": "3x15-20",
+      "t": "03:07"
+     },
+     {
+      "name": "Dragon squat",
+      "how": "Sweep one leg behind and across, squat down on the front leg; use a band, stick or doorway for support at first.",
+      "target": "3x5-8 each leg",
+      "t": "03:57"
+     }
+    ],
+    "cues": [
+     "Slower calf raises activate more"
+    ],
+    "faults": [
+     {
+      "fault": "Falls or wobbles in dragon squat",
+      "why": "Ankle stability and balance lacking",
+      "fix": [
+       "Use a band, stick or doorway"
+      ]
+     }
+    ],
+    "muscles": [
+     "calves",
+     "quads",
+     "glutes"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "wall",
+     "band"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "fl50gc1CxjM",
+     "title": "What 100 squats in a row do to your body",
+     "kind": "tips"
+    },
+    "notes": "Mostly explainer about high-rep metabolic stress; advertises a pistol cheat sheet.",
+    "skill": "Squat",
+    "steps": [
+     {
+      "name": "100 continuous bodyweight squats",
+      "how": "Go for continuous reps to build strength endurance; do it three times a week.",
+      "target": "100 reps",
+      "t": "00:00"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "quads",
+     "glutes",
+     "hamstrings"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "J2KfUlg1SJ0",
+     "title": "9 minutes of workout is enough (if you do it right)",
+     "kind": "tips"
+    },
+    "notes": "Plan: one compound movement, seven rounds of reps just short of form break, 30-45 s rest, three times a week. Cites research that intensity drives strength, volume drives size. Jump-rope tips (heels under an inch off the floor, wrists drive the rope) and sponsor segments.",
+    "skill": "Squat",
+    "steps": [
+     {
+      "name": "Below-parallel squats",
+      "how": "Hips go below the knees; if the last rep looks nothing like the first you went too far.",
+      "target": null,
+      "t": "05:48"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "quads",
+     "glutes"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "pTZ3eji3i8Y",
+     "title": "Fix your chicken legs with these 5 exercises",
+     "kind": "tips"
+    },
+    "notes": "Bonus: bodyweight alone stops being enough for big legs; add weighted vest, dumbbells or backpack, and deadlifts. Mentions sleep mask sponsor.",
+    "skill": "Squat",
+    "steps": [
+     {
+      "name": "Bodyweight squat",
+      "how": "Feet shoulder width, toes slightly out, thighs at least parallel, chest up, core tight, knees tracking over toes, drive through heels.",
+      "target": null,
+      "t": "02:04"
+     }
+    ],
+    "cues": [
+     "knees follow toes",
+     "chest up"
+    ],
+    "faults": [
+     {
+      "fault": "knees collapse inward",
+      "why": "weak legs/hips",
+      "fix": [
+       "actively keep knees aligned",
+       "add a 1-2 s pause at the bottom",
+       "narrow the stance for more quad work",
+       "jump squats to make it explosive"
+      ]
+     }
+    ],
+    "muscles": [
+     "quads",
+     "glutes",
+     "hamstrings",
+     "calves"
+    ],
+    "exercises": [
+     {
+      "name": "Calf raise (single leg, toes on a step, top pause)",
+      "dose": null,
+      "purpose": "slow controlled calf work, no bouncing"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none",
+     "box"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "0RQ1uGgmJUI",
+     "title": "Just squat and stop overthinking",
+     "kind": "tips"
+    },
+    "notes": "Mostly mood/neurochemistry framing; says one hard set lifts mood for about half an hour. Technique cues above are the useful part.",
+    "skill": "Squat",
+    "steps": [
+     {
+      "name": "20 bodyweight squats",
+      "how": "Feet about shoulder width, toes out a little, brace abs, sit hips down between the legs with feet flat, stand up. Knees may pass the toes. Depth: as low as you stay balanced and braced.",
+      "target": "20 reps, several times a day",
+      "t": "05:04"
+     },
+     {
+      "name": "Tempo squats",
+      "how": "When 20 is easy: about 3 s down, 2 s pause at the bottom, braced, then stand; fewer reps is fine.",
+      "target": "3 s down, 2 s pause",
+      "t": "06:15"
+     },
+     {
+      "name": "Loaded or split squats",
+      "how": "Next step: add a backpack of books, sandbag or barbell, or move to split squats.",
+      "target": null,
+      "t": "06:38"
+     }
+    ],
+    "cues": [
+     "brace the abs",
+     "sit between the legs"
+    ],
+    "faults": [
+     {
+      "fault": "heels lift",
+      "why": "limited ankle mobility",
+      "fix": [
+       "go a bit wider",
+       "turn toes out",
+       "place something stable under the heels"
+      ]
+     },
+     {
+      "fault": "ankles tight, knees drift forward",
+      "why": "mobility",
+      "fix": [
+       "hold something sturdy and sit into it, heels down"
+      ]
+     },
+     {
+      "fault": "wobbling at depth",
+      "why": "too low for current balance",
+      "fix": [
+       "come up a bit; that is your depth for now"
+      ]
+     }
+    ],
+    "muscles": [
+     "quads",
+     "glutes",
+     "hamstrings",
+     "rectus abdominis"
+    ],
+    "exercises": [
+     {
+      "name": "60 s bottom squat hold",
+      "dose": "60 s",
+      "purpose": "alternative where you cannot bounce around"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none",
+     "weights"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "W6F5rA4bNfE",
+     "title": "Top 3 reasons you fail at leg gains in calisthenics",
+     "kind": "tips"
+    },
+    "notes": "Three reasons: no plyometrics, no external resistance, and simply skipping legs. Suggests pistol squat progressions and making leg work a game or a rule to stay consistent.",
+    "skill": "Squat",
+    "steps": [
+     {
+      "name": "Add load to squats and lunges",
+      "how": "Use a weight vest at 10-20% of body weight, a loaded backpack, dumbbells or barbell once bodyweight stalls.",
+      "target": "vest 10-20% of body weight",
+      "t": "03:33"
+     },
+     {
+      "name": "Plyometrics",
+      "how": "Jump squats, box jumps and broad jumps for fast-twitch power.",
+      "target": "jump squats 3-4x10-15, box jumps 3-4x8-10",
+      "t": "02:27"
+     }
+    ],
+    "cues": [],
+    "faults": [
+     {
+      "fault": "legs not growing",
+      "why": "leg day skipped, no explosive work, no external load",
+      "fix": [
+       "train legs regularly",
+       "add plyometrics",
+       "add external resistance"
+      ]
+     }
+    ],
+    "muscles": [
+     "quads",
+     "glutes",
+     "hamstrings"
+    ],
+    "exercises": [
+     {
+      "name": "Weighted step-ups / Bulgarian split squats with backpack",
+      "dose": null,
+      "purpose": "progressive load for legs"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "weights",
+     "box"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "xtUsCLu6yGE",
+     "title": "Follow along until you can do 7 of these on each leg",
+     "kind": "follow-along"
+    },
+    "notes": "Start of a leg follow-along series aimed at pistol-style progression; the test is 7 per leg.",
+    "skill": "Squat",
+    "steps": [
+     {
+      "name": "Narrow stance squat",
+      "how": "Torso upright; leaning forward ruins balance.",
+      "target": "3 rounds of 10",
+      "t": "11:42"
+     },
+     {
+      "name": "Deep squat",
+      "how": "Weight mid-foot or slightly back, heels down, hips down to line with knees, same depth every rep.",
+      "target": "3 rounds of 10",
+      "t": "12:18"
+     }
+    ],
+    "cues": [
+     "heels stay down"
+    ],
+    "faults": [],
+    "muscles": [
+     "quads",
+     "glutes",
+     "calves"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "ZPpti4Xxs_w",
+     "title": "How to unlock your pistol squat? (Step by step guide)",
+     "kind": "progression"
+    },
+    "notes": "Order: squat, narrow squat, deep squat, Bulgarian split squat, Cossack squat, then box, eccentric, assisted, high-box variants, then full pistol.",
+    "skill": "Squat",
+    "steps": [
+     {
+      "name": "Bodyweight squat",
+      "how": "Feet about shoulder width, sit back as if into a chair, arms forward for balance, knees tracking over toes, thighs to parallel, weight over mid-foot leaning slightly to heels.",
+      "target": null,
+      "t": "01:30"
+     },
+     {
+      "name": "Narrow stance squat",
+      "how": "Feet close and pointing forward, arms out front, hips down level with knees; this loads the quads more and challenges balance.",
+      "target": null,
+      "t": "02:14"
+     },
+     {
+      "name": "Deep squat",
+      "how": "Slightly wider, toes turned out 0-30 degrees, sink until thighs touch calves while knees follow the toes and weight stays mid-foot to heels.",
+      "target": null,
+      "t": "03:01"
+     }
+    ],
+    "cues": [
+     "weight centred over mid-foot, leaning to heels",
+     "back straight, chest up",
+     "knees may pass the toes in the narrow squat as hips go back"
+    ],
+    "faults": [
+     {
+      "fault": "cannot reach full depth",
+      "why": "limited mobility or strength",
+      "fix": [
+       "hold extra weight as a counterbalance to find depth"
+      ]
+     }
+    ],
+    "muscles": [
+     "quads",
+     "glutes",
+     "hamstrings"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "iZNm0zr_gc8",
+     "title": "Start with this calisthenics workout. Or don't.",
+     "kind": "tips"
+    },
+    "notes": "Minimal 3-day program: push, pull, squat on Mon/Wed/Fri in under 15 min. Rule: raise reps before raising difficulty.",
+    "skill": "Squat",
+    "steps": [
+     {
+      "name": "Bodyweight squat",
+      "how": "Full depth, controlled down and up; progress by adding a pause at the bottom.",
+      "target": "2x10-15, 2-3 times per week",
+      "t": "04:02"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "quads",
+     "glutes"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "h4TAUUqK9L0",
+     "title": "How to grow legs with calisthenics (no equipment)",
+     "kind": "tips"
+    },
+    "notes": "Also covers Cossack squats (squat only as far as flexibility allows; add weight if easy). Choose progressions that match your level.",
+    "skill": "Squat",
+    "steps": [
+     {
+      "name": "Squat variations",
+      "how": "Add a jump on top if too easy; sit back onto a bench or chair (box squat) if too hard.",
+      "target": null,
+      "t": "01:09"
+     }
+    ],
+    "cues": [
+     "control the lowering phase",
+     "no bouncing at the bottom"
+    ],
+    "faults": [
+     {
+      "fault": "rushing the eccentric",
+      "why": "misses the growth stimulus",
+      "fix": [
+       "slow the descent"
+      ]
+     },
+     {
+      "fault": "bouncing at the bottom",
+      "why": "momentum replaces muscle work and is hard on joints",
+      "fix": [
+       "pause and control the bottom"
+      ]
+     }
+    ],
+    "muscles": [
+     "quads",
+     "glutes",
+     "hamstrings"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none",
+     "chair"
+    ]
+   }
+  ],
+  "split-squat": [
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dei7uKaOQx8",
+     "title": "Sixteen squat variations from basic to pistol and upside-down",
+     "kind": "progression"
+    },
+    "notes": "List-only reel with no speech; the creator ranks types roughly by difficulty and gives no sets or reps. The dragon squat and upside-down squat were read from labels only.",
+    "skill": "Bulgarian Split Squat",
+    "steps": [
+     {
+      "name": "Bulgarian split squat",
+      "how": "Rear foot raised, squat on the front leg.",
+      "target": null,
+      "t": "00:30"
+     }
+    ],
+    "equipment": [
+     "chair"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "pTZ3eji3i8Y",
+     "title": "Fix your chicken legs with these 5 exercises",
+     "kind": "tips"
+    },
+    "notes": "Bonus: bodyweight alone stops being enough for big legs; add weighted vest, dumbbells or backpack, and deadlifts. Mentions sleep mask sponsor.",
+    "skill": "Bulgarian Split Squat",
+    "steps": [
+     {
+      "name": "Bulgarian split squat",
+      "how": "Rear foot on a bench, lower until the back knee nearly touches the floor, front shin vertical, drive up through the front foot.",
+      "target": null,
+      "t": "04:06"
+     }
+    ],
+    "cues": [
+     "front shin vertical",
+     "slow tempo"
+    ],
+    "faults": [
+     {
+      "fault": "front knee drifts too far forward",
+      "why": "overloads the knee",
+      "fix": [
+       "keep the front leg stable and do not rush"
+      ]
+     }
+    ],
+    "muscles": [
+     "quads",
+     "glutes",
+     "adductors"
+    ],
+    "exercises": [
+     {
+      "name": "Weighted vest or front-foot-elevated version",
+      "dose": null,
+      "purpose": "add difficulty"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "box",
+     "weights"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "IwCyFcL6Tqg",
+     "title": "What you REALLY need for home calisthenics (no bar needed)",
+     "kind": "tips"
+    },
+    "notes": "Home push/pull/legs with a table and two chairs; L-sits and controlled leg raises between chairs also mentioned.",
+    "skill": "Bulgarian Split Squat",
+    "steps": [
+     {
+      "name": "Back foot on a chair",
+      "how": "Rear foot rests on a chair; also glute bridges with a pause at the top and step-ups.",
+      "target": null,
+      "t": "05:06"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "quads",
+     "glutes"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "chair"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "xtUsCLu6yGE",
+     "title": "Follow along until you can do 7 of these on each leg",
+     "kind": "follow-along"
+    },
+    "notes": "Start of a leg follow-along series aimed at pistol-style progression; the test is 7 per leg.",
+    "skill": "Bulgarian Split Squat",
+    "steps": [
+     {
+      "name": "Level 2 of 5: Bulgarian split squats",
+      "how": "Rear foot on a sturdy chair or bench, front foot far enough out to stay balanced; drop straight down, not forward, most weight on the front leg, back knee as low as comfortable.",
+      "target": "3 sets of 6 per side, 3 min rest",
+      "t": "00:49"
+     }
+    ],
+    "cues": [
+     "go straight down",
+     "weight on front leg"
+    ],
+    "faults": [],
+    "muscles": [
+     "quads",
+     "glutes",
+     "hamstrings"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "chair"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "ZPpti4Xxs_w",
+     "title": "How to unlock your pistol squat? (Step by step guide)",
+     "kind": "progression"
+    },
+    "notes": "Order: squat, narrow squat, deep squat, Bulgarian split squat, Cossack squat, then box, eccentric, assisted, high-box variants, then full pistol.",
+    "skill": "Bulgarian Split Squat",
+    "steps": [
+     {
+      "name": "Rear foot on box",
+      "how": "Stand about 2 ft in front of a box, rear foot up behind, torso slightly forward then upright, lower on the front leg with the knee aligned over the foot.",
+      "target": null,
+      "t": "03:46"
+     }
+    ],
+    "cues": [
+     "let the gaze drop slightly so you can check knee alignment",
+     "most weight on front leg"
+    ],
+    "faults": [],
+    "muscles": [
+     "quads",
+     "glutes",
+     "hamstrings"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "Squat"
+    ],
+    "safety": [],
+    "equipment": [
+     "box"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "h4TAUUqK9L0",
+     "title": "How to grow legs with calisthenics (no equipment)",
+     "kind": "tips"
+    },
+    "notes": "Also covers Cossack squats (squat only as far as flexibility allows; add weight if easy). Choose progressions that match your level.",
+    "skill": "Bulgarian Split Squat",
+    "steps": [
+     {
+      "name": "Rear-foot elevated split squat",
+      "how": "Hold weights if too easy; keep back foot on the ground for a plain split squat if too hard.",
+      "target": null,
+      "t": "01:32"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "quads",
+     "glutes",
+     "hamstrings"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "box"
+    ]
+   }
+  ],
+  "pistol-squat": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "TVGdDwp02sw",
+     "title": "How to Pistol Squat | In Only 5 Minutes",
+     "kind": "progression"
+    },
+    "notes": "Stresses coordination over strength.",
+    "skill": "Pistol Squat",
+    "steps": [
+     {
+      "name": "Step-ups on a chair",
+      "how": "Slow controlled step-ups with arms down going up and out front going down for coordination.",
+      "target": "30 s each leg",
+      "t": "00:45"
+     },
+     {
+      "name": "Sit-to-stand form",
+      "how": "Feet out, sit back butt-first, then up with arms up.",
+      "target": null,
+      "t": "01:32"
+     },
+     {
+      "name": "Sit with both feet, stand with one",
+      "how": "Chair sit then stand using one leg.",
+      "target": "30 s each side",
+      "t": "02:41"
+     },
+     {
+      "name": "Assisted pistol with arm on chair",
+      "how": "Lean back, use the arm to help push up.",
+      "target": "30 s each side",
+      "t": "03:07"
+     },
+     {
+      "name": "Unassisted pistol",
+      "how": "Tight legs, butt-first, arms and free leg out when going down, knee tracking parallel.",
+      "target": null,
+      "t": "03:56"
+     }
+    ],
+    "cues": [
+     "Free leg and arms go out as you go down"
+    ],
+    "faults": [
+     {
+      "fault": "Knee buckles in",
+      "why": "weak control",
+      "fix": [
+       "keep the knee parallel with the foot"
+      ]
+     },
+     {
+      "fault": "Knees pushed past the toes",
+      "why": "poor squat form",
+      "fix": [
+       "sit back butt first"
+      ]
+     }
+    ],
+    "muscles": [
+     "quads",
+     "glutes"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "decent leg condition"
+    ],
+    "safety": [],
+    "equipment": [
+     "chair"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "u0FEbjq6Jeo",
+     "title": "How to Pistol Squat (One Legged Squat)",
+     "kind": "tutorial"
+    },
+    "notes": "Quick tutorial with a promised progression video; useful balance and leg power for tricking.",
+    "skill": "Pistol Squat",
+    "steps": [
+     {
+      "name": "Setup",
+      "how": "Extend one leg in front and the arms out for counterbalance.",
+      "target": null,
+      "t": "00:21"
+     },
+     {
+      "name": "Sit back and down",
+      "how": "Drop the hips back, keep the front leg straight and flexed, tighten the whole body, and keep the knee over the toes.",
+      "target": null,
+      "t": "00:43"
+     },
+     {
+      "name": "Stand up",
+      "how": "Drive up through the hips and stay balanced; arms can stay in front.",
+      "target": null,
+      "t": "01:06"
+     }
+    ],
+    "cues": [
+     "extended leg stays straight",
+     "arms forward as a counterweight"
+    ],
+    "faults": [
+     {
+      "fault": "knees traveling past toes",
+      "why": "knee strain",
+      "fix": [
+       "sit back with the hips"
+      ]
+     }
+    ],
+    "muscles": [
+     "quads",
+     "glutes"
+    ],
+    "exercises": [
+     {
+      "name": "Regular squat",
+      "dose": null,
+      "purpose": "base for the pistol"
+     }
+    ],
+    "prerequisites": [
+     "regular squats"
+    ],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "ZHkonUYQ-kI",
+     "title": "Pistol Squat Easily - (Progression Exercises)",
+     "kind": "progression"
+    },
+    "notes": "",
+    "skill": "Pistol Squat",
+    "steps": [
+     {
+      "name": "Box sit-down on one leg",
+      "how": "Squatting foot close to a box, other leg in the air, sit down onto it and stand from it on one leg; works the top portion and balance.",
+      "target": null,
+      "t": "00:24"
+     },
+     {
+      "name": "Side box step-up",
+      "how": "With the box to the side and the squatting foot on it, push up and lower with less and less help from the other foot.",
+      "target": null,
+      "t": "00:47"
+     },
+     {
+      "name": "Pole-assisted pistol",
+      "how": "Hold a pole, squat down fully, pull up with the arm, and use less arm over time.",
+      "target": null,
+      "t": "01:31"
+     },
+     {
+      "name": "Rope or band assisted",
+      "how": "Wrap a band or rope around an object and lower while holding; start further away with the band, then move closer for less help.",
+      "target": null,
+      "t": "02:21"
+     },
+     {
+      "name": "Eccentric pistol",
+      "how": "Lower slowly on one leg and roll onto the butt, maybe on a pad, then stand up with a two-leg squat.",
+      "target": null,
+      "t": "03:05"
+     },
+     {
+      "name": "Concentric from butt",
+      "how": "Sit on the butt, roll to the heels, push up; use momentum at first.",
+      "target": null,
+      "t": "03:53"
+     }
+    ],
+    "cues": [
+     "Use less and less of the helping limb over time"
+    ],
+    "faults": [],
+    "muscles": [
+     "quads",
+     "glutes",
+     "adductors",
+     "calves"
+    ],
+    "exercises": [
+     {
+      "name": "Lunge",
+      "dose": null,
+      "purpose": "Single-leg balance prerequisite"
+     }
+    ],
+    "prerequisites": [
+     "Solid two-leg squat with good form",
+     "Lunge"
+    ],
+    "safety": [],
+    "equipment": [
+     "box",
+     "band"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "-i1FYuPZaAE",
+     "title": "Immediately do Pistol Squats | Secret Shoe Cheat Code ASAP",
+     "kind": "tips"
+    },
+    "notes": "A cheat for appearing to do pistols, not a strength route; he admits it is easier with the sock.",
+    "skill": "Pistol Squat",
+    "steps": [
+     {
+      "name": "Raise the heel with folded socks",
+      "how": "Take off the shoe and fold one or two socks under the heel so the foot is on a slight angle, simulating squat shoes and reducing ankle mobility demand.",
+      "target": "one or two socks",
+      "t": "01:07"
+     },
+     {
+      "name": "Balance and use quads",
+      "how": "With the heel raised the leg is more solid, so the quad does the work and balance is the main skill.",
+      "target": null,
+      "t": "01:30"
+     },
+     {
+      "name": "Remove the lift over time",
+      "how": "Build general squat strength and ankle mobility so the pistol works without the sock.",
+      "target": null,
+      "t": "02:15"
+     }
+    ],
+    "cues": [],
+    "faults": [
+     {
+      "fault": "falling backward at the bottom",
+      "why": "tight ankles and hips",
+      "fix": [
+       "raise the heel with socks",
+       "ankle and hip mobility work",
+       "regular and jump squats progression"
+      ]
+     }
+    ],
+    "muscles": [
+     "quads",
+     "glutes",
+     "calves"
+    ],
+    "exercises": [
+     {
+      "name": "Regular squats and jump squats",
+      "dose": null,
+      "purpose": "build strength and mobility to drop the heel lift"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "MG1LMEx2oQg",
+     "title": "Learn 5 Crazy Skills Fast Using Pillow Hacks - Gymnastics & Calisthenics In Home",
+     "kind": "tips"
+    },
+    "notes": "The shared idea is regressing range with a stack that you thin out; the video is quick and shows few specifics, so treat doses as unspecified.",
+    "skill": "Pistol Squat",
+    "steps": [
+     {
+      "name": "Sit down onto a pillow stack and rise",
+      "how": "Do half reps onto pillows, then lower the stack gradually as strength and balance improve.",
+      "target": null,
+      "t": "05:42"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "quads",
+     "glutes",
+     "calves"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dfl69HrOVVo",
+     "title": "Pistol squat progression (day 3)",
+     "kind": "progression"
+    },
+    "notes": "Archer squats serve as the bridge before going to one leg.",
+    "skill": "Pistol Squat",
+    "steps": [
+     {
+      "name": "Simple squats",
+      "how": "Normal bodyweight squats first.",
+      "target": "5 reps",
+      "t": "00:11"
+     },
+     {
+      "name": "Wide-stance archer squats",
+      "how": "Wide feet, bend one knee at a time while the other leg stays straight.",
+      "target": "4 reps each",
+      "t": "00:14"
+     },
+     {
+      "name": "Wall-assisted single-leg lowering",
+      "how": "Hold a wall, lower on one leg only.",
+      "target": null,
+      "t": "00:21"
+     },
+     {
+      "name": "Push back up with assistance",
+      "how": "Also come up on one leg while holding the wall.",
+      "target": null,
+      "t": "00:28"
+     },
+     {
+      "name": "No wall, lower only",
+      "how": "Remove the support and lower on one leg.",
+      "target": null,
+      "t": "00:31"
+     },
+     {
+      "name": "Full pistol",
+      "how": "Go down and stand back up on one leg.",
+      "target": null,
+      "t": "00:37"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "quads",
+     "glutes",
+     "hamstrings",
+     "calves"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "wall"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DevxQKUObIa",
+     "title": "Superman push-up, pistol squat and crow pose (part 3)",
+     "kind": "progression"
+    },
+    "notes": "",
+    "skill": "Pistol Squat",
+    "steps": [
+     {
+      "name": "Standing balance",
+      "how": "Stand.",
+      "target": "30s",
+      "t": "00:25"
+     },
+     {
+      "name": "Normal squats",
+      "how": "Do some.",
+      "target": "5 reps",
+      "t": "00:26"
+     },
+     {
+      "name": "Archer squats",
+      "how": "Do some.",
+      "target": null,
+      "t": "00:28"
+     },
+     {
+      "name": "Assisted slow lowering",
+      "how": "Use a surface.",
+      "target": null,
+      "t": "00:30"
+     },
+     {
+      "name": "Half reps",
+      "how": "Remove help.",
+      "target": null,
+      "t": "00:36"
+     },
+     {
+      "name": "Full pistol",
+      "how": "Full.",
+      "target": null,
+      "t": "00:38"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "wall"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dei7uKaOQx8",
+     "title": "Sixteen squat variations from basic to pistol and upside-down",
+     "kind": "progression"
+    },
+    "notes": "List-only reel with no speech; the creator ranks types roughly by difficulty and gives no sets or reps. The dragon squat and upside-down squat were read from labels only.",
+    "skill": "Pistol Squat",
+    "steps": [
+     {
+      "name": "Pistol negative",
+      "how": "Lower slowly on one leg and stand back up using two legs.",
+      "target": null,
+      "t": "00:16"
+     },
+     {
+      "name": "Assisted pistol squat",
+      "how": "Hold something for balance or support while squatting on one leg.",
+      "target": null,
+      "t": "00:24"
+     },
+     {
+      "name": "Pistol squat",
+      "how": "Full single-leg squat.",
+      "target": null,
+      "t": "00:36"
+     }
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dd9MDKgsQHx",
+     "title": "Ranking of 22 calisthenics skills from beginner to elite",
+     "kind": "progression"
+    },
+    "notes": "List-only reel. Also lists a frog-to-handstand press, handstand push-up walk-off, high handstand press and shoulder-tap handstand push-up as hard skills. The audio line is unrelated.",
+    "skill": "Pistol Squat",
+    "steps": [
+     {
+      "name": "Pistol squat",
+      "how": "Level: beginner.",
+      "target": null,
+      "t": "00:03"
+     }
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DY6oaY3smDC",
+     "title": "Ladder to a pistol squat ending on an unstable surface",
+     "kind": "progression"
+    },
+    "notes": "Text-only ladder. The early-rung exercise names are my interpretation of the frames and are uncertain.",
+    "skill": "Pistol Squat",
+    "steps": [
+     {
+      "name": "Side lunge / one-leg-loaded squats",
+      "how": "Bias the weight onto one leg.",
+      "target": "8 reps",
+      "t": "00:21"
+     },
+     {
+      "name": "Deeper one-leg-loaded squat",
+      "how": "Repeat with more load on the working leg.",
+      "target": "6 reps",
+      "t": "00:29"
+     },
+     {
+      "name": "Supported pistol squat holding a fence",
+      "how": "Hold a rail for assistance and go down on one leg.",
+      "target": "4 reps per leg",
+      "t": "00:35"
+     },
+     {
+      "name": "Pistol squat",
+      "how": "Unassisted pistol on both legs.",
+      "target": "2 reps per leg",
+      "t": "00:43"
+     },
+     {
+      "name": "Unstable pistol squat",
+      "how": "Do the pistol on a spring rider.",
+      "target": null,
+      "t": "00:49"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "quads",
+     "glutes",
+     "hamstrings",
+     "adductors",
+     "calves"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "QTeHQFN1fiE",
+     "title": "Try this at home and tell me you still need a gym",
+     "kind": "progression"
+    },
+    "notes": "Three five-rung ladders using push, pull and squat. Claims most people quit at rung two. Cites a study of 28 untrained men over 8 weeks gaining push-up and pull-up numbers. Door pull-up bar sponsor.",
+    "skill": "Pistol Squat",
+    "steps": [
+     {
+      "name": "Bodyweight squat",
+      "how": "Full depth, both feet planted.",
+      "target": "20 reps",
+      "t": "06:21"
+     },
+     {
+      "name": "Split squat",
+      "how": "Back foot flat behind, most weight on the front leg.",
+      "target": "12 each side",
+      "t": "06:21"
+     },
+     {
+      "name": "Rear-foot-elevated split squat",
+      "how": "Back foot on a chair.",
+      "target": "10 each side",
+      "t": "06:44"
+     },
+     {
+      "name": "Assisted pistol",
+      "how": "Fingertips on a door frame while lowering on one leg.",
+      "target": "5 each side",
+      "t": "06:44"
+     },
+     {
+      "name": "Pistol squat",
+      "how": "Fingertips off the frame.",
+      "target": null,
+      "t": "06:44"
+     }
+    ],
+    "cues": [
+     "Fingertip support holds balance still while strength builds"
+    ],
+    "faults": [
+     {
+      "fault": "Balance fails before strength",
+      "why": "Early stage balance demand",
+      "fix": [
+       "Light door-frame support"
+      ]
+     },
+     {
+      "fault": "Slipping",
+      "why": "Slippery tile floor",
+      "fix": [
+       "Check the surface under the chair and feet"
+      ]
+     }
+    ],
+    "muscles": [
+     "quads",
+     "glutes",
+     "hamstrings"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "Watch floor surface"
+    ],
+    "equipment": [
+     "chair",
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "QRZ0QOAahHQ",
+     "title": "I tried replacing these 5 gym machines with just calisthenics, here's what happened",
+     "kind": "tips"
+    },
+    "notes": "Machine swaps: chest press -> push-ups (decline, diamond, archer), lat pulldown -> pull-ups or inverted rows, leg press -> split squats and pistols, shoulder press -> pike and handstand push-ups, ab crunch -> hollow holds. Door pull-up bar sponsor.",
+    "skill": "Pistol Squat",
+    "steps": [
+     {
+      "name": "Bulgarian split squat then pistol",
+      "how": "Back foot on couch or chair, squat on one leg; add backpack or dumbbells; pistol as the ultimate challenge.",
+      "target": null,
+      "t": "02:42"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "quads",
+     "glutes"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "chair",
+     "weights"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "dGozX-CKs9Q",
+     "title": "Got your first pistol squat? Now build on it",
+     "kind": "follow-along"
+    },
+    "notes": "Level 5 bonus workout of a 5-level series, about 31 minutes, 6 rounds of the four moves. Promotes the creator's app.",
+    "skill": "Pistol Squat",
+    "steps": [
+     {
+      "name": "Pistol squats",
+      "how": "Arms forward for balance, free leg off the floor, knee follows toes.",
+      "target": "3 sets of 3 each side, 2 min rest",
+      "t": "00:25"
+     },
+     {
+      "name": "Pistol squat variants",
+      "how": "Lower slowly to a box or chair without dropping onto it, or hold support lightly.",
+      "target": "6 reps each side",
+      "t": "08:03"
+     },
+     {
+      "name": "Cossack squats",
+      "how": "Toes out, bend one leg while the other stays straight, bent-leg foot flat.",
+      "target": "8 reps each side",
+      "t": "13:38"
+     },
+     {
+      "name": "Bulgarian split squats",
+      "how": "Back foot on a bench or sturdy chair, front foot far enough forward; go straight down.",
+      "target": "10 reps each side",
+      "t": "22:03"
+     },
+     {
+      "name": "Deep squats",
+      "how": "Thighs reach the calves, heels down.",
+      "target": "10 reps",
+      "t": "23:03"
+     }
+    ],
+    "cues": [
+     "Grip the floor with toes",
+     "Do not collapse at the bottom; push through the heel",
+     "Weight in the middle of the foot or slightly back",
+     "Keep back straight in Cossack squats"
+    ],
+    "faults": [
+     {
+      "fault": "Collapsing at the bottom",
+      "why": "Loss of tension",
+      "fix": [
+       "Stay tight, drive through the heel"
+      ]
+     }
+    ],
+    "muscles": [
+     "quads",
+     "glutes",
+     "hamstrings",
+     "adductors"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "One pistol squat"
+    ],
+    "safety": [],
+    "equipment": [
+     "box",
+     "chair"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "fl50gc1CxjM",
+     "title": "What 100 squats in a row do to your body",
+     "kind": "tips"
+    },
+    "notes": "Mostly explainer about high-rep metabolic stress; advertises a pistol cheat sheet.",
+    "skill": "Pistol Squat",
+    "steps": [],
+    "cues": [
+     "The next step after 100 squats is the pistol"
+    ],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [
+     "100 bodyweight squats"
+    ],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "pTZ3eji3i8Y",
+     "title": "Fix your chicken legs with these 5 exercises",
+     "kind": "tips"
+    },
+    "notes": "Bonus: bodyweight alone stops being enough for big legs; add weighted vest, dumbbells or backpack, and deadlifts. Mentions sleep mask sponsor.",
+    "skill": "Pistol Squat",
+    "steps": [
+     {
+      "name": "Pistol squat",
+      "how": "Stand on one leg with the other extended forward, lower slowly with chest up and core engaged, stand up without momentum.",
+      "target": null,
+      "t": "05:19"
+     },
+     {
+      "name": "Assisted and negative reps",
+      "how": "Hold onto something for balance, lower with control, stand back up using both legs.",
+      "target": null,
+      "t": "06:10"
+     }
+    ],
+    "cues": [
+     "chest up",
+     "no momentum"
+    ],
+    "faults": [
+     {
+      "fault": "tipping over",
+      "why": "likely a mobility issue rather than strength",
+      "fix": [
+       "work ankle/hip mobility first"
+      ]
+     },
+     {
+      "fault": "falling backward",
+      "why": "tight ankles",
+      "fix": [
+       "ankle mobility work",
+       "hold a support"
+      ]
+     },
+     {
+      "fault": "losing balance",
+      "why": "weak stabilizers",
+      "fix": [
+       "hold support and do slow negatives"
+      ]
+     }
+    ],
+    "muscles": [
+     "quads",
+     "glutes",
+     "calves"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "pIv78fHiZTA",
+     "title": "Pass this one and the pistol squat is yours",
+     "kind": "follow-along"
+    },
+    "notes": "About 31-minute follow-along, 4 moves, 3 sets each, 2 min rest. If you do not pass, repeat the level; the bonus level is the next video.",
+    "skill": "Pistol Squat",
+    "steps": [
+     {
+      "name": "Easier pistol squats (box or chair)",
+      "how": "Lower slowly onto a box or chair rather than dropping; a light hold for balance is fine, the leg does the work. Knee in line with toes, push through the heel.",
+      "target": "3x9 per side, 2 min rest",
+      "t": "00:47"
+     },
+     {
+      "name": "Bulgarian split squats",
+      "how": "Rear foot on a bench or chair, front foot far enough forward to stay balanced; most weight on the front leg, back knee as close to the floor as comfortable.",
+      "target": "3x10 per side",
+      "t": "10:27"
+     },
+     {
+      "name": "Cossack squats",
+      "how": "Toes out, bend one leg, keep the other straight; straight leg's heel touches down only at the bottom.",
+      "target": "3x8 per side",
+      "t": "18:26"
+     },
+     {
+      "name": "Deep squats",
+      "how": "Sit back like there is a chair behind; weight over mid-foot; same depth every rep.",
+      "target": "3x12",
+      "t": "25:43"
+     }
+    ],
+    "cues": [
+     "knee in line with toes",
+     "push through the heel"
+    ],
+    "faults": [
+     {
+      "fault": "dropping onto the box",
+      "why": "no eccentric control",
+      "fix": [
+       "lower slowly"
+      ]
+     },
+     {
+      "fault": "heel lifts in Cossack squats",
+      "why": "stance/mobility",
+      "fix": [
+       "widen the stance"
+      ]
+     },
+     {
+      "fault": "cannot reach depth in deep squats",
+      "why": "ankle/hip mobility",
+      "fix": [
+       "hold a light object like a water bottle in front"
+      ]
+     }
+    ],
+    "muscles": [
+     "quads",
+     "glutes",
+     "hamstrings",
+     "adductors",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "level 3 of the series"
+    ],
+    "safety": [],
+    "equipment": [
+     "box",
+     "chair"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "QgUEtbX7_9g",
+     "title": "You're out of excuses for the pistol squat",
+     "kind": "follow-along"
+    },
+    "notes": "22-minute follow-along, 3 moves, 3 sets each, 2 min rest. Series: level 1 here, level 4 is video pIv78fHiZTA.",
+    "skill": "Pistol Squat",
+    "steps": [
+     {
+      "name": "Narrow stance squats",
+      "how": "Feet close together, toes forward, arms out front for balance.",
+      "target": "3x12",
+      "t": "00:24"
+     },
+     {
+      "name": "Deep squats",
+      "how": "Feet shoulder width, toes slightly out, sit back as if a chair is behind you, go down until thighs touch calves with heels flat; slow going down and chest up.",
+      "target": "3x12",
+      "t": "08:24"
+     },
+     {
+      "name": "Bodyweight squats",
+      "how": "Feet shoulder width, thighs at least parallel, back straight and chest up throughout.",
+      "target": "3x15",
+      "t": "16:56"
+     }
+    ],
+    "cues": [
+     "chest up",
+     "slow on the way down"
+    ],
+    "faults": [
+     {
+      "fault": "losing balance in narrow squats",
+      "why": "stance too close",
+      "fix": [
+       "open the feet a little",
+       "do them next to a wall"
+      ]
+     },
+     {
+      "fault": "cannot squat low",
+      "why": "mobility",
+      "fix": [
+       "hold a light object such as a water bottle in front"
+      ]
+     },
+     {
+      "fault": "heels rise",
+      "why": "ankle mobility",
+      "fix": [
+       "raise heels slightly on something flat and keep pressure on the heels"
+      ]
+     }
+    ],
+    "muscles": [
+     "quads",
+     "glutes",
+     "hamstrings",
+     "calves"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none",
+     "wall"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "ZPpti4Xxs_w",
+     "title": "How to unlock your pistol squat? (Step by step guide)",
+     "kind": "progression"
+    },
+    "notes": "Order: squat, narrow squat, deep squat, Bulgarian split squat, Cossack squat, then box, eccentric, assisted, high-box variants, then full pistol.",
+    "skill": "Pistol Squat",
+    "steps": [
+     {
+      "name": "Cossack squat",
+      "how": "Feet wide, toes out about 45 degrees, shift to one side with the other leg straight and heel down, hips back, torso slightly forward, arms free.",
+      "target": null,
+      "t": "04:32"
+     },
+     {
+      "name": "Box or chair pistol",
+      "how": "Stand on one leg in front of a box, free leg forward, sit down slowly then drive through the heel.",
+      "target": null,
+      "t": "05:20"
+     },
+     {
+      "name": "Eccentric pistol",
+      "how": "Lower on one leg over about 3-4 seconds, then use both feet to stand back up.",
+      "target": "3-4 s down",
+      "t": "06:09"
+     },
+     {
+      "name": "Hand-to-wall pistol",
+      "how": "Use one hand on a wall for balance if balance is the limiter.",
+      "target": null,
+      "t": "06:33"
+     },
+     {
+      "name": "Hand-assisted pistol (rings or band)",
+      "how": "Hold rings or a band to help the push up while the working leg still does most of the effort.",
+      "target": null,
+      "t": "06:55"
+     },
+     {
+      "name": "Free leg on high box",
+      "how": "Do the full squat from an elevated surface so the free leg can stay straight without touching the floor, for stiff hamstrings.",
+      "target": "10 reps",
+      "t": "07:18"
+     },
+     {
+      "name": "Full pistol squat",
+      "how": "Free leg straight and flexed forward, arms forward, lower slowly with knee and foot aligned, hamstring meets calf at the bottom, drive through heel and mid-foot while the free leg stays up.",
+      "target": null,
+      "t": "07:40"
+     }
+    ],
+    "cues": [
+     "keep the free leg lifted the whole rep",
+     "neutral or slightly curved spine"
+    ],
+    "faults": [
+     {
+      "fault": "bottom position is where most people fail",
+      "why": "strength and control as weight shifts back",
+      "fix": [
+       "box pistol",
+       "eccentric pistol",
+       "assisted versions"
+      ]
+     },
+     {
+      "fault": "free leg drops or cannot stay straight",
+      "why": "stiff hamstrings",
+      "fix": [
+       "practise from a high box or chair so the leg can hang free"
+      ]
+     },
+     {
+      "fault": "back curls at the bottom of the Cossack squat",
+      "why": "limited ankle flexibility",
+      "fix": [
+       "reduce depth until the back stays flat"
+      ]
+     },
+     {
+      "fault": "balance wobble",
+      "why": "balance is the main issue",
+      "fix": [
+       "hand-to-wall pistols"
+      ]
+     },
+     {
+      "fault": "cannot push back up",
+      "why": "leg strength deficit",
+      "fix": [
+       "rings or band assistance, avoid relying on the hands"
+      ]
+     }
+    ],
+    "muscles": [
+     "quads",
+     "glutes",
+     "hamstrings",
+     "calves"
+    ],
+    "exercises": [
+     {
+      "name": "Cossack squat",
+      "dose": null,
+      "purpose": "unilateral strength, hip mobility"
+     }
+    ],
+    "prerequisites": [
+     "Squat",
+     "Bulgarian Split Squat"
+    ],
+    "safety": [],
+    "equipment": [
+     "box",
+     "chair",
+     "wall",
+     "rings",
+     "band"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "gd6N8gagyik",
+     "title": "You're halfway to your first pistol squat. Follow-Along Level 3",
+     "kind": "follow-along"
+    },
+    "notes": "Timer-based follow-along; sets run in order: Cossack, Bulgarian, narrow/deep squat alternating. Rest between sets.",
+    "skill": "Pistol Squat",
+    "steps": [
+     {
+      "name": "Cossack squats",
+      "how": "Feet wider than shoulders, toes out, bend one leg while the other stays straight; bent-leg foot flat.",
+      "target": "3x6 per side",
+      "t": "00:23"
+     },
+     {
+      "name": "Bulgarian split squats",
+      "how": "Front foot planted, back foot resting on bench or chair, torso and front shin at same angle, thigh covers calf at depth, heel down.",
+      "target": "3x8 per side",
+      "t": "08:35"
+     },
+     {
+      "name": "Narrow stance squats",
+      "how": "Feet close, toes forward, arms out, thighs to calves, back straight.",
+      "target": "3x8",
+      "t": "17:06"
+     },
+     {
+      "name": "Deep squats",
+      "how": "Toes turned slightly out, knees over toes.",
+      "target": "3x8",
+      "t": "17:36"
+     }
+    ],
+    "cues": [
+     "same depth on the last reps",
+     "back straight at bottom",
+     "control the descent"
+    ],
+    "faults": [
+     {
+      "fault": "cannot go low in Cossack squats",
+      "why": "flexibility",
+      "fix": [
+       "do not go as low"
+      ]
+     },
+     {
+      "fault": "wobbling in narrow squats",
+      "why": "balance",
+      "fix": [
+       "practise next to a wall"
+      ]
+     }
+    ],
+    "muscles": [
+     "quads",
+     "glutes",
+     "hamstrings",
+     "adductors"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "box",
+     "chair"
+    ]
+   }
+  ],
+  "nordic-curl": [
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "h4TAUUqK9L0",
+     "title": "How to grow legs with calisthenics (no equipment)",
+     "kind": "tips"
+    },
+    "notes": "Also covers Cossack squats (squat only as far as flexibility allows; add weight if easy). Choose progressions that match your level.",
+    "skill": "Nordic Curl",
+    "steps": [
+     {
+      "name": "Nordic curl",
+      "how": "Emphasize the lowering phase; harder: no hands to catch; easier: band around waist or push up with hands like a push-up.",
+      "target": null,
+      "t": "02:42"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "hamstrings"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "band"
+    ]
+   }
+  ],
+  "dragon-squat": [
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "pTZ3eji3i8Y",
+     "title": "Fix your chicken legs with these 5 exercises",
+     "kind": "tips"
+    },
+    "notes": "Bonus: bodyweight alone stops being enough for big legs; add weighted vest, dumbbells or backpack, and deadlifts. Mentions sleep mask sponsor.",
+    "skill": "Dragon Squat",
+    "steps": [
+     {
+      "name": "Dragon squat",
+      "how": "Shift weight to one leg, bring the other leg behind and across like a deep curtsy, lower as far as balance allows, stand back up.",
+      "target": null,
+      "t": "06:34"
+     }
+    ],
+    "cues": [
+     "slow, controlled"
+    ],
+    "faults": [
+     {
+      "fault": "falling over like a tree",
+      "why": "hip and ankle mobility not ready",
+      "fix": [
+       "hold something for support",
+       "work hip and ankle mobility",
+       "slow down"
+      ]
+     }
+    ],
+    "muscles": [
+     "quads",
+     "glutes",
+     "adductors"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   }
+  ]
+ }
+}

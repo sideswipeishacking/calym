@@ -1,0 +1,1006 @@
+{
+  "kip-up": {
+    "summary": "Rolling onto your upper back and snapping your legs up and over so the whip of your hips and a push of your hands throw you onto your feet. It teaches you to turn a roll into upward momentum and leads to the no-hands kip-up and to springing off your hands in the handsprings.",
+    "aka": ["Nip-up"],
+    "equipment": ["floor-mat", "crash-mat", "band"],
+    "muscles": { "primary": ["abs", "hip-flexors", "quads"], "secondary": ["triceps", "front-delts", "lower-back", "glutes", "adductors"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "kip-up/1",
+        "name": "Wide low squat",
+        "how": "Set your feet wider than your shoulders with the toes turned out and sink until your seat is a few inches off the floor, chest up and heels down. This is where every kip-up lands, so it has to feel easy before you start kicking.",
+        "benchmark": { "kind": "hold", "target": 30, "sets": 3, "from": "calym", "note": "heels down, seat low between the feet" },
+        "pose": "squat"
+      },
+      {
+        "id": "kip-up/2",
+        "name": "Roll back, roll to the squat",
+        "how": "From the wide squat, sit and roll back onto your upper shoulder blades with your palms flat beside your ears and the fingers turned in toward your shoulders. Rock straight forward again and arrive in the wide squat with no kick, then stand. You are learning to reverse the momentum.",
+        "benchmark": { "kind": "clean", "target": 8, "sets": 1, "from": "calym", "note": "on a mat, arrive in the wide squat" },
+        "pose": "backward-roll"
+      },
+      {
+        "id": "kip-up/3",
+        "name": "Leg snap from the shoulders",
+        "how": "Roll back onto your shoulders with the knees pulled in, then snap the legs out and up at roughly 45 degrees and draw them straight back in, so your back lifts off the mat for a moment. Roll down and repeat; there is no landing yet.",
+        "benchmark": { "kind": "reps", "target": 8, "sets": 2, "from": "calym", "note": "on a mat, back lifts on each snap" },
+        "pose": "kip-up"
+      },
+      {
+        "id": "kip-up/4",
+        "name": "Kip-up off a cushion stack",
+        "how": "Sit on the edge of firm stacked cushions or a folded mattress, roll back onto it, kick the legs up and forward in an arc, push with your hands and let your chest follow the legs to land in the wide squat on the floor. The height does half the work; take a layer away whenever the landings feel easy, until you are almost at floor level.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "from a cushion stack; remove a layer after each 5 good landings" },
+        "pose": "kip-up"
+      },
+      {
+        "id": "kip-up/5",
+        "name": "Low kip-up on a mat",
+        "how": "On a flat mat, roll back, snap the legs out along a curve about 45 degrees from the floor and push through your hands as the legs whip down. Your chest comes up after the legs and you land very low and wide, which is fine; stand up afterward.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat mat, a low wide landing counts" },
+        "pose": "kip-up"
+      },
+      {
+        "id": "kip-up/6",
+        "name": "Kip-up to standing",
+        "how": "Push harder and arch more, as if sliding under a low bar and then rising, so you land higher with the feet a little closer each session. Finish standing tall without a hand touching the floor.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat mat or grass, no hands after the landing" },
+        "pose": "kip-up"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My feet land but I fall back onto my back",
+        "cause": "Your feet land close together with the hips high, so your chest cannot get over your feet.",
+        "step": "kip-up/5",
+        "fixes": [
+          { "name": "Wide, low landing", "dose": "every rep", "why": "Wide feet with the toes out let the pelvis drop between them, and the chest comes up far more easily." },
+          { "name": "Roll back, roll to the squat", "dose": "2x8", "why": "Trains the forward momentum change with no kick to think about." }
+        ]
+      },
+      {
+        "problem": "My legs fly up but my chest stays on the floor",
+        "cause": "Legs and upper body are not working as one, so the hips never pull the chest up after them.",
+        "step": "kip-up/4",
+        "fixes": [
+          { "name": "Cushion stack kip-ups", "dose": "2x5", "why": "Starting higher lets you feel the chest following the legs." },
+          { "name": "Band-assisted air sit-ups", "dose": "2x8 with a band anchored to a post", "why": "Trains the torso coming forward right after the kick." },
+          { "name": "Legs first, then chest", "dose": "every rep", "why": "Think of the body as a spring: the legs lead and the chest is pulled along." }
+        ]
+      },
+      {
+        "problem": "I shoot straight up, or out too far, and come back down where I started",
+        "cause": "The kick goes in the wrong direction instead of along a curve over the top.",
+        "step": "kip-up/5",
+        "fixes": [
+          { "name": "Kick along a 45-degree curve", "dose": "every rep", "why": "A shallow arc carries you over your feet; straight up or far out does not." },
+          { "name": "Bridge hold", "dose": "2x20 s", "why": "Getting used to the arch makes it easier to follow the curve over the top." }
+        ]
+      },
+      {
+        "problem": "My kick and my push happen at different times",
+        "cause": "The hands push after the legs have already finished, so the push is wasted.",
+        "step": "kip-up/5",
+        "fixes": [
+          { "name": "Push from the upper back", "dose": "every rep", "why": "Start the push while your weight is still on your shoulder blades, as the legs snap." },
+          { "name": "Leg snap drill", "dose": "2x8", "why": "Grooves the snap before you add the push and the landing." }
+        ]
+      },
+      {
+        "problem": "My fingers or wrists hurt when I push",
+        "cause": "The fingers point straight back or the hands land on the fingertips.",
+        "step": "kip-up/2",
+        "fixes": [
+          { "name": "Fingers turned in", "dose": "every rep", "why": "Palms flat by your ears with the fingers angled toward your shoulders protect the fingers and give a stronger push." },
+          { "name": "Wrist warm-up", "dose": "2x10 palm rocks before practice", "why": "Prepares the wrists for the load." }
+        ]
+      },
+      {
+        "problem": "I throw my head back as I kick",
+        "cause": "Fear or habit, and it shifts your weight toward your neck and the back of your skull.",
+        "step": "kip-up/3",
+        "fixes": [
+          { "name": "Eyes forward", "dose": "every rep", "why": "Keep the chin slightly tucked and look forward past your knees, never back at the floor." }
+        ]
+      },
+      {
+        "problem": "I can't get up from the low landing",
+        "cause": "Tight hips and ankles keep you out of a deep squat, so the landing spot is out of reach.",
+        "step": "kip-up/1",
+        "fixes": [
+          { "name": "Deep squat holds", "dose": "3x30 s daily", "why": "Once a low squat is easy, the distance from the floor to standing is short." },
+          { "name": "Wide squat stretch", "dose": "2x30 s, toes turned out", "why": "Opens the hips and ankles for a low, centred landing." }
+        ]
+      },
+      {
+        "problem": "I'm scared of slamming my back",
+        "cause": "The floor feels hard and you cannot see where you are going.",
+        "step": "kip-up/4",
+        "fixes": [
+          { "name": "Soft surface first", "dose": "every session at first", "why": "A mattress, couch cushion or soft grass takes the sting out of a miss." },
+          { "name": "Side-arm kip-up", "dose": "3x5", "why": "Roll toward one side and push up with that arm as the legs kip; the hand on the floor guides you while the timing forms." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Deep squat hold", "dose": "3x30 s", "muscles": ["quads", "glutes", "adductors", "calves"], "why": "The low, wide landing position." },
+      { "name": "V-ups", "dose": "3x8", "muscles": ["abs", "hip-flexors"], "why": "The fast fold that brings the chest up after the legs." },
+      { "name": "Reverse crunch", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Lifts the hips off the floor the way the leg snap does." },
+      { "name": "Pike push-up", "dose": "3x8", "muscles": ["front-delts", "triceps"], "why": "The push from the hands beside your head." },
+      { "name": "Bridge hold", "dose": "3x20 s", "muscles": ["lower-back", "front-delts", "glutes"], "why": "An easy arch makes the curve over the top feel natural." },
+      { "name": "Kneeling palm rocks", "dose": "2x10", "muscles": ["forearms", "wrist-flexors"], "why": "Warms the wrists for the push." }
+    ],
+    "cues": [
+      "Land wide and low, pelvis between your feet",
+      "Fingers turned in beside your ears",
+      "Snap the legs along a 45-degree curve",
+      "Legs first, then chest up",
+      "Push while you are still on your upper back",
+      "Eyes forward, never look back"
+    ],
+    "safety": [
+      "Learn on a mattress, cushions or soft grass before a firm mat.",
+      "Land on your upper shoulder blades; the back of your head and your neck should never take the weight.",
+      "Warm up wrists, neck and back before you start.",
+      "Neck or back pain that stays: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "J6V-F3r_DsE", "title": "Learn To Kip Up After Watching This Video", "t": "00:46" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "fPTEhaZUd6k", "title": "Learn How to Kip-Up Fast with this Simple \"Hack\"", "t": "00:21" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "e_vPktLDtJo", "title": "How to Learn 5 Awesome Ground Tricks Easily - At Home ASAP", "t": "05:39" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "3kOmPyb16Ww", "title": "How To do Multiple Kip-Ups - Additional Help & Exercises", "t": "00:47" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "C9TVnwsTAJI", "title": "Learn How to Kip Up In 5 Minutes", "t": "02:13" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "5lVUKmaiN58", "title": "How to Breakdance - Kip up (kick up) Rubberbands Tutorial", "t": "01:08" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "ElkxuQQFiso", "title": "How to Kip Up NOW | Secret to Make it Easy", "t": "00:00" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "pQ-NeWSb3m8", "title": "Learn to Kip-Up Today with Easy Front Roll Hack - Cool Parkour for Weekend", "t": "00:58" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "QFPRXqQe09U", "title": "Learn Continuous Kip-Ups - In Only 5 Minutes", "t": "01:57" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "eu54shSP0iQ", "title": "Learn 15 Easy Kip-Up Variations At Home - Skool Everyone", "t": "01:13" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "pjqfJeSpxRI", "title": "Learn to Kip-Up - Ninja Fast - Resistance Band Hacks!", "t": "02:44" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "pgOI9w_n05M", "title": "5 Rare Bodyweight Exercises You Should Learn Now", "t": "03:00" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "MG1LMEx2oQg", "title": "Learn 5 Crazy Skills Fast Using Pillow Hacks - Gymnastics & Calisthenics In Home", "t": "02:27" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "WxEavgk3jr4", "title": "The Secret to Learning Flips, Breakdance, Gymnastics - Good Momentum Control", "t": "04:31" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "3jjlckENkRs", "title": "Learn Continuous Kip-Ups | Rubberbands | In Only 5 Minutes", "t": "00:45" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "oxrBgnz-wX4", "title": "How I Learned The Back Handspring", "t": "01:52" }
+    ]
+  },
+
+  "bridge-kickover": {
+    "summary": "From a bridge you shift your shoulders over your hands, lift one leg and kick it over the top, passing through a split handstand to land in a lunge. It joins bridge flexibility to handstand strength and is the second half of the back walkover and a key drill for the back handspring.",
+    "aka": ["Kickover", "Back kickover"],
+    "equipment": ["floor-mat", "wall", "box"],
+    "muscles": { "primary": ["front-delts", "triceps", "lower-back"], "secondary": ["glutes", "hamstrings", "hip-flexors", "abs", "serratus", "forearms"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "bridge-kickover/1",
+        "name": "Bridge shoulder rocks",
+        "how": "Push up into your straight-arm bridge and rock your shoulders forward over and past your wrists, then back, keeping the arms locked. The kickover only works once your shoulders can travel over your hands.",
+        "benchmark": { "kind": "reps", "target": 8, "sets": 2, "from": "calym", "note": "arms straight, on a mat" },
+        "pose": "bridge"
+      },
+      {
+        "id": "bridge-kickover/2",
+        "name": "One-leg bridge",
+        "how": "In the bridge with your shoulders pushed forward, lift one straight leg toward the ceiling and hold without letting the hips sink, then change legs. The leg that lifts more easily is usually your kicking leg.",
+        "benchmark": { "kind": "hold", "target": 10, "sets": 2, "perSide": true, "from": "calym", "note": "hips stay high, arms straight" },
+        "pose": "bridge"
+      },
+      {
+        "id": "bridge-kickover/3",
+        "name": "Walk up the wall and kick over",
+        "how": "Set up in a bridge with your feet at the base of a solid wall. Walk your feet up the wall until your hips are above your shoulders and your shoulders are over your hands, then kick one leg off the wall and over, the other following, and land in a lunge facing away from the wall.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "feet on a solid wall, mat under you" },
+        "pose": "back-walkover"
+      },
+      {
+        "id": "bridge-kickover/4",
+        "name": "One foot up the wall",
+        "how": "Do the same with only the push foot on the wall and the kicking leg already lifted, so the kick and the shoulder push have to do more of the work. A pillow pressed against the wall as a heel rest makes the first tries easier.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "one foot on the wall" },
+        "pose": "back-walkover"
+      },
+      {
+        "id": "bridge-kickover/5",
+        "name": "Kickover from raised feet",
+        "how": "Away from the wall, start the bridge with your feet on a low, stable step or a firm stack of mats so your hips sit higher than your hands. Rock the shoulders over, lift the kicking leg, push off the standing foot and pass over into a lunge.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "feet on a shin-high firm surface" },
+        "pose": "back-walkover"
+      },
+      {
+        "id": "bridge-kickover/6",
+        "name": "Bridge kickover from the floor",
+        "how": "From a straight-arm bridge on the floor, walk your feet a little closer, rock your shoulders past your hands, lift the kicking leg and push off the other foot. Pass through a split handstand with straight arms and land softly in a lunge, arms by your ears.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat mat, legs split over the top" },
+        "pose": "back-walkover"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My shoulders stay behind my hands and I can't get over",
+        "cause": "Tight shoulders or bent arms leave your weight over your feet, so the kick has nothing to pivot on.",
+        "step": "bridge-kickover/1",
+        "fixes": [
+          { "name": "Shoulder rocks", "dose": "2x8", "why": "Teaches the shoulders to travel over and past the wrists." },
+          { "name": "Wall shoulder stretch", "dose": "2x20 s", "why": "Palms on a wall behind you while you lean away opens the shoulders the kickover needs." },
+          { "name": "Raise the feet", "dose": "until the floor version works", "why": "Feet on a step lift your hips, so the shoulders get over the hands more easily." }
+        ]
+      },
+      {
+        "problem": "My arms bend and I sink toward my head",
+        "cause": "The arms are not locked, or not yet strong overhead.",
+        "step": "bridge-kickover/3",
+        "fixes": [
+          { "name": "Chin tuck and roll out", "dose": "practise twice before each session", "why": "If the arms give, tuck the chin and come down on your upper back, or bail to the side, instead of landing on your head." },
+          { "name": "Pike push-up", "dose": "3x8", "why": "Builds the overhead push that keeps the arms straight." }
+        ]
+      },
+      {
+        "problem": "I kick but the leg doesn't carry me over",
+        "cause": "The kicking leg bends or goes late, and the standing foot never pushes.",
+        "step": "bridge-kickover/6",
+        "fixes": [
+          { "name": "One-leg bridge", "dose": "2x10 s per side", "why": "With the leg already lifted, the kick has less distance to travel." },
+          { "name": "Kick and push together", "dose": "every rep", "why": "The straight leg swings over at the same moment the other foot shoves the floor." },
+          { "name": "One foot up the wall", "dose": "2x5", "why": "The wall gives the push foot a head start while you learn the timing." }
+        ]
+      },
+      {
+        "problem": "My lower back pinches in the bridge",
+        "cause": "The bend collects in the lower back instead of spreading through the shoulders and upper back.",
+        "fixes": [
+          { "name": "Prone press-up arch", "dose": "3x20 s", "why": "Teaches one smooth curve through the whole spine." },
+          { "name": "Wall shoulder stretch", "dose": "2x20 s", "why": "Open shoulders take load off the lower back." },
+          { "name": "Add range slowly", "dose": "over weeks, not one session", "why": "Forcing flexibility fast is how odd injuries happen; a pinch that keeps coming back needs checking." }
+        ]
+      },
+      {
+        "problem": "My legs come over together and I fall back",
+        "cause": "Without a split there is no front leg ready to catch you.",
+        "step": "bridge-kickover/6",
+        "fixes": [
+          { "name": "Stay split", "dose": "every rep", "why": "Legs wide apart over the top let the kicking leg land first in a lunge." },
+          { "name": "Front split stretch", "dose": "2x30 s per side", "why": "A freer split makes the kick and the lunge landing easier." }
+        ]
+      },
+      {
+        "problem": "My hands or feet slide out halfway",
+        "cause": "A slippery surface, or a bridge that is not yet stable enough for the weight shift.",
+        "step": "bridge-kickover/3",
+        "fixes": [
+          { "name": "Grippy surface", "dose": "every session", "why": "A mat or carpet, bare feet and dry hands keep the base steady." },
+          { "name": "Bail to the side", "dose": "practise twice before you start", "why": "Knowing your exit makes a slip harmless." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Straight-arm bridge hold", "dose": "3x30 s", "muscles": ["lower-back", "front-delts", "triceps"], "why": "The base position, held with locked arms." },
+      { "name": "Wall handstand hold", "dose": "3x20 s", "muscles": ["front-delts", "triceps", "serratus"], "why": "Straight-arm strength for passing through the handstand." },
+      { "name": "Wall shoulder stretch", "dose": "2x20 s", "muscles": ["lats", "pecs"], "why": "Lets the shoulders travel over the hands." },
+      { "name": "Single-leg glute bridge", "dose": "3x10 per side", "muscles": ["glutes", "hamstrings"], "why": "Drives the hips high off the standing foot." },
+      { "name": "Front split stretch", "dose": "2x30 s per side", "muscles": ["hamstrings", "hip-flexors"], "why": "Room for a straight-leg kick and a lunge landing." },
+      { "name": "Kneeling palm rocks", "dose": "2x10", "muscles": ["forearms", "wrist-flexors"], "why": "The wrists carry you through the bridge and the handstand." }
+    ],
+    "cues": [
+      "Arms locked, shoulders over your hands",
+      "Lift the kicking leg before you go",
+      "Kick and push at the same moment",
+      "Legs split over the top",
+      "Land in a lunge, arms by your ears"
+    ],
+    "safety": [
+      "Learn on a mat next to a solid, non-slip wall; never on concrete.",
+      "Warm up wrists, shoulders and back, and only kick over from a straight-arm bridge.",
+      "If the arms give, tuck your chin and roll out or bail to the side.",
+      "Back or wrist pain that stays: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "GLIAd76PHEo", "title": "Back Handspring Fear - Eliminated - Hacking this Move", "t": "02:15" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "MG1LMEx2oQg", "title": "Learn 5 Crazy Skills Fast Using Pillow Hacks - Gymnastics & Calisthenics In Home", "t": "01:39" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "6sNWhD33YeU", "title": "How to Bridge (stretch) Tutorial and Progression Exercises", "t": "07:43" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "KZEtHFkXGl0", "title": "Bridge Stretch Help and Bboy Hollowback Exercises - Flexibility Help", "t": "01:36" }
+    ]
+  },
+
+  "headspring": {
+    "summary": "From a crouch you place your hands and the front of your head on the mat, let your hips tip past your head, then snap your legs over and push through your arms to arch onto your feet. It teaches the delayed kick and arm push that the front handspring uses, with the head only a light pivot.",
+    "aka": ["Headspring"],
+    "equipment": ["floor-mat", "crash-mat", "box", "partner"],
+    "muscles": { "primary": ["triceps", "front-delts", "hip-flexors"], "secondary": ["lower-back", "abs", "glutes", "quads", "neck"] },
+    "risk": "medium",
+    "steps": [
+      {
+        "id": "headspring/1",
+        "name": "Head-and-hands pike",
+        "how": "Place both hands flat on a mat shoulder width apart and the front of your head, just above the hairline, ahead of them to make a triangle. Walk your feet in until your hips rise above your shoulders, keeping most of your weight in your hands so the head only touches.",
+        "benchmark": { "kind": "hold", "target": 15, "sets": 3, "from": "calym", "note": "on a soft mat, weight in the hands" },
+        "pose": "headstand"
+      },
+      {
+        "id": "headspring/2",
+        "name": "Roll over a barrier, then land in a squat",
+        "how": "On a mattress, set a low soft barrier such as a rolled mat in front of you and start your forward roll before it so you swoop over it. Land sitting at first, then aim for a deep squat with the feet apart and turned slightly out.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "mattress and a soft barrier, land in the squat" },
+        "pose": "forward-roll"
+      },
+      {
+        "id": "headspring/3",
+        "name": "Headspring off a raised soft stack",
+        "how": "Put the triangle of hands and head on top of a firm, knee-high stack of mats with a mattress beyond it. Let your hips tip forward past your head, then kick the legs up and over and push hard through your shoulders, arching over onto your feet in a deep, wide squat. A trained spotter can support your upper back and hips on the first tries.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "raised soft stack, mattress landing, spotter if available" },
+        "pose": "front-handspring"
+      },
+      {
+        "id": "headspring/4",
+        "name": "Lower the stack",
+        "how": "Take the stack down one layer at a time with the same light head and strong arms. Mind the height difference between the stack and the landing; it shrinks each time you remove a layer.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "remove a layer after 5 good landings" },
+        "pose": "front-handspring"
+      },
+      {
+        "id": "headspring/5",
+        "name": "Headspring on a flat mat from a crouch",
+        "how": "Start very low, almost kneeling, pressing firmly through the hands while the head barely touches. Swing one leg up as the other foot springs off the floor, wait until your hips pass over your head, then snap and push, arching over into a squat.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "thick flat mat" },
+        "pose": "front-handspring"
+      },
+      {
+        "id": "headspring/6",
+        "name": "Headspring to standing",
+        "how": "Step in from standing, place hands and head, and make the snap and push sharper so your chest rises as your feet land and you stand up without a hand touching down.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat mat, land on your feet and stand" },
+        "pose": "front-handspring"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My head slams into the mat",
+        "cause": "The arms are not controlling the way down, so the head takes the weight.",
+        "step": "headspring/1",
+        "fixes": [
+          { "name": "Light head, strong arms", "dose": "every rep", "why": "Lower the head with shoulder and arm strength so it only touches." },
+          { "name": "Head-and-hands pike", "dose": "3x15 s", "why": "Teaches you to carry the weight in the hands." },
+          { "name": "Extra cushion under the head", "dose": "while learning", "why": "Softens contact while the arm control develops." }
+        ]
+      },
+      {
+        "problem": "I land flat on my back",
+        "cause": "You kick before your hips have passed over your head, so the legs throw you up instead of over.",
+        "step": "headspring/3",
+        "fixes": [
+          { "name": "Wait for the tip", "dose": "every rep", "why": "Let the hips fall past the head first; kick when you feel yourself start to topple." },
+          { "name": "Raised stack", "dose": "until it lands every time", "why": "The extra height gives the legs time to come over." }
+        ]
+      },
+      {
+        "problem": "I kick straight up and fall back where I started",
+        "cause": "The kick goes vertical instead of over the top, and the arms add nothing.",
+        "step": "headspring/5",
+        "fixes": [
+          { "name": "Kick over, not up", "dose": "every rep", "why": "Send the feet in an arc toward the landing spot." },
+          { "name": "Push through the shoulders", "dose": "every rep", "why": "The arm push at the top adds the height you need to arch over." }
+        ]
+      },
+      {
+        "problem": "My feet land but I sit down or fall back",
+        "cause": "Feet land close together and stiff hips stop you dropping low enough for the chest to come over.",
+        "step": "headspring/2",
+        "fixes": [
+          { "name": "Wide, turned-out landing", "dose": "every rep", "why": "Legs apart with the toes out let the pelvis sit low and the chest come up." },
+          { "name": "Deep squat holds", "dose": "3x30 s, hips warmed up first", "why": "A comfortable low squat is where the headspring lands." },
+          { "name": "Kip-up practice", "dose": "a few each session", "why": "The headspring finishes like a kip-up: the chest has to follow the legs." }
+        ]
+      },
+      {
+        "problem": "My arms bend and I lose the push",
+        "cause": "The hands are too far from the head or the arms are not yet strong overhead.",
+        "step": "headspring/3",
+        "fixes": [
+          { "name": "Tight triangle", "dose": "every rep", "why": "Hands close to the head let the arms push straight down." },
+          { "name": "Pike push-up", "dose": "3x8", "why": "Builds the push that throws you over." }
+        ]
+      },
+      {
+        "problem": "My neck feels compressed afterwards",
+        "cause": "Too much weight on the head, a hard surface, or the head placed too far back on the skull.",
+        "fixes": [
+          { "name": "Front of the head", "dose": "every rep", "why": "Contact goes just above the hairline, not on the crown." },
+          { "name": "Softer surface", "dose": "until the neck feels nothing", "why": "Headsprings belong on mats while you learn them." },
+          { "name": "Get it checked", "dose": "if the pain stays after you stop", "why": "Neck pain is not something to train through." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Pike push-up", "dose": "3x8", "muscles": ["front-delts", "triceps"], "why": "The overhead push that controls the head and throws you over." },
+      { "name": "Deep squat hold", "dose": "3x30 s", "muscles": ["quads", "glutes", "adductors"], "why": "The low landing position." },
+      { "name": "V-ups", "dose": "3x8", "muscles": ["abs", "hip-flexors"], "why": "The snap of the legs and the chest coming up." },
+      { "name": "Bridge hold", "dose": "3x20 s", "muscles": ["lower-back", "front-delts"], "why": "The arch over the top." },
+      { "name": "Gentle neck range of motion", "dose": "5 slow turns each way", "muscles": ["neck"], "why": "A warm, mobile neck copes better with light head contact." }
+    ],
+    "cues": [
+      "Hands firm, head light",
+      "Front of the head, just above the hairline",
+      "Wait until your hips tip past your head",
+      "Snap the legs over and push the floor away",
+      "Arch over, legs apart to land deep",
+      "Very low and very slow at first"
+    ],
+    "safety": [
+      "Learn on a mattress or thick mat with a raised soft stack, and with a spotter if you can; never on hard ground.",
+      "Warm up neck, wrists and shoulders, and keep the weight in your hands; never slam or jam the head.",
+      "After a bad landing on your head or neck, stop for the day and go back a step next time.",
+      "Neck pain, or tingling in the arms: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "e_vPktLDtJo", "title": "How to Learn 5 Awesome Ground Tricks Easily - At Home ASAP", "t": "02:36" }
+    ]
+  },
+
+  "no-hands-kip-up": {
+    "summary": "A kip-up with the hands off the floor, so the leg whip and a tight core alone bring your chest up and onto your feet. It needs a solid kip-up and an easy deep squat, and it is harder on the back, so it is learned on padding.",
+    "aka": ["Hands-free kip-up", "No-handed kip-up"],
+    "equipment": ["floor-mat", "crash-mat"],
+    "muscles": { "primary": ["abs", "hip-flexors", "quads"], "secondary": ["glutes", "adductors", "lower-back", "deep-core"] },
+    "risk": "medium",
+    "steps": [
+      {
+        "id": "no-hands-kip-up/1",
+        "name": "Roll back and sit up",
+        "how": "Sit, roll onto your back with the hips lifting, then throw your legs forward and use your abs to come up to sitting with the arms reaching forward. The hands never touch the floor.",
+        "benchmark": { "kind": "reps", "target": 10, "sets": 2, "from": "calym", "note": "on a mattress or mat, no hands" },
+        "pose": "backward-roll"
+      },
+      {
+        "id": "no-hands-kip-up/2",
+        "name": "Roll back to the squat, knees wide",
+        "how": "Same roll, but let the knees spread wide so your pelvis can fit between your feet. Bring your chest between your knees and reach the arms forward to rock all the way up into a deep squat.",
+        "benchmark": { "kind": "clean", "target": 8, "sets": 1, "from": "calym", "note": "no hands, arrive in the squat" },
+        "pose": "squat"
+      },
+      {
+        "id": "no-hands-kip-up/3",
+        "name": "Hip pop off the back",
+        "how": "Lying on a mattress with your arms by your sides, roll onto your upper back and kick the feet up so your pelvis leaves the surface and your whole body tightens for a moment.",
+        "benchmark": { "kind": "reps", "target": 8, "sets": 2, "from": "calym", "note": "on a mattress" },
+        "pose": "kip-up"
+      },
+      {
+        "id": "no-hands-kip-up/4",
+        "name": "Kip-up with lighter hands",
+        "how": "Do your normal kip-up but push less each set: a full push, then a light touch, then fingertips only, then hands hovering by your ears. Make up for the missing push with a sharper leg whip.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mattress, fingertips at most" },
+        "pose": "kip-up"
+      },
+      {
+        "id": "no-hands-kip-up/5",
+        "name": "No-hands kip-up on a mattress",
+        "how": "Roll back, whip the legs over in a short arc rather than far out, drive the chest forward with the pelvis and land with the knees spread and the arms reaching forward.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "mattress, firm pad or sprung floor" },
+        "pose": "kip-up"
+      },
+      {
+        "id": "no-hands-kip-up/6",
+        "name": "No-hands kip-up on a mat",
+        "how": "Move to a firm gym mat or grass once the mattress version lands every time, and finish standing tall without a hand touching down.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "firm mat or grass, never bare hardwood" },
+        "pose": "kip-up"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "I can't get from sitting to my feet",
+        "cause": "Feet and knees stay together, so the pelvis has nowhere to land.",
+        "step": "no-hands-kip-up/2",
+        "fixes": [
+          { "name": "Knees wide", "dose": "every rep", "why": "Spread knees let the pelvis drop between the feet and the chest come forward." },
+          { "name": "Deep squat holds", "dose": "3x30 s", "why": "The landing has to be a position you can sit in comfortably." }
+        ]
+      },
+      {
+        "problem": "My back hurts when I land",
+        "cause": "A hard floor, or landing flat instead of rolling.",
+        "fixes": [
+          { "name": "Padding", "dose": "every session", "why": "Train on a mattress, a firm gym pad or a sprung floor, and keep bare hardwood off the list." },
+          { "name": "Round back", "dose": "every rep", "why": "Roll from the seat to the upper back like a ball instead of dropping flat." }
+        ]
+      },
+      {
+        "problem": "My legs go far out and pull me back down",
+        "cause": "The legs are thrown too long, so the chest is left behind.",
+        "step": "no-hands-kip-up/5",
+        "fixes": [
+          { "name": "Short arc, knees in", "dose": "every rep", "why": "A curved throw with the knees drawn in keeps the weight travelling toward your feet." },
+          { "name": "Hip pop drill", "dose": "2x8", "why": "Trains a short, sharp kick." }
+        ]
+      },
+      {
+        "problem": "My chest stays behind even with a good kick",
+        "cause": "The core goes soft after the kick, so the upper body does not follow.",
+        "step": "no-hands-kip-up/5",
+        "fixes": [
+          { "name": "Brace through the whip", "dose": "every rep", "why": "A tight core pulls the chest up with the legs." },
+          { "name": "V-ups", "dose": "3x8", "why": "Builds the fast fold." },
+          { "name": "Arms reach forward", "dose": "every rep", "why": "Reaching forward moves your weight over your feet." }
+        ]
+      },
+      {
+        "problem": "My hands keep sneaking down",
+        "cause": "Fear, or the leg whip is not yet strong enough to replace the push.",
+        "step": "no-hands-kip-up/4",
+        "fixes": [
+          { "name": "Lighter hands", "dose": "a session at each stage", "why": "Take the push away in small steps instead of all at once." },
+          { "name": "Hands hover by your ears", "dose": "every rep on the mattress", "why": "The hands are there if you need them but stop pushing by habit." }
+        ]
+      },
+      {
+        "problem": "Continuous no-hands kip-ups hurt",
+        "cause": "Every landing goes through the legs and back with no arm to absorb it.",
+        "fixes": [
+          { "name": "Side-to-side version", "dose": "3x4", "why": "Roll off one hip onto the arm on the other side and press the full forearm into the floor, switching sides each rep; far gentler on the body." },
+          { "name": "Pillow behind you", "dose": "while learning", "why": "Cushions the fall back between reps." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "V-ups", "dose": "3x8", "muscles": ["abs", "hip-flexors"], "why": "The fold that brings the chest up with no help from the hands." },
+      { "name": "Hollow body rocks", "dose": "3x15", "muscles": ["abs", "deep-core"], "why": "A tight, rounded body that rolls instead of thudding." },
+      { "name": "Reverse crunch", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Lifts the pelvis off the floor for the hip pop." },
+      { "name": "Deep squat hold", "dose": "3x30 s", "muscles": ["quads", "glutes", "adductors", "calves"], "why": "The wide, low landing." }
+    ],
+    "cues": [
+      "Knees wide, pelvis between your feet",
+      "Short arc, knees in",
+      "Chest follows the pelvis",
+      "Arms reach forward",
+      "Tight core through the whip"
+    ],
+    "safety": [
+      "Start on a mattress, firm pad or sprung floor; do not do it on hardwood without padding.",
+      "Warm up the back, hips and neck first.",
+      "Land on your rounded upper back, never your head.",
+      "Back pain that stays: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "d24Z5qpNQbY", "title": "Learn Kip Up Without Hands - In Only 5 Minutes!", "t": "01:10" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "eu54shSP0iQ", "title": "Learn 15 Easy Kip-Up Variations At Home - Skool Everyone", "t": "03:07" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "ElkxuQQFiso", "title": "How to Kip Up NOW | Secret to Make it Easy", "t": "01:11" }
+    ]
+  },
+
+  "back-walkover": {
+    "summary": "From standing you arch backward onto your hands, then kick one leg over the top so you pass through a split handstand and step down into a lunge. It joins a drop-back to the bridge with the bridge kickover and gives you the upside-down, backward feeling of a back handspring at slow speed.",
+    "aka": ["Walkover"],
+    "equipment": ["floor-mat", "wall", "crash-mat", "box", "partner"],
+    "muscles": { "primary": ["lower-back", "front-delts", "triceps"], "secondary": ["glutes", "abs", "hip-flexors", "hamstrings", "serratus"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "back-walkover/1",
+        "name": "Squat to one-hand bridge",
+        "how": "From a low squat, put one hand on the floor behind you with the fingers turned in, push your hips up and sweep the other arm over your head into a bridge. Each session squat a little less and lean back a little more, moving from a sideways path toward the centre.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat, on your stronger side" },
+        "pose": "bridge"
+      },
+      {
+        "id": "back-walkover/2",
+        "name": "Wall walk-down to a bridge",
+        "how": "Stand with your back to a solid wall, a step or two away. Reach up and back, place your hands on the wall and walk them down into a bridge on the floor, then walk them back up to standing.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "solid wall, mat under you" },
+        "pose": "bridge"
+      },
+      {
+        "id": "back-walkover/3",
+        "name": "Drop back to a bridge with support",
+        "how": "Stand with your kicking leg pointed slightly in front, arms by your ears, push your hips forward and arch back until your hands reach the floor, fingers turned in. Use a spotter's hand under your lower back, or let your hands land on a raised soft stack behind you to shorten the arc.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "spotter or raised soft stack first" },
+        "pose": "bridge"
+      },
+      {
+        "id": "back-walkover/4",
+        "name": "Drop back and kick over, wide hands",
+        "how": "From the drop-back, go straight into the kickover: as the hands land, kick the front leg up and over while the standing leg pushes off, with no pause in the bridge. Hands slightly wider than your shoulders and well-split legs make the first ones easier.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat, spotter for the first tries" },
+        "pose": "back-walkover"
+      },
+      {
+        "id": "back-walkover/5",
+        "name": "Back walkover",
+        "how": "Do it in one smooth line: arms by your ears, hips forward, hands shoulder width with fingers turned in, the kicking leg passing straight over through a split handstand and landing in a lunge with the arms still up.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat mat, no pause in the bridge" },
+        "pose": "back-walkover"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "I'm scared of falling on my head as I drop back",
+        "cause": "You do not yet trust your arms to catch you.",
+        "step": "back-walkover/3",
+        "fixes": [
+          { "name": "Pillows or a pad behind you", "dose": "first sessions", "why": "A soft landing zone takes away the worst case." },
+          { "name": "Shorten the arc", "dose": "until it feels easy", "why": "Hands on a wall, bench or raised stack mean less distance to fall." },
+          { "name": "Arms by your ears", "dose": "every rep", "why": "The hands reach the floor long before your head can." }
+        ]
+      },
+      {
+        "problem": "My fingers jam when my hands land",
+        "cause": "The fingers point outward, so they strike the floor first.",
+        "step": "back-walkover/1",
+        "fixes": [
+          { "name": "Hands turned in, scooping", "dose": "every rep", "why": "Turning the hands in and letting them scoop the floor protects the fingers." }
+        ]
+      },
+      {
+        "problem": "I get stuck in the bridge and can't kick over",
+        "cause": "Your shoulders are behind your hands or the kick comes late.",
+        "step": "back-walkover/4",
+        "fixes": [
+          { "name": "Bridge kickover", "dose": "2x5", "why": "Rebuild the second half on its own." },
+          { "name": "One step up the wall", "dose": "2x5", "why": "The wall helps the push foot while the other leg kicks over." },
+          { "name": "Heel on a pillow at the wall", "dose": "2x5", "why": "Resting the heel on a pillow pressed to the wall makes kicking over easier than from flat ground." },
+          { "name": "More kick, wider hands", "dose": "every rep", "why": "When speed is low, a bigger kick and slightly wider arms carry you over." }
+        ]
+      },
+      {
+        "problem": "My back feels stiff or pinches",
+        "cause": "Not enough flexibility yet, or the range is being pushed too fast.",
+        "fixes": [
+          { "name": "Back warm-up", "dose": "about 1 minute on hands and knees, rocking back and forth", "why": "Loosens the lower back, abs and shoulders before you arch." },
+          { "name": "Bridge holds", "dose": "3x20 s", "why": "Builds the range the walkover passes through." },
+          { "name": "Add range slowly", "dose": "over weeks", "why": "Forcing the bridge causes odd injuries; a lasting pinch needs checking." }
+        ]
+      },
+      {
+        "problem": "My knees bend and my hips sink as I lean back",
+        "cause": "You sit back instead of pushing the hips forward.",
+        "step": "back-walkover/3",
+        "fixes": [
+          { "name": "Hips forward, glutes tight", "dose": "every rep", "why": "The hips travel forward while the chest reaches back." },
+          { "name": "Wall walk-down", "dose": "2x5", "why": "Lets you feel the hips-forward arch slowly." }
+        ]
+      },
+      {
+        "problem": "I slip out on the way over",
+        "cause": "The bridge is unstable or the surface is slippery.",
+        "step": "back-walkover/4",
+        "fixes": [
+          { "name": "Know your exit", "dose": "practise twice each session", "why": "Tuck the chin and roll out, or bail to the side." },
+          { "name": "Grippy surface", "dose": "every session", "why": "Mat or carpet, bare feet, dry hands." }
+        ]
+      },
+      {
+        "problem": "The low squat entry hurts my knees",
+        "cause": "Loading a deep squat with the knees far over the toes bothers some knees.",
+        "step": "back-walkover/1",
+        "fixes": [
+          { "name": "Higher entry", "dose": "as needed", "why": "Start from a half squat or move on to the wall walk-down; stop if it hurts." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Bridge hold", "dose": "3x20 s", "muscles": ["lower-back", "front-delts", "triceps"], "why": "The arch the walkover passes through." },
+      { "name": "Wall handstand hold", "dose": "3x20 s", "muscles": ["front-delts", "triceps", "serratus"], "why": "Straight arms through the split handstand." },
+      { "name": "Front split stretch", "dose": "2x30 s per side", "muscles": ["hamstrings", "hip-flexors"], "why": "A wide split makes the kick and the lunge landing easier." },
+      { "name": "Single-leg glute bridge", "dose": "3x10 per side", "muscles": ["glutes", "hamstrings"], "why": "Pushes the hips forward and up." },
+      { "name": "Hands-and-knees back rocks", "dose": "about 1 minute", "muscles": ["lower-back", "abs"], "why": "Warms the spine through both directions before arching." }
+    ],
+    "cues": [
+      "Arms by your ears from start to finish",
+      "Hips forward, then reach back",
+      "Fingers turned in, scoop the floor",
+      "Kick the front leg over as the hands land",
+      "Legs split, land in a lunge",
+      "Slow and smooth, no stop in the bridge"
+    ],
+    "safety": [
+      "Practise on a mat with pillows or a pad behind you for the first tries; a wall or a spotter makes the drop-back safer.",
+      "Warm up your back, shoulders and wrists for a few minutes first.",
+      "If your arms give, tuck your chin and roll out.",
+      "Sharp or lasting back or knee pain: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "ggiU9R9iiio", "title": "Learn Back Walkover In 5 Minutes", "t": "01:09" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "GLIAd76PHEo", "title": "Back Handspring Fear - Eliminated - Hacking this Move", "t": "04:10" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "es-zUm96o6c", "title": "If You Can Do this Stretch then You Can Do A Backflip", "t": "00:00" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "MG1LMEx2oQg", "title": "Learn 5 Crazy Skills Fast Using Pillow Hacks - Gymnastics & Calisthenics In Home", "t": "01:39" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "6sNWhD33YeU", "title": "How to Bridge (stretch) Tutorial and Progression Exercises", "t": "07:43" }
+    ]
+  },
+
+  "back-handspring": {
+    "summary": "A jump backward onto your hands with your arms by your ears, followed by a fast push off the shoulders that snaps your feet back down to the floor. It turns backward momentum into a rebound, links with round-offs and flips, and is the first backward skill on this branch with real flight.",
+    "aka": ["Flic-flac", "Flip-flop", "BHS"],
+    "equipment": ["floor-mat", "crash-mat", "wall", "partner"],
+    "muscles": { "primary": ["triceps", "front-delts", "lower-back", "abs"], "secondary": ["quads", "glutes", "calves", "serratus", "obliques", "forearms"] },
+    "risk": "high",
+    "steps": [
+      {
+        "id": "back-handspring/1",
+        "name": "Handstand hold and hop-ins",
+        "how": "Hold a handstand for about 10 seconds, at the wall if you need it. Then practise small hops into the handstand so your arms get used to catching your weight on impact.",
+        "benchmark": { "kind": "hold", "target": 10, "sets": 1, "from": "creator", "note": "wall allowed; add small hop-ins after the hold" },
+        "pose": "handstand"
+      },
+      {
+        "id": "back-handspring/2",
+        "name": "Handstand snap-down",
+        "how": "Kick to a handstand, then push hard through straight arms and open shoulders while you tighten your abs and whip both feet down together just in front of your hips.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat, arms straight, feet together" },
+        "pose": "handstand"
+      },
+      {
+        "id": "back-handspring/3",
+        "name": "Sideways throw over one hand",
+        "how": "Squat, set one hand behind you with the fingers turned in, push off and throw yourself up and over that hand to the side, turning a little further toward straight back and arching more on each rep. If this feels odd, start instead from a back roll over one shoulder with a hand push, or a loose sideways cartwheel, and turn it backward bit by bit.",
+        "benchmark": { "kind": "clean", "target": 8, "sets": 1, "from": "calym", "note": "on a mat, more inverted each rep" },
+        "pose": "back-walkover"
+      },
+      {
+        "id": "back-handspring/4",
+        "name": "Two-hand throw, arms overhead",
+        "how": "Same throw, but swing the second arm overhead too so both hands land, arms by your ears the whole time and the feet coming together. Jump a little earlier and further back until you pass over both hands.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat, both hands land" },
+        "pose": "back-handspring"
+      },
+      {
+        "id": "back-handspring/5",
+        "name": "Jump back onto a raised soft stack",
+        "how": "Stand with your back to a waist-high stack of mattresses or crash mats. Swing the arms up, sit back as if into a chair until you start to tip, then jump up and back with your arms by your ears onto the stack. Land on your upper back or, going a little sideways, on one forearm; the platform means you never drop far.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "waist-high soft platform" },
+        "pose": "back-handspring"
+      },
+      {
+        "id": "back-handspring/6",
+        "name": "Spotted back handspring",
+        "how": "With a trained spotter supporting your lower back and the back of your thighs, or over a soft barrel or rolled crash mat, swing, sit, jump back and reach for the floor with the fingers turned in. Push off the shoulders and snap the feet down.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trained spotter or soft barrel, on a mat" },
+        "pose": "back-handspring"
+      },
+      {
+        "id": "back-handspring/7",
+        "name": "Back handspring on soft ground",
+        "how": "Alone on a mat, sprung floor or soft grass, put it together: arms swing up, sit, jump up and back, hands land palms first, then push off and snap down to your feet with the chest coming up.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "mat, sprung floor or soft grass, once the spotted version is consistent" },
+        "pose": "back-handspring"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "I'm too scared to jump backward onto my hands",
+        "cause": "Going backward blind with the hands taking the load is completely new.",
+        "step": "back-handspring/5",
+        "fixes": [
+          { "name": "Sideways route", "dose": "a few sessions", "why": "Start sideways over one hand and turn it backward bit by bit, so you are never asked to jump straight back cold." },
+          { "name": "Kip-up route", "dose": "on a soft surface or trampoline", "why": "From continuous kip-ups, lower yourself onto your hands with the arms, going a bit more upright each time, then choose to kip back up or carry on over backward." },
+          { "name": "Slow back walkover", "dose": "2x3", "why": "Gives the same backward, upside-down feeling at low speed." }
+        ]
+      },
+      {
+        "problem": "My arms drop to the sides and I land on my head or shoulder",
+        "cause": "The arms leave your ears as you go back, or the head bends back on its own.",
+        "step": "back-handspring/4",
+        "fixes": [
+          { "name": "Arms by your ears", "dose": "every rep", "why": "If anything lands first it is an arm, never the head." },
+          { "name": "Move as one piece", "dose": "every rep", "why": "Arms, head and trunk tip back as a single block, so the hands arrive at the floor first." }
+        ]
+      },
+      {
+        "problem": "I fly up high and loop over without a solid push",
+        "cause": "The arms go straight up and stay there, so the hands reach the floor late.",
+        "step": "back-handspring/6",
+        "fixes": [
+          { "name": "Throw the hands down and back", "dose": "every rep", "why": "Reach for the floor as you travel back, the way a spring toy tumbles down steps." }
+        ]
+      },
+      {
+        "problem": "I just fall backward instead of jumping",
+        "cause": "You sit too deep or too long and never drive up and back.",
+        "step": "back-handspring/5",
+        "fixes": [
+          { "name": "Sit, then jump up", "dose": "every rep", "why": "Sit only until you start to tip, then jump up and back." },
+          { "name": "Squat jumps with arm swing", "dose": "3x8", "why": "Links the arm swing to the leg drive." }
+        ]
+      },
+      {
+        "problem": "My fingers or elbows jam on the landing",
+        "cause": "Leading with the fingertips, fingers pointing straight back, or an elbow forced hard into lockout.",
+        "step": "back-handspring/4",
+        "fixes": [
+          { "name": "Palms first, fingers turned in", "dose": "every rep", "why": "A slightly rounded hand scoops the floor instead of stubbing it." },
+          { "name": "Strong but not jammed arms", "dose": "every rep", "why": "Straight and tight, never forced past straight, ready to give a little." }
+        ]
+      },
+      {
+        "problem": "I land in a low squat and can't link anything after",
+        "cause": "There is no push off the shoulders and the legs drift down.",
+        "step": "back-handspring/7",
+        "fixes": [
+          { "name": "Snap-downs", "dose": "3x5", "why": "Trains the shoulder push and the leg whip on their own." },
+          { "name": "Tight abs, chest up", "dose": "every rep", "why": "Brace as the hands leave the floor, whip the legs down and lift the chest, ready to link another move." }
+        ]
+      },
+      {
+        "problem": "I can do one but freeze before a second",
+        "cause": "You land and stop, so the momentum dies.",
+        "fixes": [
+          { "name": "Scoot and macaco combos", "dose": "about 1 minute each", "why": "Linking sideways moves teaches you to keep travelling backward." },
+          { "name": "Back handspring into a macaco", "dose": "3x3", "why": "A gentle second move before you try a second handspring." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Handstand hold", "dose": "3x10 s, wall allowed", "muscles": ["front-delts", "triceps", "serratus"], "why": "The arms have to take your full weight upside down." },
+      { "name": "Handstand snap-downs", "dose": "3x5", "muscles": ["abs", "front-delts", "triceps"], "why": "The push and snap of the second half." },
+      { "name": "Bridge hold", "dose": "3x20 s", "muscles": ["lower-back", "front-delts"], "why": "Spine and shoulder flexibility make the backward reach safer." },
+      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A tight body passes the push through." },
+      { "name": "Squat jumps with arm swing", "dose": "3x8", "muscles": ["quads", "glutes", "calves"], "why": "Power for the jump back." },
+      { "name": "Kneeling palm rocks", "dose": "2x10", "muscles": ["forearms", "wrist-flexors"], "why": "Prepares the wrists for landing on them backward." }
+    ],
+    "cues": [
+      "Arms by your ears the whole way",
+      "Sit until you tip, then jump up and back",
+      "Hands reach down and back for the floor",
+      "Palms first, fingers turned in",
+      "Push off the shoulders, snap the feet down",
+      "Core tight, chest up on landing"
+    ],
+    "safety": [
+      "High-risk skill: learn every new step on a soft surface or raised mat stack, or with a trained spotter, and do not skip steps.",
+      "Warm up wrists, shoulders, back and neck before every session.",
+      "After a bad landing on your head, neck or a bent wrist, stop for the day and go back a step next time.",
+      "Pain in the neck, back or wrists that stays: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "RmMvdIbZUfg", "title": "How to do a Back Handspring - Tutorial", "t": "01:32" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "VP5UPUSDC4M", "title": "Learn How to BACKHANDSPRING IN ONLY 5 MINUTES!", "t": "02:40" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "XXvjQsw0ooM", "title": "Getting Over Back Handspring Fear - Back Handspring FEAR Help", "t": "01:55" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "zQTuK2353gs", "title": "Learn How to: Back Handspring Easy", "t": "00:23" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "ENauRP_u7kw", "title": "Learn Back Handspring Fast by Turning a 360 into a Backwards Flip with Hands", "t": "03:18" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "m_mwGRFKR5g", "title": "Learn Back Handspring Parkour Easy by - Turning Ground Roll Over Back", "t": "02:20" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "oxrBgnz-wX4", "title": "How I Learned The Back Handspring", "t": "03:42" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "-erOWYCTr_U", "title": "Continuous Back Handsprings Tutorial | Learn ASAP NO GYM NEEDED", "t": "01:09" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "n5fsKpnECms", "title": "How to: One Handed Back-Handspring", "t": "03:08" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "es-zUm96o6c", "title": "If You Can Do this Stretch then You Can Do A Backflip", "t": "02:51" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "Iq_EIj8x5ko", "title": "8 Flips Anyone Can Learn At Home - By Turning A CartWheel into The Flip", "t": "00:51" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "GLIAd76PHEo", "title": "Back Handspring Fear - Eliminated - Hacking this Move" }
+    ]
+  },
+
+  "front-handspring": {
+    "summary": "From a lunge you reach long onto your hands, kick through a handstand and push hard off your shoulders so you fly over and land on your feet facing forward. It turns forward speed into rotation over the hands and leads to the front flip, the Webster and forward tumbling.",
+    "aka": ["Handspring"],
+    "equipment": ["floor-mat", "crash-mat", "wall", "box"],
+    "muscles": { "primary": ["front-delts", "triceps", "abs"], "secondary": ["upper-traps", "serratus", "hip-flexors", "lower-back", "quads", "glutes"] },
+    "risk": "high",
+    "steps": [
+      {
+        "id": "front-handspring/1",
+        "name": "Handstand shoulder pops",
+        "how": "At the wall, kick to a handstand and do small, quick shoulder pushes: sink a little through the shoulders, then shove the floor away to grow tall. This pop is what throws you over in the handspring.",
+        "benchmark": { "kind": "reps", "target": 8, "sets": 3, "from": "calym", "note": "at the wall, arms straight" },
+        "pose": "wall-handstand"
+      },
+      {
+        "id": "front-handspring/2",
+        "name": "Kick over a padded obstacle",
+        "how": "Build a padded obstacle a little below waist height from couch cushions or folded mats, with a mattress on the far side. Kick from a lunge up to handstand over it and keep going, letting your legs travel up, over and down in a U so your feet come down on the mattress.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "padded obstacle, mattress landing" },
+        "pose": "front-handspring"
+      },
+      {
+        "id": "front-handspring/3",
+        "name": "Add the shoulder pop",
+        "how": "Same drill, but as you pass the handstand let the arms bend a touch and then push hard, so you pop over the obstacle instead of rolling over it. Keep the shoulders and elbows pushed out.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "padded obstacle, mattress landing" },
+        "pose": "front-handspring"
+      },
+      {
+        "id": "front-handspring/4",
+        "name": "Land with the chest up",
+        "how": "From a step-in and lunge, handspring onto a raised stack of mats so the landing comes early. As your feet touch, lift your chest as in a kip-up and stand, instead of folding into a squat. A trained spotter at your shoulder and back can help the first ones.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "raised mat stack or trained spotter" },
+        "pose": "front-handspring"
+      },
+      {
+        "id": "front-handspring/5",
+        "name": "Front handspring on soft ground",
+        "how": "Remove the obstacle and stack and do the same movement on grass, a sprung floor or a thick mat, starting from a few slow steps. If a rep goes wrong, roll out forward or step out.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "grass, sprung floor or thick mat" },
+        "pose": "front-handspring"
+      },
+      {
+        "id": "front-handspring/6",
+        "name": "Front handspring with a run-up",
+        "how": "Add a short run and a low hop into the lunge. Reach long, block through the shoulders, arch the feet over and plant them firmly, chest up as you land.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat mat or grass, landing standing" },
+        "pose": "front-handspring"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "I go up to handstand and fall back the way I came",
+        "cause": "The kick goes straight up with no forward travel, so nothing carries you over.",
+        "step": "front-handspring/2",
+        "fixes": [
+          { "name": "U-shaped kick", "dose": "every rep", "why": "The feet travel up, over and down instead of up and back." },
+          { "name": "Clear an imaginary bar", "dose": "every rep", "why": "Picture kicking over a bar just above your handstand." },
+          { "name": "More run-up", "dose": "once you are on soft ground", "why": "Forward speed is what turns into rotation." }
+        ]
+      },
+      {
+        "problem": "I land on my seat or back",
+        "cause": "No shoulder push, collapsing arms, or hands placed too far ahead, so you fall short.",
+        "step": "front-handspring/3",
+        "fixes": [
+          { "name": "Shoulder pops", "dose": "3x8", "why": "Builds the block that lifts you over." },
+          { "name": "Small bend, big push", "dose": "every rep", "why": "Let the arms give slightly on contact, then shove; it helps throw you and keeps you tight." }
+        ]
+      },
+      {
+        "problem": "I land in a deep squat and get squashed",
+        "cause": "The chest stays down after the push and the core is not quick enough to whip you up.",
+        "step": "front-handspring/4",
+        "fixes": [
+          { "name": "Bridge push-up to standing", "dose": "2x3 per side, then with both hands", "why": "Pushing up out of a bridge to standing, one side and then both, builds the core whip without repeated hard landings." },
+          { "name": "Seated chest throws", "dose": "3x8", "why": "A fast sit-up motion teaches the chest to lift as you land." },
+          { "name": "Kip-up practice", "dose": "a few each session", "why": "The landing is the same chest-up action as a kip-up." }
+        ]
+      },
+      {
+        "problem": "I'm scared to go straight over my hands",
+        "cause": "Flipping forward over both hands feels like a big leap from a handstand.",
+        "step": "front-handspring/2",
+        "fixes": [
+          { "name": "Turn a cartwheel or 360 into it", "dose": "a few sessions", "why": "Plant the first hand with the fingers turned in, spin around it, then lean further forward and down each rep and bring the second hand in until you go over the top." },
+          { "name": "Bail practice", "dose": "2x3 before each session", "why": "Rolling or stepping out on purpose makes a bad rep harmless." }
+        ]
+      },
+      {
+        "problem": "On the spin-around drill I keep spinning flat",
+        "cause": "Not enough forward lean or kick to turn the spin into a flip over the hands.",
+        "fixes": [
+          { "name": "Lean forward and down more", "dose": "every rep", "why": "Each rep should be a little more vertical than the last." },
+          { "name": "Kick the free leg higher", "dose": "every rep", "why": "A higher kick lifts the hips over the hand." },
+          { "name": "Speed it up", "dose": "every rep", "why": "A slow spin stays low and flat." }
+        ]
+      },
+      {
+        "problem": "My lower back pinches on landing",
+        "cause": "The arch is forced into the lower back, often with stiff shoulders.",
+        "fixes": [
+          { "name": "Pain-free bridge first", "dose": "2x20 s daily", "why": "Build a comfortable bridge so the landing arch has somewhere to go." },
+          { "name": "Stop if it pinches", "dose": "any session", "why": "Back off for the day; if it keeps happening, get it checked." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Wall handstand shoulder pops", "dose": "3x8", "muscles": ["front-delts", "triceps", "upper-traps", "serratus"], "why": "The block off the hands." },
+      { "name": "Pike push-up", "dose": "3x8", "muscles": ["front-delts", "triceps"], "why": "Overhead pushing strength." },
+      { "name": "Bridge push-up to standing", "dose": "2x3 per side", "muscles": ["abs", "hip-flexors", "lower-back", "front-delts"], "why": "Core and flexibility to come up out of the arch." },
+      { "name": "Seated chest throws", "dose": "3x8", "muscles": ["abs", "hip-flexors"], "why": "Lifts the chest on landing." },
+      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A tight body passes the push through." },
+      { "name": "Kneeling palm rocks", "dose": "2x10", "muscles": ["forearms", "wrist-flexors"], "why": "The wrists take the impact of the reach." }
+    ],
+    "cues": [
+      "Reach long into the lunge",
+      "Shoulders and elbows pushed out",
+      "Pop off the shoulders",
+      "Feet travel in a U: up, over, down",
+      "Arch over and plant the feet",
+      "Chest up as you land"
+    ],
+    "safety": [
+      "High-risk skill: learn it over a padded obstacle onto a mattress, onto a raised mat stack or with a trained spotter before soft flat ground, and do not skip steps.",
+      "Warm up wrists, shoulders and back, and know how to roll out forward before you try.",
+      "After a bad landing, stop for the day and go back a step next time.",
+      "A pinch in the lower back, or wrist or neck pain that stays: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "l6WNPJJn8OU", "title": "Learn How to: Front Handspring Easy", "t": "01:09" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "Ri9MqXgl6o4", "title": "How to Do A Front Handspring - Back Yard Style", "t": "02:20" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "m5R2sbhtyDU", "title": "Front Handspring Help \"Landing Straight Up\"", "t": "01:37" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "PCp4fl8F3G4", "title": "Learn Front Handspring in 5 Minutes | ASAP", "t": "00:25" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "Dx75Q0A3V5A", "title": "Learn Front Handspring Easy by Turning a 360 into a Front Flip with Hands", "t": "00:44" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "Iq_EIj8x5ko", "title": "8 Flips Anyone Can Learn At Home - By Turning A CartWheel into The Flip", "t": "05:07" }
+    ]
+  }
+}

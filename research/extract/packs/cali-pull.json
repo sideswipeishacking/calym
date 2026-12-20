@@ -1,0 +1,4091 @@
+{
+ "path": "cali",
+ "branch": "pull",
+ "nodes": [
+  {
+   "id": "dead-hang",
+   "name": "Dead & active hang",
+   "tier": 0,
+   "prereqs": [],
+   "pose": "dead-hang",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "australian-row",
+   "name": "Australian row",
+   "tier": 0,
+   "prereqs": [],
+   "pose": "australian-row",
+   "risk": null,
+   "aka": [
+    "Inverted row"
+   ]
+  },
+  {
+   "id": "scapular-pullup",
+   "name": "Scapular pull-up",
+   "tier": 1,
+   "prereqs": [
+    "dead-hang"
+   ],
+   "pose": "dead-hang",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "negative-pullup",
+   "name": "Negative pull-up",
+   "tier": 1,
+   "prereqs": [
+    "dead-hang",
+    "australian-row"
+   ],
+   "pose": "pullup",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "pullup",
+   "name": "Pull-up",
+   "tier": 2,
+   "prereqs": [
+    "negative-pullup",
+    "scapular-pullup"
+   ],
+   "pose": "pullup",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "chest-to-bar",
+   "name": "Chest-to-bar pull-up",
+   "tier": 3,
+   "prereqs": [
+    "pullup"
+   ],
+   "pose": "pullup",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "archer-pullup",
+   "name": "Archer pull-up",
+   "tier": 4,
+   "prereqs": [
+    "pullup"
+   ],
+   "pose": "pullup",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "muscle-up",
+   "name": "Muscle-up",
+   "tier": 4,
+   "prereqs": [
+    "chest-to-bar",
+    "dip"
+   ],
+   "pose": "muscle-up",
+   "risk": "medium",
+   "aka": null
+  },
+  {
+   "id": "one-arm-pullup",
+   "name": "One-arm pull-up",
+   "tier": 6,
+   "prereqs": [
+    "archer-pullup"
+   ],
+   "pose": "pullup",
+   "risk": "medium",
+   "aka": null
+  }
+ ],
+ "evidence": {
+  "dead-hang": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "pgOI9w_n05M",
+     "title": "5 Rare Bodyweight Exercises You Should Learn Now",
+     "kind": "tips"
+    },
+    "notes": "Also recommends jump switch lunges done explosively (after working up safely) for jump height and sprint speed, and simple neck range-of-motion work (side to side, up and down, light stretching) for posture and crash resilience.",
+    "skill": "Dead Hang",
+    "steps": [
+     {
+      "name": "Hang for time",
+      "how": "Hang from a bar or branch; he found it feels easy until around 45 seconds, after which the struggle starts and it becomes a mental test as well as a grip and wrist drill.",
+      "target": "45s+ before it gets hard",
+      "t": "04:29"
+     },
+     {
+      "name": "Vary the difficulty",
+      "how": "Change the bar thickness, use a bar that spins, hang from rings or branches, or add static holds such as a tuck hang or tuck L-hang.",
+      "target": null,
+      "t": "05:37"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "forearms",
+     "wrist flexors",
+     "lats"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar",
+     "rings"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "c_iIzKRZ6rA",
+     "title": "Your grip needs these exercises",
+     "kind": "tips"
+    },
+    "notes": "Pick two to start: dead hangs plus towel hangs for beginners; rice drills and false grip if stuck. Sleep-mask sponsor.",
+    "skill": "Dead Hang",
+    "steps": [
+     {
+      "name": "Dead hang with thumbs wrapped",
+      "how": "Full grip; practise passive hangs for endurance and active hangs for control.",
+      "target": "60 s as baseline",
+      "t": "00:45"
+     }
+    ],
+    "cues": [
+     "Wrap the thumbs"
+    ],
+    "faults": [
+     {
+      "fault": "Hands open before the muscles tire",
+      "why": "Grip is undertrained",
+      "fix": [
+       "Dead hangs, towel hangs, towel pull-ups, rice bucket, fingertip push-ups, false grip hangs"
+      ]
+     }
+    ],
+    "muscles": [
+     "forearms",
+     "lats"
+    ],
+    "exercises": [
+     {
+      "name": "Towel hang",
+      "dose": "to failure after workout",
+      "purpose": "neutral-grip forearm strength"
+     },
+     {
+      "name": "Fingertip push-up",
+      "dose": null,
+      "purpose": "hand and wrist control"
+     },
+     {
+      "name": "Rice bucket drills",
+      "dose": null,
+      "purpose": "hand stabilisers"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [
+     "Start fingertip push-ups on knees if needed"
+    ],
+    "equipment": [
+     "bar",
+     "rings"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "ygHqLVPANns",
+     "title": "I dare you to do these 3 boring exercises for 30 days",
+     "kind": "tips"
+    },
+    "notes": "Daily maintenance trio under 5 minutes: dead hang 3x30-60 s, hollow plank 3x30 s, wall sit 2x60 s (single leg or plate when easy). Positioned as maintenance, not training.",
+    "skill": "Dead Hang",
+    "steps": [
+     {
+      "name": "Dead hang as recovery",
+      "how": "Hang to give back shoulder decompression after a day of sitting.",
+      "target": "3 sets of 30-60 s",
+      "t": "05:47"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "lats",
+     "forearms"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "LR43Ltdl354",
+     "title": "I did dead hang for 30 days…here's what happened",
+     "kind": "transformation"
+    },
+    "notes": "Self-experiment. Benefits he felt: better posture, steadier shoulders, wrists less sore in pull-ups, a pull-up or so extra. Mentions finger-only max hangs as a separate climber method.",
+    "skill": "Dead Hang",
+    "steps": [
+     {
+      "name": "Passive hang, full-hand grip",
+      "how": "Wrap the whole hand around the bar, not just the fingertips; firm grip, knuckles pointing slightly up, pressure balanced across palm and fingers.",
+      "target": "60s a day for 30 days",
+      "t": "04:19"
+     }
+    ],
+    "cues": [
+     "use a thinner bar if a thick or rough one stops your fingers closing",
+     "hanging itself counts as the warm-up"
+    ],
+    "faults": [
+     {
+      "fault": "grip fails around 10-15 s",
+      "why": "bar too thick/rough and hanging on the fingertips only",
+      "fix": [
+       "switch to a thinner bar",
+       "wrap the full hand around the bar"
+      ]
+     },
+     {
+      "fault": "hang is only passive with no shoulder engagement",
+      "why": "just dangling, no lat or shoulder activation",
+      "fix": [
+       "train the active hang as well"
+      ]
+     },
+     {
+      "fault": "boredom, quitting midway",
+      "why": "nothing exciting in a plain hang",
+      "fix": [
+       "keep a daily habit, film day one and day thirty"
+      ]
+     }
+    ],
+    "muscles": [
+     "forearms",
+     "lats"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "LR43Ltdl354",
+     "title": "I did dead hang for 30 days…here's what happened",
+     "kind": "transformation"
+    },
+    "notes": "Self-experiment. Benefits he felt: better posture, steadier shoulders, wrists less sore in pull-ups, a pull-up or so extra. Mentions finger-only max hangs as a separate climber method.",
+    "skill": "Active Hang",
+    "steps": [
+     {
+      "name": "Active hang",
+      "how": "Shoulders locked down, lats on, core tight. Much harder than a passive hang.",
+      "target": "about 20 s at first, later 30-55 s",
+      "t": "06:16"
+     }
+    ],
+    "cues": [
+     "shoulders down",
+     "lats on",
+     "core tight"
+    ],
+    "faults": [
+     {
+      "fault": "drops to about 20 s after switching from passive",
+      "why": "active hang demands far more lat, shoulder and core work",
+      "fix": [
+       "keep practising; hold time came back to 30 s and up"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "lower traps",
+     "rectus abdominis",
+     "forearms"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "foEauCJoJbg",
+     "title": "How weak are you for your age?",
+     "kind": "test-standards"
+    },
+    "notes": "Four-test self-check (push-ups, pull-ups, hang, floor rise) with a 20-minute, 3x/week plan using easier/harder versions of each; floor rise practice: 5 sit-downs and stand-ups per session, going from two hands to one to none, then weighted backpack.",
+    "skill": "Dead Hang",
+    "steps": [
+     {
+      "name": "Dead hang for time",
+      "how": "Arms straight, shoulders pulled down away from ears.",
+      "target": "60 s (creator's own target, no study)",
+      "t": "03:36"
+     }
+    ],
+    "cues": [],
+    "faults": [
+     {
+      "fault": "hang under 30 s",
+      "why": "grip needs work",
+      "fix": [
+       "finish every session with 3 max hangs, add 5 s per week"
+      ]
+     }
+    ],
+    "muscles": [
+     "forearms",
+     "lats"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "DdJtd1tRBCI",
+     "title": "You're already strong enough for a pull-up",
+     "kind": "tips"
+    },
+    "notes": "Argues first pull-up is a coordination milestone; cited research shows lower trap and pec engage before lats and biceps.",
+    "skill": "Active Hang",
+    "steps": [
+     {
+      "name": "Active hang drill",
+      "how": "From a loose hang pull shoulder blades down and back (back pockets), hold 2-3 s, release, repeat.",
+      "target": "10 reps every session before anything else",
+      "t": "01:40"
+     }
+    ],
+    "cues": [
+     "shoulder blades into back pockets, not a shrug or squeeze"
+    ],
+    "faults": [
+     {
+      "fault": "arms pull first and everything stalls",
+      "why": "scapula not set so lats lack a base and biceps carry it",
+      "fix": [
+       "active hang drill",
+       "band-assisted full-sequence pull-ups"
+      ]
+     }
+    ],
+    "muscles": [
+     "lower traps",
+     "lats",
+     "pecs"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "umuC-AVrea8",
+     "title": "These 3 things decide if you stay a beginner forever",
+     "kind": "tips"
+    },
+    "notes": "Three rules: full-range fundamentals, train grip, use negatives for what you cannot do yet.",
+    "skill": "Dead Hang",
+    "steps": [
+     {
+      "name": "Dead hang for grip",
+      "how": "Hang and hold until you cannot; start at 20-30 s and build toward 60 s, then 90 s.",
+      "target": "20-30 s up to 90 s",
+      "t": "01:30"
+     }
+    ],
+    "cues": [],
+    "faults": [
+     {
+      "fault": "hands give out mid-set",
+      "why": "grip is the limiter",
+      "fix": [
+       "regular dead hangs for a month"
+      ]
+     }
+    ],
+    "muscles": [
+     "forearms"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "ny_2qbr8nYE",
+     "title": "3 things I wish I knew as a beginner",
+     "kind": "tips"
+    },
+    "notes": "Master push-ups, pull-ups and squats at high reps; train grip; start with negatives.",
+    "skill": "Dead Hang",
+    "steps": [
+     {
+      "name": "Dead hangs for grip",
+      "how": "Hang as long as you can when grip fails before the muscles.",
+      "target": null,
+      "t": "00:22"
+     }
+    ],
+    "cues": [],
+    "faults": [
+     {
+      "fault": "grip gives out first",
+      "why": "weak grip",
+      "fix": [
+       "dead hangs"
+      ]
+     }
+    ],
+    "muscles": [
+     "forearms"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "5lE8-EAC4mU",
+     "title": "How to do a front lever",
+     "kind": "progression"
+    },
+    "notes": "Six stages, each with a numerical gate; the recurring check is hip height. Follow-up planche video is suggested.",
+    "skill": "Active Hang",
+    "steps": [
+     {
+      "name": "Scapular depression hang",
+      "how": "Hang with arms straight and pull the shoulder blades down; the body should rise about an inch.",
+      "target": "5 clean pull-ups plus 30 s active hang",
+      "t": "00:47"
+     }
+    ],
+    "cues": [
+     "pull shoulder blades down toward back pockets, not squeezed together",
+     "30 s of holding, not dangling"
+    ],
+    "faults": [
+     {
+      "fault": "hanging passively with shoulders by the ears",
+      "why": "no back engagement, body hangs off joints",
+      "fix": [
+       "practise scapular depression hangs until the inch of lift is easy"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "lower traps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "vz24s_Zt0GI",
+     "title": "The boring exercise that fixes everything",
+     "kind": "tips"
+    },
+    "notes": "Argues hangs rehabilitate shoulder space and grip; cites studies and one surgeon's patient results as anecdote. Sponsor mentions a door pull-up bar.",
+    "skill": "Dead Hang",
+    "steps": [
+     {
+      "name": "Passive dead hang",
+      "how": "Arms straight, shoulders relaxed, feet off floor; decompresses spine and loads grip.",
+      "target": "30 s, 3x per week to start; 2 min as a longevity benchmark for men in their 40s, 90 s for women",
+      "t": "06:35"
+     }
+    ],
+    "cues": [
+     "practise before showering as a daily habit"
+    ],
+    "faults": [
+     {
+      "fault": "gripping out in under 10 s",
+      "why": "out of practice grip and shoulders",
+      "fix": [
+       "start with 30 s hangs three times per week"
+      ]
+     }
+    ],
+    "muscles": [
+     "forearms",
+     "lats"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "vz24s_Zt0GI",
+     "title": "The boring exercise that fixes everything",
+     "kind": "tips"
+    },
+    "notes": "Argues hangs rehabilitate shoulder space and grip; cites studies and one surgeon's patient results as anecdote. Sponsor mentions a door pull-up bar.",
+    "skill": "Active Hang",
+    "steps": [
+     {
+      "name": "Active hang",
+      "how": "Once passive hangs reach 30 s without grip failing, pull shoulder blades down and together with arms straight; do not try to pull up.",
+      "target": null,
+      "t": "05:48"
+     },
+     {
+      "name": "L-sit hang",
+      "how": "Legs raised to hip height with core loaded, hardest hang variant.",
+      "target": null,
+      "t": "06:35"
+     }
+    ],
+    "cues": [
+     "engage scapula only, no pull-up"
+    ],
+    "faults": [],
+    "muscles": [
+     "lower traps",
+     "lats",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "Dead Hang"
+    ],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "8vHcshIJKds",
+     "title": "5 ways to improve your grip",
+     "kind": "tips"
+    },
+    "notes": "Five quick grip tips.",
+    "skill": "Dead Hang",
+    "steps": [
+     {
+      "name": "Grip tips",
+      "how": "Crush the bar as if squeezing water from a sponge, use thick bars, do dead hangs, keep knuckles pointing up, vary grips (over, under, neutral).",
+      "target": null,
+      "t": "00:00"
+     }
+    ],
+    "cues": [
+     "squeeze the bar hard",
+     "knuckles up to avoid slipping"
+    ],
+    "faults": [],
+    "muscles": [
+     "forearms"
+    ],
+    "exercises": [
+     {
+      "name": "Dead hang",
+      "dose": null,
+      "purpose": "grip endurance and strength"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   }
+  ],
+  "australian-row": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "PEBUyKD8yAE",
+     "title": "10 Easy Progressions to Achieve your First Pull-Up",
+     "kind": "progression"
+    },
+    "notes": "The tenth item is nutrition: eat whole foods and cook at home most days. Mentions a paid bodyweight program; skipped.",
+    "skill": "Australian Row",
+    "steps": [
+     {
+      "name": "Knees tucked",
+      "how": "Lean back with heels on the floor and pull the chest to the bar with knees tucked; do full reps.",
+      "target": null,
+      "t": "02:37"
+     },
+     {
+      "name": "Heels further out",
+      "how": "Once about 10 reps are easy, move the heels farther away.",
+      "target": "10 reps",
+      "t": "03:01"
+     },
+     {
+      "name": "Heels fully extended, body straight",
+      "how": "Legs straight with a straight back; 10 reps here suggests you can probably pull up.",
+      "target": "10 reps",
+      "t": "03:08"
+     }
+    ],
+    "cues": [
+     "pull to the chest",
+     "back straight"
+    ],
+    "faults": [],
+    "muscles": [
+     "lats",
+     "rhomboids",
+     "biceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "low-bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "p-tzwnCYlxs",
+     "title": "What happens if you train like One Punch Man",
+     "kind": "tips"
+    },
+    "notes": "Critique of 100 push-ups, 100 sit-ups, 100 squats, 10 km run. Fixes: add rows; swap sit-ups for dead bugs, hollow body holds or hanging knee raises; start running at 3-5 km; scale push-ups (archer if 100 is easy, incline if too hard). Includes a skincare sponsor.",
+    "skill": "Australian Row",
+    "steps": [],
+    "cues": [
+     "Add daily pulling to balance the push-heavy routine"
+    ],
+    "faults": [
+     {
+      "fault": "No pulling work in the 100-rep routine",
+      "why": "Back, lats and rear delts are ignored, causing rounded shoulders",
+      "fix": [
+       "Daily body rows or Australian pull-ups"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "rear deltoids",
+     "rhomboids"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "low-bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "QRZ0QOAahHQ",
+     "title": "I tried replacing these 5 gym machines with just calisthenics, here's what happened",
+     "kind": "tips"
+    },
+    "notes": "Machine swaps: chest press -> push-ups (decline, diamond, archer), lat pulldown -> pull-ups or inverted rows, leg press -> split squats and pistols, shoulder press -> pike and handstand push-ups, ab crunch -> hollow holds. Door pull-up bar sponsor.",
+    "skill": "Australian Row",
+    "steps": [
+     {
+      "name": "Inverted row under a table",
+      "how": "Lie under a sturdy table, grab the edge, pull chest up.",
+      "target": null,
+      "t": "01:32"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "lats"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "chair"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "EikP3XN1BB8",
+     "title": "3 back exercises that belong in 2016",
+     "kind": "tips"
+    },
+    "notes": "Bodyweight substitutes for barbell rows, lat pulldowns and T-bar rows. Playbook promo.",
+    "skill": "Australian Row",
+    "steps": [
+     {
+      "name": "Inverted row",
+      "how": "Under a table, bar or rings, straight plank body, pull chest to the bar; feet on floor for beginners, feet elevated for harder.",
+      "target": null,
+      "t": "00:24"
+     }
+    ],
+    "cues": [
+     "Slow tempo or top pause for more difficulty",
+     "Archer rows to move toward one-arm"
+    ],
+    "faults": [],
+    "muscles": [
+     "lats",
+     "rhomboids",
+     "rear deltoids"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "low-bar",
+     "rings"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "eqoBaPVUou0",
+     "title": "Your first pull-up starts at a lower bar",
+     "kind": "follow-along"
+    },
+    "notes": "Level 2 of 5 in the follow-along series; 3 rounds, 3 min rest after each, about 10 minutes.",
+    "skill": "Australian Row",
+    "steps": [
+     {
+      "name": "Australian pull-up",
+      "how": "Body straight heels to head, pull bar to lower chest not face; pause at top; more upright body is easier; no bending at hips.",
+      "target": "12 reps, 3 rounds",
+      "t": "00:23"
+     }
+    ],
+    "cues": [
+     "Straight line",
+     "Pause at the top"
+    ],
+    "faults": [
+     {
+      "fault": "Too hard",
+      "why": "Body angle too horizontal",
+      "fix": [
+       "Stand more upright"
+      ]
+     },
+     {
+      "fault": "Bending at hips",
+      "why": "Loss of straight body line",
+      "fix": [
+       "Keep the line"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "rhomboids",
+     "biceps"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "Level 1 test"
+    ],
+    "safety": [],
+    "equipment": [
+     "low-bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "5nANqBSpZ-g",
+     "title": "Train your back without a pull-up bar",
+     "kind": "tips"
+    },
+    "notes": "All five moves are horizontal pulls or floor work; they do not fully replace vertical pulling, so use a bar or rings when available. Advice: pick 2-3, twice a week, progress by angle or tempo.",
+    "skill": "Australian Row",
+    "steps": [
+     {
+      "name": "Door rows",
+      "how": "Grip both sides of an open door frame, lean back with straight arms, pull the chest to the door and squeeze the shoulder blades; easiest option.",
+      "target": "15+ clean reps means outgrown",
+      "t": "01:37"
+     },
+     {
+      "name": "Bed sheet rows",
+      "how": "Knot a sheet over a closed door, hold both ends and pull; walking the feet forward makes it harder. Drive elbows behind you.",
+      "target": null,
+      "t": "04:03"
+     },
+     {
+      "name": "Table rows",
+      "how": "Under a sturdy table, grip the edge shoulder-width, body straight head to heels, pull chest to table, pause, lower with control.",
+      "target": null,
+      "t": "04:51"
+     }
+    ],
+    "cues": [
+     "pull toward yourself, not away",
+     "squeeze shoulder blades together",
+     "keep the torso rigid",
+     "elbows lead"
+    ],
+    "faults": [
+     {
+      "fault": "hips sag or elbows flare",
+      "why": "core not rigid, not driving elbows back",
+      "fix": [
+       "stay in a straight line and drive the elbows back"
+      ]
+     },
+     {
+      "fault": "rowing with the arms only",
+      "why": "shoulder blades are not squeezed together",
+      "fix": [
+       "pinch the blades at the top of each rep"
+      ]
+     }
+    ],
+    "muscles": [
+     "rhomboids",
+     "upper traps",
+     "rear deltoids",
+     "lats",
+     "biceps"
+    ],
+    "exercises": [
+     {
+      "name": "Prone Y-T-W raises",
+      "dose": null,
+      "purpose": "lower and mid traps, rhomboids, rear delts and rotator cuff; add water bottles for load"
+     },
+     {
+      "name": "Superman hold",
+      "dose": null,
+      "purpose": "back, glutes and lower back"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [
+     "test table or door sturdiness and lock the door for sheet rows"
+    ],
+    "equipment": [
+     "chair",
+     "none",
+     "band"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "Ij1GYWjvoQQ",
+     "title": "Build strong functional arms",
+     "kind": "tips"
+    },
+    "notes": "Brief overview only. Protein guidance 1.6 g per kg bodyweight with food examples.",
+    "skill": "Australian Row",
+    "steps": [
+     {
+      "name": "Australian pull-up",
+      "how": "Under a low bar or rings, overhand grip, pull chest to the bar with body straight.",
+      "target": null,
+      "t": "00:46"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "lats",
+     "biceps"
+    ],
+    "exercises": [
+     {
+      "name": "Pelican curl",
+      "dose": null,
+      "purpose": "keeps biceps under constant tension while stabilizing the body"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "low-bar",
+     "rings"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "IwCyFcL6Tqg",
+     "title": "What you REALLY need for home calisthenics (no bar needed)",
+     "kind": "tips"
+    },
+    "notes": "Home push/pull/legs with a table and two chairs; L-sits and controlled leg raises between chairs also mentioned.",
+    "skill": "Australian Row",
+    "steps": [
+     {
+      "name": "Table row",
+      "how": "Slide under a sturdy table, grab the edge and pull up; knees bent to start, then straight legs; add a loaded backpack or switch to an underhand grip for chin-up style.",
+      "target": null,
+      "t": "02:00"
+     }
+    ],
+    "cues": [],
+    "faults": [
+     {
+      "fault": "limited range with a table",
+      "why": "head hits the table",
+      "fix": [
+       "accept the range, still better than skipping pulling"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "rhomboids",
+     "biceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "make sure the table does not slide and can hold you"
+    ],
+    "equipment": [
+     "chair"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "p1SiwZ8qzPE",
+     "title": "6 killer moves to get a solid back",
+     "kind": "tips"
+    },
+    "notes": "Short list: front lever, chin-ups, ring rows, band rows (band under feet, elbows close), pull-ups, back lever. No sets or standards given.",
+    "skill": "Australian Row",
+    "steps": [
+     {
+      "name": "Ring row",
+      "how": "Body straight like a board, pull to the rings with control.",
+      "target": null,
+      "t": "00:47"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "lats",
+     "rhomboids"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "rings"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "iZNm0zr_gc8",
+     "title": "Start with this calisthenics workout. Or don't.",
+     "kind": "tips"
+    },
+    "notes": "Minimal 3-day program: push, pull, squat on Mon/Wed/Fri in under 15 min. Rule: raise reps before raising difficulty.",
+    "skill": "Australian Row",
+    "steps": [
+     {
+      "name": "Door-frame or table row",
+      "how": "Feet planted, body angled back, pull chest to the frame; make it harder by moving feet farther from it.",
+      "target": "2x8-12 assumed same as push",
+      "t": "03:49"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "lats",
+     "rhomboids",
+     "biceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "chair",
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "Gm8zi8iz2EM",
+     "title": "5 underrated workouts for a strong back",
+     "kind": "tips"
+    },
+    "notes": "Beginners: superman holds and rows. Advanced: front lever. Posture is attributed to weak back and not stretching.",
+    "skill": "Australian Row",
+    "steps": [
+     {
+      "name": "Bar or table row",
+      "how": "Lie under a low bar, body straight, heels down, pull chest to bar, squeeze shoulder blades at the top.",
+      "target": null,
+      "t": "04:02"
+     }
+    ],
+    "cues": [
+     "pull the chest not the chin",
+     "reset if hips sag or arch"
+    ],
+    "faults": [
+     {
+      "fault": "hips sag or pike",
+      "why": "loss of body line",
+      "fix": [
+       "reset and keep the body straight"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "rhomboids",
+     "rear deltoids"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "low-bar",
+     "chair"
+    ]
+   }
+  ],
+  "scapular-pullup": [
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "eqoBaPVUou0",
+     "title": "Your first pull-up starts at a lower bar",
+     "kind": "follow-along"
+    },
+    "notes": "Level 2 of 5 in the follow-along series; 3 rounds, 3 min rest after each, about 10 minutes.",
+    "skill": "Scapular Pull-up",
+    "steps": [
+     {
+      "name": "Scapula pull-up",
+      "how": "Arms straight, push chest up and pull shoulders away from ears; full range up to ears and down.",
+      "target": "12 reps, 3 rounds",
+      "t": "01:23"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "lower traps",
+     "lats"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   }
+  ],
+  "negative-pullup": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "PEBUyKD8yAE",
+     "title": "10 Easy Progressions to Achieve your First Pull-Up",
+     "kind": "progression"
+    },
+    "notes": "The tenth item is nutrition: eat whole foods and cook at home most days. Mentions a paid bodyweight program; skipped.",
+    "skill": "Band-assisted Pull-up",
+    "steps": [
+     {
+      "name": "Double-loop band under the feet",
+      "how": "Loop a resistance band over the bar through both ends and put it under the feet for counterweight; the doubled version gives the most help.",
+      "target": null,
+      "t": "00:20"
+     },
+     {
+      "name": "Single-loop band",
+      "how": "Move to a single loop through itself with one foot in, which gives much less assistance; use progressively lighter bands.",
+      "target": null,
+      "t": "01:04"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "lats",
+     "biceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar",
+     "band"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "PEBUyKD8yAE",
+     "title": "10 Easy Progressions to Achieve your First Pull-Up",
+     "kind": "progression"
+    },
+    "notes": "The tenth item is nutrition: eat whole foods and cook at home most days. Mentions a paid bodyweight program; skipped.",
+    "skill": "Negative Pull-up",
+    "steps": [
+     {
+      "name": "Eccentric lowering",
+      "how": "Jump to the top, squeeze, then lower yourself slowly and under control; training this until fatigue builds strength. He says you are about 30 percent stronger lowering than lifting.",
+      "target": "to failure",
+      "t": "01:58"
+     }
+    ],
+    "cues": [
+     "lower slowly and under control"
+    ],
+    "faults": [],
+    "muscles": [
+     "lats",
+     "biceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "BIx2vRs7Cbk",
+     "title": "Austrian Pull Up Tutorial",
+     "kind": "tips"
+    },
+    "notes": "Captions are rough (voiceover-style teaching), the title says Austrian pull-up but the content is general pull-up form and negatives.",
+    "skill": "Negative Pull-up",
+    "steps": [
+     {
+      "name": "Jump up and lower slowly",
+      "how": "If you cannot do a single pull-up, jump to the top and lower yourself slowly; you are stronger eccentrically; do it with both grips.",
+      "target": null,
+      "t": "01:09"
+     }
+    ],
+    "cues": [
+     "control the descent"
+    ],
+    "faults": [],
+    "muscles": [
+     "lats",
+     "biceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "qAPXLfoXq_4",
+     "title": "Strong But Still Can't Do A Pull-Up? | Instant Fix",
+     "kind": "tips"
+    },
+    "notes": "He states eccentric strength is about a third more than concentric.",
+    "skill": "Negative Pull-up",
+    "steps": [
+     {
+      "name": "Tension before pull",
+      "how": "Do not start from a limp hang; set the shoulders by flexing the chest and serratus, then pull.",
+      "target": null,
+      "t": "00:21"
+     },
+     {
+      "name": "Eccentric pull-up",
+      "how": "Jump to the top, hold for 3 s, lower as slowly as you can; being able to lower slowly means you are close.",
+      "target": "3 s hold, slow lowering",
+      "t": "01:29"
+     },
+     {
+      "name": "Pistol-squat pull-up",
+      "how": "On a low bar, use the legs and gradually use the arms more.",
+      "target": null,
+      "t": "02:16"
+     }
+    ],
+    "cues": [
+     "Flex chest to stabilise the shoulder girdle"
+    ],
+    "faults": [
+     {
+      "fault": "Starting from a completely relaxed dead hang",
+      "why": "unstable shoulder girdle",
+      "fix": [
+       "tight start"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "serratus anterior",
+     "biceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar",
+     "low-bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "edcbXUVH8-A",
+     "title": "From first pull-up to 30 in a row",
+     "kind": "progression"
+    },
+    "notes": "Each milestone has a different bottleneck: coordination, then muscle, then power-to-weight, then grip and pacing. Leg kick in the first 20 is fine.",
+    "skill": "Negative Pull-up",
+    "steps": [
+     {
+      "name": "Daily negatives to first pull-up",
+      "how": "Jump or step to the top, lower as slowly as possible to a full dead hang with shoulders sunk; 15-20 negatives within 10 minutes each day.",
+      "target": "15-20 reps daily",
+      "t": "00:45"
+     }
+    ],
+    "cues": [
+     "start every rep from a full dead hang",
+     "wrists rotate over the bar",
+     "shoulder blades contract first, elbows drive to ribs"
+    ],
+    "faults": [
+     {
+      "fault": "cannot do one pull-up",
+      "why": "nervous system has not learned the movement order (and possibly excess body weight)",
+      "fix": [
+       "daily negatives",
+       "check body weight first"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "biceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "DdJtd1tRBCI",
+     "title": "You're already strong enough for a pull-up",
+     "kind": "tips"
+    },
+    "notes": "Argues first pull-up is a coordination milestone; cited research shows lower trap and pec engage before lats and biceps.",
+    "skill": "Band-assisted Pull-up",
+    "steps": [
+     {
+      "name": "Band pull-ups with blades first",
+      "how": "Once the active hang is automatic, use a band so the entire sequence (blades then pull) can be completed each rep.",
+      "target": "drop the band after 5 clean reps",
+      "t": "04:47"
+     },
+     {
+      "name": "Rings",
+      "how": "Rings wobble if blades are not set, giving instant feedback.",
+      "target": null,
+      "t": "06:19"
+     }
+    ],
+    "cues": [
+     "reset and restart if you yank with arms first"
+    ],
+    "faults": [
+     {
+      "fault": "using the band to muscle through the wrong pattern",
+      "why": "practices the same error at lower load",
+      "fix": [
+       "set the blades before every pull"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "biceps",
+     "lower traps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar",
+     "band",
+     "rings"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "umuC-AVrea8",
+     "title": "These 3 things decide if you stay a beginner forever",
+     "kind": "tips"
+    },
+    "notes": "Three rules: full-range fundamentals, train grip, use negatives for what you cannot do yet.",
+    "skill": "Negative Pull-up",
+    "steps": [
+     {
+      "name": "Slow negative",
+      "how": "Jump to chin over bar, lower as slowly as you can; also negative push-ups from the top, reset from knees.",
+      "target": null,
+      "t": "02:17"
+     }
+    ],
+    "cues": [
+     "slow enough that it hurts a little"
+    ],
+    "faults": [
+     {
+      "fault": "jumping pull-ups as a substitute",
+      "why": "mostly just falling",
+      "fix": [
+       "slow negatives instead"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "biceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "ny_2qbr8nYE",
+     "title": "3 things I wish I knew as a beginner",
+     "kind": "tips"
+    },
+    "notes": "Master push-ups, pull-ups and squats at high reps; train grip; start with negatives.",
+    "skill": "Negative Pull-up",
+    "steps": [
+     {
+      "name": "Negatives",
+      "how": "Jump to the top and lower slowly if you cannot do the full move.",
+      "target": null,
+      "t": "00:45"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "lats",
+     "biceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   }
+  ],
+  "pullup": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "PEBUyKD8yAE",
+     "title": "10 Easy Progressions to Achieve your First Pull-Up",
+     "kind": "progression"
+    },
+    "notes": "The tenth item is nutrition: eat whole foods and cook at home most days. Mentions a paid bodyweight program; skipped.",
+    "skill": "Pull-up",
+    "steps": [
+     {
+      "name": "Pistol-squat pull-up",
+      "how": "Use a low bar where the feet reach the floor, lift one leg and squat down on the other leg while pulling, so the leg takes part of the load.",
+      "target": null,
+      "t": "01:25"
+     },
+     {
+      "name": "Pull-up assistance machine",
+      "how": "Choose a counterweight that takes off part of body weight; he suggests starting around half body weight, then lowering the assist until it reaches zero.",
+      "target": null,
+      "t": "05:19"
+     },
+     {
+      "name": "Lat pulldown",
+      "how": "Start at around half body weight and increase toward full body weight before trying a first pull-up; it targets the same muscles but feels different from a real pull-up.",
+      "target": null,
+      "t": "05:55"
+     }
+    ],
+    "cues": [],
+    "faults": [
+     {
+      "fault": "cannot pull up despite training back",
+      "why": "weak brachioradialis in the forearm with an overhand grip",
+      "fix": [
+       "reverse bicep curl with elbows tucked to the sides"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "biceps",
+     "forearms"
+    ],
+    "exercises": [
+     {
+      "name": "Single-arm dumbbell row",
+      "dose": null,
+      "purpose": "builds the pulling muscles; keep the back neutral (he used a 15 lb dumbbell)"
+     },
+     {
+      "name": "Bent-over barbell row",
+      "dose": null,
+      "purpose": "pull-up strength; back neutral, chest down"
+     },
+     {
+      "name": "Reverse bicep curl",
+      "dose": null,
+      "purpose": "strengthens the brachioradialis"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar",
+     "band",
+     "weights"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "Z_NDmxNjfV4",
+     "title": "15 Different Pull-Ups for More Muscle",
+     "kind": "tips"
+    },
+    "notes": "Mostly a demonstration with on-screen labels; almost no speech instruction, so there are no doses. Ends with a plug for his 12-week program, skipped.",
+    "skill": "Pull-up",
+    "steps": [
+     {
+      "name": "1 Overhand pull-up",
+      "how": "Standard shoulder-width overhand pull-up.",
+      "target": null,
+      "t": "00:06"
+     },
+     {
+      "name": "2 Underhand (chin-up)",
+      "how": "Palms facing you.",
+      "target": null,
+      "t": "00:18"
+     },
+     {
+      "name": "3 Close grip",
+      "how": "Hands set narrow.",
+      "target": null,
+      "t": "00:28"
+     },
+     {
+      "name": "4 Wide grip",
+      "how": "Hands wider than the shoulders.",
+      "target": null,
+      "t": "00:44"
+     },
+     {
+      "name": "5 Side shoulder tap",
+      "how": "Pull toward one side so the shoulder reaches the bar's side.",
+      "target": null,
+      "t": "00:54"
+     },
+     {
+      "name": "6 Tucked L-hang pull-up",
+      "how": "Pull up with the knees tucked.",
+      "target": null,
+      "t": "01:08"
+     },
+     {
+      "name": "7 L-hang pull-up",
+      "how": "Pull up with the legs held straight forward.",
+      "target": null,
+      "t": "01:20"
+     },
+     {
+      "name": "8 Chest pull-up",
+      "how": "Pull high enough that the chest comes toward the bar.",
+      "target": null,
+      "t": "01:28"
+     },
+     {
+      "name": "9 Clap pull-up",
+      "how": "Explosive pull with a clap at the top.",
+      "target": null,
+      "t": "01:34"
+     },
+     {
+      "name": "10 Assisted one-hand pull-up",
+      "how": "One arm does most of the work with a little help from the other hand.",
+      "target": null,
+      "t": "01:42"
+     },
+     {
+      "name": "10 Typewriter pull-up",
+      "how": "At the top, slide the chest from side to side along the bar.",
+      "target": null,
+      "t": "01:52"
+     },
+     {
+      "name": "11 Side to side pull-up",
+      "how": "Alternate pulling toward each hand.",
+      "target": null,
+      "t": "02:04"
+     },
+     {
+      "name": "12 Finger pull-up",
+      "how": "Hang from the fingertips.",
+      "target": null,
+      "t": "02:14"
+     },
+     {
+      "name": "13 Tucked lever row",
+      "how": "Row the body up from a tucked lever position (OCR number reads 12 twice; most likely the 13th item).",
+      "target": null,
+      "t": "02:22"
+     },
+     {
+      "name": "14 Towel pull-up",
+      "how": "Grip a towel draped over the bar.",
+      "target": null,
+      "t": "02:38"
+     },
+     {
+      "name": "15 Grip switch pull-up",
+      "how": "Change grip type during the set.",
+      "target": null,
+      "t": "02:50"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "lats",
+     "biceps",
+     "forearms",
+     "rhomboids"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "h_tsEN84W20",
+     "title": "Stuck On 4 Pull-Ups | 5 Ways to Increase Your Reps",
+     "kind": "tips"
+    },
+    "notes": "Plug for the paid Body Weight Beast program.",
+    "skill": "Pull-up",
+    "steps": [
+     {
+      "name": "Finish the set with jump-up negatives",
+      "how": "After failing at the bottom, put your feet down, jump to the top, squeeze, and lower slowly; repeat as many times as you can.",
+      "target": null,
+      "t": "00:47"
+     },
+     {
+      "name": "Empty backpack then add small weight",
+      "how": "Do the same pull-ups with a backpack on. Add a little weight, about 10 lb total, keeping the same reps, then take it off and expect extra reps.",
+      "target": "about 10 lb",
+      "t": "02:18"
+     },
+     {
+      "name": "Keep rest times consistent",
+      "how": "Rest varying from 30 s to 4 min makes progress hard to read.",
+      "target": null,
+      "t": "03:49"
+     },
+     {
+      "name": "Vary grip",
+      "how": "Overhand favours brachioradialis, underhand more biceps; also try wider and narrower.",
+      "target": null,
+      "t": "04:10"
+     },
+     {
+      "name": "Add push-ups",
+      "how": "Push-ups strengthen the serratus anterior and shoulder stability that support pulling.",
+      "target": null,
+      "t": "05:00"
+     }
+    ],
+    "cues": [],
+    "faults": [
+     {
+      "fault": "stuck on about four reps",
+      "why": "plateau on a compound lift",
+      "fix": [
+       "jump-up negatives",
+       "small added weight then remove",
+       "consistent rest",
+       "grip variation",
+       "push-ups"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "biceps",
+     "forearms",
+     "serratus anterior"
+    ],
+    "exercises": [
+     {
+      "name": "Negative pull-up",
+      "dose": null,
+      "purpose": "extend the set beyond failure; he claims eccentrics are about 30 percent stronger"
+     },
+     {
+      "name": "Push-up",
+      "dose": null,
+      "purpose": "shoulder stability"
+     }
+    ],
+    "prerequisites": [
+     "about four strict pull-ups"
+    ],
+    "safety": [],
+    "equipment": [
+     "bar",
+     "weights"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "BIx2vRs7Cbk",
+     "title": "Austrian Pull Up Tutorial",
+     "kind": "tips"
+    },
+    "notes": "Captions are rough (voiceover-style teaching), the title says Austrian pull-up but the content is general pull-up form and negatives.",
+    "skill": "Pull-up",
+    "steps": [
+     {
+      "name": "Set up",
+      "how": "Hands about shoulder width on the bar, overhand grip; lower fully but keep a little tension and do not lock out the joint.",
+      "target": null,
+      "t": "00:00"
+     },
+     {
+      "name": "Squeeze at the top",
+      "how": "Pull all the way up, hold the squeeze, and lower slowly.",
+      "target": null,
+      "t": "00:23"
+     },
+     {
+      "name": "Switch grip",
+      "how": "Overhand grip leans more on the forearm (brachioradialis) muscle; underhand grip leans more on the biceps.",
+      "target": null,
+      "t": "00:47"
+     }
+    ],
+    "cues": [
+     "go slow, do not show off",
+     "use full range up and down"
+    ],
+    "faults": [],
+    "muscles": [
+     "lats",
+     "biceps",
+     "forearms"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "g5MCo2Pzcqk",
+     "title": "Don't Have a Pull-Up Bar? | Can't do Pull-Ups? | Instant Solution",
+     "kind": "tips"
+    },
+    "notes": "Pull-up substitute exercises; promotes his bodyweight program.",
+    "skill": "Pull-up",
+    "steps": [
+     {
+      "name": "Backpack one-arm row",
+      "how": "Load a bag with books, wrap straps as a handle, brace the other hand and knee, and row it up, squeeze, lower; do both sides, adding weight over time.",
+      "target": "10-12 reps near failure",
+      "t": "01:07"
+     },
+     {
+      "name": "L-sit or tuck L-sit",
+      "how": "Push down through the arms and hold the legs up; if impossible, tuck knees or keep one foot on the ground and lift it slowly.",
+      "target": null,
+      "t": "03:26"
+     }
+    ],
+    "cues": [
+     "keep tension in the lats",
+     "push down hard through the arms"
+    ],
+    "faults": [
+     {
+      "fault": "cannot do a pull-up or has no bar",
+      "why": "missing strength or equipment",
+      "fix": [
+       "backpack rows",
+       "tuck L-sit then L-sit"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "biceps",
+     "rhomboids",
+     "rear deltoids"
+    ],
+    "exercises": [
+     {
+      "name": "One-arm backpack row",
+      "dose": "10-12 reps",
+      "purpose": "pull strength without a bar"
+     },
+     {
+      "name": "Tuck L-sit",
+      "dose": null,
+      "purpose": "lat and arm-push isometric"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [
+     "pad under the knee if needed"
+    ],
+    "equipment": [
+     "weights",
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "yt",
+     "id": "C0cZrMRjmgI",
+     "title": "Why You’re Not Progressing in Calisthenics",
+     "kind": "tips"
+    },
+    "notes": "Reasons for stalling: random workouts with no structure, not progressing exercises, always training to failure (avoiding failure allows more volume and frequency, and frequency drives adaptation), not tracking progress, chasing too many skills at once (he says never more than about three, and fewer for neurological skills like one-arm handstand), poor recovery and nutrition, and expecting progress every session. Track progress with video plus session notes: longest holds, best sets, how they felt, personal bests, updated each time they are beaten.",
+    "skill": "Pull-up",
+    "steps": [
+     {
+      "name": "Build pull-up reps to about 10",
+      "how": "Once ten clean reps are easy, more plain reps only train endurance and progress stalls quickly.",
+      "target": "10 reps",
+      "t": "02:36"
+     },
+     {
+      "name": "Move to a harder variation",
+      "how": "Make the pull-up harder with added weight, one-arm-assisted reps, archer pull-ups, or explosive reps that turn into muscle-ups.",
+      "target": null,
+      "t": "02:59"
+     }
+    ],
+    "cues": [
+     "train endurance if you want endurance, weighted and explosive pulls if you want strength"
+    ],
+    "faults": [
+     {
+      "fault": "Staying on the same exercise for months once it is easy",
+      "why": "no new stimulus, so the body stops adapting",
+      "fix": [
+       "add weight",
+       "one-arm-assisted pull-ups",
+       "archer pull-ups",
+       "explosive pull-ups toward muscle-ups"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "biceps"
+    ],
+    "exercises": [
+     {
+      "name": "Weighted pull-up",
+      "dose": null,
+      "purpose": "progressive overload once bodyweight reps are high"
+     },
+     {
+      "name": "Archer pull-up",
+      "dose": null,
+      "purpose": "shift load toward one arm"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "yt",
+     "id": "GnIS8tnoytM",
+     "title": "The 10 Calisthenics MISTAKES Destroying YOUR Progress",
+     "kind": "tips"
+    },
+    "notes": "Ten mistakes and fixes: no video analysis (film every session and compare to yourself and to elite form); skipping basics; no plan or structure; comparing to social media highlights; no written goals (pick 2-3 realistic but ambitious goals for the next year and build the plan from them); not using grease the groove; poor sleep; inconsistency in training, sleep, diet and warm-up; not learning technique and progressions (study several creators and look for common points); not enjoying the process. He says he went from no wall handstand to clapping handstand push-ups in about a year.",
+    "skill": "Pull-up",
+    "steps": [
+     {
+      "name": "Grease the groove pull-ups",
+      "how": "He started at 5 max pull-ups and did 1-2 easy reps about every hour, roughly 10 times a day, for 2 weeks. He then hit 15, which he credits to efficiency rather than new strength.",
+      "target": "1-2 reps, about 10 times per day for 2 weeks",
+      "t": "04:32"
+     }
+    ],
+    "cues": [
+     "stop far from your limit so no fatigue builds up"
+    ],
+    "faults": [],
+    "muscles": [
+     "lats",
+     "biceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "yt",
+     "id": "tgGAhFAPKkU",
+     "title": "Answering YOUR Questions (About ME and CALISTHENICS)",
+     "kind": "tips"
+    },
+    "notes": "He trains about 3 hours a day at low intensity with high volume rather than going to failure; his heavy weighted work was 3 sets of 3 reps. For hypertrophy he suggests 10-15 reps per set close to limit, each muscle group twice per week, and enough protein and recovery. Weighted work is safe at any age if form is strict, reps are 10+, and load rises in small steps. He mostly drifted away from the planche after a 15 s tuck planche, then got stuck on advanced tuck. Starting advice: first decide what you want to achieve, then find the progressions. Training plans should be specific to goals.",
+    "skill": "Pull-up",
+    "steps": [
+     {
+      "name": "Add weight cautiously",
+      "how": "Same rule as dips: 5-8 clean bodyweight reps, then begin with small loads.",
+      "target": "5-8 reps then +2.5 kg",
+      "t": "10:41"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "lats",
+     "biceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar",
+     "weights"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Df_kgoyo2F2",
+     "title": "Two weighted exercises for strength: pull-ups and dips",
+     "kind": "tips"
+    },
+    "notes": "Creator picks weighted pull-ups and weighted dips as the two lifts that built his strength; no doses.",
+    "skill": "Pull-up",
+    "steps": [],
+    "cues": [
+     "weighted pull-ups listed among the most effective strength builders"
+    ],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar",
+     "weights"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DeUSKT0MRrz",
+     "title": "Twelve pull-up variations from standard to one-arm assisted",
+     "kind": "progression"
+    },
+    "notes": "List-only reel with no speech or doses. Air walk and invisible box are labels without explanation, so their descriptions are approximate.",
+    "skill": "Pull-up",
+    "steps": [
+     {
+      "name": "Normal pull-up",
+      "how": "Standard shoulder-width overhand pull-up.",
+      "target": null,
+      "t": "00:00"
+     },
+     {
+      "name": "Mixed grip pull-up",
+      "how": "One hand overhand and one underhand.",
+      "target": null,
+      "t": "00:03"
+     },
+     {
+      "name": "Two-finger pull-up",
+      "how": "Hang from two fingers per hand.",
+      "target": null,
+      "t": "00:16"
+     },
+     {
+      "name": "Close-grip pull-up",
+      "how": "Hands narrow.",
+      "target": null,
+      "t": "00:22"
+     },
+     {
+      "name": "Wide pull-up",
+      "how": "Hands wide.",
+      "target": null,
+      "t": "00:28"
+     },
+     {
+      "name": "L-sit pull-up",
+      "how": "Pull up while holding the legs out in front.",
+      "target": null,
+      "t": "00:24"
+     },
+     {
+      "name": "Invisible box pull-up",
+      "how": "Pull-up with a box-like leg position shown without equipment.",
+      "target": null,
+      "t": "00:33"
+     }
+    ],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DeUSKT0MRrz",
+     "title": "Twelve pull-up variations from standard to one-arm assisted",
+     "kind": "progression"
+    },
+    "notes": "List-only reel with no speech or doses. Air walk and invisible box are labels without explanation, so their descriptions are approximate.",
+    "skill": "Chin-up",
+    "steps": [
+     {
+      "name": "Chin-up",
+      "how": "Underhand grip pull-up.",
+      "target": null,
+      "t": "00:06"
+     }
+    ],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dclb_8ksAhB",
+     "title": "Rep-target ladder to a first pull-up",
+     "kind": "progression"
+    },
+    "notes": "No speech; the first four stages are partial-range hang pulls, whose exact names could not be read from the frames.",
+    "skill": "Pull-up",
+    "steps": [
+     {
+      "name": "Stage 1: hang-based easiest exercise",
+      "how": "Start from a hang on the bar with a small, controlled pull; build to 12 reps.",
+      "target": "12 reps",
+      "t": "00:00"
+     },
+     {
+      "name": "Stage 2: harder hang pull",
+      "how": "Increase the range of pull; 10 reps unlocks the next stage.",
+      "target": "10 reps",
+      "t": "00:05"
+     },
+     {
+      "name": "Stage 3: harder pull",
+      "how": "Pull higher still; 8 reps to move on.",
+      "target": "8 reps",
+      "t": "00:10"
+     },
+     {
+      "name": "Stage 4: pull to near chin height",
+      "how": "Reps get closer to the full movement; 6 reps to move on.",
+      "target": "6 reps",
+      "t": "00:15"
+     },
+     {
+      "name": "Band-assisted pull-up",
+      "how": "Full pull-up with a resistance band looped under the feet or knees to reduce the load.",
+      "target": "5 reps",
+      "t": "00:20"
+     },
+     {
+      "name": "Pull-up",
+      "how": "Unassisted full pull-up.",
+      "target": null,
+      "t": "00:27"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "lats",
+     "biceps",
+     "rear deltoids",
+     "forearms"
+    ],
+    "exercises": [
+     {
+      "name": "Band-assisted pull-up",
+      "dose": "5 reps",
+      "purpose": "last bridge to the first unassisted rep"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar",
+     "band"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DZaPKmCM9lQ",
+     "title": "First pull-up ladder using a playground bar",
+     "kind": "progression"
+    },
+    "notes": "No speech. Rung wording is based on the on-screen counts and the images; exactly how the assistance is provided on the middle rungs is not fully clear.",
+    "skill": "Pull-up",
+    "steps": [
+     {
+      "name": "Assisted hang with feet near the ground",
+      "how": "Hold the bar with the feet still touching or close to the ground.",
+      "target": "20 s",
+      "t": "00:00"
+     },
+     {
+      "name": "Hang for less time with less foot help",
+      "how": "Same hold, shorter, as support is reduced.",
+      "target": "15 s",
+      "t": "00:03"
+     },
+     {
+      "name": "Light-assist pulls",
+      "how": "Pull from the bar using the feet only for a little help.",
+      "target": "10 reps",
+      "t": "00:08"
+     },
+     {
+      "name": "Pulls with minimal leg help",
+      "how": "Pull up with the lower body doing less each time.",
+      "target": "4 reps",
+      "t": "00:16"
+     },
+     {
+      "name": "Harder pull attempts with the legs bent and off the ground",
+      "how": "Almost no assistance; legs hang free.",
+      "target": "2 reps",
+      "t": "00:26"
+     },
+     {
+      "name": "Unassisted pull-up",
+      "how": "Final target: the first full pull-up.",
+      "target": null,
+      "t": "00:39"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "lats",
+     "biceps",
+     "forearms",
+     "rhomboids"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DY4AQC9Metp",
+     "title": "Max pull-up test after one year of calisthenics",
+     "kind": "test-standards"
+    },
+    "notes": "Reps felt easy up to ~12, harder by 14, and he reported struggling at 18 before finishing on 19. He asks viewers for their max.",
+    "skill": "Pull-up",
+    "steps": [
+     {
+      "name": "Max-rep pull-up test on a playground bar",
+      "how": "Count reps to failure on a bar; the count was 19 in the clip.",
+      "target": "19 reps max",
+      "t": "00:26"
+     }
+    ],
+    "cues": [],
+    "faults": [
+     {
+      "fault": "reps get slower and harder around the high teens",
+      "why": "fatigue accumulates",
+      "fix": []
+     }
+    ],
+    "muscles": [
+     "lats",
+     "biceps",
+     "forearms"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "QTeHQFN1fiE",
+     "title": "Try this at home and tell me you still need a gym",
+     "kind": "progression"
+    },
+    "notes": "Three five-rung ladders using push, pull and squat. Claims most people quit at rung two. Cites a study of 28 untrained men over 8 weeks gaining push-up and pull-up numbers. Door pull-up bar sponsor.",
+    "skill": "Pull-up",
+    "steps": [
+     {
+      "name": "Australian row under a table",
+      "how": "Hold table edge and pull chest up; feet forward is harder, tucked is easier.",
+      "target": "15 clean reps",
+      "t": "03:41"
+     },
+     {
+      "name": "Dead hang",
+      "how": "Hold the bar to let shoulders learn to tolerate load.",
+      "target": "30 s",
+      "t": "05:14"
+     },
+     {
+      "name": "Scapular pull-up",
+      "how": "Shoulders down and back, elbows straight.",
+      "target": "10 clean",
+      "t": "05:34"
+     },
+     {
+      "name": "Negative pull-up",
+      "how": "Jump to the top and lower as slowly as possible.",
+      "target": "5 reps of 5 s",
+      "t": "05:34"
+     },
+     {
+      "name": "Full pull-up",
+      "how": "Use a looped band under one knee if the jump from negatives is too big.",
+      "target": null,
+      "t": "05:58"
+     }
+    ],
+    "cues": [],
+    "faults": [
+     {
+      "fault": "Jumping from negatives to a full pull-up is too large",
+      "why": "Gap in strength",
+      "fix": [
+       "Loop a band around the bar and under one knee"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "biceps",
+     "forearms"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "Do not hang from a door itself; use a proper doorway bar"
+    ],
+    "equipment": [
+     "bar",
+     "band",
+     "low-bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "yHuiTeCG4AM",
+     "title": "How to DOUBLE your pull-ups in 30 days (Proven method)",
+     "kind": "progression"
+    },
+    "notes": "Frequency: once a week for beginners, twice only if recovered with 2 days between. Promotes a free cheat sheet and a book.",
+    "skill": "Pull-up",
+    "steps": [
+     {
+      "name": "Test your max",
+      "how": "Rest a day after upper-body work, warm up, rest 3-5 min, then do strict dead-hang to chin-over-bar reps until form breaks.",
+      "target": "at least 5 to start the program",
+      "t": "03:09"
+     },
+     {
+      "name": "Volume program",
+      "how": "Spread reps across many sets: 6 sets of 2, then 6x3, 7x3, 8x3, 9x3 up to 10x3, resting 2-5 min; retest once at 10x3.",
+      "target": "10 sets of 3 = 30 reps",
+      "t": "02:41"
+     },
+     {
+      "name": "Under 5 reps: eccentric pull-ups",
+      "how": "Lower only with a 3-5 s descent starting at the top, same set progression.",
+      "target": "6x2 start",
+      "t": "06:21"
+     },
+     {
+      "name": "Zero pull-ups: inverted rows",
+      "how": "Australian rows on rings, parallettes or a barbell, 5 reps with good form, then progress to eccentrics then full reps.",
+      "target": "5 reps",
+      "t": "06:46"
+     }
+    ],
+    "cues": [
+     "Spread effort over sets instead of failure",
+     "Dead hang to chin over bar, no swing"
+    ],
+    "faults": [
+     {
+      "fault": "Training to failure every set",
+      "why": "Gives low total volume (e.g. 5+3+2) and burnout",
+      "fix": [
+       "Submaximal sets with more total volume"
+      ]
+     },
+     {
+      "fault": "Max test done cold or badly",
+      "why": "No rest or warm-up",
+      "fix": [
+       "Rest day, warm-up, 3-5 min rest, strict reps"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "biceps",
+     "forearms"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "5 strict pull-ups for the main plan"
+    ],
+    "safety": [
+     "Max twice a week only with 2 days between sessions"
+    ],
+    "equipment": [
+     "bar",
+     "rings"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "MnBZHpR22M0",
+     "title": "The easy way to get your first pull-up",
+     "kind": "progression"
+    },
+    "notes": "Argues first pull-up is a coordination problem and frequent easy practice beats failure sets. Timeline varies; heavier people should think in months. MacroFactor sponsor.",
+    "skill": "Pull-up",
+    "steps": [
+     {
+      "name": "Level 1 dead hang",
+      "how": "Hang with straight arms, feet on floor if they reach.",
+      "target": "20 s",
+      "t": "04:42"
+     },
+     {
+      "name": "Level 2 scapular pulls",
+      "how": "Arms stay straight while shoulder blades slide down.",
+      "target": "3 per set",
+      "t": "04:42"
+     },
+     {
+      "name": "Level 3 negatives",
+      "how": "Jump to top and lower over about 5 s.",
+      "target": "about 5 s lowering",
+      "t": "05:05"
+     },
+     {
+      "name": "Level 4 band-assisted",
+      "how": "Band under one foot, just enough to keep the rep easy.",
+      "target": null,
+      "t": "05:05"
+     },
+     {
+      "name": "Level 5 chin over bar",
+      "how": "Arrives naturally during an easy set.",
+      "target": null,
+      "t": "05:28"
+     }
+    ],
+    "cues": [
+     "Never go to failure",
+     "Six to ten small sets spread through the day",
+     "Progress the move, not the effort",
+     "Loosen hands if inner elbow aches"
+    ],
+    "faults": [
+     {
+      "fault": "Grip gives out before the back",
+      "why": "Forearm endurance is limiting",
+      "fix": [
+       "Add more hangs rather than longer hangs (same 20 s, more often)"
+      ]
+     },
+     {
+      "fault": "Elbow ache",
+      "why": "Gripping too hard and too often",
+      "fix": [
+       "Loosen the grip",
+       "Shorten hangs"
+      ]
+     },
+     {
+      "fault": "Parking on negatives",
+      "why": "They don't cover the part you cannot do yet",
+      "fix": [
+       "Keep them for position and grip, but move to band assist"
+      ]
+     },
+     {
+      "fault": "Weekly sets to failure",
+      "why": "Only about 5 hard reps per week, little practice",
+      "fix": [
+       "Spread easy practice across days"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "forearms",
+     "biceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "Slow down if elbow aches"
+    ],
+    "equipment": [
+     "bar",
+     "band"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "8oUANjbrwDk",
+     "title": "6 pull-up tips to get a back that's bananas",
+     "kind": "tips"
+    },
+    "notes": "Train pull-ups twice a week (e.g. Monday and Thursday), 8 hours sleep, about 1 g protein per pound.",
+    "skill": "Pull-up",
+    "steps": [
+     {
+      "name": "Standard pull-up",
+      "how": "Grip slightly wider than shoulders, elbows locked at bottom, core on, pull chest toward bar with elbows pointing down.",
+      "target": null,
+      "t": "01:57"
+     }
+    ],
+    "cues": [
+     "Pronated grip is the classic pull-up; supinated (chin-up) uses more biceps; neutral is gentlest",
+     "Wide grip hits lats, shoulder width is balanced, close grip trains chest and arms and preps muscle-ups",
+     "Hollow-body pull is strict and links to muscle-ups; arched pull gives shorter range and suits weighted work"
+    ],
+    "faults": [
+     {
+      "fault": "Swinging or momentum",
+      "why": "Cheating reps",
+      "fix": [
+       "Keep elbows down and clean form"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "biceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "Skip the workout if sore or burnt out"
+    ],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "EikP3XN1BB8",
+     "title": "3 back exercises that belong in 2016",
+     "kind": "tips"
+    },
+    "notes": "Bodyweight substitutes for barbell rows, lat pulldowns and T-bar rows. Playbook promo.",
+    "skill": "Pull-up",
+    "steps": [
+     {
+      "name": "Negatives and band assist",
+      "how": "Jump to top and lower slowly; use bands or jump into each rep; add backpack weight later.",
+      "target": null,
+      "t": "01:53"
+     }
+    ],
+    "cues": [],
+    "faults": [
+     {
+      "fault": "Cannot do a pull-up",
+      "why": "Strength gap",
+      "fix": [
+       "Negatives",
+       "Bands",
+       "Jump-assisted reps"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "biceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar",
+     "band"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "U-UTTfmut8A",
+     "title": "Your first pull-up starts with this. Follow-Along Level 1",
+     "kind": "follow-along"
+    },
+    "notes": "Level 1 of 5, about 11 minutes, 3 rounds with 3 min rest.",
+    "skill": "Pull-up",
+    "steps": [
+     {
+      "name": "Bent over row",
+      "how": "Shoulder blades back and down first, then pull bar to belly with elbows; back flat, eyes down. Use a band around a broomstick or a loaded backpack if no barbell.",
+      "target": "13 reps, 3 rounds",
+      "t": "00:23"
+     },
+     {
+      "name": "Passive hang",
+      "how": "Arms straight, hips and legs loose, slow deep breathing.",
+      "target": "60 s per round",
+      "t": "01:28"
+     }
+    ],
+    "cues": [
+     "Pull with elbows, not hands"
+    ],
+    "faults": [
+     {
+      "fault": "Hang is short",
+      "why": "Grip limited",
+      "fix": [
+       "Slow deep breaths"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "forearms",
+     "biceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar",
+     "band",
+     "weights"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "qLBPPf9x3GU",
+     "title": "If you can do pull-ups, you can do back lever",
+     "kind": "progression"
+    },
+    "notes": "Nine-step ladder; each step gates the next. Tip that deep sleep drives adaptation (sponsor segment).",
+    "skill": "Pull-up",
+    "steps": [
+     {
+      "name": "Strict pull-ups, slightly narrower than shoulder width",
+      "how": "Chin clears the bar, lower with control, body straight, no swinging or kipping; this grip is used for every later step.",
+      "target": "10 clean reps",
+      "t": "00:43"
+     }
+    ],
+    "cues": [
+     "no kipping"
+    ],
+    "faults": [],
+    "muscles": [
+     "lats",
+     "biceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "J2KfUlg1SJ0",
+     "title": "9 minutes of workout is enough (if you do it right)",
+     "kind": "tips"
+    },
+    "notes": "Plan: one compound movement, seven rounds of reps just short of form break, 30-45 s rest, three times a week. Cites research that intensity drives strength, volume drives size. Jump-rope tips (heels under an inch off the floor, wrists drive the rope) and sponsor segments.",
+    "skill": "Pull-up",
+    "steps": [
+     {
+      "name": "Dead-hang pull-ups at high effort",
+      "how": "Start each rep from a full dead hang with loose shoulders, pull the bar toward the chest with elbows going back to the hips, chin over, lower under control. Half reps do not count.",
+      "target": "7 rounds, 30-45 s rest, stop before form breaks",
+      "t": "05:23"
+     }
+    ],
+    "cues": [
+     "pull the bar to your chest, not yourself to the bar",
+     "elbows toward hips"
+    ],
+    "faults": [
+     {
+      "fault": "dropping out of the rep when arms give",
+      "why": "set already over once control is lost",
+      "fix": [
+       "end the set on the last clean rep"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "biceps",
+     "rhomboids"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "MmSTb8NnFIw",
+     "title": "The lazy way to do pull-ups every day",
+     "kind": "transformation"
+    },
+    "notes": "30-day experiment. Reached up to 7-8 sets of 4 per day and sets of 5 by week three. Benefits: stronger grip and better posture, but no visible physique change.",
+    "skill": "Pull-up",
+    "steps": [
+     {
+      "name": "Find your max",
+      "how": "Test max strict pull-ups.",
+      "target": "creator started at 8",
+      "t": "00:00"
+     },
+     {
+      "name": "Grease the groove",
+      "how": "Whenever you pass the bar, do sets of about half your max, never near failure; add a rep when it feels easy.",
+      "target": "half of max per set, many sets a day",
+      "t": "06:34"
+     },
+     {
+      "name": "Rest before retest",
+      "how": "Take two full days off before testing again.",
+      "target": "2 days off",
+      "t": "06:58"
+     }
+    ],
+    "cues": [
+     "stop well short of failure",
+     "vary the grip"
+    ],
+    "faults": [
+     {
+      "fault": "max reps drop and elbows ache after max sets daily",
+      "why": "going to failure every day outpaces recovery",
+      "fix": [
+       "switch to sub-maximal sets of half max"
+      ]
+     },
+     {
+      "fault": "elbow twinge in week two",
+      "why": "same grip and angle hundreds of times",
+      "fix": [
+       "alternate palms facing you and palms facing each other",
+       "take a rest day"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "biceps",
+     "forearms"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "stop if elbows ache"
+    ],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "po_w9Kvna04",
+     "title": "How not to waste your push-up reps (feat. Red Delta Project)",
+     "kind": "tips"
+    },
+    "notes": "Dosing: for muscle, 2-3 hard sets of about 10-20 reps near failure; for strength, 4-5 sets leaving a few reps in reserve with weighted or harder variations.",
+    "skill": "Pull-up",
+    "steps": [
+     {
+      "name": "Set tension before leaving the floor",
+      "how": "Grab the bar and squeeze back, shoulders, biceps and grip first, then lift your feet off the support.",
+      "target": null,
+      "t": "01:37"
+     }
+    ],
+    "cues": [
+     "pre-tension before lift-off"
+    ],
+    "faults": [],
+    "muscles": [
+     "lats",
+     "biceps",
+     "forearms"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "foEauCJoJbg",
+     "title": "How weak are you for your age?",
+     "kind": "test-standards"
+    },
+    "notes": "Four-test self-check (push-ups, pull-ups, hang, floor rise) with a 20-minute, 3x/week plan using easier/harder versions of each; floor rise practice: 5 sit-downs and stand-ups per session, going from two hands to one to none, then weighted backpack.",
+    "skill": "Pull-up",
+    "steps": [
+     {
+      "name": "Pull-up test",
+      "how": "Start in dead hang, chin over bar, return to straight arms, no swing.",
+      "target": "5 reps",
+      "t": "02:00"
+     }
+    ],
+    "cues": [],
+    "faults": [
+     {
+      "fault": "zero pull-ups",
+      "why": "not enough pulling strength yet",
+      "fix": [
+       "Australian rows under a sturdy table 3x8",
+       "then bar negatives, 5 s lowering, 3x3",
+       "then real pull-ups; add a backpack once at 10"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "biceps"
+    ],
+    "exercises": [
+     {
+      "name": "Table rows",
+      "dose": "3x8",
+      "purpose": "build to first pull-up"
+     },
+     {
+      "name": "Negative pull-up",
+      "dose": "3x3, 5 s down",
+      "purpose": "first pull-up"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar",
+     "chair"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "edcbXUVH8-A",
+     "title": "From first pull-up to 30 in a row",
+     "kind": "progression"
+    },
+    "notes": "Each milestone has a different bottleneck: coordination, then muscle, then power-to-weight, then grip and pacing. Leg kick in the first 20 is fine.",
+    "skill": "Pull-up",
+    "steps": [
+     {
+      "name": "Stage 1: first reps",
+      "how": "One pull-up per minute for 20 minutes daily, full dead hang each time; move to triples naturally.",
+      "target": "20 singles/day",
+      "t": "02:20"
+     },
+     {
+      "name": "Stage 2: reach 10",
+      "how": "5 sets of 5 every other day, each rep fast and intentional; let the swing reverse at the bottom.",
+      "target": "5x5 every other day",
+      "t": "02:43"
+     },
+     {
+      "name": "Stage 3: reach 20",
+      "how": "4-5 sets of 15 every 3 days with longer rest; use a hanging rest on the bar between reps when near failure.",
+      "target": "4-5x15 every 3 days",
+      "t": "04:57"
+     },
+     {
+      "name": "Stage 4: reach 30",
+      "how": "2-3 max sets, 5-10 min rest, every 3 days: reps 1-20 smooth and conserved, 21-25 accelerate, 26-30 one rep then hang and breathe.",
+      "target": "2-3 max sets",
+      "t": "06:30"
+     }
+    ],
+    "cues": [
+     "back starts the pull, arms finish",
+     "pull fast with intent",
+     "breathe in hard and out hard during hanging rests"
+    ],
+    "faults": [
+     {
+      "fault": "stuck under 10",
+      "why": "muscles not yet caught up with coordination",
+      "fix": [
+       "singles then 5x5, pulled fast"
+      ]
+     },
+     {
+      "fault": "stuck near 20",
+      "why": "power-to-weight ratio, body weight limits reps",
+      "fix": [
+       "sets of 15",
+       "hanging rest on bar",
+       "check body weight"
+      ]
+     },
+     {
+      "fault": "set falls apart at 18-19",
+      "why": "fatigue and tension",
+      "fix": [
+       "stay on the bar and breathe, then finish"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "biceps",
+     "forearms"
+    ],
+    "exercises": [
+     {
+      "name": "Dead hang",
+      "dose": "3 minutes target",
+      "purpose": "grip must last as long as 30 reps take"
+     }
+    ],
+    "prerequisites": [
+     "dead hang 3 minutes before chasing 30"
+    ],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "5o_JGukWhfM",
+     "title": "Your arms need these 5 exercises",
+     "kind": "tips"
+    },
+    "notes": "Also covers ring biceps curls (elbows high to forehead), low-bar bodyweight triceps extension (keep hips up, elbows high) and the pelican curl finisher (start with partial reps). Suggested start: chin-ups and diamond push-ups.",
+    "skill": "Chin-up",
+    "steps": [
+     {
+      "name": "Strict close-grip chin-up",
+      "how": "Supinated grip, chest to bar, slow and controlled top, bicep-focused not a lat pull; add weight if reps are easy.",
+      "target": null,
+      "t": "01:11"
+     }
+    ],
+    "cues": [
+     "tension over volume"
+    ],
+    "faults": [
+     {
+      "fault": "swinging",
+      "why": "momentum replaces strength",
+      "fix": [
+       "clean strict reps"
+      ]
+     }
+    ],
+    "muscles": [
+     "biceps",
+     "lats"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "marGwOmljVw",
+     "title": "Pull-up hack: Go faster, get stronger (it's that simple)",
+     "kind": "tips"
+    },
+    "notes": "Study of 29 men found the faster group improved 1RM, velocity and max reps; faster pull-ups help muscle-up power.",
+    "skill": "Pull-up",
+    "steps": [
+     {
+      "name": "Fast concentric, controlled descent",
+      "how": "Pull up in roughly 0.5-1 s and lower with control; use bands for assistance or inverted rows if pull-ups are too hard.",
+      "target": "0.5-1 s up",
+      "t": "02:18"
+     }
+    ],
+    "cues": [
+     "zip up, lower like a feather"
+    ],
+    "faults": [
+     {
+      "fault": "slow grinding pull-ups",
+      "why": "less strength and power gain per a cited 8-week study",
+      "fix": [
+       "tempo training",
+       "band assistance"
+      ]
+     },
+     {
+      "fault": "sacrificing form for speed",
+      "why": "sloppy reps",
+      "fix": [
+       "good technique first"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "biceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar",
+     "band"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "02HC33YMzew",
+     "title": "Your pull-ups are just bicep curls (sorry)",
+     "kind": "tips"
+    },
+    "notes": "Four fixes: full range, scapula first, ignore grip width, arch the back; leg crossing is irrelevant. A rounded spine in a pull-up is not a deadlift-style risk.",
+    "skill": "Pull-up",
+    "steps": [
+     {
+      "name": "Full range from dead hang",
+      "how": "Start every rep from straight arms, shoulders open.",
+      "target": null,
+      "t": "00:24"
+     },
+     {
+      "name": "Scapula first",
+      "how": "Pull the shoulder blades down away from the ears before the elbows bend.",
+      "target": null,
+      "t": "01:12"
+     },
+     {
+      "name": "Shoulder-width overhand grip",
+      "how": "Do not obsess over grip width; EMG studies show lat activation is similar.",
+      "target": null,
+      "t": "02:23"
+     },
+     {
+      "name": "Arched pull-up",
+      "how": "For back development, chest up with a slight lean and extended spine.",
+      "target": null,
+      "t": "03:10"
+     }
+    ],
+    "cues": [
+     "watch where the chest points at the top"
+    ],
+    "faults": [
+     {
+      "fault": "half-range pull-ups",
+      "why": "only half the muscle trains",
+      "fix": [
+       "go to full dead hang each rep"
+      ]
+     },
+     {
+      "fault": "arms and upper traps do the work",
+      "why": "shoulder blades not pulled down first",
+      "fix": [
+       "scapular pull-ups 10 reps before regular sets"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "lower traps",
+     "biceps"
+    ],
+    "exercises": [
+     {
+      "name": "Scapular pull-up",
+      "dose": "10 reps before sets",
+      "purpose": "teach back to fire first"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "dAScZVF5o9k",
+     "title": "Fix your pull ups in 2 minutes",
+     "kind": "tips"
+    },
+    "notes": "Use both standard and arched variations.",
+    "skill": "Pull-up",
+    "steps": [
+     {
+      "name": "Overhand grip",
+      "how": "Hands over the bar firmly, thumb over or under; picture crushing the bar.",
+      "target": null,
+      "t": "00:00"
+     },
+     {
+      "name": "Standard body position",
+      "how": "Straight body, legs slightly forward; mostly lats, and transfers to archer and one-arm pull-ups.",
+      "target": null,
+      "t": "00:45"
+     },
+     {
+      "name": "Arched body position",
+      "how": "Arch the back and lean legs back; hits all back muscles including traps and erectors but transfers less to other variations.",
+      "target": null,
+      "t": "01:07"
+     }
+    ],
+    "cues": [
+     "crush the bar"
+    ],
+    "faults": [],
+    "muscles": [
+     "lats",
+     "upper traps",
+     "lower back"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "ScGObDq1DSo",
+     "title": "Fix your pull-up form before it fixes you",
+     "kind": "tips"
+    },
+    "notes": "Fix one thing at a time: grip, then scapula, then tempo. Film yourself.",
+    "skill": "Pull-up",
+    "steps": [
+     {
+      "name": "Setup and grip",
+      "how": "Shoulder width overhand grip with thumbs wrapped, hang with arms straight, engage by pulling shoulders down and back slightly.",
+      "target": null,
+      "t": "00:00"
+     },
+     {
+      "name": "Rep tempo",
+      "how": "Pull chest toward bar with elbows down and in, about 2 s up, 3 s down, lock out at the bottom; legs straight, glutes and core tight.",
+      "target": "2 s up / 3 s down",
+      "t": "00:49"
+     }
+    ],
+    "cues": [
+     "elbows down and in, not chicken wings",
+     "full lockout at bottom",
+     "scapular engagement first"
+    ],
+    "faults": [
+     {
+      "fault": "half reps",
+      "why": "incomplete lockout or chin only over the bar",
+      "fix": [
+       "dead hang to chin or chest over bar every rep"
+      ]
+     },
+     {
+      "fault": "kicking and swinging momentum",
+      "why": "avoids the hard part",
+      "fix": [
+       "2 s up, 3 s down tempo"
+      ]
+     },
+     {
+      "fault": "shrugging shoulders to the ears",
+      "why": "scapula not set",
+      "fix": [
+       "pull shoulders down and back before pulling"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "biceps",
+     "forearms",
+     "lower traps"
+    ],
+    "exercises": [
+     {
+      "name": "Negatives",
+      "dose": "3-5 s down",
+      "purpose": "build strength toward first pull-up"
+     },
+     {
+      "name": "Band-assisted pull-ups",
+      "dose": null,
+      "purpose": "clean form practice, not a crutch"
+     },
+     {
+      "name": "Bar rows",
+      "dose": null,
+      "purpose": "easier alternative with straight body"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar",
+     "band",
+     "low-bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "w50KUrESk58",
+     "title": "The heaviest dumbbell you'll ever curl is you",
+     "kind": "tips"
+    },
+    "notes": "Arm program: chin-ups 3 sets, dips 3 sets, diamond push-ups 2 sets, twice weekly.",
+    "skill": "Chin-up",
+    "steps": [
+     {
+      "name": "Chin-up for biceps",
+      "how": "Palms toward you; biceps work harder than with palms away. Make it harder with a 5 s lowering, a 2 s pause at the top, then added backpack weight.",
+      "target": "3 sets twice per week, stop 1-2 reps from failure; beat one number each week",
+      "t": "05:06"
+     },
+     {
+      "name": "Table row (supinated)",
+      "how": "Under a sturdy table with palms facing you, row up to it.",
+      "target": null,
+      "t": "04:00"
+     },
+     {
+      "name": "Negative chin-up",
+      "how": "Step up to chin over bar and lower slowly.",
+      "target": "5 s down",
+      "t": "04:23"
+     }
+    ],
+    "cues": [
+     "pause chin above bar"
+    ],
+    "faults": [],
+    "muscles": [
+     "biceps",
+     "lats"
+    ],
+    "exercises": [
+     {
+      "name": "Dips",
+      "dose": "3 sets",
+      "purpose": "triceps"
+     },
+     {
+      "name": "Diamond push-up",
+      "dose": "2 sets",
+      "purpose": "triceps"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar",
+     "chair"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "goMgx1gUx8M",
+     "title": "Pull the bar down",
+     "kind": "tips"
+    },
+    "notes": "Pure mental cue video.",
+    "skill": "Pull-up",
+    "steps": [
+     {
+      "name": "Pull the bar down cue",
+      "how": "Think of yourself as fixed and pull the bar toward your chest instead of pulling yourself up.",
+      "target": null,
+      "t": "00:00"
+     }
+    ],
+    "cues": [
+     "pull the bar down toward the chest",
+     "engages back more than arms",
+     "encourages full range of motion"
+    ],
+    "faults": [
+     {
+      "fault": "arm-dominant pulling and short range",
+      "why": "focusing on getting chin over bar",
+      "fix": [
+       "use the bar-down mental cue"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "biceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   }
+  ],
+  "chest-to-bar": [],
+  "archer-pullup": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "Z_NDmxNjfV4",
+     "title": "15 Different Pull-Ups for More Muscle",
+     "kind": "tips"
+    },
+    "notes": "Mostly a demonstration with on-screen labels; almost no speech instruction, so there are no doses. Ends with a plug for his 12-week program, skipped.",
+    "skill": "Typewriter Pull-up",
+    "steps": [
+     {
+      "name": "Typewriter pull-up",
+      "how": "Variation listed as number 10; slide side to side at the top.",
+      "target": null,
+      "t": "01:52"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DeUSKT0MRrz",
+     "title": "Twelve pull-up variations from standard to one-arm assisted",
+     "kind": "progression"
+    },
+    "notes": "List-only reel with no speech or doses. Air walk and invisible box are labels without explanation, so their descriptions are approximate.",
+    "skill": "Archer Pull-up",
+    "steps": [
+     {
+      "name": "Archer pull-up",
+      "how": "Pull toward one hand while the other arm stays long.",
+      "target": null,
+      "t": "00:19"
+     }
+    ],
+    "equipment": [
+     "bar"
+    ]
+   }
+  ],
+  "muscle-up": [
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "yt",
+     "id": "b9PNF0X-hoY",
+     "title": "My 18 Month Calisthenics Transformation",
+     "kind": "transformation"
+    },
+    "notes": "Mostly an on-screen timeline of dated clips (Jan 2025 to Aug 2026). Early frog stand 20 s and basic elbow lever at the start. Lessons stated: master basics first, ignore mobility excuses for the press, consistency. Also mentions one-arm elbow lever, V-sit and bent-arm planche reached late.",
+    "skill": "Muscle-up",
+    "steps": [
+     {
+      "name": "Pull strength then negatives",
+      "how": "Weighted pull-ups and explosive pull-ups, then slower muscle-up negatives; chicken-wing muscle-up became consistent, a slow cleaner one came later.",
+      "target": null,
+      "t": "04:42"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "lats",
+     "biceps",
+     "triceps"
+    ],
+    "exercises": [
+     {
+      "name": "Weighted pull-up",
+      "dose": null,
+      "purpose": "pulling strength"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "JbtofgFxzFM",
+     "title": "How to do a MUSCLE UP in only 5 Minutes",
+     "kind": "progression"
+    },
+    "notes": "Five-minute timed drill plan; relies on a jump-and-regrip transition rather than a slow, strict one.",
+    "skill": "Muscle-up",
+    "steps": [
+     {
+      "name": "Chest pull-up at swing timing (2 min)",
+      "how": "With palms facing away, pull to the chest as you reach the back of the swing and begin to fall back; this carries you around to the outside of the bar.",
+      "target": "2 min",
+      "t": "00:22"
+     },
+     {
+      "name": "Hops at the top of the pull-up (1 min)",
+      "how": "Practice releasing and re-grabbing the bar at the top so you can switch the hands for the transition.",
+      "target": "1 min",
+      "t": "01:35"
+     },
+     {
+      "name": "Combine timing and the jump (30 s)",
+      "how": "Swing out, pull, jump-switch.",
+      "target": "30 s",
+      "t": "02:20"
+     },
+     {
+      "name": "Eccentric muscle-up (1 min)",
+      "how": "Climb to the dip position, then lower yourself and do the hand switch in reverse, controlling the descent since you are stronger eccentrically.",
+      "target": "1 min",
+      "t": "03:11"
+     },
+     {
+      "name": "Commit (30 s)",
+      "how": "Swing, pull when you start to come back, switch the hands with a small leap into the dip, and press up.",
+      "target": "30 s",
+      "t": "03:57"
+     }
+    ],
+    "cues": [
+     "pull up as the swing begins to come back",
+     "hand re-grip at the top of the pull-up (a quick switch)"
+    ],
+    "faults": [],
+    "muscles": [
+     "lats",
+     "biceps",
+     "pecs",
+     "triceps"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "chest pull-up (chest to bar)",
+     "bar dip"
+    ],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "UGAQZVaYiN0",
+     "title": "10+ Pull Ups But Still Can't Muscle Up? | Watch This Video",
+     "kind": "tips"
+    },
+    "notes": "He accepts sloppy form first.",
+    "skill": "Muscle-up",
+    "steps": [
+     {
+      "name": "Explosive chest pull-ups with grip release",
+      "how": "Pull to the upper mid chest and briefly loosen the grip at the top to practise the switch.",
+      "target": null,
+      "t": "00:23"
+     },
+     {
+      "name": "Time the swing",
+      "how": "Start the pull when the swing peaks in front and starts to return; use the swing to bring the body out.",
+      "target": null,
+      "t": "01:14"
+     },
+     {
+      "name": "Eccentric muscle-up",
+      "how": "Lower from top through the switch to learn the motion.",
+      "target": null,
+      "t": "01:59"
+     },
+     {
+      "name": "Combine",
+      "how": "Pull, switch quickly, dip up; resting the stomach on the bar is OK.",
+      "target": null,
+      "t": "02:25"
+     }
+    ],
+    "cues": [
+     "Initiate at the swing peak"
+    ],
+    "faults": [
+     {
+      "fault": "Strict pull-ups but no muscle-up",
+      "why": "timing and switch",
+      "fix": [
+       "swing timing",
+       "grip-release drill",
+       "eccentric reps"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "triceps",
+     "pecs"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "10+ pull-ups",
+     "bar dips"
+    ],
+    "safety": [
+     "do not slam ribs on the bar"
+    ],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "Fmk7HwZpogw",
+     "title": "How to Completely Hack a Muscle Up - Learn it in Only 5 Minutes",
+     "kind": "tutorial"
+    },
+    "notes": "Admittedly sloppy hack style that first gets one arm over the bar at a time, then cleans it up.",
+    "skill": "Muscle-up",
+    "steps": [
+     {
+      "name": "Find the swing",
+      "how": "Swing back and forth, exaggerating it at first; the swing only needs a few seconds.",
+      "target": null,
+      "t": "00:46"
+     },
+     {
+      "name": "Pull right before the center",
+      "how": "Start the pull-up just before reaching the bottom of the swing so the pull travels in a curve.",
+      "target": null,
+      "t": "01:06"
+     },
+     {
+      "name": "Explosive pull with loosened grip",
+      "how": "Pull quickly through the swing and, at the top, loosen the grip and turn the hands out slightly without letting go.",
+      "target": null,
+      "t": "01:54"
+     },
+     {
+      "name": "One arm over first",
+      "how": "Lean toward the stronger arm and get the weaker arm over the bar first, resting it out to the side.",
+      "target": null,
+      "t": "02:39"
+     },
+     {
+      "name": "Knee kick-out trick",
+      "how": "Keep the knees bent through the swing and push them out at the hardest point as you go over the bar for a bit of extra momentum.",
+      "target": null,
+      "t": "03:45"
+     },
+     {
+      "name": "First muscle up",
+      "how": "Pull toward the dominant side and bring the chest to the bar smoothly, rest on the bar, then bring the other arm over.",
+      "target": null,
+      "t": "04:51"
+     },
+     {
+      "name": "Clean it up",
+      "how": "Use less body swing and more arms, then reduce the gap between the first and second arm until both go over together.",
+      "target": null,
+      "t": "05:38"
+     }
+    ],
+    "cues": [
+     "initiate the pull just before the center",
+     "loosen grip at the top, do not let go",
+     "do not slam into the chest"
+    ],
+    "faults": [
+     {
+      "fault": "stuck below the bar at the transition",
+      "why": "not enough momentum or grip change",
+      "fix": [
+       "knee push-out at the critical point",
+       "loosened grip turning the hands out",
+       "get one arm over first"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "biceps",
+     "triceps",
+     "pecs"
+    ],
+    "exercises": [
+     {
+      "name": "Explosive pull-up",
+      "dose": null,
+      "purpose": "power through the swing"
+     }
+    ],
+    "prerequisites": [
+     "5 pull-ups"
+    ],
+    "safety": [
+     "bar with headroom",
+     "warm up first"
+    ],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "yt",
+     "id": "b9aosg9Cgzk",
+     "title": "How I ACTUALLY Did it (MY FAST TRANSFORMATION)",
+     "kind": "transformation"
+    },
+    "notes": "Five factors: not training hard (never to failure, treat skills like practice), mastering the basic layer (weighted basics protect joints and tendons), linking training tightly to a specific goal, recording everything for technique and motivation, and very high frequency. The high-frequency approach only works with no failure and no hypertrophy goal; otherwise injury risk rises.",
+    "skill": "Muscle-up",
+    "steps": [],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "lats"
+    ],
+    "exercises": [
+     {
+      "name": "Weighted pull-up",
+      "dose": null,
+      "purpose": "base strength for the muscle-up"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar",
+     "weights"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "yt",
+     "id": "tgGAhFAPKkU",
+     "title": "Answering YOUR Questions (About ME and CALISTHENICS)",
+     "kind": "tips"
+    },
+    "notes": "He trains about 3 hours a day at low intensity with high volume rather than going to failure; his heavy weighted work was 3 sets of 3 reps. For hypertrophy he suggests 10-15 reps per set close to limit, each muscle group twice per week, and enough protein and recovery. Weighted work is safe at any age if form is strict, reps are 10+, and load rises in small steps. He mostly drifted away from the planche after a 15 s tuck planche, then got stuck on advanced tuck. Starting advice: first decide what you want to achieve, then find the progressions. Training plans should be specific to goals.",
+    "skill": "Muscle-up",
+    "steps": [],
+    "cues": [
+     "weighted pull-ups give the explosive power to get over the bar"
+    ],
+    "faults": [],
+    "muscles": [
+     "lats",
+     "triceps"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "pull-up with about half bodyweight added means clean muscle-ups are realistic"
+    ],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DhFMFqbIn3C",
+     "title": "Bar muscle-up progression from hang to first rep",
+     "kind": "progression"
+    },
+    "notes": "Fast visual ladder with no rep targets given; the closing text says the progression is meant to be followed step by step.",
+    "skill": "Muscle-up",
+    "steps": [
+     {
+      "name": "Hang from the bar",
+      "how": "Grab the bar and hang with straight arms.",
+      "target": null,
+      "t": "00:09"
+     },
+     {
+      "name": "Single-foot then both-feet lift",
+      "how": "Lift one foot off the floor, then both, to get used to hanging your full weight.",
+      "target": null,
+      "t": "00:13"
+     },
+     {
+      "name": "Push shoulders down",
+      "how": "From the hang, pull the shoulders down away from the ears (active hang).",
+      "target": null,
+      "t": "00:20"
+     },
+     {
+      "name": "Jump up and lower under control",
+      "how": "Jump to the top position and lower yourself slowly.",
+      "target": null,
+      "t": "00:24"
+     },
+     {
+      "name": "Jump and hold the top",
+      "how": "Jump up and hold the top position of the pull.",
+      "target": null,
+      "t": "00:28"
+     },
+     {
+      "name": "Reduce the jump",
+      "how": "Use less and less leg drive on each attempt.",
+      "target": null,
+      "t": "00:32"
+     },
+     {
+      "name": "Add a small swing",
+      "how": "Introduce a small swing and pull as the body swings forward.",
+      "target": null,
+      "t": "00:36"
+     },
+     {
+      "name": "Over-grip, one elbow over the bar",
+      "how": "Switch to a grip with the hands over the bar and aim to get one elbow over first.",
+      "target": null,
+      "t": "00:42"
+     },
+     {
+      "name": "Add power",
+      "how": "Once one elbow gets over, build more explosive pulling power to finish the rep.",
+      "target": null,
+      "t": "00:49"
+     }
+    ],
+    "cues": [
+     "pull at the front of the swing",
+     "keep shoulders pushed down before pulling"
+    ],
+    "faults": [],
+    "muscles": [
+     "lats",
+     "biceps",
+     "triceps",
+     "lower traps"
+    ],
+    "exercises": [
+     {
+      "name": "Jump-and-lower negatives",
+      "dose": null,
+      "purpose": "learn to control the pulling path"
+     },
+     {
+      "name": "Active hang",
+      "dose": null,
+      "purpose": "shoulder depression"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DfHBsOJOGA3",
+     "title": "Muscle-up progression (part 5)",
+     "kind": "progression"
+    },
+    "notes": "",
+    "skill": "Muscle-up",
+    "steps": [
+     {
+      "name": "Grip with thumbs under",
+      "how": "Wrap the thumbs for a stronger grip.",
+      "target": null,
+      "t": "00:07"
+     },
+     {
+      "name": "Straight-arm pull",
+      "how": "Pull without bending the arms.",
+      "target": null,
+      "t": "00:11"
+     },
+     {
+      "name": "Jump up",
+      "how": "Jump up with the legs.",
+      "target": null,
+      "t": "00:14"
+     },
+     {
+      "name": "Slow lowering",
+      "how": "Go down slowly.",
+      "target": null,
+      "t": "00:17"
+     },
+     {
+      "name": "Hold top",
+      "how": "Hold at the top.",
+      "target": "5s",
+      "t": "00:20"
+     },
+     {
+      "name": "Normal pull-ups",
+      "how": "Do a few pull-ups.",
+      "target": "3 reps",
+      "t": "00:22"
+     },
+     {
+      "name": "Swing and lift legs in front",
+      "how": "Add a slight swing.",
+      "target": null,
+      "t": "00:25"
+     },
+     {
+      "name": "Add pull-up, more explosive",
+      "how": "Increase explosiveness.",
+      "target": null,
+      "t": "00:30"
+     },
+     {
+      "name": "Path around the bar",
+      "how": "Move around not over the bar.",
+      "target": null,
+      "t": "00:35"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "lats",
+     "biceps",
+     "triceps",
+     "pecs"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DeUSKT0MRrz",
+     "title": "Twelve pull-up variations from standard to one-arm assisted",
+     "kind": "progression"
+    },
+    "notes": "List-only reel with no speech or doses. Air walk and invisible box are labels without explanation, so their descriptions are approximate.",
+    "skill": "Muscle-up",
+    "steps": [
+     {
+      "name": "Muscle-up",
+      "how": "Pull over the bar into a dip lockout.",
+      "target": null,
+      "t": "00:09"
+     }
+    ],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "c_iIzKRZ6rA",
+     "title": "Your grip needs these exercises",
+     "kind": "tips"
+    },
+    "notes": "Pick two to start: dead hangs plus towel hangs for beginners; rice drills and false grip if stuck. Sleep-mask sponsor.",
+    "skill": "Muscle-up",
+    "steps": [
+     {
+      "name": "False grip hang on rings",
+      "how": "Set the wrists high above the rings creating a shelf and hang from the wrist, not fingers.",
+      "target": "15 s should burn",
+      "t": "05:51"
+     }
+    ],
+    "cues": [
+     "Needed for muscle-ups, levers and advanced ring skills"
+    ],
+    "faults": [],
+    "muscles": [
+     "wrist flexors",
+     "forearms"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "rings"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "0r9uswEQwlY",
+     "title": "If I wanted to unlock muscle-up in 30 days, I'd train like this",
+     "kind": "progression"
+    },
+    "notes": "Frames muscle-up as a pull-up plus dip with a flip; most people will not get it in 30 days.",
+    "skill": "Muscle-up",
+    "steps": [
+     {
+      "name": "Break into four parts",
+      "how": "Swing, pull, flip, push; the transition is the usual failure point and is about timing and control more than raw strength.",
+      "target": null,
+      "t": "01:09"
+     },
+     {
+      "name": "Chest-to-bar pull-ups",
+      "how": "Week one goal: turn pull-ups into chest-to-bar; do dip negatives if dips are weak; add planks and hollow holds.",
+      "target": null,
+      "t": "01:33"
+     },
+     {
+      "name": "Bar lean-over drill",
+      "how": "Practice leaning over the bar with a box or feet on the floor, weight mostly on arms, to learn forward lean and wrist roll for the turnover.",
+      "target": null,
+      "t": "02:00"
+     },
+     {
+      "name": "High pull-ups",
+      "how": "Hollow position, slight forward lean, one hard pull from dead hang with elbows down and behind to bring stomach to the bar.",
+      "target": null,
+      "t": "03:31"
+     },
+     {
+      "name": "Band-assisted muscle-up",
+      "how": "Combine swing, drive, flip and push with a band, then attempt unassisted.",
+      "target": null,
+      "t": "04:17"
+     }
+    ],
+    "cues": [
+     "go higher on every pull",
+     "clean means no kip and no chicken wing"
+    ],
+    "faults": [
+     {
+      "fault": "stuck under the bar at the transition",
+      "why": "missing forward lean and wrist roll, and not pulling high enough",
+      "fix": [
+       "bar lean-over drill",
+       "high pull-ups",
+       "chest-to-bar pull-ups"
+      ]
+     },
+     {
+      "fault": "plateau with the same drills",
+      "why": "lack of height and explosiveness",
+      "fix": [
+       "high explosive pull-ups"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "biceps",
+     "triceps",
+     "rectus abdominis",
+     "pecs"
+    ],
+    "exercises": [
+     {
+      "name": "Hanging leg raise",
+      "dose": null,
+      "purpose": "active core control in the hanging position"
+     },
+     {
+      "name": "Straight bar dip",
+      "dose": null,
+      "purpose": "press-out strength"
+     }
+    ],
+    "prerequisites": [
+     "10 pull-ups",
+     "10 dips",
+     "30 s hollow hold",
+     "10 hanging leg raises"
+    ],
+    "safety": [],
+    "equipment": [
+     "bar",
+     "band",
+     "box"
+    ]
+   }
+  ],
+  "one-arm-pullup": [
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DeUSKT0MRrz",
+     "title": "Twelve pull-up variations from standard to one-arm assisted",
+     "kind": "progression"
+    },
+    "notes": "List-only reel with no speech or doses. Air walk and invisible box are labels without explanation, so their descriptions are approximate.",
+    "skill": "One-arm Pull-up",
+    "steps": [
+     {
+      "name": "One-arm assisted pull-up",
+      "how": "One arm does most of the work while the other assists.",
+      "target": null,
+      "t": "00:30"
+     }
+    ],
+    "equipment": [
+     "bar"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,535 @@
+[
+  {
+    "source": "focusedlucas",
+    "id": "2KlwOdvtKh4",
+    "url": "https://www.youtube.com/watch?v=2KlwOdvtKh4",
+    "title": "Learn Parkour Wallflip Easy - By Turning a 360 Into A 2-Step Wall Flip",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Wall Flip",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Pick the turn direction", "how": "Decide which foot you want to be the last one to leave the ground; you turn your 360 toward that side (for him the final jump foot is the left, so the turn goes left).", "target": null, "t": "00:38" },
+          { "name": "Wall-facing 360 warm-up ladder", "how": "Practise the turn in stages against the wall: 1 step up the wall plus a 360, then 2 steps plus a 180, then 2 steps plus a 360, so the spin and the wall steps get linked gradually.", "target": null, "t": "01:08" },
+          { "name": "Hand-down walk-around", "how": "Stand about 1 ft from the wall. Put the hand on the roll side down behind you with the fingers pointing inward and walk your feet around that planted hand.", "target": "start ~1 ft from the wall", "t": "01:38" },
+          { "name": "Jump foot on the wall, push around the hand", "how": "Place the final jumping foot on the wall first and push off around the planted hand, then repeat stepping the other foot up first and jumping around the hand.", "target": null, "t": "02:10" },
+          { "name": "Lean over the shoulder more", "how": "Keep staying tight and send your body further over the shoulder of the planted arm, then work on speed.", "target": null, "t": "02:42" },
+          { "name": "Do it from standing", "how": "Take the same movement from a stand: it is a 2-step wall flip, so the last foot off the ground must be the jumping foot.", "target": null, "t": "03:08" },
+          { "name": "Approach at an angle first", "how": "Run at the wall from an angle with 2 steps plus the turn, lean over the shoulder as if the hand were still down, then slowly approach straighter on until it becomes the flip.", "target": null, "t": "04:08" },
+          { "name": "Timing", "how": "Work on timing and step further up the wall before the flip begins.", "target": null, "t": "05:14" }
+        ],
+        "cues": [
+          "last foot to leave the ground is the jump foot",
+          "stay tight and lean over the shoulder as you go around",
+          "step up the wall more before you flip"
+        ],
+        "faults": [
+          { "fault": "not rotating enough over the shoulder", "why": "body stays upright instead of leaning around the planted-hand line", "fix": ["repeat the hand-down walk-around against the wall", "lean over the shoulder more, as if the hand were still down, during the angled approach"] },
+          { "fault": "flip stalls or feels unready when approaching straight on", "why": "timing and wall height are not yet established", "fix": ["go back to the angled approach", "step up the wall more before starting the flip"] }
+        ],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": ["practise safely and build the turn in stages"],
+        "equipment": ["wall"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Pure on-screen text video, no spoken teaching. The creator turns a 360 into a 2-step wall flip. Some OCR is garbled, so the exact ordering of the 1-step/2-step ladder is as read from the captions."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "G18MSEyqvNk",
+    "url": "https://www.youtube.com/watch?v=G18MSEyqvNk",
+    "title": "Learn Awesome Parkour 2-Step Flip Easy - Turn Back Roll into Air Roll off Wall",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Wall Flip",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Back roll over one side", "how": "Choose a side and squat down about an arm's length from a wall or tree, then roll back over that side, holding that side's hand out in front and pushing up with it.", "target": null, "t": "00:10" },
+          { "name": "Feet on the wall, same roll", "how": "Place your feet on the wall and repeat the roll over the same side; the fingers of the hand stay pointing inward.", "target": null, "t": "01:12" },
+          { "name": "Hand-down hold, no roll", "how": "Take that arm through its range, plant it firmly on the ground behind you and push up with the legs into that position. Hold tight until you feel confident, first without and then with the feet on the wall.", "target": "hold until confident", "t": "01:42" },
+          { "name": "Walk up with the hand down", "how": "It is a 2-step flip, so walk up the wall first with the leg on the side opposite the roll, then practise walking up with the hand down in back.", "target": null, "t": "02:36" },
+          { "name": "Push off the wall with the jump leg", "how": "Carry yourself over the planted arm and push away from the wall with the jump leg; going to the side at first is fine, then try to go more vertical and speed up.", "target": null, "t": "03:06" },
+          { "name": "Add the run-up", "how": "Start from a lower squat, time the walk-up slowly, plant the hand and push over, and make it smoother.", "target": null, "t": "04:04" },
+          { "name": "Go up more and follow through", "how": "When ready to send it you need to go up the wall more; practise a few walk-ups pushing up the wall, then follow through into the 2-step wall flip.", "target": null, "t": "05:20" }
+        ],
+        "cues": [
+          "the final leg to leave the ground should be the jumping leg on the same side as the roll",
+          "plant the hand behind you with fingers facing in and hold it tight",
+          "carry yourself over the arm on the ground"
+        ],
+        "faults": [
+          { "fault": "not enough height on the wall", "why": "stepping up too little before sending", "fix": ["practise a few walk-ups pushing up the wall", "go up the wall more before the push"] },
+          { "fault": "movement looks choppy or uncontrolled", "why": "run-up and walk-up timing not yet smooth", "fix": ["start from a lower squat", "time the walk-up slowly then speed it up"] }
+        ],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": ["comfortable back roll over one side"],
+        "safety": [],
+        "equipment": ["wall"]
+      },
+      {
+        "skill": "Backward Roll",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Side-biased back roll", "how": "Roll back over one chosen shoulder rather than straight back, keeping the hand of that side out in front and pushing up with it.", "target": null, "t": "00:30" }
+        ],
+        "cues": ["focus on the arm and hand of the side you roll over"],
+        "faults": [],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "On-screen text only. The final tip suggests doing a 360 first as an aid, which links to the companion video that turns a 360 into the same wall flip."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "JJrFN3Qe880",
+    "url": "https://www.youtube.com/watch?v=JJrFN3Qe880",
+    "title": "Cooler than A Backflip But Harder - Arabian Flip - Learn Easy with Front Roll Hack",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Arabian",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Choose turn direction and front roll", "how": "Decide which way you will turn (he turns left and rolls on the right shoulder) and do a basic front roll.", "target": null, "t": "00:10" },
+          { "name": "Turn a little, then more, in the roll", "how": "Angle the roll slightly, then turn progressively more until you are doing a front roll with a full 180 turn.", "target": null, "t": "00:40" },
+          { "name": "Add the arm swing", "how": "Swing the arms down, up and then back down into the roll.", "target": null, "t": "01:22" },
+          { "name": "Double-hand method forward", "how": "Plant both hands (the double-hand method) going forward first, then turn the same way as in the roll until you reach the full 180.", "target": null, "t": "01:44" },
+          { "name": "Jump higher and lighten the hands", "how": "Swing the arms and jump up more, get lighter on the hands and follow the path of the flip; try not to touch the ground with the hands.", "target": null, "t": "02:40" },
+          { "name": "Arabian", "how": "Put it together without hand contact, staying focused through the turn.", "target": null, "t": "03:26" }
+        ],
+        "cues": ["get lighter on the hands", "follow the path of the flip", "take your time"],
+        "faults": [],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": ["front roll"],
+        "safety": [],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Turn-a-roll style progression on grass; no spoken teaching. Arm swing detail and the exact double-hand technique are only partly visible in the contact sheet."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "MhYtvUIgOBE",
+    "url": "https://www.youtube.com/watch?v=MhYtvUIgOBE",
+    "title": "Learn the Coolest Flip that is NOT Scary",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Front Full",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Front roll on one shoulder", "how": "Squat down and front roll over one shoulder, first from squatting then from standing.", "target": null, "t": "00:12" },
+          { "name": "Follow the roll path: bounce to back, then feet", "how": "On a trampoline, copy the roll path so you bounce onto your back and then onto your feet.", "target": null, "t": "00:36" },
+          { "name": "Easier version: back to knees", "how": "Bounce from the back to the knees; after the knee bounce tuck in more and make the half turn out.", "target": null, "t": "00:46" },
+          { "name": "Same form to the feet", "how": "Repeat the same form finishing on the feet; look toward the direction of the spin, which helps the body spin even more. Go slowly at first.", "target": null, "t": "01:16" },
+          { "name": "Work on spinning out of the bounce", "how": "Take your time and concentrate on spinning out of the back bounce.", "target": null, "t": "02:04" },
+          { "name": "Knees, same motion without touching back", "how": "Go back to the knees, do the same motion but skip touching the back to the trampoline, combining the turn before the back bounce and after it.", "target": null, "t": "02:32" },
+          { "name": "Use 270 on the knees", "how": "A full 360 is awkward to finish on the knees, so turn about 270 for an easy knee landing; if you are not spinning enough, tuck the arms tighter.", "target": "270 on knees", "t": "03:04" },
+          { "name": "Knees to feet (optional)", "how": "From the knees step up to the feet; a full 360 is fine when landing on the feet.", "target": null, "t": "03:38" },
+          { "name": "Feet to feet", "how": "Finish by doing the whole thing from feet to feet.", "target": null, "t": "03:58" }
+        ],
+        "cues": ["look in the spin direction", "tuck the arms tighter if rotation stalls", "go slow at first"],
+        "faults": [
+          { "fault": "not rotating enough", "why": "arms loose, looking away from the spin", "fix": ["tuck the arms tighter", "look toward the direction of the spin"] },
+          { "fault": "full 360 feels awkward on the knees", "why": "knee landings are easier at a shorter turn", "fix": ["use a 270 when landing on knees", "go to a 360 only when landing on the feet"] }
+        ],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": ["front roll"],
+        "safety": ["practise safely, begin low and slow"],
+        "equipment": ["trampoline"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Trampoline video; the title is vague, content turns out to be a front-roll-to-front-360 progression. All teaching is on-screen text."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "W17b5waw2hQ",
+    "url": "https://www.youtube.com/watch?v=W17b5waw2hQ",
+    "title": "How to Turn a Back Roll into a Backflip Fast",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Backflip",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Back roll from sitting over one side", "how": "Do not roll straight back; choose a side and roll over that shoulder, first from sitting and then from standing.", "target": null, "t": "00:12" },
+          { "name": "Guide the roll with the elbow", "how": "Use the elbow and forearm of the side you roll over to guide the roll, taking that elbow over the head. Going toward the side at first is fine.", "target": null, "t": "01:00" },
+          { "name": "Forearm on the ground, push and jump around it", "how": "Plant that forearm on the ground and push and jump around it.", "target": null, "t": "01:56" },
+          { "name": "From a low position", "how": "Start from a low position (stand then drop low) and jump more, treating the move like a cartwheel over the elbow.", "target": null, "t": "02:14" },
+          { "name": "Increase intensity and go over the back more", "how": "Push harder from the low position and start to go over your back more.", "target": null, "t": "03:06" },
+          { "name": "Raise the stance", "how": "Repeat from a mid-low stance, then a higher stance, then from standing.", "target": null, "t": "03:30" },
+          { "name": "Avoid touching the hands", "how": "Try not to touch the hands to the ground and jump more upward until it becomes a backflip.", "target": null, "t": "03:54" }
+        ],
+        "cues": ["use the elbow/forearm of the roll side as a guide", "jump up more as the stance gets taller"],
+        "faults": [],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": ["back roll"],
+        "safety": ["practise safely"],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "On-screen text only; progression ends with the first hands-free flip shown at about 4:28."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "X-H9e5GVNH0",
+    "url": "https://www.youtube.com/watch?v=X-H9e5GVNH0",
+    "title": "Learn How to B-Twist This Summer! - Morph an Easy Front Roll into a Twist in the Air",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "B-Twist",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Front roll toward one shoulder", "how": "Pick a shoulder (he uses the right) and do a stand to front roll to stand.", "target": null, "t": "00:10" },
+          { "name": "Turn 90 toward the roll shoulder", "how": "Turn 90 degrees toward the shoulder you roll over, place the front foot toward the roll, lunge, twist and roll back in the same direction.", "target": null, "t": "00:30" },
+          { "name": "Kick the back leg up in the roll", "how": "Start kicking the back leg up as you roll, with focus on the arms: begin from the back but swing down and forward into the roll.", "target": null, "t": "00:58" },
+          { "name": "Add a pivot", "how": "At this point a pivot can be added for more momentum.", "target": null, "t": "01:38" },
+          { "name": "Turn 180 after the first roll", "how": "After the first roll turn another 180 so you end facing the way you came; make it faster and smoother by following the rolled shoulder to the opposite hip and carrying that momentum through the extra 180 as you rise to your feet. The pivot adds speed.", "target": null, "t": "02:04" },
+          { "name": "Dip and jump", "how": "To take it airborne, work on dipping and jumping: bring the chest down over the back leg, dip around to the front leg and kick the back leg up, then add a jump once the back leg comes up.", "target": null, "t": "03:20" },
+          { "name": "Roll and turn in the air", "how": "When ready put the same roll and turn into the air; kick, jump and use the arms to help. That is the B-twist.", "target": null, "t": "04:10" }
+        ],
+        "cues": ["chest down over the back leg", "dip around to the front leg, then kick the back leg up", "arms swing down and forward into the roll"],
+        "faults": [],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": ["front roll"],
+        "safety": ["practise safely"],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "On-screen text only; the front-roll-plus-turns ladder is clear, but the pivot timing is only partly visible."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "gPv6u2Ip8kQ",
+    "url": "https://www.youtube.com/watch?v=gPv6u2Ip8kQ",
+    "title": "The Easiest Flip to Learn Ever - How to do Fast on Trampoline Tutorial",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Front Half",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Front roll, tuck into the shoulder", "how": "Do a tucked front roll that lands onto the shoulder.", "target": null, "t": "00:10" },
+          { "name": "Side roll with a bounce", "how": "Move to a side roll and add a trampoline bounce into it.", "target": null, "t": "00:28" },
+          { "name": "Side roll from the knees", "how": "To make it easier, start the side roll from the knees and add the bounce; finish facing the opposite direction and lighten the roll.", "target": null, "t": "00:50" },
+          { "name": "Knees to knees", "how": "Try to bounce from knees to knees, getting more height and tucking tight; start low and slow and clean it up.", "target": null, "t": "01:22" },
+          { "name": "Knees to feet (optional)", "how": "Optionally finish on the feet instead of the knees.", "target": null, "t": "02:06" },
+          { "name": "Feet to feet", "how": "Repeat the same motion from the feet to the feet; this is a front half (a Barani, i.e. front 180).", "target": null, "t": "02:22" }
+        ],
+        "cues": ["more height and tuck tight", "start low and slow then clean it up", "finish facing the opposite direction"],
+        "faults": [],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": ["front roll", "comfortable bouncing on a trampoline"],
+        "safety": ["practise safely"],
+        "equipment": ["trampoline"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Trampoline progression, no spoken teaching. The flip taught is a front half (Barani), not a full front flip, despite the title."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "grGNKliEzIE",
+    "url": "https://www.youtube.com/watch?v=grGNKliEzIE",
+    "title": "Learn to BackFull Easy - Parkour At Home - Turn a Front Roll Into A Backflip 360",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Back Full",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Front roll from squat, then standing", "how": "Start with a front roll from a squat, then from standing.", "target": null, "t": "00:12" },
+          { "name": "Turn 90 degrees and roll", "how": "Add a 90 degree turn before the roll and roll over.", "target": null, "t": "00:36" },
+          { "name": "Turn another 90 (180 total)", "how": "Turn a further 90 degrees to 180 total and roll the same way, then jump more into it.", "target": null, "t": "00:58" },
+          { "name": "Turn back after the roll", "how": "Add a turn back after finishing the roll, thinking about wrapping the arms in to spin faster.", "target": null, "t": "01:42" },
+          { "name": "Take it to the air", "how": "This is the big leap: if you can do all of that on the ground in the air, it becomes a back full. You can go hands first.", "target": null, "t": "02:12" },
+          { "name": "Optional B-twist step", "how": "You can do a horizontal 360 from the 90 degree turn (a B-twist), then progress to the back full. A step turn is optional for more momentum.", "target": null, "t": "02:54" }
+        ],
+        "cues": ["wrap the arms in to spin faster"],
+        "faults": [],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": ["front roll", "backflip"],
+        "safety": [],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "On-screen text only. The contact sheet shows the ground progression and then the airborne attempt. Whether the creator expects a full backflip first is not stated."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "iCClMH3ZKyA",
+    "url": "https://www.youtube.com/watch?v=iCClMH3ZKyA",
+    "title": "Learn and Hold Handstand Easy - Secret Balance Front Roll Progression",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Freestanding Handstand",
+        "path": "calisthenics",
+        "steps": [
+          { "name": "Front roll with firm hands", "how": "Plant the hands firmly in front and do a front roll, then repeat from higher up and from higher again.", "target": null, "t": "00:12" },
+          { "name": "Pick a kicking leg", "how": "Choose a kicking leg and practise the kick into a roll; do a few kicks keeping the other leg out toward the ground and both legs spread.", "target": null, "t": "01:02" },
+          { "name": "Kick higher but not into a roll", "how": "Kick up higher without rolling; if you kick too hard, roll out.", "target": null, "t": "01:40" },
+          { "name": "Push back with the fingers", "how": "Focus on the hands: press back with the fingertips so that when you kick up you return to your feet. Kick harder with the legs spread but push back instead of rolling.", "target": null, "t": "01:54" },
+          { "name": "Find the pause at the top", "how": "Keep kicking slightly harder and pushing yourself back down; eventually you will pause at the top.", "target": null, "t": "02:24" },
+          { "name": "Hold the pause with legs spread", "how": "Try to hold that pause with the legs spread, as they counterbalance each other.", "target": null, "t": "03:16" },
+          { "name": "Bring the legs together", "how": "When ready bring the legs to the centre.", "target": null, "t": "03:38" },
+          { "name": "Balance with the fingers", "how": "Keep pushing with the fingers while leaning slightly forward with the body; that is how you balance easily.", "target": null, "t": "04:10" }
+        ],
+        "cues": ["push back with your fingertips", "lean slightly forward and keep pressing with the fingers", "legs spread counterbalance each other"],
+        "faults": [
+          { "fault": "cannot push back against a hard kick", "why": "fingers not driving into the ground", "fix": ["bail out by rolling", "let one arm step to the side"] },
+          { "fault": "falling forward out of the handstand", "why": "too little fingertip pressure or leaning too far", "fix": ["roll out", "let one arm step to the side", "keep pushing with the fingers while leaning only slightly forward"] }
+        ],
+        "muscles": ["forearms", "front deltoids", "wrist flexors"],
+        "exercises": [],
+        "prerequisites": ["front roll"],
+        "safety": ["roll out or sidestep an arm when you over- or under-balance"],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Handstand taught by keeping a roll as the safety net. Frames at 3:22-4:44 show the spread-leg hold and a straight-line hold with arrows marking the push direction."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "iE7GXwbYbRA",
+    "url": "https://www.youtube.com/watch?v=iE7GXwbYbRA",
+    "title": "Learn Cart to SideFlip Easy - By Turning a Roll into Air Flip",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Side Flip",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Shoulder roll from standing", "how": "Practise a front roll from the shoulder to the opposite hip, starting from standing.", "target": null, "t": "00:12" },
+          { "name": "Link the roll to a sideways cartwheel", "how": "The arm that starts the shoulder roll is also the arm you start the cartwheel with; do a sideways cartwheel into the shoulder roll.", "target": null, "t": "00:32" },
+          { "name": "Isolate the roll", "how": "Put that same arm on the ground and roll over it, using the other arm to push off when you come up. Be careful and do not lock the arms out.", "target": null, "t": "01:08" },
+          { "name": "One arm over, one to catch", "how": "Use one arm to go over and the other to catch.", "target": null, "t": "02:04" },
+          { "name": "Add the cartwheel and jump more", "how": "Bring the cartwheel back in and jump more.", "target": null, "t": "02:20" },
+          { "name": "Remove the hands and tuck", "how": "Slowly take the hands away and tuck, giving a cart to side flip.", "target": null, "t": "03:10" }
+        ],
+        "cues": ["do not lock the arms out", "start the cartwheel with the same arm that starts the roll"],
+        "faults": [
+          { "fault": "arms locked out on the roll", "why": "stiff arms load the shoulders and wrists", "fix": ["roll carefully with bent arms", "isolate the roll before adding the cartwheel"] }
+        ],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": ["front roll", "cartwheel"],
+        "safety": ["do not lock the arms out when rolling", "practise safely"],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "On-screen text only; the shoulder-to-opposite-hip roll is the key link between a cartwheel and the flip."
+  },
+  {
+    "source": "yellowdude",
+    "id": "rDXtJFCtrYE",
+    "url": "https://www.youtube.com/watch?v=rDXtJFCtrYE",
+    "title": "Calisthenics push-ups - Level 3 - Home workout no equipment",
+    "kind": "follow-along",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Diamond Push-up",
+        "path": "calisthenics",
+        "steps": [
+          { "name": "Diamond push-ups", "how": "Narrow-hand push-ups done on a timer, 3 sets of 15 reps.", "target": "3x15", "t": "07:18" }
+        ],
+        "cues": [],
+        "faults": [],
+        "muscles": ["triceps", "pecs", "front deltoids"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      },
+      {
+        "skill": "Wide Push-up",
+        "path": "calisthenics",
+        "steps": [
+          { "name": "Wide push-ups", "how": "Wide-hand push-ups, 3 sets of 6 reps.", "target": "3x6", "t": "15:30" }
+        ],
+        "cues": [],
+        "faults": [],
+        "muscles": ["pecs", "front deltoids", "triceps"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      },
+      {
+        "skill": "Push-up",
+        "path": "calisthenics",
+        "steps": [
+          { "name": "Standard push-ups plus negatives", "how": "Standard push-ups for 8 reps, immediately followed by slow-lowering negative push-ups (the rep count on screen is garbled, reads as 8 or 4), repeated for 3 rounds.", "target": "3 rounds of 8 standard + negatives", "t": "19:26" }
+        ],
+        "cues": [],
+        "faults": [],
+        "muscles": ["pecs", "triceps", "front deltoids"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Animated timer workout with no speech. Order: triceps extensions 3x8, diamond push-ups 3x15, wide push-ups 3x6, then standard push-ups 8 plus negatives 3 rounds. Rest is about 2 minutes early and nearly 3 minutes late (counter shows 168 s). Negative-rep count uncertain."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "s3lNe9NwtEU",
+    "url": "https://www.youtube.com/watch?v=s3lNe9NwtEU",
+    "title": "Learn to Cody Easy - Turn a Backroll into A Cody",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Cody",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Back roll from standing", "how": "Do a back roll from a stand, then a fall-back to back roll.", "target": null, "t": "00:20" },
+          { "name": "Bounce to back roll", "how": "On the trampoline bounce into the back roll and bounce around the back to the feet.", "target": null, "t": "00:40" },
+          { "name": "Bounce on the stomach", "how": "Use the forearms to help push and bounce from the stomach to the feet, bending the legs up on the bounce.", "target": null, "t": "01:00" },
+          { "name": "Stomach to back", "how": "Go from the stomach to the back, then add a bounce over the back to the feet.", "target": null, "t": "01:32" },
+          { "name": "Lighten and clear the feet", "how": "Make the feet light after the stomach bounce, clearing them as you go onto the back bounce, then clean it up.", "target": null, "t": "02:04" },
+          { "name": "Choose a side and bounce toward it", "how": "As when hacking a backflip, pick a side to go over (left for him) and bounce to that side at first.", "target": null, "t": "03:04" },
+          { "name": "Follow through and land on the feet", "how": "Follow through to clear it and try to land on your feet, then clean it up.", "target": null, "t": "03:58" }
+        ],
+        "cues": ["push with the forearms off the stomach bounce", "clear the feet after the stomach bounce"],
+        "faults": [],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": ["back roll", "backflip basics on a trampoline"],
+        "safety": ["practise safely"],
+        "equipment": ["trampoline"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "On-screen text only. The Cody is a bounce-hack progression: stomach bounce then back bounce then a side-biased flip."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "vY77H8b8nyc",
+    "url": "https://www.youtube.com/watch?v=vY77H8b8nyc",
+    "title": "How to Back Full on the Trampoline Easy Today - Turning a 360 Upside Down Hack",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Back Full",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "360 bounce to the back", "how": "Do a 360 turn and bounce onto the back; then do the 360 to the back all in one motion.", "target": null, "t": "00:08" },
+          { "name": "Half of the 360 into a roll", "how": "Use half of that turn, 180 degrees, and then roll.", "target": "180 then roll", "t": "00:50" },
+          { "name": "Add the bounce and increase height", "how": "Do it with a bounce, get comfortable and gradually gain height.", "target": null, "t": "01:06" },
+          { "name": "Turn slightly after the roll in the air", "how": "Turn a bit after the roll while in the air and land on the side toward which you spin.", "target": null, "t": "01:34" },
+          { "name": "Finish the turn after the bounce", "how": "Finish the turn after the bounce so you face the way you started; turning before you jump reduces the fear.", "target": null, "t": "01:56" },
+          { "name": "Finish the turn in the air", "how": "When comfortable, work on finishing the turn in the air; landing on the knees is fine at first.", "target": null, "t": "02:40" },
+          { "name": "Tuck, follow through, land on feet", "how": "Tuck and follow through; with enough height and spin, try to land on the feet.", "target": null, "t": "03:02" }
+        ],
+        "cues": ["turn before you jump to cut the fear", "tuck and follow through"],
+        "faults": [
+          { "fault": "fear of the flip", "why": "turning in the air is intimidating", "fix": ["do the turn before the jump first", "land on the knees at first"] }
+        ],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": ["trampoline back roll bounce", "backflip"],
+        "safety": ["practise safely", "land on knees first while learning"],
+        "equipment": ["trampoline"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "On-screen text only; trampoline edition of the back full hack."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "yrOZAUPe8j4",
+    "url": "https://www.youtube.com/watch?v=yrOZAUPe8j4",
+    "title": "How to Practice Flips (Without a Gym) - Winter Edition",
+    "kind": "tips",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Flip Conditioning",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Train indoors at reduced intensity", "how": "If you practise flips in a house or non-gymnastics gym, keep the effort around 60 to 70 percent of maximum, because the space and floor are unfamiliar.", "target": "60-70% max intensity", "t": "02:15" },
+          { "name": "Check the ceiling", "how": "Jump with your arms up; if your hands touch the ceiling, the room is too low for flips.", "target": null, "t": "01:48" },
+          { "name": "Cross-train with plyometrics", "how": "Do explosive bodyweight work that resembles flips and use the arms in each jump as in a flip.", "target": null, "t": "04:35" },
+          { "name": "Keep inversions in", "how": "Add inversion work such as front rolls, back rolls and handstands, which can be done in a small space, to keep the upside-down feel.", "target": null, "t": "05:30" },
+          { "name": "Or take a planned break", "how": "Doing something completely different while staying active is fine; flips return fairly quickly through muscle memory, though more slowly than with specific training.", "target": null, "t": "06:15" }
+        ],
+        "cues": ["use the arms on jumps, as in a flip"],
+        "faults": [
+          { "fault": "getting injured trying big tricks indoors", "why": "unfamiliar surface, limited room and low ceilings", "fix": ["reduce intensity to 60-70%", "check the ceiling and clear space", "do not throw a double back inside a regular gym"] },
+          { "fault": "losing form and coordination over winter", "why": "no flip-specific practice", "fix": ["plyometrics", "inversion work", "return slowly after a break"] }
+        ],
+        "muscles": ["quads", "glutes", "calves"],
+        "exercises": [
+          { "name": "Jump squats", "dose": null, "purpose": "jump power" },
+          { "name": "Jump lunges", "dose": null, "purpose": "jump power" },
+          { "name": "One-legged box jump", "dose": null, "purpose": "explosive power and arm-leg coordination" },
+          { "name": "Front and back rolls, handstand practice, yoga", "dose": null, "purpose": "stay comfortable upside down" }
+        ],
+        "prerequisites": [],
+        "safety": [
+          "keep 60-70% max intensity when practising indoors",
+          "check ceiling height and clear surroundings first",
+          "ease back in after a layoff",
+          "eating well matters; he suggests keeping to roughly 80 percent healthy food"
+        ],
+        "equipment": ["floor-mat"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Talking-head advice video for maintaining flips over winter; no specific skill progression. Also mentions a gymnastics pad for indoors/snow and nutrition as a bonus tip."
+  }
+]

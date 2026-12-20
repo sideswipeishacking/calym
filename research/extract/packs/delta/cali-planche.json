@@ -1,0 +1,710 @@
+{
+ "path": "cali",
+ "branch": "planche",
+ "evidence": {
+  "planche-lean": [
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dd9MDKgsQHx",
+     "title": "Ranking of 22 calisthenics skills from beginner to elite",
+     "kind": "progression"
+    },
+    "notes": "List-only reel. Also lists a frog-to-handstand press, handstand push-up walk-off, high handstand press and shoulder-tap handstand push-up as hard skills. The audio line is unrelated.",
+    "skill": "Planche Lean",
+    "steps": [
+     {
+      "name": "Two-finger planche lean",
+      "how": "Level: master.",
+      "target": null,
+      "t": "00:32"
+     }
+    ]
+   }
+  ],
+  "frog-stand": [
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DgUg16fotA5",
+     "title": "Five skills ranked by looks versus actual difficulty",
+     "kind": "tips"
+    },
+    "notes": "Creator's personal ratings out of 10.",
+    "skill": "Crow Pose",
+    "steps": [],
+    "cues": [
+     "rated looks 4/10, actual difficulty 1/10"
+    ],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dd9MDKgsQHx",
+     "title": "Ranking of 22 calisthenics skills from beginner to elite",
+     "kind": "progression"
+    },
+    "notes": "List-only reel. Also lists a frog-to-handstand press, handstand push-up walk-off, high handstand press and shoulder-tap handstand push-up as hard skills. The audio line is unrelated.",
+    "skill": "Crow Pose",
+    "steps": [
+     {
+      "name": "Crow pose",
+      "how": "Level: beginner.",
+      "target": null,
+      "t": "00:00"
+     }
+    ]
+   }
+  ],
+  "pseudo-planche-pushup": [
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DcTVn2gMpaQ",
+     "title": "Suggested order of the first ten calisthenics skills for beginners",
+     "kind": "progression"
+    },
+    "notes": "Ordering list only, no coaching detail; his opinion on beginner sequencing.",
+    "skill": "Pseudo Planche Push-up",
+    "steps": [
+     {
+      "name": "Skill 4 in the order",
+      "how": "Fourth skill.",
+      "target": null,
+      "t": "00:12"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   }
+  ],
+  "elbow-lever": [
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dd9MDKgsQHx",
+     "title": "Ranking of 22 calisthenics skills from beginner to elite",
+     "kind": "progression"
+    },
+    "notes": "List-only reel. Also lists a frog-to-handstand press, handstand push-up walk-off, high handstand press and shoulder-tap handstand push-up as hard skills. The audio line is unrelated.",
+    "skill": "Elbow Lever",
+    "steps": [
+     {
+      "name": "Elbow lever",
+      "how": "Level: beginner.",
+      "target": null,
+      "t": "00:05"
+     }
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DcTVn2gMpaQ",
+     "title": "Suggested order of the first ten calisthenics skills for beginners",
+     "kind": "progression"
+    },
+    "notes": "Ordering list only, no coaching detail; his opinion on beginner sequencing.",
+    "skill": "Elbow Lever",
+    "steps": [
+     {
+      "name": "Skill 2 in the order",
+      "how": "Second skill.",
+      "target": null,
+      "t": "00:06"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [
+     "Crow Pose"
+    ],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DY_wkpeMWAQ",
+     "title": "Ladder to an unstable one-arm elbow lever",
+     "kind": "progression"
+    },
+    "notes": "Text-only. The exact early-rung exercises are inferred from the frames and not named; the end goal is an unstable one-arm elbow lever.",
+    "skill": "Elbow Lever",
+    "steps": [
+     {
+      "name": "Early base hold (floor balance hold)",
+      "how": "Time-based hold to build the base.",
+      "target": "30 s",
+      "t": "00:00"
+     },
+     {
+      "name": "Shorter hold with lean",
+      "how": "Reduce time as the position gets harder.",
+      "target": "20 s",
+      "t": "00:03"
+     },
+     {
+      "name": "Hold with more lean",
+      "how": "Hands under the hips, weight forward.",
+      "target": "15 s",
+      "t": "00:06"
+     },
+     {
+      "name": "Harder hold",
+      "how": "Same family of hold.",
+      "target": "12 s",
+      "t": "00:10"
+     },
+     {
+      "name": "Repetition drill",
+      "how": "Short reps into the position.",
+      "target": "10 reps",
+      "t": "00:15"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "forearms",
+     "wrist flexors",
+     "obliques",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   }
+  ],
+  "tuck-planche": [
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "yt",
+     "id": "b9PNF0X-hoY",
+     "title": "My 18 Month Calisthenics Transformation",
+     "kind": "transformation"
+    },
+    "notes": "Mostly an on-screen timeline of dated clips (Jan 2025 to Aug 2026). Early frog stand 20 s and basic elbow lever at the start. Lessons stated: master basics first, ignore mobility excuses for the press, consistency. Also mentions one-arm elbow lever, V-sit and bent-arm planche reached late.",
+    "skill": "Tuck Planche",
+    "steps": [
+     {
+      "name": "Early attempts",
+      "how": "Started trying tuck planche in February with many attempts; got better but not high enough.",
+      "target": null,
+      "t": "00:14"
+     },
+     {
+      "name": "Basics first",
+      "how": "Decided to master basics before advanced moves, then focused on pulling and pseudo push-ups.",
+      "target": null,
+      "t": "00:40"
+     },
+     {
+      "name": "Strength block",
+      "how": "Own plan focused on pushing, pulling and planche. Tuck planche without parallettes lasted 2.5 s at the start and reached 15 s about 3 months later.",
+      "target": "2.5 s to 15 s",
+      "t": "02:00"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "serratus anterior",
+     "wrist flexors",
+     "rectus abdominis"
+    ],
+    "exercises": [
+     {
+      "name": "Pseudo planche push-up",
+      "dose": null,
+      "purpose": "lean-strength base for tuck planche"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "parallettes",
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "MG1LMEx2oQg",
+     "title": "Learn 5 Crazy Skills Fast Using Pillow Hacks - Gymnastics & Calisthenics In Home",
+     "kind": "tips"
+    },
+    "notes": "The shared idea is regressing range with a stack that you thin out; the video is quick and shows few specifics, so treat doses as unspecified.",
+    "skill": "Tuck Planche",
+    "steps": [
+     {
+      "name": "Hands on a pillow stack, pull yourself off",
+      "how": "Remove pillows one by one until you can hold the tuck planche with none.",
+      "target": null,
+      "t": "05:19"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "serratus anterior",
+     "wrist flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "YojVLZ-_AcQ",
+     "title": "Abs Workout In Only 5 Minutes / Follow Along In Home ASAP",
+     "kind": "follow-along"
+    },
+    "notes": "Five-minute follow-along taken from the Bodyweight Beast programme. Sequence: mountain climbers 30 s, flutter kicks 30 s, side plank 30 s per side, L-sit 20 s, mountain climbers, short rest, tuck planche 20 s, mountain climbers, switch crunches 30 s, plank to the end. He says abs also need a structured diet to show.",
+    "skill": "Tuck Planche",
+    "steps": [
+     {
+      "name": "Tuck planche hold",
+      "how": "Try holding a tuck planche and squeeze the abs; he calls this the advanced part and says to try it even if you cannot hold it.",
+      "target": "20 s",
+      "t": "03:12"
+     }
+    ],
+    "cues": [
+     "squeeze the abs"
+    ],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "rectus abdominis",
+     "serratus anterior"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DeyY5_FOOgL",
+     "title": "Bent-arm handstand, cartwheel and tuck planche (part 4)",
+     "kind": "progression"
+    },
+    "notes": "",
+    "skill": "Tuck Planche",
+    "steps": [
+     {
+      "name": "Wrists 45 degrees, arms straight",
+      "how": "Prepare.",
+      "target": null,
+      "t": "00:42"
+     },
+     {
+      "name": "Tuck legs, shoulders back",
+      "how": "Tuck.",
+      "target": null,
+      "t": "00:46"
+     },
+     {
+      "name": "Push down and lean",
+      "how": "Lean.",
+      "target": null,
+      "t": "00:49"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dd9MDKgsQHx",
+     "title": "Ranking of 22 calisthenics skills from beginner to elite",
+     "kind": "progression"
+    },
+    "notes": "List-only reel. Also lists a frog-to-handstand press, handstand push-up walk-off, high handstand press and shoulder-tap handstand push-up as hard skills. The audio line is unrelated.",
+    "skill": "Tuck Planche",
+    "steps": [
+     {
+      "name": "Tuck planche",
+      "how": "Level: advanced.",
+      "target": null,
+      "t": "00:21"
+     }
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DcTVn2gMpaQ",
+     "title": "Suggested order of the first ten calisthenics skills for beginners",
+     "kind": "progression"
+    },
+    "notes": "Ordering list only, no coaching detail; his opinion on beginner sequencing.",
+    "skill": "Tuck Planche",
+    "steps": [
+     {
+      "name": "Skill 6 in the order",
+      "how": "Sixth skill.",
+      "target": null,
+      "t": "00:17"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DW6wC9xjH9Y",
+     "title": "Thirteen-level calisthenics push and handstand progression",
+     "kind": "progression"
+    },
+    "notes": "Text-only with level labels, no reps. I could not read levels 3, 7 from the frames, and the move names for 6, 8 and 9 are best guesses.",
+    "skill": "Tuck Planche",
+    "steps": [
+     {
+      "name": "Level 8-9 planche-lean and tuck-style holds",
+      "how": "Forward lean on the hands, later on parallettes with the knees tucked.",
+      "target": null,
+      "t": "00:21"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "rectus abdominis",
+     "wrist flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "parallettes"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "Ij1GYWjvoQQ",
+     "title": "Build strong functional arms",
+     "kind": "tips"
+    },
+    "notes": "Brief overview only. Protein guidance 1.6 g per kg bodyweight with food examples.",
+    "skill": "Tuck Planche",
+    "steps": [
+     {
+      "name": "Tuck planche",
+      "how": "Hands on the ground, lift feet and tuck knees to chest.",
+      "target": null,
+      "t": "00:46"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "triceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   }
+  ],
+  "one-arm-elbow-lever": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "yU1nY1SiikA",
+     "title": "Bboy Trick Hack / Elbow to One Arm Easy",
+     "kind": "tips"
+    },
+    "notes": "A bboy power-move transition from one elbow to a locked-out one-arm support, filed under the nearest calisthenics skill. Quick hack for anyone stuck on the last lockout phase.",
+    "skill": "One-arm Elbow Lever",
+    "steps": [
+     {
+      "name": "Raise the elbow with folded T-shirts",
+      "how": "Fold one or two T-shirts to make roughly 1 to 2 inches of clearance and rest the elbow on them. The elbow is already partly extended, so the lockout is closer.",
+      "target": "1 to 2 inches of shirts",
+      "t": "01:09"
+     },
+     {
+      "name": "Drop the helper hand",
+      "how": "Once the shirts stop slipping, do the transition from one elbow to one locked-out hand without the other hand. Later practise with the helper hand, then with neither.",
+      "target": null,
+      "t": "02:20"
+     }
+    ],
+    "cues": [
+     "feel the one-arm lockout",
+     "line the lower body up over the arm"
+    ],
+    "faults": [
+     {
+      "fault": "relying on the free hand to start the jump",
+      "why": "the one-arm version felt wrong because he could never lock it out",
+      "fix": [
+       "raise the elbow on folded shirts so the lockout feels reachable",
+       "then remove the shirts"
+      ]
+     },
+     {
+      "fault": "unstable on the shirts at first",
+      "why": "shirts shift when pressed",
+      "fix": [
+       "fold them and get them stable before attempting reps"
+      ]
+     }
+    ],
+    "muscles": [
+     "triceps",
+     "front deltoids",
+     "forearms",
+     "obliques"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DetLGDeOEji",
+     "title": "L-sit, one-arm elbow lever and press to handstand (part 2)",
+     "kind": "progression"
+    },
+    "notes": "",
+    "skill": "One-arm Elbow Lever",
+    "steps": [
+     {
+      "name": "Push-up position, rotate wrist",
+      "how": "Rotate.",
+      "target": null,
+      "t": "00:24"
+     },
+     {
+      "name": "Hand to middle, elbow under tummy",
+      "how": "Place.",
+      "target": null,
+      "t": "00:27"
+     },
+     {
+      "name": "Assisting arm in front, then off floor",
+      "how": "Remove.",
+      "target": null,
+      "t": "00:30"
+     },
+     {
+      "name": "Lean forward and float",
+      "how": "Float.",
+      "target": null,
+      "t": "00:34"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dd9MDKgsQHx",
+     "title": "Ranking of 22 calisthenics skills from beginner to elite",
+     "kind": "progression"
+    },
+    "notes": "List-only reel. Also lists a frog-to-handstand press, handstand push-up walk-off, high handstand press and shoulder-tap handstand push-up as hard skills. The audio line is unrelated.",
+    "skill": "One-arm Elbow Lever",
+    "steps": [
+     {
+      "name": "One-arm full elbow lever",
+      "how": "Listed after the master tier.",
+      "target": null,
+      "t": "00:45"
+     }
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DcTVn2gMpaQ",
+     "title": "Suggested order of the first ten calisthenics skills for beginners",
+     "kind": "progression"
+    },
+    "notes": "Ordering list only, no coaching detail; his opinion on beginner sequencing.",
+    "skill": "One-arm Elbow Lever",
+    "steps": [
+     {
+      "name": "Skill 10 in the order",
+      "how": "Tenth skill.",
+      "target": null,
+      "t": "00:28"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DY_wkpeMWAQ",
+     "title": "Ladder to an unstable one-arm elbow lever",
+     "kind": "progression"
+    },
+    "notes": "Text-only. The exact early-rung exercises are inferred from the frames and not named; the end goal is an unstable one-arm elbow lever.",
+    "skill": "One-arm Elbow Lever",
+    "steps": [
+     {
+      "name": "One-arm elbow lever",
+      "how": "Balance on one hand and elbow with the body parallel to the floor.",
+      "target": "8 s",
+      "t": "00:21"
+     },
+     {
+      "name": "One-arm hold, shorter",
+      "how": "Keep the hold but reduce the time as it gets harder.",
+      "target": "7 s",
+      "t": "00:28"
+     },
+     {
+      "name": "One-arm hold harder",
+      "how": "Continue.",
+      "target": "6 s",
+      "t": "00:34"
+     },
+     {
+      "name": "One-arm hold hardest",
+      "how": "Last timed rung.",
+      "target": "5 s",
+      "t": "00:41"
+     },
+     {
+      "name": "Unstable one-arm elbow lever",
+      "how": "Do the lever on a wobbly surface such as a spring rider.",
+      "target": null,
+      "t": "00:47"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "forearms",
+     "wrist flexors",
+     "obliques",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   }
+  ],
+  "bent-arm-planche": [
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dd9MDKgsQHx",
+     "title": "Ranking of 22 calisthenics skills from beginner to elite",
+     "kind": "progression"
+    },
+    "notes": "List-only reel. Also lists a frog-to-handstand press, handstand push-up walk-off, high handstand press and shoulder-tap handstand push-up as hard skills. The audio line is unrelated.",
+    "skill": "Bent-arm Planche",
+    "steps": [
+     {
+      "name": "Fingertip bent-arm planche",
+      "how": "Level: master.",
+      "target": null,
+      "t": "00:42"
+     }
+    ]
+   }
+  ]
+ }
+}

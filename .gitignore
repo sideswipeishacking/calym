@@ -1,0 +1,18 @@
+# Raw research material: copyrighted transcripts, captions and video frames. Local analysis only.
+research/raw/
+research/sources/*.json
+.playwright-cli/
+
+# Build output and tooling
+node_modules/
+dist/
+.wrangler/
+.ruff_cache/
+*.log
+
+# Local secrets and machine state
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+.convex/

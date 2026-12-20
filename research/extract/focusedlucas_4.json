@@ -1,0 +1,500 @@
+[
+{
+"source":"focusedlucas","id":"pTPKYNII6WE","url":"https://www.youtube.com/watch?v=pTPKYNII6WE","title":"The Secrets To Getting Really Flexible Fast","kind":"tips","relevant":true,
+"skills":[{
+"skill":"Front Split","path":"gymnastics",
+"steps":[
+{"name":"Dynamic range-of-motion work","how":"Make dynamic stretching (moving through the full range of the exercises and the tricks themselves) the bulk of your flexibility work; arm circles and easy windmill-style range drills warm joints and tissue on every plane.","target":"about 80% of flexibility work","t":"01:36"},
+{"name":"Static stretching after training","how":"Once warm, add static holds at the end of the session to speed gains; he suggests a longer block only if you want to go faster.","target":"about 20% of the work; roughly 15 min if pushing for speed","t":"05:24"},
+{"name":"Skip risky shortcuts","how":"PNF contract-relax stretching and stretching over a foam roller got him to the splits in a day, but he rates them as highest injury risk and does not recommend them.","target":null,"t":"06:56"}],
+"cues":["Warm up first, then stretch","Patience beats forcing: flexibility from dynamic work takes weeks to months but lasts"],
+"faults":[
+{"fault":"Static stretching for minutes right before training","why":"leaves you relaxed and tired, training quality drops","fix":["keep pre-training static holds to about 20 s at most, only for a tight spot","do deeper static work after the session instead"]},
+{"fault":"Gaining flexibility too fast (one-day splits)","why":"muscles and connective tissue get weak and can be damaged without you noticing; he also lost the range afterwards","fix":["use mostly dynamic range-of-motion work","do not use PNF or foam-roller deep stretches without professional supervision"]}],
+"muscles":["hamstrings","hip flexors","adductors"],
+"exercises":[{"name":"Dynamic range-of-motion drills (arm circles, windmill-style movements)","dose":null,"purpose":"build flexibility safely on all planes"},{"name":"Static stretch at end of session","dose":"about 15 minutes for faster progress","purpose":"extra push on range after warm-up"}],
+"prerequisites":[],"safety":["PNF stretching is the highest injury risk, ideally only with a therapist or doctor","do not push deep stretches cold"],"equipment":["none"]}],
+"warmup":["dynamic range-of-motion movements","arm circles"],"level_benchmarks":[],
+"notes":"Opinion/tips video, not a drill progression. His own claim is that around 80% of his flexibility came from simply training the moves."
+},
+{
+"source":"focusedlucas","id":"V69jZQn5bYo","url":"https://www.youtube.com/watch?v=V69jZQn5bYo","title":"Learn 5 Easy Flips ASAP - How to Do Without Just Sending!","kind":"progression","relevant":true,
+"skills":[
+{"skill":"Cheat Gainer","path":"gymnastics",
+"steps":[
+{"name":"Flat 360 twirl with a swing leg","how":"Pick a swing foot and a jump foot; step out with the swing foot, step to the side with the other, then swing legs and arms up and twirl a flat 360 landing facing the start.","target":null,"t":"00:46"},
+{"name":"Kick toward the opposite shoulder","how":"Kick the swing leg more toward the opposite shoulder and lean back slightly more each rep, so the body tips from vertical toward horizontal. Film yourself and adjust.","target":null,"t":"01:10"},
+{"name":"Lean further to a gainer","how":"Keep leaning back until you rotate all the way over; this becomes a cheat gainer and then a regular gainer.","target":null,"t":"01:56"}],
+"cues":["Jump with the foot, lean back, go over, spot the ground, land","Progress at your own pace, a little more tilt each time"],
+"faults":[{"fault":"Going upside down too fast","why":"the move is built to invert gradually","fix":["stay with the horizontal slant gainer until it feels easy","only add lean in small increments"]}],
+"muscles":["glutes","quads","rectus abdominis"],"exercises":[],"prerequisites":["flat 360 jump"],"safety":["progress slowly and film yourself for critique"],"equipment":["none"]},
+{"skill":"Aerial","path":"gymnastics",
+"steps":[
+{"name":"Step-over twirl","how":"Practise a flat forward twirl as if stepping over a fence: feet face the direction of travel going in and face back the way you came on the exit.","target":null,"t":"03:05"},
+{"name":"Dip the head progressively","how":"Dip the head more each rep while swinging the arms down then up for lift; the back leg kicks up as you get more inverted.","target":null,"t":"03:28"},
+{"name":"Near-horizontal to aerial","how":"At about horizontal, jump off the front leg, kick the back leg, drive the arms up and dip the head so the legs pass over it; keep increasing inversion until it is a full aerial.","target":null,"t":"03:52"}],
+"cues":["Jump with the front leg, kick with the back leg","Use the arms to lift"],
+"faults":[],"muscles":["quads","glutes","obliques"],"exercises":[],
+"prerequisites":["decent cartwheel is a good place to start"],"safety":["alternative route: start from cartwheel and lighten the hands gradually until they come off"],"equipment":["none"]},
+{"skill":"B-Twist","path":"gymnastics",
+"steps":[
+{"name":"Set up and flat 360","how":"Front foot points the way the twist will go; jump off the front foot while kicking the back leg, and spin a flat 360 using the arms (arms in = faster spin).","target":null,"t":"04:38"},
+{"name":"540 flat spin","how":"Add 180 so you spin 360 plus 180 and finish facing where you came from; lean on the back leg then shift to the front for momentum.","target":null,"t":"05:24"},
+{"name":"Exaggerate the dip","how":"Dip the first 180 with the upper body to tip toward horizontal; optionally pivot 180 before takeoff for extra momentum.","target":null,"t":"06:09"},
+{"name":"Go more horizontal","how":"Dip the upper body lower and kick the back leg harder to bring the hips up.","target":null,"t":"06:55"}],
+"cues":["Step-over plus 360 equals the B-twist","Pull the arms in to spin faster"],
+"faults":[{"fault":"Staying vertical instead of horizontal","why":"not enough dip and back-leg kick","fix":["dip upper body further","kick the back leg harder"]}],
+"muscles":["obliques","quads"],"exercises":[],"prerequisites":["flat 360 jump"],"safety":[],"equipment":["none"]},
+{"skill":"Arabian","path":"gymnastics",
+"steps":[
+{"name":"Slant gainer first","how":"Build the horizontal slant gainer as in the first section.","target":null,"t":"07:40"},
+{"name":"Add a 180 pivot on landing","how":"Land facing the opposite way, then make the pivot lighter and smoother until it is one flowing motion.","target":null,"t":"08:03"},
+{"name":"Move the pivot into the air","how":"Start turning slightly while rotating; bending the legs a little helps the 180. Keep leaning back and rotating more until it is a gainer arabian.","target":null,"t":"08:50"}],
+"cues":["Follow through the rotation and the turn comes naturally"],"faults":[],"muscles":["obliques"],"exercises":[],"prerequisites":["slant gainer / cheat gainer"],"safety":[],"equipment":["none"]},
+{"skill":"Webster","path":"gymnastics",
+"steps":[
+{"name":"Walk around one hand","how":"Squat, place the hand of your jump side down fingers inward, and slowly walk around it, then pivot 90 more degrees; repeat with more speed.","target":null,"t":"09:56"},
+{"name":"Jump and kick over the arm","how":"Jump off the jump foot and kick the other leg back, going over the planted arm (it does not have to be fully vertical). Catch with the other hand if impact grows.","target":null,"t":"10:18"},
+{"name":"Lighten the hand and add tuck","how":"Add a 90-degree pivot before touchdown by tucking into the shoulder of the jump side; time jump, back-leg kick, then tuck, and take the hand away.","target":null,"t":"11:05"}],
+"cues":["Jump, kick, tuck, land"],
+"faults":[{"fault":"Arms lock out on impact","why":"stiff arms jam elbows as speed rises","fix":["keep arms bent and ready for impact at all times","catch with the opposite hand"]}],
+"muscles":["triceps","front deltoids"],"exercises":[],"prerequisites":[],"safety":["keep elbows bent, never locked, when hands land"],"equipment":["none"]}],
+"warmup":[],"level_benchmarks":[],
+"notes":"Core idea: each flip is learned by starting as a flat spin or low-rotation version and slowly adding inversion, so you never just send it."
+},
+{
+"source":"focusedlucas","id":"Op5WxSUyZms","url":"https://www.youtube.com/watch?v=Op5WxSUyZms","title":"25 Ways to Learn How to Front Flip!","kind":"tips","relevant":true,
+"skills":[{
+"skill":"Front Flip","path":"gymnastics",
+"steps":[
+{"name":"Guided rotation","how":"Use a swing set, resistance bands over a pole or between two poles, two chairs, or a single swing under the pelvis to feel the rotation with support; always release or use hands as the aid requires.","target":null,"t":"00:00"},
+{"name":"Over a barrier","how":"Roll over a trash can or cushion pile, then jump over it, then make it lower or remove it. Same idea over a mattress: roll onto it, jump more, land on feet.","target":null,"t":"03:18"},
+{"name":"Hands-over-pumpkins or poles","how":"Do a front handspring over two shoulder-width objects (or vault with a stick held to the side) and let go midway; this feels like a flip with hands removed.","target":null,"t":"05:38"},
+{"name":"Cartwheel into one-arm front handspring","how":"Convert a cartwheel by turning the lead hand inward and rotating, then speed up into a one-arm front handspring; double-hand method uses one hand overhead and one at the side to soften landing.","target":null,"t":"08:42"},
+{"name":"Turn a 360 into a front flip","how":"Set up with arms over the head, spin a 360, then turn it upside down using the double-hand method and remove the hands.","target":null,"t":"11:08"},
+{"name":"Trampoline transfers","how":"Do front flips close to the trampoline edge with less bounce, or lay a blanket on it to deaden bounce and jump off a pad onto it to take away spring help.","target":null,"t":"12:25"}],
+"cues":["Rotation feel first, then lighten the aid","Let go of any stick or band mid-way, do not hold on"],
+"faults":[
+{"fault":"Fear of landing on the butt or back","why":"hard landings on pavement","fix":["practise on sand, wood chips, leaves, or a mattress","stuff padding in the seat of the pants (his joke aid)"]},
+{"fault":"Overshooting on a hill drill","why":"extra air time from the slope","fix":["be careful with jump size on hill rolls"]},
+{"fault":"Twisting up on the one-arm band drill","why":"arm fixed in band","fix":["let the arm rotate with the band"]}],
+"muscles":["quads","glutes","rectus abdominis"],"exercises":[],"prerequisites":["front roll","cartwheel"],
+"safety":["soft landing surfaces reduce the fear","do not hold sticks or poles through the flip","practice at your own risk, partly joke aids; use proper mats"],"equipment":["floor-mat","box","band","trampoline"]}],
+"warmup":[],"level_benchmarks":[],
+"notes":"A playful list of 25 aids; the transferable ones are barrier-roll progressions, cartwheel to one-arm front handspring conversion, 360 conversion and trampoline edge or dead-bounce drills."
+},
+{
+"source":"focusedlucas","id":"BNr8a1LODeo","url":"https://www.youtube.com/watch?v=BNr8a1LODeo","title":"Learn to Achieve a Straddle Planche - Hacks Make it Easy!","kind":"progression","relevant":true,
+"skills":[{
+"skill":"Straddle Planche","path":"calisthenics",
+"steps":[
+{"name":"Warm up and stretch","how":"Warm up first; more leg flexibility makes it easier because weight spreads sideways.","target":null,"t":"00:22"},
+{"name":"Frog pose balance","how":"Squat with pelvis between the feet, hands shoulder width or slightly wider, fingers forward or slightly out; rest thighs above the elbows and lean forward, taking one foot off first if nervous.","target":null,"t":"00:44"},
+{"name":"Brace the shoulders","how":"Try to twist the hands outward without letting them move so the armpits lock into the body.","target":null,"t":"02:14"},
+{"name":"Turtle freeze","how":"Push the arms out, elbows into the core, flex the core and lift off the knees with hips low (easier balance).","target":"30 s on the 45-degree finger variant","t":"02:36"},
+{"name":"Frog with one leg out","how":"Extend one leg at a time to learn balance counter-weights; weight shifting to the opposite arm is fine.","target":"about 1 minute","t":"04:52"},
+{"name":"Both legs out","how":"From a tight frog with a tight core, extend both legs for a straddle planche with hips low and elbows slightly bent.","target":null,"t":"05:40"},
+{"name":"Straighten later","how":"Over time lift the hips and extend the arms; also try entering from a handstand.","target":null,"t":"06:04"}],
+"cues":["Push the arms out, then squeeze them in tight","Hips lower is easier","Use fingers to push back if falling forward"],
+"faults":[
+{"fault":"Falling forward in frog","why":"weight over the fingers","fix":["push with the fingers","lean slightly back"]},
+{"fault":"Straight arms are hard","why":"needs very good wrist flexibility","fix":["accept slight elbow bend while learning","work on straightening later"]}],
+"muscles":["front deltoids","rectus abdominis","glutes","forearms"],"exercises":[],
+"prerequisites":["warm wrists and shoulders"],"safety":["warm up before loading wrists","bent-arm version saves the wrists during learning"],"equipment":["none"]}],
+"warmup":["general warm-up and stretching before starting"],"level_benchmarks":[],
+"notes":"This is an easier, bent-arm and low-hip version he calls a hack straddle planche, not a strict straight-arm planche."
+},
+{
+"source":"focusedlucas","id":"LcCPtOrAkxU","url":"https://www.youtube.com/watch?v=LcCPtOrAkxU","title":"25 Easy Trampoline Flips Anyone Can Learn","kind":"tips","relevant":true,
+"skills":[
+{"skill":"Backflip","path":"gymnastics",
+"steps":[
+{"name":"Hack flip (spot the ground)","how":"Choose a favored shoulder and keep your eyes on the trampoline throughout, whipping the legs over using the bounce; it removes the fear of going backwards.","target":null,"t":"01:09"},
+{"name":"Back tuck","how":"Jump almost straight up, lean back slightly, bring knees in, keep the momentum backward and spot the ground as the head goes over.","target":null,"t":"00:22"},
+{"name":"Kaboom (on the back)","how":"A less scary half-rotation: use the heels to hit the mat after your back to start rotation; hold the tuck for a full 360.","target":null,"t":"03:52"}],
+"cues":["Spot the ground right when the head passes over"],
+"faults":[{"fault":"Fear of going backwards","why":"blind start of the rotation","fix":["hack flip over a shoulder","kaboom drill"]}],
+"muscles":["rectus abdominis","quads"],"exercises":[],"prerequisites":[],"safety":["use a net on the trampoline for gainers"],"equipment":["trampoline"]},
+{"skill":"Front Flip","path":"gymnastics",
+"steps":[{"name":"Trampoline front tuck","how":"Jump, throw arms down, lift the butt, look around and open at roughly 45 degrees before landing.","target":null,"t":"00:22"}],
+"cues":["Arms down, butt up"],"faults":[],"muscles":[],"exercises":[],"prerequisites":[],"safety":[],"equipment":["trampoline"]},
+{"skill":"Side Flip","path":"gymnastics",
+"steps":[{"name":"Trampoline side flip","how":"Throw the leading arm down while bouncing up, tuck at the apex, untuck and land.","target":null,"t":"00:00"}],
+"cues":[],"faults":[],"muscles":[],"exercises":[],"prerequisites":[],"safety":[],"equipment":["trampoline"]},
+{"skill":"Cheat Gainer","path":"gymnastics",
+"steps":[{"name":"Kick one leg, jump off one","how":"Swing up with the arms and carry the momentum over like a back flip; the old-school gainer travels forward. A gainer switch brings the jump foot back around to land and repeat.","target":null,"t":"05:03"}],
+"cues":[],"faults":[],"muscles":[],"exercises":[],"prerequisites":[],"safety":["highly recommend a net for gainers and switches"],"equipment":["trampoline"]},
+{"skill":"Corkscrew","path":"gymnastics",
+"steps":[{"name":"Cheat gainer plus twist","how":"Start like a cheat gainer or gainer switch, take the arms to the side and tuck them in to initiate a 360, then open and land.","target":null,"t":"06:12"}],
+"cues":[],"faults":[],"muscles":[],"exercises":[],"prerequisites":["cheat gainer","back full"],"safety":[],"equipment":["trampoline"]},
+{"skill":"B-Twist","path":"gymnastics",
+"steps":[{"name":"Trampoline B-twist","how":"Lead foot points toward the centre, dip the upper body, pop the butt, do the 360 wrap with arms tucked, then open and land; transfers well to the ground.","target":null,"t":"06:35"}],
+"cues":[],"faults":[],"muscles":[],"exercises":[],"prerequisites":[],"safety":[],"equipment":["trampoline"]},
+{"skill":"Back Full","path":"gymnastics",
+"steps":[{"name":"Lean toward preferred shoulder","how":"Approach like a hack flip, lean toward the shoulder you like, tuck the arms in to start the spin, 360 and land.","target":null,"t":"03:28"}],
+"cues":[],"faults":[],"muscles":[],"exercises":[],"prerequisites":["hack flip"],"safety":[],"equipment":["trampoline"]},
+{"skill":"Cody","path":"gymnastics",
+"steps":[{"name":"Backflip off the stomach","how":"A back flip started from a stomach landing; he mentions he is not yet comfortable with it.","target":null,"t":"07:01"}],
+"cues":[],"faults":[],"muscles":[],"exercises":[],"prerequisites":[],"safety":["very dangerous variants like skimming the head: keep the neck tight, not recommended"],"equipment":["trampoline"]}],
+"warmup":[],"level_benchmarks":[],
+"notes":"Quick catalogue of backyard-trampoline flips. Includes the front 180, back 180, rodeo, back layout and back stall without teaching detail; he points to separate tutorials."
+},
+{
+"source":"focusedlucas","id":"7EvtMQFlPUQ","url":"https://www.youtube.com/watch?v=7EvtMQFlPUQ","title":"Learn to Achieve A Handstand Fast - Hacks Make it Easy","kind":"progression","relevant":true,
+"skills":[{
+"skill":"Freestanding Handstand","path":"calisthenics",
+"steps":[
+{"name":"Understand the balance point","how":"Hands have no heel, so lean the body mass slightly toward the fingers and use the fingers to hold it, instead of trying to stack perfectly vertical.","target":null,"t":"00:22"},
+{"name":"Frog pose practice","how":"Squat, thighs over elbows, fingers forward, then lift into the frog; ease in by lifting one foot first.","target":"5 to 10 s holds for about a minute","t":"01:06"},
+{"name":"Wall kick-ups","how":"Spread fingers, pick a jump foot and a kick leg, kick up until the leg touches the wall and pushes you back; always keep the jump foot pointing to the ground.","target":"about a minute","t":"02:12"},
+{"name":"Find the sweet spot","how":"Back away from the wall with legs in a split position until you barely need the wall.","target":null,"t":"02:57"},
+{"name":"Kick up with no wall","how":"Do the same without a wall; if you overshoot, step the arm on the kicking-leg side out and cartwheel down instead of flopping.","target":null,"t":"03:42"},
+{"name":"Stagger the hands","how":"Place one hand forward and one slightly back so each arm blocks falling in one direction; the hand on the side the kick leg goes to goes forward. Do not twist the torso. Gradually bring hands together.","target":null,"t":"04:52"}],
+"cues":["Lean slightly toward the fingers","Fingers do the balancing; push back with fingers if falling forward"],
+"faults":[{"fault":"Falling forward or back, not sideways","why":"stable sideways but no heel front/back","fix":["staggered hands","use fingers/whole arm to push back"]}],
+"muscles":["forearms","front deltoids","wrist flexors"],"exercises":[{"name":"Frog pose","dose":"5-10 s holds for ~1 min","purpose":"finger balance control"}],
+"prerequisites":[],"safety":["go back to the wall if needed","bail out with a cartwheel exit"],"equipment":["wall"]}],
+"warmup":[],"level_benchmarks":[],"notes":"Five-minute handstand tutorial built on finger balancing."
+},
+{
+"source":"focusedlucas","id":"DkmngpiISf0","url":"https://www.youtube.com/watch?v=DkmngpiISf0","title":"Made Easy Neck Protecting \"FlipSuit\" - to Get Over Fear Fast - it Worked!","kind":"other","relevant":true,
+"skills":[{
+"skill":"Backflip","path":"gymnastics",
+"steps":[{"name":"Foam head-and-spine brace","how":"He builds a homemade suit from gym-mat foam and tape to stabilize head and spine against a head landing; he used it to test landing on his head and then to land a double flip on a trampoline.","target":null,"t":"00:24"}],
+"cues":["Feeling secure helped him get over fear"],
+"faults":[{"fault":"Fear of landing on the head/neck when learning new flips","why":"neck injury risk","fix":["homemade protective foam suit (experimental, worked for him as a confidence tool)"]}],
+"muscles":["neck"],"exercises":[],"prerequisites":[],"safety":["the suit is a DIY experiment, not a tested safety product; still use mats, spotters and progressions","he notes his one crash with it hurt but was not the worst"],"equipment":["trampoline"]}],
+"warmup":[],"level_benchmarks":[],"notes":"Mostly a build-along. Useful only as a mindset/fear note; do not present the suit as proven protection."
+},
+{
+"source":"focusedlucas","id":"n5fsKpnECms","url":"https://www.youtube.com/watch?v=n5fsKpnECms","title":"How to: One Handed Back-Handspring","kind":"progression","relevant":true,
+"skills":[
+{"skill":"Back Handspring","path":"gymnastics",
+"steps":[
+{"name":"Three routes to one hand","how":"Lighten one hand more on a normal back handspring, or put one hand lower and lower on a back tuck, or (his pick) use the macaco leaning more and more back until one hand.","target":null,"t":"00:47"},
+{"name":"Macaco to one-hand BHS","how":"Keep the same palm pressure while leaning more backward and jumping more straight back.","target":null,"t":"02:40"},
+{"name":"Drill a few reps for confidence","how":"Keep shoulders tight and keep going lighter.","target":null,"t":"03:08"}],
+"cues":["Keep shoulders tight","Scoop the ground with a rounded hand, do not jam the fingers"],
+"faults":[
+{"fault":"Jammed elbow","why":"locked-out arm on landing","fix":["never fully lock the elbow","stay ready to bend"]},
+{"fault":"Jammed or broken fingers","why":"fingers pointing straight back into the ground on a backward jump","fix":["turn the hand and flex it so the hand is rounded","scoop the ground when landing"]}],
+"muscles":["triceps","front deltoids"],"exercises":[],"prerequisites":["regular back handspring or macaco"],"safety":["tight shoulders","rounded-hand placement protects fingers"],"equipment":["none"]},
+{"skill":"Macaco","path":"gymnastics",
+"steps":[{"name":"Crab-walk squat start","how":"Squat in crab-walk position, dominant hand placed inward, thrust the hips and throw the free arm over; if stuck, do a loose cartwheel and turn away from it.","target":null,"t":"02:17"}],
+"cues":[],"faults":[],"muscles":[],"exercises":[],"prerequisites":[],"safety":[],"equipment":["none"]}],
+"warmup":[],"level_benchmarks":[],
+"notes":"He learns the one-handed back handspring live; the macaco is his go-to for anything backwards."
+},
+{
+"source":"focusedlucas","id":"0-YHqkgj4xI","url":"https://www.youtube.com/watch?v=0-YHqkgj4xI","title":"How to Handhop- Tutorial","kind":"progression","relevant":true,
+"skills":[{
+"skill":"Handstand Hops","path":"calisthenics",
+"steps":[
+{"name":"Warm up wrists and shoulders","how":"At least 10 minutes warm-up: wrist circles, arm circles and a yoga pose; have a solid handstand first.","target":"10 min","t":"00:00"},
+{"name":"Vary leg positions in handstand","how":"Bring legs wide, in, even toward the chest to feel the legs moving over the head.","target":null,"t":"00:47"},
+{"name":"Two-hand hops","how":"Contract the legs and tighten the hips; explode up while thrusting hips slightly forward, push through the shoulders into the ground, catch and absorb with tight legs, then re-burst.","target":null,"t":"01:09"},
+{"name":"Feel one-hand balance","how":"Balance on one hand briefly; the centre of balance runs diagonally through the body. Arm pushed out, not bent, not locked.","target":"a few seconds or less","t":"02:18"},
+{"name":"One-hand hops","how":"Start from two hands or straight in near the ground with the other arm ready; keep the centre of balance down the arm, look at the hopping hand, grip with the fingers.","target":null,"t":"03:24"}],
+"cues":["Look at the hopping hand","Each hop is a chance to re-centre","Start the next hop immediately, pauses make it harder"],
+"faults":[{"fault":"Crunched legs, popping from hips with centre off the arm","why":"balance line lost","fix":["lean the body slightly back so legs forward counterbalance","aim the centre of balance through the supporting arm"]}],
+"muscles":["front deltoids","triceps","forearms"],"exercises":[],"prerequisites":["handstand","warm shoulders/wrists"],"safety":["keep the free arm ready to catch"],"equipment":["none"]}],
+"warmup":["wrist circles","arm circles","yoga pose"],"level_benchmarks":[],"notes":"Fluid continuous hops are easier than stop-start hops."
+},
+{
+"source":"focusedlucas","id":"ATvxqkpfX4Q","url":"https://www.youtube.com/watch?v=ATvxqkpfX4Q","title":"Fix Shoulder Pain | Exercises","kind":"tips","relevant":true,
+"skills":[{
+"skill":"Shoulder Prehab","path":"calisthenics",
+"steps":[
+{"name":"Rear delt strengthening","how":"Light rear-delt raises, rows, recline pull-ups, pull-ups to rebalance pushing-heavy training; use very light weight, stay pain-free.","target":"12-15 reps, 3-5 sets, 1 min rest","t":"01:29"},
+{"name":"Rotator cuff work","how":"Cable or light-bottle rotations inwards and outwards, lying with the arm tucked, to stimulate deep shoulder muscles.","target":"12-15 reps, 3-5 sets, 1 min rest","t":"02:35"},
+{"name":"Arm circles and wall stretch","how":"Arm circles forward and back; hold a wall and turn away to stretch the front of the shoulder.","target":null,"t":"04:06"}],
+"cues":["Stop on sharp pain","Warm up with arm circles"],
+"faults":[{"fault":"Rounded shoulders from pushing-heavy training","why":"weak back and rear delts","fix":["more pulling work","rear-delt raises"]}],
+"muscles":["rear deltoids","rotator cuff","pecs","lats"],
+"exercises":[{"name":"Rear delt raise (light)","dose":"12-15 reps x 3-5 sets","purpose":"restore shoulder balance"},{"name":"External/internal rotation","dose":"12-15 reps x 3-5 sets","purpose":"rotator cuff strength"}],
+"prerequisites":[],"safety":["not a physical therapist; stop with sharp pain; let a pulled muscle heal"],"equipment":["band","weights"]}],
+"warmup":["arm circles"],"level_benchmarks":[],"notes":"General advice for superficial vs deep shoulder pain; not a rehab programme."
+},
+{
+"source":"focusedlucas","id":"2-iPq2KA1R4","url":"https://www.youtube.com/watch?v=2-iPq2KA1R4","title":"Learn How to Spin Sideways in Air (B-Twist) ASAP - Backyard Hack","kind":"progression","relevant":true,
+"skills":[{
+"skill":"B-Twist","path":"gymnastics",
+"steps":[
+{"name":"Build a barrier","how":"Use a sturdy box with a soft top around hip height, roughly 3 ft high, about 4 ft long and no more than ~2 ft wide.","target":null,"t":"00:00"},
+{"name":"Roll over the barrier","how":"Front foot faces the barrier, outside arm dips round so the shoulder lands on it, roll over your back and spin to your feet facing where you started.","target":null,"t":"01:05"},
+{"name":"Add speed and jump","how":"Lift the back leg off first and kick it up as you jump off the front foot, which lifts and flattens the body.","target":null,"t":"02:17"},
+{"name":"Lighten and pivot","how":"Be snappier over the top, tuck arms, add a pivot for momentum, then remove the barrier once it feels light.","target":null,"t":"04:13"}],
+"cues":["Upper body first, then lower body","Back leg comes off first and kicks up"],
+"faults":[{"fault":"Not enough speed over the object","why":"heavy contact","fix":["tuck arms and legs sooner","lighten each rep"]}],
+"muscles":["obliques","quads"],"exercises":[],"prerequisites":[],"safety":["make sure the barrier is sturdy"],"equipment":["box","floor-mat"]}],
+"warmup":[],"level_benchmarks":[],"notes":"Same barrier idea he used for the corkscrew."
+},
+{
+"source":"focusedlucas","id":"uJLDpZ5edbw","url":"https://www.youtube.com/watch?v=uJLDpZ5edbw","title":"How to Maintain Flips During Winter | In Your Room","kind":"tips","relevant":true,
+"skills":[{
+"skill":"Flip Conditioning","path":"gymnastics",
+"steps":[
+{"name":"Check ceiling height","how":"If reaching up you touch the ceiling it is red (no flips), touching on a max jump is yellow (be careful), cannot touch it at max jump is green.","target":null,"t":"00:22"},
+{"name":"Tuck jumps","how":"Squat, jump and pull the knees up, practising core tightness for flips.","target":"4 reps","t":"01:55"},
+{"name":"Jumping lunge switches","how":"Body straight, lunge down without smacking the knee, power up and switch legs, jump higher on the toes.","target":"4 reps","t":"02:41"},
+{"name":"Pistol squats","how":"Burnout set on each leg; use assisted if too hard.","target":"after rest of 2-3 min, repeat the whole circuit","t":"03:05"},
+{"name":"Return slowly","how":"After weeks off, flips return within minutes to days.","target":null,"t":"04:13"}],
+"cues":["Explosive jumps, then stability"],
+"faults":[{"fault":"Practising flips in a low room","why":"head or ceiling contact risk","fix":["use the ceiling reach test","check sharp corners and horizontal space"]}],
+"muscles":["quads","glutes","rectus abdominis","calves"],
+"exercises":[{"name":"Tuck jump","dose":"4 reps","purpose":"explosiveness"},{"name":"Jumping lunge","dose":"4 reps","purpose":"explosive power and knee/ankle stability"},{"name":"Pistol squat","dose":null,"purpose":"strength burnout"}],
+"prerequisites":[],"safety":["do not do flips indoors in red or yellow ceiling zones","check for sharp corners"],"equipment":["none"]}],
+"warmup":[],"level_benchmarks":[],"notes":"Maintenance routine, not a progression."
+},
+{
+"source":"focusedlucas","id":"1pzF6__al-o","url":"https://www.youtube.com/watch?v=1pzF6__al-o","title":"Learn Standing Full | In Only 5 Minutes","kind":"progression","relevant":true,
+"skills":[{
+"skill":"Standing Full","path":"gymnastics",
+"steps":[
+{"name":"Choose a turning direction","how":"Pick a shoulder to go over; that is also your spin direction.","target":null,"t":"00:22"},
+{"name":"Jump 360s","how":"Bend the knees slightly and jump 360s; arms in = faster.","target":"first minute","t":"00:43"},
+{"name":"Macaco","how":"Hand down, other arm tucked, swing around; stand up more and use less hand.","target":"second minute","t":"01:27"},
+{"name":"Macaco with no hands","how":"A cheesy gainer motion: throw over the shoulder without hand contact, not needing to go fully upside down.","target":"third minute","t":"02:12"},
+{"name":"Big-swing 360","how":"Arms out and up, then pull in tight; add jumping slightly backwards.","target":"fourth minute","t":"02:58"},
+{"name":"Commit to full","how":"Throw the body up first, then pull legs up and tuck, 360 over a macaco path; feels like a B-twist, cart full or cork.","target":"final minute","t":"03:46"}],
+"cues":["Throw body up first, then tuck legs"],
+"faults":[{"fault":"Landing awkwardly on ankles or flat","why":"extra turn unseen","fix":["put pads down, be aware of the ground"]}],
+"muscles":["obliques","rectus abdominis"],"exercises":[],"prerequisites":["jump 360","macaco"],"safety":["use mattresses or pads, watch ankles"],"equipment":["floor-mat"]}],
+"warmup":[],"level_benchmarks":[],"notes":"This is the horizontal tricking version, close to a standing cork, not the vertical gymnastics full."
+},
+{
+"source":"focusedlucas","id":"TVGdDwp02sw","url":"https://www.youtube.com/watch?v=TVGdDwp02sw","title":"How to Pistol Squat | In Only 5 Minutes","kind":"progression","relevant":true,
+"skills":[{
+"skill":"Pistol Squat","path":"calisthenics",
+"steps":[
+{"name":"Step-ups on a chair","how":"Slow controlled step-ups with arms down going up and out front going down for coordination.","target":"30 s each leg","t":"00:45"},
+{"name":"Sit-to-stand form","how":"Feet out, sit back butt-first, then up with arms up.","target":null,"t":"01:32"},
+{"name":"Sit with both feet, stand with one","how":"Chair sit then stand using one leg.","target":"30 s each side","t":"02:41"},
+{"name":"Assisted pistol with arm on chair","how":"Lean back, use the arm to help push up.","target":"30 s each side","t":"03:07"},
+{"name":"Unassisted pistol","how":"Tight legs, butt-first, arms and free leg out when going down, knee tracking parallel.","target":null,"t":"03:56"}],
+"cues":["Free leg and arms go out as you go down"],
+"faults":[{"fault":"Knee buckles in","why":"weak control","fix":["keep the knee parallel with the foot"]},{"fault":"Knees pushed past the toes","why":"poor squat form","fix":["sit back butt first"]}],
+"muscles":["quads","glutes"],"exercises":[],"prerequisites":["decent leg condition"],"safety":[],"equipment":["chair"]}],
+"warmup":["chair step-ups"],"level_benchmarks":["pistol needs roughly double normal squat strength but mostly balance and timing"],"notes":"Stresses coordination over strength."
+},
+{
+"source":"focusedlucas","id":"e9tAMfSquqs","url":"https://www.youtube.com/watch?v=e9tAMfSquqs","title":"When You Want to Flip So Bad...But You Can't","kind":"motivation","relevant":false,
+"notes":"Throwback vlog of him struggling indoors in winter; no teaching content."
+},
+{
+"source":"focusedlucas","id":"U_JPs5WUzHE","url":"https://www.youtube.com/watch?v=U_JPs5WUzHE","title":"How to Handstand Pushup | In Only 5 Minutes","kind":"progression","relevant":true,
+"skills":[{
+"skill":"Freestanding Handstand Push-up","path":"calisthenics",
+"steps":[
+{"name":"Inverted push-up form","how":"Downward-dog position, elbows tucked, forehead moves forward and nose taps the floor.","target":"1 minute","t":"01:07"},
+{"name":"Pillow headstand balance","how":"Plant the forehead on a pillow, lift one leg then the other to find your slant.","target":"1 minute","t":"01:50"},
+{"name":"Handstand to headstand","how":"Lower from handstand to the pillow with control (eccentric).","target":"1 minute","t":"02:34"},
+{"name":"Kip up from slanted headstand","how":"Start with knees tucked, extend the legs, and press up the same path; use less kip with each rep.","target":"1 minute","t":"03:02"},
+{"name":"Full range, no pause","how":"Handstand down to nearly touching the forehead, then press up immediately to keep elastic potential.","target":"1 minute","t":"03:48"}],
+"cues":["Tuck elbows to the sides","Do not pause at the bottom"],
+"faults":[{"fault":"Flared elbows","why":"poor pressing path","fix":["elbows tucked in the inverted push-up"]},{"fault":"Pausing at the bottom","why":"loses elastic energy","fix":["rebound immediately"]}],
+"muscles":["front deltoids","triceps","upper chest"],"exercises":[{"name":"Decline push-up","dose":null,"purpose":"upper chest and shoulders"}],
+"prerequisites":["handstand of at least 10 s","push-ups"],"safety":["use a pillow to protect the head"],"equipment":["none"]}],
+"warmup":[],"level_benchmarks":["10 s handstand"],"notes":"Teaches the push-up with a kipping assist, not a strict one."
+},
+{
+"source":"focusedlucas","id":"NDPIuArbzgo","url":"https://www.youtube.com/watch?v=NDPIuArbzgo","title":"Flips I Can't Do...","kind":"other","relevant":false,
+"notes":"Vlog with combo clips, a cold-remedy drink and a workout log; no teachable steps."
+},
+{
+"source":"focusedlucas","id":"3jjlckENkRs","url":"https://www.youtube.com/watch?v=3jjlckENkRs","title":"Learn Continuous Kip-Ups | Rubberbands | In Only 5 Minutes","kind":"progression","relevant":true,
+"skills":[{
+"skill":"Kip-up","path":"gymnastics",
+"steps":[
+{"name":"Sloppy kip-up with wide landing","how":"Land low with the pelvis between spread legs; you do not need to stand fully.","target":"1 minute","t":"00:45"},
+{"name":"Absorb the back fall","how":"Kick feet up from the back and absorb the return with the legs by bringing them in.","target":"1 minute","t":"01:56"},
+{"name":"Kip up, roll back, gut-buster","how":"Link a kip, rolling back, bringing the legs in.","target":"1 minute","t":"02:24"},
+{"name":"Shoulder-first landing","how":"Go back sideways onto an arm and shoulder, then back, on a soft surface.","target":"1 minute","t":"02:50"},
+{"name":"Convert to hands","how":"Alternate shoulder reps then use the hands.","target":"final minute","t":"04:22"}],
+"cues":["Legs, pelvis, legs, pelvis"],
+"faults":[{"fault":"Fear of breaking fingers","why":"hands jam when jumping back","fix":["land on the arm and shoulder first"]}],
+"muscles":["rectus abdominis","hip flexors"],"exercises":[],"prerequisites":["one kip-up"],"safety":["soft surface"],"equipment":["floor-mat"]}],
+"warmup":[],"level_benchmarks":[],"notes":"Needs a sloppy kip-up first."
+},
+{
+"source":"focusedlucas","id":"5nS74CaNm8M","url":"https://www.youtube.com/watch?v=5nS74CaNm8M","title":"How to Get Your First One Handed Pushup | The Best Exercises","kind":"progression","relevant":true,
+"skills":[{
+"skill":"One-arm Push-up","path":"calisthenics",
+"steps":[
+{"name":"Slide push-up","how":"Slide one arm out and back; knees allowed, or use a slider.","target":"10 reps x 3 sets","t":"00:22"},
+{"name":"Incline one-handed push-up","how":"Chest over a chair back against a wall, legs spread.","target":"10 reps x 3 sets","t":"01:11"},
+{"name":"Diamond push-up","how":"Hands near the centre like the one-arm hand position, elbows tucked.","target":"10 reps x 3 sets","t":"02:21"},
+{"name":"Eccentric one-arm push-up","how":"Lower slowly on one arm and push up normally.","target":"10 reps x 3 sets","t":"02:44"},
+{"name":"True one-arm technique","how":"Grip the floor, tense legs, glutes and core, hand around chest level, elbow tucked, shift the body over the hand.","target":null,"t":"03:52"}],
+"cues":["Grip the ground, glutes and core tight"],
+"faults":[{"fault":"Loose body","why":"chain not stabilised","fix":["squeeze butt and core"]}],
+"muscles":["pecs","triceps","rectus abdominis","glutes"],
+"exercises":[{"name":"All four drills","dose":"3 sets of 10, 90 s rest, every other day","purpose":"build the strength"}],
+"prerequisites":["push-ups"],"safety":[],"equipment":["chair","wall"]}],
+"warmup":[],"level_benchmarks":[],"notes":"He claims about a week of this circuit is enough strength, an optimistic claim."
+},
+{
+"source":"focusedlucas","id":"mWXzZV8pmRA","url":"https://www.youtube.com/watch?v=mWXzZV8pmRA","title":"How to Front Flip | First Person POV Tutorial","kind":"progression","relevant":true,
+"skills":[{
+"skill":"Front Flip","path":"gymnastics",
+"steps":[
+{"name":"Be in decent shape","how":"Technique and timing matter more than height.","target":null,"t":"00:22"},
+{"name":"Blocking","how":"Run up and jump with both feet out in front at about 45 degrees, off the toes, converting forward into upward momentum.","target":null,"t":"00:44"},
+{"name":"Forward roll after block","how":"Fake the flip and somersault over the shoulder to get used to being upside down.","target":null,"t":"01:34"},
+{"name":"Front handspring","how":"Pop off the shoulders and push around; use it to practise popping the butt up.","target":null,"t":"02:02"},
+{"name":"Pop the butt","how":"Block, jump and pop the butt up.","target":null,"t":"02:44"},
+{"name":"Timing and tuck","how":"Start turning when the butt pops; arms in and tuck tightly like an egg.","target":null,"t":"03:06"},
+{"name":"Open and land","how":"Open when the world is right side up, land on toes or heels and absorb.","target":null,"t":"03:51"}],
+"cues":["Arms down, butt up keeps height","Do not throw yourself out"],
+"faults":[{"fault":"Turning too early or too late","why":"timing","fix":["start the tuck when the butt pops"]},{"fault":"Hard landing on knees","why":"open too late or stiff legs","fix":["absorb on the toes/heels"]}],
+"muscles":["quads","rectus abdominis"],"exercises":[],"prerequisites":["forward roll","ideally front handspring"],"safety":["roll out if it goes wrong"],"equipment":["floor-mat"]}],
+"warmup":[],"level_benchmarks":[],"notes":"First-person camera video."
+},
+{
+"source":"focusedlucas","id":"jnmIwqqYTF8","url":"https://www.youtube.com/watch?v=jnmIwqqYTF8","title":"Do A Webster In Only 5 Minutes | Learn ASAP","kind":"progression","relevant":true,
+"skills":[{
+"skill":"Webster","path":"gymnastics",
+"steps":[
+{"name":"One-foot jump with arms back","how":"Jump off one foot while throwing the arms back.","target":"30 s","t":"00:00"},
+{"name":"Jump and kick back","how":"Kick the back leg up, leaning forward.","target":"30 s","t":"00:21"},
+{"name":"Webster-style forward roll","how":"Same takeoff, then roll forward.","target":"1 minute","t":"00:43"},
+{"name":"Kick up toward a handstand","how":"Hands down, light on the hands.","target":"30 s","t":"01:50"},
+{"name":"Webster-style front handspring","how":"Kick back, push down.","target":"30 s","t":"02:00"},
+{"name":"One-arm front handspring","how":"On the side of the jump foot, lean slightly.","target":"30 s","t":"02:15"},
+{"name":"Lighten and pop the butt","how":"Jump up off the hand as you punch.","target":"30 s","t":"02:36"},
+{"name":"Commit","how":"Tuck tight, land solid on the toes.","target":"30 s","t":"03:21"}],
+"cues":["It is all about the butt pop"],
+"faults":[{"fault":"Soft, noodle legs on landing","why":"no preparation","fix":["land solid on the toes"]}],
+"muscles":["quads","triceps"],"exercises":[],"prerequisites":["front handspring"],"safety":[],"equipment":["floor-mat"]}],
+"warmup":[],"level_benchmarks":[],"notes":"Front handspring tutorial is referenced separately."
+},
+{
+"source":"focusedlucas","id":"p0j4DY_io7I","url":"https://www.youtube.com/watch?v=p0j4DY_io7I","title":"Learn How to Handstand in Only 5 Minutes | ASAP","kind":"progression","relevant":true,
+"skills":[{
+"skill":"Freestanding Handstand","path":"calisthenics",
+"steps":[
+{"name":"Toes and heels idea","how":"Feet have toes and heels, hands have only fingers, so lean slightly toward the fingers.","target":"30 s","t":"00:00"},
+{"name":"Kick-off with a pointed foot","how":"Choose a jump foot, keep the other pointed down, push back with the fingers.","target":"30 s each way","t":"01:07"},
+{"name":"Front roll","how":"Kick up, roll out through shoulder to butt.","target":"30 s","t":"01:30"},
+{"name":"Square hand placement","how":"One hand in the lower corner and one upper, push down and inward on one, and up and inward on the other.","target":"45 s per side","t":"01:57"},
+{"name":"Footless wheelbarrow walks","how":"Walk on hands to practise shifting balance.","target":"30 s","t":"03:35"},
+{"name":"Commit","how":"Fingers push back if forward; pop hips forward if backward.","target":"30 s","t":"04:03"}],
+"cues":["Be a bit more dominant on the fingers"],
+"faults":[{"fault":"Falling forward","why":"no heel","fix":["push with the fingers"]},{"fault":"Falling backward","why":"overshoot","fix":["pop butt forward"]}],
+"muscles":["forearms","front deltoids"],"exercises":[],"prerequisites":[],"safety":["learn to roll out"],"equipment":["none"]}],
+"warmup":[],"level_benchmarks":[],"notes":"Staggered hands again forms a stable base."
+},
+{
+"source":"focusedlucas","id":"sWPhF3_Syz4","url":"https://www.youtube.com/watch?v=sWPhF3_Syz4","title":"Handstand Help","kind":"tips","relevant":true,
+"skills":[{
+"skill":"Freestanding Handstand","path":"calisthenics",
+"steps":[
+{"name":"Kick-ups with one leg down","how":"Hands about shoulder width, one leg stays pointed; practise short balances.","target":null,"t":"01:08"},
+{"name":"Learn to bail","how":"Tuck the chin and roll forward when you fall; a bridge catch is uncomfortable.","target":null,"t":"01:54"},
+{"name":"Finger corrections","how":"Push back with the fingers when falling forward, or walk on hands to recover.","target":null,"t":"03:03"}],
+"cues":["Tuck chin when rolling out"],
+"faults":[{"fault":"Over-using the wall","why":"leaning in an unnatural way","fix":["use the wall for shoulder strength only","practise on the floor"]}],
+"muscles":["forearms","front deltoids"],"exercises":[],"prerequisites":[],"safety":["tuck the chin and roll, do not fall flat"],"equipment":["wall"]}],
+"warmup":[],"level_benchmarks":["his guideline: about 30 min/day, 4-5 days a week"],"notes":"Older, informal handstand tips video."
+},
+{
+"source":"focusedlucas","id":"T1zaS__eDeU","url":"https://www.youtube.com/watch?v=T1zaS__eDeU","title":"How to do Handhops | In Only 5 Minutes ASAP","kind":"progression","relevant":true,
+"skills":[{
+"skill":"Handstand Hops","path":"calisthenics",
+"steps":[
+{"name":"Two-hand hips pops","how":"In handstand, pop the hips, arms out, pushing from the shoulders; re-centre after each hop.","target":"1 minute","t":"00:44"},
+{"name":"Pop to one hand","how":"Non-dominant hand stays close to catch.","target":"1 minute","t":"01:08"},
+{"name":"Single moves to one arm","how":"Jump up, pop, move the hand once, shoulder pushed out.","target":"1 minute","t":"01:54"},
+{"name":"Two to one hand sequence","how":"Hop, hop, one hand, hop.","target":"1 minute","t":"02:41"},
+{"name":"Pogo around","how":"Crunch legs in, centre of mass over the arm, explode, pop from hips and legs together.","target":null,"t":"03:04"}],
+"cues":["Every hop is a chance to re-centre"],
+"faults":[{"fault":"Bouncing or bending","why":"shoulder not pushed out","fix":["keep the shoulder pushed out, elbow mostly straight"]}],
+"muscles":["front deltoids","triceps"],"exercises":[],"prerequisites":["handstand held for about a second","upper body strength"],"safety":["keep the other hand close"],"equipment":["none"]}],
+"warmup":[],"level_benchmarks":[],"notes":"Five-minute version of the longer handhop tutorial."
+},
+{
+"source":"focusedlucas","id":"sDui5_qhvV0","url":"https://www.youtube.com/watch?v=sDui5_qhvV0","title":"Fix Handstand Balance Problems Now | One Secret Exercise","kind":"tips","relevant":true,
+"skills":[{
+"skill":"Freestanding Handstand","path":"calisthenics",
+"steps":[
+{"name":"Staggered-hand handstand","how":"Kick up with one hand forward and one back, push each hand outward and on an angle; the stagger blocks falling front and back.","target":null,"t":"00:46"},
+{"name":"Swap the stagger","how":"Switch which hand is forward and practise both sides.","target":null,"t":"02:21"},
+{"name":"Return to normal handstand","how":"Use finger pushing and pulling like the staggered version.","target":null,"t":"02:46"}],
+"cues":["Think of a square on the floor"],
+"faults":[{"fault":"Falling forward or backward","why":"two-hand line has only sideways stability","fix":["staggered-hands exercise"]}],
+"muscles":["forearms","front deltoids"],"exercises":[],"prerequisites":["wall handstand","wall walks","arm strength"],"safety":[],"equipment":["none"]}],
+"warmup":[],"level_benchmarks":[],"notes":"Same trick as the square exercise in his 5-minute handstand video."
+},
+{
+"source":"focusedlucas","id":"UGAQZVaYiN0","url":"https://www.youtube.com/watch?v=UGAQZVaYiN0","title":"10+ Pull Ups But Still Can't Muscle Up? | Watch This Video","kind":"tips","relevant":true,
+"skills":[{
+"skill":"Muscle-up","path":"calisthenics",
+"steps":[
+{"name":"Explosive chest pull-ups with grip release","how":"Pull to the upper mid chest and briefly loosen the grip at the top to practise the switch.","target":null,"t":"00:23"},
+{"name":"Time the swing","how":"Start the pull when the swing peaks in front and starts to return; use the swing to bring the body out.","target":null,"t":"01:14"},
+{"name":"Eccentric muscle-up","how":"Lower from top through the switch to learn the motion.","target":null,"t":"01:59"},
+{"name":"Combine","how":"Pull, switch quickly, dip up; resting the stomach on the bar is OK.","target":null,"t":"02:25"}],
+"cues":["Initiate at the swing peak"],
+"faults":[{"fault":"Strict pull-ups but no muscle-up","why":"timing and switch","fix":["swing timing","grip-release drill","eccentric reps"]}],
+"muscles":["lats","triceps","pecs"],"exercises":[],"prerequisites":["10+ pull-ups","bar dips"],"safety":["do not slam ribs on the bar"],"equipment":["bar"]}],
+"warmup":[],"level_benchmarks":[],"notes":"He accepts sloppy form first."
+},
+{
+"source":"focusedlucas","id":"fPTEhaZUd6k","url":"https://www.youtube.com/watch?v=fPTEhaZUd6k","title":"Learn How to Kip-Up Fast with this Simple \"Hack\"","kind":"progression","relevant":true,
+"skills":[{
+"skill":"Kip-up","path":"gymnastics",
+"steps":[
+{"name":"Pillow stack","how":"Squat in front of firm cushions, roll back onto them, throw legs up then forward and use the abs to come to squat.","target":null,"t":"00:21"},
+{"name":"Lower the stack","how":"Remove cushions gradually until almost floor level.","target":null,"t":"01:12"},
+{"name":"Use hands","how":"Palms face up, then rotate backward; push as you kick.","target":null,"t":"01:57"},
+{"name":"Wide deep landing","how":"Spread legs with toes out in a deep squat.","target":null,"t":"02:25"}],
+"cues":["Legs first, chest up, connect like a spring"],
+"faults":[{"fault":"Throwing legs without bringing the chest up","why":"body not connected","fix":["pillow stack drill","chest up cue"]}],
+"muscles":["rectus abdominis","hip flexors"],"exercises":[],"prerequisites":[],"safety":[],"equipment":["floor-mat"]}],
+"warmup":[],"level_benchmarks":[],"notes":"Pillows remove the mental block."
+},
+{
+"source":"focusedlucas","id":"qAPXLfoXq_4","url":"https://www.youtube.com/watch?v=qAPXLfoXq_4","title":"Strong But Still Can't Do A Pull-Up? | Instant Fix","kind":"tips","relevant":true,
+"skills":[{
+"skill":"Negative Pull-up","path":"calisthenics",
+"steps":[
+{"name":"Tension before pull","how":"Do not start from a limp hang; set the shoulders by flexing the chest and serratus, then pull.","target":null,"t":"00:21"},
+{"name":"Eccentric pull-up","how":"Jump to the top, hold for 3 s, lower as slowly as you can; being able to lower slowly means you are close.","target":"3 s hold, slow lowering","t":"01:29"},
+{"name":"Pistol-squat pull-up","how":"On a low bar, use the legs and gradually use the arms more.","target":null,"t":"02:16"}],
+"cues":["Flex chest to stabilise the shoulder girdle"],
+"faults":[{"fault":"Starting from a completely relaxed dead hang","why":"unstable shoulder girdle","fix":["tight start"]}],
+"muscles":["lats","serratus anterior","biceps"],"exercises":[],"prerequisites":[],"safety":[],"equipment":["bar","low-bar"]}],
+"warmup":[],"level_benchmarks":[],"notes":"He states eccentric strength is about a third more than concentric."
+},
+{
+"source":"focusedlucas","id":"hwQpprc9iTk","url":"https://www.youtube.com/watch?v=hwQpprc9iTk","title":"What Is The Easiest Flip to Learn?","kind":"tips","relevant":true,
+"skills":[{
+"skill":"Webster","path":"gymnastics",
+"steps":[
+{"name":"Choose feet and spin direction","how":"Pick a jump foot and a kick foot; the regular cartwheel direction is recommended for beginners.","target":null,"t":"00:24"},
+{"name":"Lighter cartwheels","how":"Do cartwheels kicking one foot up and jumping off the other, lighter until nearly no hands.","target":"about 30 s","t":"00:47"},
+{"name":"Commit","how":"Put a mattress down if afraid.","target":null,"t":"01:09"},
+{"name":"Trampoline front 180","how":"Donkey-kick cartwheels higher until the hands clear the mat.","target":null,"t":"01:32"}],
+"cues":["Spot the ground the whole time"],
+"faults":[{"fault":"Losing sight of the ground","why":"goofy-way spin","fix":["learn the regular cartwheel direction"]}],
+"muscles":[],"exercises":[],"prerequisites":["cartwheel"],"safety":["mattress"],"equipment":["floor-mat","trampoline"]}],
+"warmup":[],"level_benchmarks":[],"notes":"His pick for the easiest flip."
+},
+{
+"source":"focusedlucas","id":"hHhdLcWiVzc","url":"https://www.youtube.com/watch?v=hHhdLcWiVzc","title":"Learn Backflip Fast by Turning a 360 Upside Down","kind":"progression","relevant":true,
+"skills":[{
+"skill":"Backflip","path":"gymnastics",
+"steps":[
+{"name":"360 turn","how":"Pick a direction and lean over a shoulder slowly.","target":null,"t":"03:34"},
+{"name":"Macaco","how":"Hand down at first.","target":null,"t":"03:56"},
+{"name":"Hack flip","how":"Lighten the hand.","target":null,"t":"03:56"},
+{"name":"Straight back whip","how":"Readjust straight back, then clean up.","target":null,"t":"04:19"}],
+"cues":["Slow lean progression"],
+"faults":[],"muscles":[],"exercises":[],"prerequisites":["360 jump"],"safety":[],"equipment":["floor-mat"]}],
+"warmup":[],"level_benchmarks":[],"notes":"Mostly footage; the explanation sits at the end."
+},
+{
+"source":"focusedlucas","id":"oqL5j2bRKO8","url":"https://www.youtube.com/watch?v=oqL5j2bRKO8","title":"Can You Actually Learn The Backflip In 5 Minutes?","kind":"other","relevant":false,
+"notes":"Parody skit with a fake coach; contains no instruction."
+}
+]

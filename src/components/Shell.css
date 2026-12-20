@@ -1,0 +1,213 @@
+.shell {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+.skip {
+  position: absolute;
+  left: var(--s-4);
+  top: -60px;
+  z-index: 100;
+  padding: var(--s-2) var(--s-4);
+  background: var(--ready);
+  color: var(--space-0);
+  border-radius: var(--r-control);
+  font-weight: 600;
+}
+.skip:focus {
+  top: var(--s-3);
+}
+
+/* ---------- wordmark ---------- */
+.wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--ink);
+}
+.wordmark__mark {
+  width: 26px;
+  height: 26px;
+  overflow: visible;
+}
+.wordmark__orbit {
+  fill: none;
+  stroke: var(--line-2);
+  stroke-width: 1.4;
+}
+.wordmark__core {
+  fill: var(--path);
+  filter: drop-shadow(0 0 4px var(--path));
+}
+.wordmark__sat {
+  fill: var(--ready);
+}
+.wordmark__text {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.3rem;
+  letter-spacing: 0.06em;
+  font-variation-settings: 'wdth' 125;
+}
+.wordmark--xl .wordmark__mark {
+  width: 64px;
+  height: 64px;
+}
+.wordmark--xl .wordmark__text {
+  font-size: var(--t-5xl);
+  letter-spacing: 0.04em;
+}
+
+/* ---------- top bar ---------- */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  height: var(--nav-h);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-5);
+  padding: 0 var(--s-5);
+  background: linear-gradient(to bottom, rgb(3 5 12 / 0.92), rgb(3 5 12 / 0.7));
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+.topbar__home {
+  text-decoration: none;
+}
+.topnav {
+  display: flex;
+  gap: var(--s-1);
+}
+.topnav__link {
+  position: relative;
+  padding: 8px 14px;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: var(--t-sm);
+  letter-spacing: 0.03em;
+  color: var(--ink-2);
+  text-decoration: none;
+  border-radius: var(--r-control);
+  transition: color var(--dur-fast) var(--ease-out);
+}
+.topnav__link:hover {
+  color: var(--ink);
+}
+.topnav__link.active {
+  color: var(--path);
+}
+.topnav__link.active::after {
+  content: '';
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: -11px;
+  height: 2px;
+  background: var(--path);
+  box-shadow: 0 0 10px var(--path);
+}
+
+.shell__main {
+  flex: 1;
+}
+
+/* ---------- footer ---------- */
+.footer {
+  border-top: 1px solid var(--line);
+  margin-top: var(--s-8);
+}
+.footer__inner {
+  width: min(1180px, 100% - 2 * var(--s-5));
+  margin-inline: auto;
+  padding: var(--s-6) 0 var(--s-7);
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: var(--s-6);
+  align-items: center;
+}
+.footer__note {
+  color: var(--ink-3);
+  font-size: var(--t-sm);
+}
+.footer__links {
+  display: flex;
+  gap: var(--s-5);
+  font-size: var(--t-sm);
+}
+.footer__links a {
+  color: var(--ink-2);
+  text-underline-offset: 3px;
+}
+.footer__links a:hover {
+  color: var(--ink);
+}
+
+/* ---------- mobile tab bar ---------- */
+.tabbar {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  .topnav {
+    display: none;
+  }
+  .topbar {
+    padding: 0 var(--s-4);
+  }
+  .footer {
+    margin-bottom: calc(64px + env(safe-area-inset-bottom));
+  }
+  .footer__inner {
+    grid-template-columns: 1fr;
+    gap: var(--s-4);
+  }
+  .tabbar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 50;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    padding-bottom: env(safe-area-inset-bottom);
+    background: var(--glass-strong);
+    backdrop-filter: blur(14px);
+    border-top: 1px solid var(--line-2);
+  }
+  .tabbar__link {
+    display: grid;
+    justify-items: center;
+    gap: 2px;
+    padding: 9px 0 8px;
+    font-size: 0.7rem;
+    color: var(--ink-3);
+    text-decoration: none;
+  }
+  .tabbar__link svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+  }
+  .tabbar__link svg circle {
+    fill: none;
+  }
+  .tabbar__link.active {
+    color: var(--ink);
+  }
+  .tabbar__link.active svg {
+    color: var(--path);
+    filter: drop-shadow(0 0 6px var(--path));
+  }
+  .tabbar__link[data-p='gym'].active svg {
+    color: var(--gym);
+  }
+  .tabbar__link[data-p='cali'].active svg {
+    color: var(--cali);
+  }
+}

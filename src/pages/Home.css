@@ -1,0 +1,345 @@
+.home {
+  overflow: hidden;
+}
+
+/* ---------- hero ---------- */
+.hero {
+  position: relative;
+  padding: var(--s-9) var(--s-5) var(--s-7);
+  display: grid;
+  justify-items: center;
+  text-align: center;
+}
+.hero::before {
+  /* a single slow orbit behind the wordmark */
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: min(900px, 140vw);
+  aspect-ratio: 1;
+  transform: translate(-50%, -54%);
+  border-radius: 50%;
+  border: 1px dashed var(--line);
+  box-shadow:
+    0 0 0 90px rgb(255 255 255 / 0.006),
+    inset 0 0 120px rgb(38 227 255 / 0.04);
+  pointer-events: none;
+  z-index: -1;
+}
+.hero__inner {
+  display: grid;
+  justify-items: center;
+  gap: var(--s-5);
+}
+.hero .wordmark--xl .wordmark__core {
+  fill: var(--cali);
+  filter: drop-shadow(0 0 10px var(--cali));
+}
+.hero .wordmark--xl .wordmark__sat {
+  fill: var(--gym);
+  filter: drop-shadow(0 0 6px var(--gym));
+}
+.hero__lede {
+  max-width: 38ch;
+  font-size: var(--t-lg);
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+.hero__ctas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--s-3);
+}
+
+/* ---------- portals ---------- */
+.portals {
+  width: min(1180px, 100% - 2 * var(--s-5));
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--s-5);
+}
+.portal {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  overflow: hidden;
+}
+.portal__stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: 320px;
+  background:
+    radial-gradient(closest-side at 50% 62%, color-mix(in srgb, var(--path) 16%, transparent), transparent),
+    linear-gradient(var(--line) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(90deg, var(--line) 1px, transparent 1px) 0 0 / 32px 32px;
+  border-bottom: 1px solid var(--line);
+}
+.portal__orbit {
+  position: absolute;
+  width: 250px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px dashed color-mix(in srgb, var(--path) 40%, transparent);
+  animation: spin 80s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.portal__text {
+  display: grid;
+  gap: var(--s-4);
+  padding: var(--s-5) var(--s-6) var(--s-6);
+  align-content: start;
+}
+.portal__name {
+  font-size: var(--t-3xl);
+  color: var(--path);
+  font-variation-settings: 'wdth' 118;
+  text-shadow: 0 0 28px var(--path-glow);
+}
+.portal__tag {
+  color: var(--ink-2);
+}
+.portal__stats {
+  display: grid;
+  grid-template-columns: auto auto 1fr;
+  gap: var(--s-5);
+  margin: 0;
+}
+.portal__stats dt {
+  font-size: var(--t-xs);
+  color: var(--ink-3);
+}
+.portal__stats dd {
+  margin: 2px 0 0;
+  font-size: var(--t-2xl);
+  font-weight: 600;
+  line-height: 1;
+}
+.portal__stats .portal__rank {
+  font-family: var(--font-display);
+  font-size: var(--t-lg);
+  line-height: 1.25;
+}
+.portal__cta {
+  justify-self: start;
+}
+
+/* ---------- how it works ---------- */
+.how {
+  padding-top: var(--s-9);
+}
+.how h2,
+.inside h2,
+.credits h2 {
+  font-size: var(--t-2xl);
+}
+.how__track {
+  position: relative;
+  list-style: none;
+  margin: var(--s-6) 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: var(--s-5);
+}
+.how__track::before {
+  content: '';
+  position: absolute;
+  top: 19px;
+  left: 20px;
+  right: 20px;
+  height: 1px;
+  background: linear-gradient(90deg, var(--cali), var(--ready), var(--gym));
+  opacity: 0.5;
+}
+.how__step {
+  position: relative;
+  display: grid;
+  gap: var(--s-2);
+  align-content: start;
+}
+.how__n {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line-2);
+  border-radius: 50%;
+  background: var(--space-0);
+  font-size: var(--t-lg);
+  color: var(--ink);
+  margin-bottom: var(--s-2);
+}
+.how__step:nth-child(3) .how__n {
+  border-color: var(--ready);
+  color: var(--ready);
+  box-shadow: 0 0 0 5px var(--ready-glow);
+}
+.how__step h3 {
+  font-size: var(--t-md);
+  line-height: 1.3;
+}
+.how__step h3 a {
+  text-decoration: none;
+}
+.how__step h3 a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.how__step p {
+  color: var(--ink-3);
+  font-size: var(--t-sm);
+}
+
+/* ---------- inside a skill ---------- */
+.inside {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: var(--s-7);
+  align-items: center;
+  padding-top: var(--s-8);
+}
+.inside__copy {
+  display: grid;
+  gap: var(--s-4);
+  justify-items: start;
+}
+.inside__copy p {
+  color: var(--ink-2);
+}
+.inside__demo {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: var(--s-3);
+  padding: var(--s-4);
+}
+.inside__fig,
+.inside__body {
+  display: grid;
+  place-items: center;
+  min-height: 220px;
+  border: 1px solid var(--line);
+  background: var(--space-1);
+}
+.inside__faults {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 6px;
+}
+.inside__faults li {
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  background: var(--space-1);
+  font-size: var(--t-sm);
+}
+.inside__q {
+  color: var(--ready);
+  margin-right: 8px;
+  font-size: var(--t-xs);
+}
+
+/* ---------- credits ---------- */
+.credits {
+  display: grid;
+  gap: var(--s-4);
+  justify-items: start;
+  padding-top: var(--s-8);
+}
+.credits__lede {
+  color: var(--ink-2);
+}
+.credits__list {
+  width: 100%;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--s-4);
+}
+.credits__list li {
+  display: grid;
+  gap: 4px;
+  padding: var(--s-4) 0;
+  border-top: 1px solid var(--line-2);
+}
+.credits__name {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: var(--t-lg);
+}
+.credits__handle {
+  font-size: var(--t-xs);
+  color: var(--ink-3);
+}
+.credits__focus {
+  font-size: var(--t-sm);
+  color: var(--ink-2);
+}
+
+@media (max-width: 900px) {
+  .portals {
+    grid-template-columns: 1fr;
+  }
+  .how__track {
+    grid-template-columns: 1fr;
+    gap: var(--s-4);
+  }
+  .how__track::before {
+    top: 20px;
+    bottom: 20px;
+    left: 19px;
+    right: auto;
+    width: 1px;
+    height: auto;
+    background: linear-gradient(var(--cali), var(--ready), var(--gym));
+  }
+  .how__step {
+    grid-template-columns: 40px 1fr;
+    column-gap: var(--s-4);
+  }
+  .how__n {
+    grid-row: span 2;
+    margin: 0;
+  }
+  .inside {
+    grid-template-columns: 1fr;
+    gap: var(--s-5);
+  }
+  .credits__list {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 520px) {
+  .hero {
+    padding-top: var(--s-8);
+  }
+  .wordmark--xl .wordmark__mark {
+    width: 44px;
+    height: 44px;
+  }
+  .portal__stage {
+    height: 260px;
+  }
+  .portal__text {
+    padding: var(--s-4) var(--s-4) var(--s-5);
+  }
+  .portal__stats {
+    grid-template-columns: auto auto;
+  }
+  .portal__stats div:last-child {
+    grid-column: 1 / -1;
+  }
+  .inside__demo {
+    grid-template-columns: 1fr;
+  }
+}

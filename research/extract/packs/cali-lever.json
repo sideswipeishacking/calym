@@ -1,0 +1,814 @@
+{
+ "path": "cali",
+ "branch": "lever",
+ "nodes": [
+  {
+   "id": "skin-the-cat",
+   "name": "Skin the cat & German hang",
+   "tier": 2,
+   "prereqs": [
+    "dead-hang",
+    "shoulder-prep"
+   ],
+   "pose": "skin-the-cat",
+   "risk": "medium",
+   "aka": null
+  },
+  {
+   "id": "tuck-back-lever",
+   "name": "Tuck back lever",
+   "tier": 3,
+   "prereqs": [
+    "skin-the-cat"
+   ],
+   "pose": "back-lever",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "tuck-front-lever",
+   "name": "Tuck front lever",
+   "tier": 3,
+   "prereqs": [
+    "pullup",
+    "hollow-body"
+   ],
+   "pose": "tuck-front-lever",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "back-lever",
+   "name": "Back lever",
+   "tier": 4,
+   "prereqs": [
+    "tuck-back-lever"
+   ],
+   "pose": "back-lever",
+   "risk": "medium",
+   "aka": null
+  },
+  {
+   "id": "adv-tuck-front-lever",
+   "name": "Advanced tuck front lever",
+   "tier": 4,
+   "prereqs": [
+    "tuck-front-lever"
+   ],
+   "pose": "adv-tuck-front-lever",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "straddle-front-lever",
+   "name": "Straddle front lever",
+   "tier": 5,
+   "prereqs": [
+    "adv-tuck-front-lever"
+   ],
+   "pose": "front-lever",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "front-lever",
+   "name": "Front lever",
+   "tier": 6,
+   "prereqs": [
+    "straddle-front-lever"
+   ],
+   "pose": "front-lever",
+   "risk": null,
+   "aka": null
+  }
+ ],
+ "evidence": {
+  "skin-the-cat": [
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "qLBPPf9x3GU",
+     "title": "If you can do pull-ups, you can do back lever",
+     "kind": "progression"
+    },
+    "notes": "Nine-step ladder; each step gates the next. Tip that deep sleep drives adaptation (sponsor segment).",
+    "skill": "Skin the Cat",
+    "steps": [
+     {
+      "name": "Skin the cat",
+      "how": "Hang with straight arms, tuck knees to chest and roll backwards through the arms to the other side, then reverse. Stay tucked, arms straight, like a backward somersault on the bar.",
+      "target": "5 smooth reps",
+      "t": "01:07"
+     }
+    ],
+    "cues": [
+     "arms stay straight",
+     "stay tucked"
+    ],
+    "faults": [
+     {
+      "fault": "cannot do the full range",
+      "why": "shoulder mobility/strength limit",
+      "fix": [
+       "practise partial range; partial still counts as progress"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "rear deltoids",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "10 pull-ups"
+    ],
+    "safety": [
+     "shoulders feel it a lot; go gently"
+    ],
+    "equipment": [
+     "bar"
+    ]
+   }
+  ],
+  "tuck-back-lever": [
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "qLBPPf9x3GU",
+     "title": "If you can do pull-ups, you can do back lever",
+     "kind": "progression"
+    },
+    "notes": "Nine-step ladder; each step gates the next. Tip that deep sleep drives adaptation (sponsor segment).",
+    "skill": "Tuck Back Lever",
+    "steps": [
+     {
+      "name": "Tucked back lever hold",
+      "how": "From the skin-the-cat tuck, hold horizontally under the bar with knees at chest and arms straight. Keep the core locked so hips do not drop.",
+      "target": "15-20 s",
+      "t": "02:15"
+     }
+    ],
+    "cues": [
+     "body as a tight ball",
+     "core locked, hips up"
+    ],
+    "faults": [
+     {
+      "fault": "hips drop",
+      "why": "core not holding",
+      "fix": [
+       "lock the core and stay tucked tight"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "rectus abdominis",
+     "biceps"
+    ],
+    "exercises": [
+     {
+      "name": "Straddle open-close from tuck",
+      "dose": "8 slow transitions",
+      "purpose": "core control while legs move without losing horizontal"
+     }
+    ],
+    "prerequisites": [
+     "5 skin the cats"
+    ],
+    "safety": [
+     "elbows may burn at first"
+    ],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "qLBPPf9x3GU",
+     "title": "If you can do pull-ups, you can do back lever",
+     "kind": "progression"
+    },
+    "notes": "Nine-step ladder; each step gates the next. Tip that deep sleep drives adaptation (sponsor segment).",
+    "skill": "Advanced Tuck Back Lever",
+    "steps": [
+     {
+      "name": "Advanced tuck hold",
+      "how": "Like the tuck but body longer, knees near 90 degrees instead of pulled all the way in.",
+      "target": "10-15 s",
+      "t": "03:25"
+     }
+    ],
+    "cues": [
+     "keep core engaged"
+    ],
+    "faults": [],
+    "muscles": [
+     "lats",
+     "rectus abdominis",
+     "lower back"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "8 smooth open-close straddle transitions"
+    ],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   }
+  ],
+  "tuck-front-lever": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "yR8ZH50DTv8",
+     "title": "Stronger Abs - Fix Your Tucked Lever",
+     "kind": "tips"
+    },
+    "notes": "Creator calls it the tucked lever but the movement shown is a hanging tuck front lever on a barbell rack bar. He names the lats, core, arms and forearms (for grip). Second half is a promo for his own programme, ignored. Wall walk is described in speech; contact sheet shows only a talking head and a single hang frame, so the stretch visuals were not verified.",
+    "skill": "Tuck Front Lever",
+    "steps": [
+     {
+      "name": "Set the shoulder girdle before hanging",
+      "how": "At the bar, press the shoulders down, tense the lats, tense the chest and bring the arms forward (which also fires the serratus anterior), then grab the bar and keep that tension instead of relaxing into a loose dead hang.",
+      "target": null,
+      "t": "00:47"
+     },
+     {
+      "name": "Overhand grip, shoulder width or a bit wider",
+      "how": "Take an overhand grip about shoulder width or slightly wider.",
+      "target": null,
+      "t": "03:47"
+     },
+     {
+      "name": "Start from the tucked L hang",
+      "how": "Hang with the knees pulled up to roughly 45 degrees, which is the base for the tuck lever.",
+      "target": null,
+      "t": "02:30"
+     },
+     {
+      "name": "Pull with lats and chest to lift the body",
+      "how": "From the tucked L hang, pull the lats and slightly the chest, lifting the body while keeping the abs very tight, until the knees sit at about elbow height.",
+      "target": null,
+      "t": "04:08"
+     }
+    ],
+    "cues": [
+     "Shoulders down, lats on, chest on before grabbing the bar",
+     "Do not hang relaxed",
+     "Keep the abs very tight",
+     "Knees about level with the elbows at the top"
+    ],
+    "faults": [
+     {
+      "fault": "Cannot get into the tuck lever",
+      "why": "Hanging relaxed with loose shoulders, so the body is not activated",
+      "fix": [
+       "Pre-tense shoulders down, lats, chest and serratus before gripping",
+       "Start from a tucked L hang"
+      ]
+     },
+     {
+      "fault": "Cannot hold the position",
+      "why": "Weak core",
+      "fix": [
+       "Tucked L hang with knees to about 45 degrees",
+       "Walk the feet up a wall into the tuck lever using a portable bar placed close to the wall"
+      ]
+     },
+     {
+      "fault": "Tight, cramped feeling when tucking",
+      "why": "Limited hip extensor flexibility",
+      "fix": [
+       "Stretch the hamstrings",
+       "Stretch the glutes"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "pecs",
+     "serratus anterior",
+     "rectus abdominis",
+     "forearms",
+     "rear deltoids"
+    ],
+    "exercises": [
+     {
+      "name": "Tucked L hang",
+      "dose": null,
+      "purpose": "core strength prerequisite for the tuck lever"
+     },
+     {
+      "name": "Wall walk into tuck lever",
+      "dose": null,
+      "purpose": "get into the position with foot assistance from the wall"
+     },
+     {
+      "name": "Hamstring stretch",
+      "dose": null,
+      "purpose": "allow the legs to tuck closer to the abs"
+     },
+     {
+      "name": "Glute stretch",
+      "dose": null,
+      "purpose": "allow the legs to tuck closer to the abs"
+     }
+    ],
+    "prerequisites": [
+     "Tucked L hang"
+    ],
+    "safety": [],
+    "equipment": [
+     "bar",
+     "wall"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "5lE8-EAC4mU",
+     "title": "How to do a front lever",
+     "kind": "progression"
+    },
+    "notes": "Six stages, each with a numerical gate; the recurring check is hip height. Follow-up planche video is suggested.",
+    "skill": "Tuck Front Lever",
+    "steps": [
+     {
+      "name": "Toes to bar",
+      "how": "Hang and bring toes to the bar slowly with no swing to teach the hips to fold and the head to tolerate going past horizontal.",
+      "target": "10 controlled reps",
+      "t": "01:39"
+     },
+     {
+      "name": "Tuck front lever",
+      "how": "Knees to chest, body horizontal face up, arms straight, back flat and level.",
+      "target": "20 s with level back",
+      "t": "02:29"
+     }
+    ],
+    "cues": [
+     "pretend a broom handle lies across the back; it should stay level",
+     "straight arms, otherwise it is a row",
+     "film from the side"
+    ],
+    "faults": [
+     {
+      "fault": "curling into a ball with hips below shoulders",
+      "why": "looks like a tuck lever but the back is not level",
+      "fix": [
+       "check hips level with shoulders on side video",
+       "only count holds with a flat back"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "rectus abdominis",
+     "rear deltoids"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "Active Hang"
+    ],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "Gm8zi8iz2EM",
+     "title": "5 underrated workouts for a strong back",
+     "kind": "tips"
+    },
+    "notes": "Beginners: superman holds and rows. Advanced: front lever. Posture is attributed to weak back and not stretching.",
+    "skill": "Tuck Front Lever",
+    "steps": [
+     {
+      "name": "Tuck hold",
+      "how": "Hang, tuck knees, lift body horizontal with locked arms, lats engaged, ribs tucked.",
+      "target": "10 s",
+      "t": "04:50"
+     },
+     {
+      "name": "Front lever raise",
+      "how": "From a dead hang slowly lift into the lever shape; partial raises are fine, no kipping.",
+      "target": null,
+      "t": "05:35"
+     },
+     {
+      "name": "Eccentric lowering",
+      "how": "Start at top and lower slowly if you cannot raise.",
+      "target": "5 s minimum, 3 reps",
+      "t": "06:01"
+     }
+    ],
+    "cues": [
+     "no banana back",
+     "no swinging"
+    ],
+    "faults": [],
+    "muscles": [
+     "lats",
+     "rectus abdominis",
+     "biceps"
+    ],
+    "exercises": [
+     {
+      "name": "Banded rows (hinge, pull elbows to hips)",
+      "dose": "3x12-15",
+      "purpose": "rhomboids and rear delts"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar",
+     "band"
+    ]
+   }
+  ],
+  "back-lever": [
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "qLBPPf9x3GU",
+     "title": "If you can do pull-ups, you can do back lever",
+     "kind": "progression"
+    },
+    "notes": "Nine-step ladder; each step gates the next. Tip that deep sleep drives adaptation (sponsor segment).",
+    "skill": "Straddle Back Lever",
+    "steps": [
+     {
+      "name": "Straddle negatives",
+      "how": "From tuck, extend legs wide and lower as slowly as possible into the straddle back lever; at least 5 s each, then drop to tuck or come down.",
+      "target": "6 negatives, 5 s+ each",
+      "t": "04:36"
+     },
+     {
+      "name": "Straddle back lever hold",
+      "how": "Legs wide, body straight and horizontal, arms locked; do not let hips sag or shoulders roll forward.",
+      "target": "10 s",
+      "t": "05:25"
+     }
+    ],
+    "cues": [
+     "body straight",
+     "arms locked"
+    ],
+    "faults": [
+     {
+      "fault": "hips sag, shoulders roll forward",
+      "why": "posterior chain not strong enough yet",
+      "fix": [
+       "more straddle negatives with slow lowering"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "glutes",
+     "lower back",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "10-15 s advanced tuck"
+    ],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "qLBPPf9x3GU",
+     "title": "If you can do pull-ups, you can do back lever",
+     "kind": "progression"
+    },
+    "notes": "Nine-step ladder; each step gates the next. Tip that deep sleep drives adaptation (sponsor segment).",
+    "skill": "Back Lever",
+    "steps": [
+     {
+      "name": "Full back lever negatives",
+      "how": "From the straddle, bring legs together into a straight line and lower slowly into the full position.",
+      "target": "5 controlled negatives",
+      "t": "05:49"
+     },
+     {
+      "name": "Full back lever hold",
+      "how": "Body straight and horizontal, legs together, arms locked. First hold may be only a second or two.",
+      "target": "first hold 1-2 s",
+      "t": "06:11"
+     }
+    ],
+    "cues": [
+     "lats pulling, core braced, glutes on"
+    ],
+    "faults": [],
+    "muscles": [
+     "lats",
+     "glutes",
+     "rectus abdominis",
+     "lower back"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "10 s straddle back lever"
+    ],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "p1SiwZ8qzPE",
+     "title": "6 killer moves to get a solid back",
+     "kind": "tips"
+    },
+    "notes": "Short list: front lever, chin-ups, ring rows, band rows (band under feet, elbows close), pull-ups, back lever. No sets or standards given.",
+    "skill": "Back Lever",
+    "steps": [
+     {
+      "name": "Back lever",
+      "how": "Advanced move for back strength and stability; takes time.",
+      "target": null,
+      "t": "01:35"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "lats",
+     "front deltoids",
+     "biceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar",
+     "rings"
+    ]
+   }
+  ],
+  "adv-tuck-front-lever": [
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "5lE8-EAC4mU",
+     "title": "How to do a front lever",
+     "kind": "progression"
+    },
+    "notes": "Six stages, each with a numerical gate; the recurring check is hip height. Follow-up planche video is suggested.",
+    "skill": "Advanced Tuck Front Lever",
+    "steps": [
+     {
+      "name": "Open hips",
+      "how": "Move knees away from chest until thighs and torso make a right angle, knees still bent, back flat.",
+      "target": "15 s",
+      "t": "03:18"
+     }
+    ],
+    "cues": [
+     "every stage is the same shape with more weight further from the bar"
+    ],
+    "faults": [
+     {
+      "fault": "hips drop to extend the hold",
+      "why": "changing the shape to make it easier",
+      "fix": [
+       "do not count the hold if hips fall below shoulders"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "Tuck Front Lever"
+    ],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   }
+  ],
+  "straddle-front-lever": [
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "5lE8-EAC4mU",
+     "title": "How to do a front lever",
+     "kind": "progression"
+    },
+    "notes": "Six stages, each with a numerical gate; the recurring check is hip height. Follow-up planche video is suggested.",
+    "skill": "Straddle Front Lever",
+    "steps": [
+     {
+      "name": "One leg extended",
+      "how": "Extend one leg, other knee tucked, hips level with shoulders; alternative is both legs straight and spread as wide as possible.",
+      "target": "10 s per side one-leg, or 8 s straddle",
+      "t": "04:53"
+     }
+    ],
+    "cues": [
+     "judge hips not the leg",
+     "breathe, do not hold the breath",
+     "choose whichever variant you can hold honestly"
+    ],
+    "faults": [
+     {
+      "fault": "hips sink while the leg looks great",
+      "why": "body shortened so it feels easier",
+      "fix": [
+       "hips must stay level with shoulders or the hold does not count"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "Advanced Tuck Front Lever"
+    ],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   }
+  ],
+  "front-lever": [
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "yt",
+     "id": "tgGAhFAPKkU",
+     "title": "Answering YOUR Questions (About ME and CALISTHENICS)",
+     "kind": "tips"
+    },
+    "notes": "He trains about 3 hours a day at low intensity with high volume rather than going to failure; his heavy weighted work was 3 sets of 3 reps. For hypertrophy he suggests 10-15 reps per set close to limit, each muscle group twice per week, and enough protein and recovery. Weighted work is safe at any age if form is strict, reps are 10+, and load rises in small steps. He mostly drifted away from the planche after a 15 s tuck planche, then got stuck on advanced tuck. Starting advice: first decide what you want to achieve, then find the progressions. Training plans should be specific to goals.",
+    "skill": "Front Lever",
+    "steps": [],
+    "cues": [
+     "straight-arm skill, so weighted pull-ups transfer only loosely"
+    ],
+    "faults": [],
+    "muscles": [
+     "lats"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "pull-up with about half bodyweight added is a good strength base"
+    ],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "p1SiwZ8qzPE",
+     "title": "6 killer moves to get a solid back",
+     "kind": "tips"
+    },
+    "notes": "Short list: front lever, chin-ups, ring rows, band rows (band under feet, elbows close), pull-ups, back lever. No sets or standards given.",
+    "skill": "Front Lever",
+    "steps": [
+     {
+      "name": "Front lever hold",
+      "how": "Hang from a bar and lift the body parallel to the ground; short holds are fine at first.",
+      "target": null,
+      "t": "00:00"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "lats",
+     "rear deltoids",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "5lE8-EAC4mU",
+     "title": "How to do a front lever",
+     "kind": "progression"
+    },
+    "notes": "Six stages, each with a numerical gate; the recurring check is hip height. Follow-up planche video is suggested.",
+    "skill": "Front Lever",
+    "steps": [
+     {
+      "name": "Legs together, straight",
+      "how": "One straight line shoulders to toes; the number shrinks on purpose, aim for one honest second then two.",
+      "target": "1-2 s",
+      "t": "06:23"
+     }
+    ],
+    "cues": [
+     "a clean second beats five seconds of a banana shape"
+    ],
+    "faults": [
+     {
+      "fault": "training abs endlessly for a back skill",
+      "why": "the lever lives in the back",
+      "fix": [
+       "train back and rows"
+      ]
+     },
+     {
+      "fault": "squeezing shoulder blades together",
+      "why": "position needs downward depression",
+      "fix": [
+       "pull the blades toward the back pockets"
+      ]
+     },
+     {
+      "fault": "chasing longer holds instead of the next stage",
+      "why": "holds only build strength at that angle (study: 12% at trained angle vs 5% 30 degrees away)",
+      "fix": [
+       "move to the next stage once the gate is met"
+      ]
+     },
+     {
+      "fault": "elbow ache without cause",
+      "why": "tendons adapt slower than muscles",
+      "fix": [
+       "hold your stage a while and let tendons catch up"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "rear deltoids",
+     "rectus abdominis",
+     "lower back"
+    ],
+    "exercises": [
+     {
+      "name": "Front lever raises",
+      "dose": null,
+      "purpose": "turns a hold into owned strength"
+     },
+     {
+      "name": "Negatives",
+      "dose": null,
+      "purpose": "slow lowering from the top, cheapest strength"
+     },
+     {
+      "name": "Rows under a bar",
+      "dose": null,
+      "purpose": "back strength to hold the line"
+     },
+     {
+      "name": "Band around the waist",
+      "dose": null,
+      "purpose": "assist without taking load off the trained part (not around the feet)"
+     }
+    ],
+    "prerequisites": [
+     "Straddle Front Lever"
+    ],
+    "safety": [],
+    "equipment": [
+     "bar",
+     "band"
+    ]
+   }
+  ]
+ }
+}

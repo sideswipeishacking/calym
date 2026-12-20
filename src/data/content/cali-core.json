@@ -1,0 +1,863 @@
+{
+  "plank": {
+    "summary": "A straight-body hold on the forearms, plus its sideways version on one forearm. It teaches you to brace the trunk as one rigid piece, the same tension push-ups, handstands and levers need.",
+    "aka": ["Front plank", "Side bridge"],
+    "equipment": ["none", "floor-mat"],
+    "muscles": { "primary": ["abs", "deep-core", "obliques"], "secondary": ["glutes", "serratus", "front-delts", "quads"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "plank/1",
+        "name": "Knee forearm plank",
+        "how": "Forearms on the floor with the elbows under the shoulders, knees down, hips in line between knees and shoulders. Squeeze the glutes, pull the ribs down and press the floor away.",
+        "benchmark": { "kind": "hold", "target": 30, "sets": 3, "from": "calym" },
+        "pose": "plank"
+      },
+      {
+        "id": "plank/2",
+        "name": "Forearm plank",
+        "how": "Same setup on the toes: one straight line from head to heels, neck long, eyes on the floor just ahead of the hands. Push the forearms down and slightly forward so the upper back stays full.",
+        "benchmark": { "kind": "hold", "target": 30, "sets": 3, "from": "creator", "note": "film one set from the side to check the hips" },
+        "pose": "plank"
+      },
+      {
+        "id": "plank/3",
+        "name": "Hollow plank",
+        "how": "Tuck the tailbone under so the lower back flattens, keep the ribs pulled down and the glutes hard. If a partner lays two fingers on your lower back, they should not sink into a dip.",
+        "benchmark": { "kind": "hold", "target": 30, "sets": 3, "from": "creator" },
+        "pose": "plank"
+      },
+      {
+        "id": "plank/4",
+        "name": "Side plank",
+        "how": "Lie on one side with the elbow under the shoulder and the feet stacked, then lift the hips until ankles, hips and shoulders form one line. Keep the top hip stacked over the bottom one; stagger the feet if you wobble.",
+        "benchmark": { "kind": "hold", "target": 30, "sets": 1, "perSide": true, "from": "creator" },
+        "pose": "plank"
+      },
+      {
+        "id": "plank/5",
+        "name": "Side plank hip dips",
+        "how": "From the side plank, lower the hip a few centimetres and lift it back to the line, slowly and without jerking, for the whole set.",
+        "benchmark": { "kind": "hold", "target": 45, "sets": 1, "perSide": true, "from": "creator", "note": "slow dips for the whole time" },
+        "pose": "plank"
+      },
+      {
+        "id": "plank/6",
+        "name": "Plank benchmark: one-minute hollow plank",
+        "how": "Hold the hollow plank for a full minute without the hips sagging or piking. Once that is easy, make it harder by lifting one foot or putting a plate on your back rather than holding longer.",
+        "benchmark": { "kind": "hold", "target": 60, "sets": 1, "from": "creator" },
+        "pose": "plank"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My hips sag and my lower back arches",
+        "cause": "The abs and glutes stop resisting gravity, and the shape often breaks before you feel tired, so you don't notice it happening.",
+        "step": "plank/2",
+        "fixes": [
+          { "name": "Film from the side", "dose": "Every set for a week", "why": "Shows the moment the hips drop so you can end the set there." },
+          { "name": "Timer re-brace", "dose": "Reset the tilt on a beep every 10 s", "why": "Catches the slow fade before it becomes a sag." },
+          { "name": "Knee forearm plank", "dose": "3x30 s", "why": "A shorter lever lets you hold the right shape while strength catches up." }
+        ]
+      },
+      {
+        "problem": "My hips pike up high",
+        "cause": "Raising the hips shortens the lever and makes the hold feel easier, so the body drifts there when the abs tire.",
+        "step": "plank/2",
+        "fixes": [
+          { "name": "Mirror or side camera", "dose": "Every set", "why": "A pike is hard to feel but easy to see." },
+          { "name": "Glute squeeze reset", "dose": "Squeeze for 3 s every 10 s of the hold", "why": "Tight glutes pull the hips back into line." }
+        ]
+      },
+      {
+        "problem": "My shoulders creep up toward my ears",
+        "cause": "The muscles that hold the shoulder blades down and apart are undertrained, often from long hours at a desk, so you sink between the shoulders.",
+        "step": "plank/2",
+        "fixes": [
+          { "name": "Scapular plank push-up", "dose": "2x10", "why": "Teaches you to push the floor away and spread the shoulder blades." },
+          { "name": "Long neck, forearms forward", "dose": "Every set", "why": "Driving the forearms slightly forward and reaching the head long keeps the shoulders out of the ears." }
+        ]
+      },
+      {
+        "problem": "I hold my breath and start shaking",
+        "cause": "Bracing by holding the breath spikes tension for a few seconds, then it collapses.",
+        "step": "plank/3",
+        "fixes": [
+          { "name": "Breathe behind the brace", "dose": "Short nasal breaths, every set", "why": "Keeps the abs tight while you still get air." },
+          { "name": "Short clusters", "dose": "6x10 s with 10 s rest", "why": "Practises the right tension without the panic of a long hold." }
+        ]
+      },
+      {
+        "problem": "My hip drops or I wobble in the side plank",
+        "cause": "The obliques can't yet hold the trunk sideways, or you stacked the feet before you could balance it.",
+        "step": "plank/4",
+        "fixes": [
+          { "name": "Staggered-feet side plank", "dose": "2x20 s per side", "why": "A wider base removes the wobble so the obliques can do their job." },
+          { "name": "Knee side plank", "dose": "2x30 s per side", "why": "A shorter lever while the obliques catch up." },
+          { "name": "Slow hip dips", "dose": "2x10 per side", "why": "Small controlled reps build the strength to hold the line." }
+        ]
+      },
+      {
+        "problem": "The front of my hips feels tight after long holds",
+        "cause": "Lots of sitting plus a long static hold leaves the hip flexors short and stiff.",
+        "step": "plank/6",
+        "fixes": [
+          { "name": "Kneeling hip flexor stretch", "dose": "30 s per side after each set", "why": "Opens the front of the hip again before the next set." }
+        ]
+      },
+      {
+        "problem": "Planks feel easy but I've stopped improving",
+        "cause": "Adding more and more time mostly trains patience and endurance, not more trunk strength.",
+        "step": "plank/6",
+        "fixes": [
+          { "name": "Single-leg hollow plank", "dose": "3x20 s per side", "why": "Lifting a foot adds load without adding time." },
+          { "name": "Weighted plank", "dose": "3x30 s with a light plate on the upper back", "why": "More load, same short hold." },
+          { "name": "Ab-wheel rollout from the knees", "dose": "3x8", "why": "A harder anti-extension drill that keeps progressing." },
+          { "name": "Reach plank", "dose": "3 sets of 10-20 s per side", "why": "Lifting one arm and the opposite leg takes away two supports, so the trunk has to pass force from the legs to the arms instead of just enduring." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Dead bug", "dose": "3x8 per side", "muscles": ["abs", "deep-core"], "why": "Trains the flat-back pelvis position while the arms and legs move." },
+      { "name": "Glute bridge hold", "dose": "3x30 s", "muscles": ["glutes", "hamstrings"], "why": "Strong glutes keep the tailbone tucked in the hollow plank." },
+      { "name": "Scapular push-up", "dose": "3x10", "muscles": ["serratus", "front-delts"], "why": "Builds the push-away that keeps the upper back full." },
+      { "name": "Superman hold", "dose": "3x20 s", "muscles": ["lower-back", "glutes"], "why": "Balances all the front-of-body work with the back of the trunk." },
+      { "name": "Ab-wheel rollout from the knees", "dose": "3x8", "muscles": ["abs", "lats", "deep-core"], "why": "One of the strongest anti-extension drills once planks get easy." },
+      { "name": "Reach plank with elbow-to-knee", "dose": "3x10 per side", "muscles": ["abs", "obliques", "deep-core", "glutes"], "why": "From a forearm plank, lift the opposite arm and leg, then draw that elbow to that knee and reach out again without the hips rocking." }
+    ],
+    "cues": [
+      "One straight line from head to heels",
+      "Glutes tight, ribs pulled down",
+      "Push the floor away and slightly forward",
+      "Brace the stomach as if someone is about to hit it",
+      "Long neck, eyes just ahead of the hands",
+      "Harder, not longer: lift a foot before you add time"
+    ],
+    "safety": [
+      "End the set when the hips sag; holding a broken shape loads the lower back.",
+      "Sharp or lasting back pain means stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "yellowdude", "platform": "yt", "id": "lg6sbVg159k", "title": "I did plank for 30 days... here's what happened", "t": "00:23" },
+      { "creator": "yellowdude", "platform": "yt", "id": "ygHqLVPANns", "title": "I dare you to do these 3 boring exercises for 30 days", "t": "00:47" },
+      { "creator": "yellowdude", "platform": "yt", "id": "4r5jO5pohbs", "title": "Get 6-pack abs faster with this simple morning routine", "t": "03:39" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "Q8ojpfD5oOM", "title": "Low Body Fat But Still No Abs? | Best Exercises For 6-Pack Bulge" },
+      { "creator": "yellowdude", "platform": "yt", "id": "rCaaWX-V62E", "title": "Your core needs these exercises", "t": "00:00" },
+      { "creator": "yellowdude", "platform": "yt", "id": "0giOagHj2WM", "title": "I trained abs for 90 days using only calisthenics, here's what worked" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "dnwAj_qh2bg", "title": "Better at Everything / 5 Epic Bodyweight Only Exercises to Become a Weapon", "t": "00:23" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "YojVLZ-_AcQ", "title": "Abs Workout In Only 5 Minutes / Follow Along In Home ASAP", "t": "01:21" }
+    ]
+  },
+
+  "hollow-body": {
+    "summary": "On your back with the lower back pressed flat and shoulders and legs lifted (hollow), and the mirror shape face down (arch). Together they build the midline control that handstands, levers, L-sits and flips all rely on.",
+    "aka": ["Hollow hold", "Superman hold"],
+    "equipment": ["floor-mat"],
+    "muscles": { "primary": ["abs", "deep-core"], "secondary": ["hip-flexors", "obliques", "lower-back", "glutes"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "hollow-body/1",
+        "name": "Tuck hollow",
+        "how": "Lie on your back, tilt the pelvis so the lower back presses into the floor, and lift the shoulder blades a few centimetres. Bend the knees and lift the feet so the shins float.",
+        "benchmark": { "kind": "hold", "target": 20, "sets": 3, "from": "creator", "note": "lower back stays flat the whole time" },
+        "pose": "hollow"
+      },
+      {
+        "id": "hollow-body/2",
+        "name": "Lying leg hold",
+        "how": "Hands flat under the hips, legs straight and together, toes pointed. Lift the heels just off the floor and keep them there without letting them touch down.",
+        "benchmark": { "kind": "hold", "target": 30, "sets": 3, "from": "creator" },
+        "pose": "hollow"
+      },
+      {
+        "id": "hollow-body/3",
+        "name": "Arch hold",
+        "how": "Lie face down with arms and legs straight. Lift the chest, arms and thighs together, squeeze the glutes, and keep the neck long with your eyes on the floor.",
+        "benchmark": { "kind": "hold", "target": 30, "sets": 3, "from": "creator" }
+      },
+      {
+        "id": "hollow-body/4",
+        "name": "Straight-leg hollow",
+        "how": "From the tuck hollow, straighten the legs to about 45 degrees with the arms reaching toward the feet. Over the weeks lower the legs toward the floor, only as far as the back stays flat.",
+        "benchmark": { "kind": "hold", "target": 30, "sets": 3, "from": "creator" },
+        "pose": "hollow"
+      },
+      {
+        "id": "hollow-body/5",
+        "name": "Full hollow, arms overhead",
+        "how": "Reach the arms past the ears with the biceps by the head while the legs stay low and straight. This is the full-length shape that carries over to handstands and levers.",
+        "benchmark": { "kind": "hold", "target": 30, "sets": 3, "from": "creator" },
+        "pose": "hollow"
+      },
+      {
+        "id": "hollow-body/6",
+        "name": "Hollow rocks and log rolls",
+        "how": "Once a 30 s full hollow is easy, rock forward and back without the shape changing; the whole body is the rocker. Add log rolls: roll from the hollow onto your stomach into the arch, and back again.",
+        "benchmark": { "kind": "reps", "target": 20, "sets": 2, "from": "calym", "note": "20 rocks, then 2 log rolls each way" },
+        "pose": "hollow"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My lower back lifts off the floor in the hollow",
+        "cause": "The legs are too low for your current strength, so the hip flexors tip the pelvis forward instead of the abs holding it down.",
+        "step": "hollow-body/4",
+        "fixes": [
+          { "name": "Raise the legs or bend the knees", "dose": "Until the back stays flat for the whole hold", "why": "A shorter lever lets the abs do the work." },
+          { "name": "Hand-under-back check", "dose": "Every set", "why": "If a hand slides easily under your lower back, shorten the lever." },
+          { "name": "Dead bug", "dose": "3x8 per side", "why": "Teaches the flat-back tilt while the limbs move." }
+        ]
+      },
+      {
+        "problem": "My neck aches during the hold",
+        "cause": "You are lifting with the head and cranking the chin to the chest instead of curling up from the upper abs.",
+        "step": "hollow-body/1",
+        "fixes": [
+          { "name": "Neutral neck", "dose": "Every set", "why": "Keep a fist's width between chin and chest and lift from the shoulder blades." },
+          { "name": "Shorter sets", "dose": "5x10 s", "why": "The neck tires first; short sets keep the shape clean while the abs catch up." }
+        ]
+      },
+      {
+        "problem": "My heels keep touching down near the end of the hold",
+        "cause": "The abs and hip flexors fatigue and the legs sink; at that point the set is already over.",
+        "step": "hollow-body/2",
+        "fixes": [
+          { "name": "Stop at the first touch", "dose": "Log only the clean time", "why": "Keeps the benchmark honest." },
+          { "name": "Leg flutters", "dose": "3x30 s", "why": "Builds endurance in the same low-leg position." }
+        ]
+      },
+      {
+        "problem": "My lower back pinches in the arch hold",
+        "cause": "You are craning the head up and bending only at the lower back instead of lifting along the whole body.",
+        "step": "hollow-body/3",
+        "fixes": [
+          { "name": "Eyes down, long neck", "dose": "Every set", "why": "A neutral head spreads the arch along the whole spine." },
+          { "name": "Lower lift, glutes on", "dose": "3x20 s", "why": "A small lift with hard glutes protects the lower back better than a high one." }
+        ]
+      },
+      {
+        "problem": "My shoulders drop back to the floor when I take my arms overhead",
+        "cause": "Arms overhead lengthen the lever, and tight lats pull the ribs open and the shoulders down.",
+        "step": "hollow-body/5",
+        "fixes": [
+          { "name": "Hands by the ears", "dose": "3x20 s", "why": "A halfway arm position before the full reach." },
+          { "name": "Overhead wall reach", "dose": "2x30 s", "why": "Opens the shoulders so the arms can go overhead without the ribs flaring." }
+        ]
+      },
+      {
+        "problem": "The shape breaks as soon as I start rocking",
+        "cause": "You start the rock by throwing the head or the legs, which bends the body and opens gaps.",
+        "step": "hollow-body/6",
+        "fixes": [
+          { "name": "Back to static holds", "dose": "3x30 s full hollow", "why": "Rocks only work once the static shape is solid." },
+          { "name": "Tiny rocks", "dose": "3x10 small rocks", "why": "A small range keeps the shape locked; grow the range later." }
+        ]
+      },
+      {
+        "problem": "I do lots of sit-ups but still can't hold a hollow",
+        "cause": "Sit-ups are mostly hip flexor work and keep folding the spine, so they don't train the flat-back tension the hollow needs.",
+        "fixes": [
+          { "name": "Swap sit-ups for hollow holds", "dose": "3x20-30 s", "why": "Works upper and lower abs together and scales by lever length." },
+          { "name": "Crucifix crunch", "dose": "3x10-15", "why": "Lie in a star shape and crunch hands toward heels with the head off the floor." }
+        ]
+      },
+      {
+        "problem": "My hollow is fine on the floor but disappears in push-ups and pull-ups",
+        "cause": "You don't brace before the rep, so the hips sag in push-ups or the body swings on the bar.",
+        "fixes": [
+          { "name": "Brace before every rep", "dose": "Every rep", "why": "Belly button in, glutes squeezed, then move." },
+          { "name": "Hollow hang", "dose": "3x20 s on a bar", "why": "Practises the same shape while hanging." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Dead bug", "dose": "3x8 per side", "muscles": ["abs", "deep-core"], "why": "Pelvis control while the arms and legs move." },
+      { "name": "Crucifix crunch", "dose": "3x10-15", "muscles": ["abs", "obliques"], "why": "Hits upper and lower abs with the head held off the floor." },
+      { "name": "Leg flutters", "dose": "3x30 s", "muscles": ["abs", "hip-flexors"], "why": "Endurance with the legs held low." },
+      { "name": "Glute bridge hold", "dose": "3x30 s", "muscles": ["glutes", "hamstrings"], "why": "Glutes help hold the tilt in the hollow and protect the back in the arch." }
+    ],
+    "cues": [
+      "Glue the lower back to the floor",
+      "Lift the shoulder blades, not the chin",
+      "Ribs down, belly button in",
+      "Glutes tight, legs together, toes pointed",
+      "Lower the legs only as far as the back stays flat",
+      "In the arch, eyes stay on the floor"
+    ],
+    "safety": [
+      "If your lower back hurts, raise the legs or bend the knees; if the pain stays, stop and get it checked.",
+      "Do rocks and log rolls on a mat to spare the spine."
+    ],
+    "sources": [
+      { "creator": "yellowdude", "platform": "yt", "id": "uieNOyIyYXo", "title": "The problem with sit-ups", "t": "03:02" },
+      { "creator": "yellowdude", "platform": "yt", "id": "4r5jO5pohbs", "title": "Get 6-pack abs faster with this simple morning routine", "t": "02:48" },
+      { "creator": "yellowdude", "platform": "yt", "id": "Gm8zi8iz2EM", "title": "5 underrated workouts for a strong back", "t": "01:11" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DbbGWvvMzJT", "title": "Simple five-exercise bodyweight circuit for beginners", "t": "00:09" },
+      { "creator": "yellowdude", "platform": "yt", "id": "rCaaWX-V62E", "title": "Your core needs these exercises", "t": "02:37" },
+      { "creator": "yellowdude", "platform": "yt", "id": "OiG62Hb9kF4", "title": "How this technique changes calisthenics", "t": "01:51" },
+      { "creator": "yellowdude", "platform": "yt", "id": "QRZ0QOAahHQ", "title": "I tried replacing these 5 gym machines with just calisthenics, here's what happened", "t": "04:36" },
+      { "creator": "yellowdude", "platform": "yt", "id": "0giOagHj2WM", "title": "I trained abs for 90 days using only calisthenics, here's what worked" }
+    ]
+  },
+
+  "tuck-lsit": {
+    "summary": "A hold on straight arms with the hips off the floor and the knees pulled to the chest. It builds the press-down shoulder strength and compression that the full L-sit, V-sit and presses to handstand grow from.",
+    "equipment": ["floor-mat", "parallettes"],
+    "muscles": { "primary": ["abs", "hip-flexors", "triceps"], "secondary": ["lats", "lower-traps", "front-delts", "serratus", "wrist-flexors"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "tuck-lsit/1",
+        "name": "Seated knee tucks",
+        "how": "Sit with the hands flat beside the hips. Lean back a little, pull both knees toward the chest so the feet leave the floor, pause, then set them down softly.",
+        "benchmark": { "kind": "reps", "target": 10, "sets": 3, "from": "creator" }
+      },
+      {
+        "id": "tuck-lsit/2",
+        "name": "Support lift-offs",
+        "how": "Hands on two stacks of books or on parallettes beside the hips. Lock the elbows and push the floor away so the hips rise while the heels stay down, hold briefly, then lower.",
+        "benchmark": { "kind": "reps", "target": 10, "sets": 3, "from": "creator", "note": "2 s pause at the top" },
+        "pose": "l-sit"
+      },
+      {
+        "id": "tuck-lsit/3",
+        "name": "One-foot tuck",
+        "how": "From the lifted support, pull one knee to the chest so that foot leaves the floor, hold, set it down and switch. Keep pushing down the whole time.",
+        "benchmark": { "kind": "hold", "target": 5, "sets": 3, "perSide": true, "from": "calym" },
+        "pose": "l-sit"
+      },
+      {
+        "id": "tuck-lsit/4",
+        "name": "Tuck L-sit on raised hands",
+        "how": "On books or parallettes, lift both knees together and hold with the hips off the floor. Start with 5 s holds and build to 15 s before you try straightening the legs.",
+        "benchmark": { "kind": "hold", "target": 15, "sets": 3, "from": "creator", "note": "on books or parallettes" },
+        "pose": "l-sit"
+      },
+      {
+        "id": "tuck-lsit/5",
+        "name": "Floor tuck L-sit",
+        "how": "Hands flat on the floor beside the hips, fingers forward or turned slightly out. Press down hard, lean the shoulders just ahead of the hands and lift the hips and feet together with the knees tight to the chest.",
+        "benchmark": { "kind": "hold", "target": 10, "sets": 3, "from": "creator", "note": "build toward 20 s" },
+        "pose": "l-sit"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "I can't lift my hips off the floor",
+        "cause": "The arms are bent or the shoulders are shrugged, so you aren't pushing down through straight arms; flat on the floor there is also very little room.",
+        "step": "tuck-lsit/2",
+        "fixes": [
+          { "name": "Stack books under the hands", "dose": "2-4 books high, take one away at a time as it gets easier", "why": "Extra height gives the hips and feet room to clear." },
+          { "name": "Support shrugs", "dose": "3x10 between two chairs or parallettes", "why": "Pushing the shoulders down away from the ears is the movement that lifts you." },
+          { "name": "Push as if to snap the handles", "dose": "Every rep", "why": "Pushing as hard as you can locks the shoulders and switches on the lats." }
+        ]
+      },
+      {
+        "problem": "My feet drag on the floor in the tuck",
+        "cause": "The knees aren't pulled high enough, usually because the abs and hip flexors are weak at short range or you are leaning back.",
+        "step": "tuck-lsit/4",
+        "fixes": [
+          { "name": "Seated knee tucks", "dose": "3x10", "why": "Trains pulling the knees in from a seated start." },
+          { "name": "Lying leg raises", "dose": "3x10", "why": "Builds hip flexor and lower ab strength." },
+          { "name": "Shoulders ahead of the hands", "dose": "Every hold", "why": "A slight forward lean tips the hips up and gives the feet room." }
+        ]
+      },
+      {
+        "problem": "My shoulders shrug up to my ears",
+        "cause": "The shoulder blades are passive, so you hang in the joint instead of pressing down.",
+        "step": "tuck-lsit/2",
+        "fixes": [
+          { "name": "Scapula push-ups", "dose": "2x10 in the warm-up", "why": "Wakes up the shoulder blade muscles before you load them." },
+          { "name": "Long neck", "dose": "Every hold", "why": "Reach the top of the head up while the hands push down." },
+          { "name": "Armpit squeeze", "dose": "Every hold", "why": "Squeezing the armpits in toward the ribs switches on the lats and keeps you from sinking between the shoulders." }
+        ]
+      },
+      {
+        "problem": "My elbows bend during the hold",
+        "cause": "The triceps aren't locking the arm, often because the hands sit too far back or the elbows point outward.",
+        "step": "tuck-lsit/2",
+        "fixes": [
+          { "name": "Straight-arm support hold", "dose": "3x20 s", "why": "Builds the locked-elbow strength the hold needs." },
+          { "name": "Elbow pits forward", "dose": "Every hold", "why": "Turning the inside of the elbows forward makes locking easier." }
+        ]
+      },
+      {
+        "problem": "I tip backwards onto my bottom",
+        "cause": "The hands are behind the hips, so your weight sits behind your support.",
+        "step": "tuck-lsit/3",
+        "fixes": [
+          { "name": "Hands beside the hips", "dose": "Check before every set", "why": "Your support has to be under your centre of mass." },
+          { "name": "Small forward lean", "dose": "Every hold", "why": "Shoulders just ahead of the hands balances the tuck." }
+        ]
+      },
+      {
+        "problem": "My hip flexors cramp",
+        "cause": "They are working at their shortest length while compression strength is still low.",
+        "step": "tuck-lsit/4",
+        "fixes": [
+          { "name": "Knees-to-chest stretch", "dose": "20-30 s between sets", "why": "Hugging the knees lets the cramped muscle relax before the next hold." },
+          { "name": "Shorter holds", "dose": "5x5 s instead of max holds", "why": "Builds time in the shape without pushing into cramps." }
+        ]
+      },
+      {
+        "problem": "My wrists hurt with my hands flat on the floor",
+        "cause": "Flat hands bend the wrist back under your bodyweight, which takes time to tolerate.",
+        "step": "tuck-lsit/5",
+        "fixes": [
+          { "name": "Use parallettes or books", "dose": "Until the floor version is pain-free", "why": "Gripping a handle keeps the wrist straighter and takes load off it." },
+          { "name": "Wrist prep routine", "dose": "About 2 minutes before every session", "why": "Warms the wrists before they carry your weight." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Hanging knee raises", "dose": "3x8", "muscles": ["abs", "hip-flexors", "forearms"], "why": "The same knee-to-chest pull with no floor to help." },
+      { "name": "Straight-arm support hold", "dose": "3x20 s", "muscles": ["triceps", "lower-traps", "lats"], "why": "Builds the press-down that lifts the hips." },
+      { "name": "Scapula push-up", "dose": "2x10", "muscles": ["serratus", "front-delts"], "why": "Shoulder blade control before every support hold." },
+      { "name": "Lying leg raises", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Hip flexor and lower ab strength for a higher tuck." },
+      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "The trunk tension that keeps the tuck tight." }
+    ],
+    "cues": [
+      "Push the floor away with locked arms",
+      "Shoulders down, neck long",
+      "Knees tight to the chest",
+      "Shoulders just ahead of the hands",
+      "Brace before you lift",
+      "Squeeze the armpits in toward your sides"
+    ],
+    "safety": [
+      "Warm up the wrists first, and use books or parallettes if flat hands hurt.",
+      "Sharp pain in the wrists, elbows or shoulders means stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "yellowdude", "platform": "yt", "id": "pMwUNj_l2wg", "title": "I thought it's a simplest calisthenics move (it's not)", "t": "01:32" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DguAWBYolhN", "title": "L-sit tutorial using stacked books", "t": "00:14" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "Q8ojpfD5oOM", "title": "Low Body Fat But Still No Abs? | Best Exercises For 6-Pack Bulge", "t": "01:34" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Dcd8RctMBxG", "title": "Rep-target ladder to the floor L-sit", "t": "00:00" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DZHQ9t-MSrn", "title": "Fingertip L-sit ladder from floor holds to fingertip push-ups", "t": "00:34" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DfB4XZKucO9", "title": "V-sit from books (part 3)", "t": "00:24" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Dfyyxy-Ik-w", "title": "Floor L-sit progression with leg raises and toe leans (day 8)", "t": "00:22" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DetLGDeOEji", "title": "L-sit, one-arm elbow lever and press to handstand (part 2)", "t": "00:12" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "g5MCo2Pzcqk", "title": "Don't Have a Pull-Up Bar? | Can't do Pull-Ups? | Instant Solution", "t": "03:26" },
+      { "creator": "yellowdude", "platform": "yt", "id": "tIcDLLBY160", "title": "Why every calisthenics athlete needs parallettes (and how to use them)", "t": "01:33" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DbbGWvvMzJT", "title": "Simple five-exercise bodyweight circuit for beginners" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "dnwAj_qh2bg", "title": "Better at Everything / 5 Epic Bodyweight Only Exercises to Become a Weapon", "t": "03:03" }
+    ]
+  },
+
+  "lsit": {
+    "summary": "Supported on locked arms with straight legs held level in front of you. Often listed among the first skills to learn, it still takes most people weeks of steady work, and it builds the compression and press-down strength behind the V-sit, dragon flag and press to handstand.",
+    "aka": ["L-hold"],
+    "equipment": ["parallettes", "floor-mat"],
+    "muscles": { "primary": ["abs", "hip-flexors", "triceps"], "secondary": ["quads", "lats", "lower-traps", "front-delts", "wrist-flexors"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "lsit/1",
+        "name": "Seated straight-leg lifts",
+        "how": "Sit with the legs straight and together and the hands pressed into the floor beside the hips. Lift both legs a few centimetres without bending the knees, hold a moment and lower.",
+        "benchmark": { "kind": "reps", "target": 8, "sets": 3, "from": "creator" }
+      },
+      {
+        "id": "lsit/2",
+        "name": "One-leg L-sit",
+        "how": "On books or parallettes, lift into a tuck L-sit, then straighten one leg forward while the other stays tucked. Switch legs within the set.",
+        "benchmark": { "kind": "hold", "target": 10, "sets": 3, "perSide": true, "from": "calym" },
+        "pose": "l-sit"
+      },
+      {
+        "id": "lsit/3",
+        "name": "L-sit on parallettes",
+        "how": "Straighten both legs together and hold them at hip height. The lever is twice as long as the tuck, so expect your hold time to drop at first.",
+        "benchmark": { "kind": "hold", "target": 10, "sets": 3, "from": "calym" },
+        "pose": "l-sit"
+      },
+      {
+        "id": "lsit/4",
+        "name": "Long parallette L-sit",
+        "how": "Keep adding a few seconds a week on the parallettes, or on tall book stacks, until you can hold the clean shape for half a minute.",
+        "benchmark": { "kind": "hold", "target": 30, "sets": 1, "from": "creator" },
+        "pose": "l-sit"
+      },
+      {
+        "id": "lsit/5",
+        "name": "Low-hands L-sit",
+        "how": "Take books off the stack until the hands are only slightly raised, and rebuild a clean hold at that height. Keep removing books as the hold comes back.",
+        "benchmark": { "kind": "hold", "target": 5, "sets": 3, "from": "creator" },
+        "pose": "l-sit"
+      },
+      {
+        "id": "lsit/6",
+        "name": "Floor L-sit",
+        "how": "Hands flat on the floor beside the hips. Press down hard, lean the shoulders just ahead of the hands and lift the hips and straight legs together; expect it to be shaky at first.",
+        "benchmark": { "kind": "hold", "target": 10, "sets": 1, "from": "creator" },
+        "pose": "l-sit"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "I can't lift my hips in the L-sit",
+        "cause": "On the floor there is almost no room: if the shoulders are shrugged, the arms soft or the legs not pulled up hard, the hips and heels stay down.",
+        "step": "lsit/6",
+        "fixes": [
+          { "name": "Low-hands L-sit", "dose": "3x5 s on a short stack of books", "why": "A little height gives clearance while you build the press." },
+          { "name": "Support shrugs", "dose": "3x10", "why": "Pushing the shoulders down is what raises the hips." },
+          { "name": "Shoulders ahead of the hands", "dose": "Every attempt", "why": "A small forward lean tips the hips up off the floor." }
+        ]
+      },
+      {
+        "problem": "My knees bend as soon as I straighten my legs",
+        "cause": "Hamstring flexibility or compression strength is lacking, so the legs can't be straight and high at the same time.",
+        "step": "lsit/3",
+        "fixes": [
+          { "name": "One-leg L-sit", "dose": "3x10 s per side", "why": "Builds the straight-leg hold one leg at a time." },
+          { "name": "Sit-and-reach stretch", "dose": "2x30 s after training", "why": "Longer hamstrings make straight legs cheaper to hold." },
+          { "name": "Seated straight-leg lifts", "dose": "3x8", "why": "Trains lifting straight legs from a seated start." }
+        ]
+      },
+      {
+        "problem": "I'm stuck at 8 to 10 seconds with straight legs",
+        "cause": "At this point compression strength, not arm strength, is usually the limit.",
+        "step": "lsit/4",
+        "fixes": [
+          { "name": "Seated pike lifts", "dose": "3x10", "why": "Directly trains pulling straight legs up toward the body." },
+          { "name": "Cluster holds", "dose": "5x5 s with 20 s rest", "why": "More total time in the shape without grinding to failure." },
+          { "name": "Hands turned slightly in", "dose": "Every hold, once you can lift off briefly", "why": "With the hands angled in, the forearms press against your sides and part of your weight rests on the arms, so you stay up longer. That is a fair leverage aid; a foot left on the floor or a book under the hips is not, and builds nothing." }
+        ]
+      },
+      {
+        "problem": "My hip flexors cramp",
+        "cause": "Weak compression combined with tight hip flexors.",
+        "step": "lsit/3",
+        "fixes": [
+          { "name": "Knees-to-chest stretch", "dose": "20-30 s between sets", "why": "Lets the cramped muscle relax before the next hold." },
+          { "name": "Easy days between max holds", "dose": "At least one easy day after each max-hold day", "why": "Max holds every day overload the hip flexors." }
+        ]
+      },
+      {
+        "problem": "My shoulders burn more than my abs",
+        "cause": "The muscles that pull the shoulders down weren't warmed up, so they give out first.",
+        "step": "lsit/4",
+        "fixes": [
+          { "name": "Scapula push-ups", "dose": "A few easy sets in a 5-minute warm-up", "why": "Prepares the shoulder blades before the holds." },
+          { "name": "Straight-arm support hold", "dose": "3x20 s", "why": "Builds shoulders-down endurance." }
+        ]
+      },
+      {
+        "problem": "My legs sink below hip height",
+        "cause": "The hip flexors can't hold the legs near the end of their range yet, or you are sitting back behind the hands.",
+        "step": "lsit/3",
+        "fixes": [
+          { "name": "Higher parallettes", "dose": "Until the legs stay level for 10 s", "why": "Extra height makes holding the legs up easier while you build strength." },
+          { "name": "Hanging leg raises", "dose": "3x8", "why": "Strengthens lifting the legs with nothing underneath them." }
+        ]
+      },
+      {
+        "problem": "My lower back complains after L-sit sessions",
+        "cause": "When the form breaks you compensate by rounding and straining the lower back.",
+        "fixes": [
+          { "name": "Dead hang", "dose": "30 s after the session", "why": "Lets the spine lengthen and relax after compression work." },
+          { "name": "Stop at form break", "dose": "Every set", "why": "Ending the set when the legs drop removes the compensation." }
+        ]
+      },
+      {
+        "problem": "My wrists hurt in the floor L-sit",
+        "cause": "Flat hands put the wrists in deep extension under your whole bodyweight.",
+        "step": "lsit/6",
+        "fixes": [
+          { "name": "Parallettes", "dose": "For most of your L-sit volume", "why": "A gripped handle takes load off the wrists." },
+          { "name": "Wrist prep routine", "dose": "Before every session", "why": "Warms the wrists before floor holds." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Hanging leg raises", "dose": "3x8", "muscles": ["abs", "hip-flexors", "forearms"], "why": "Lifting the legs with no floor support." },
+      { "name": "Straight-arm support hold", "dose": "3x20 s", "muscles": ["triceps", "lower-traps", "lats"], "why": "Locked arms and depressed shoulders for longer holds." },
+      { "name": "Scapula push-up", "dose": "2x10", "muscles": ["serratus", "front-delts"], "why": "Shoulder blade warm-up before support work." },
+      { "name": "Mountain climbers", "dose": "30 s fast", "muscles": ["abs", "hip-flexors"], "why": "Quick knee drive as a finisher after the holds." },
+      { "name": "Elbow plank", "dose": "30-60 s", "muscles": ["abs", "deep-core"], "why": "Trunk stability in the same superset." },
+      { "name": "Dead hang", "dose": "30 s after the session", "muscles": ["forearms", "lats"], "why": "Decompresses the spine after compression work." }
+    ],
+    "cues": [
+      "Push down like you want to snap the parallettes",
+      "Lock the elbows and press the shoulders away from the ears",
+      "Knees locked, legs together, toes pointed",
+      "Brace before you lift",
+      "Shoulders slightly ahead of the hands"
+    ],
+    "safety": [
+      "Don't do max holds every day; leave easy days so the hip flexors recover.",
+      "Warm up the wrists before floor holds and switch to parallettes if they ache.",
+      "Sharp pain anywhere means stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "yellowdude", "platform": "yt", "id": "pMwUNj_l2wg", "title": "I thought it's a simplest calisthenics move (it's not)", "t": "04:21" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DguAWBYolhN", "title": "L-sit tutorial using stacked books", "t": "00:39" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Dcd8RctMBxG", "title": "Rep-target ladder to the floor L-sit", "t": "00:06" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "Q8ojpfD5oOM", "title": "Low Body Fat But Still No Abs? | Best Exercises For 6-Pack Bulge", "t": "01:58" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Dfyyxy-Ik-w", "title": "Floor L-sit progression with leg raises and toe leans (day 8)", "t": "00:22" },
+      { "creator": "yellowdude", "platform": "yt", "id": "tIcDLLBY160", "title": "Why every calisthenics athlete needs parallettes (and how to use them)", "t": "01:33" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DZHQ9t-MSrn", "title": "Fingertip L-sit ladder from floor holds to fingertip push-ups", "t": "00:21" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DetLGDeOEji", "title": "L-sit, one-arm elbow lever and press to handstand (part 2)", "t": "00:12" },
+      { "creator": "yellowdude", "platform": "yt", "id": "rCaaWX-V62E", "title": "Your core needs these exercises", "t": "00:23" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DcTVn2gMpaQ", "title": "Suggested order of the first ten calisthenics skills for beginners", "t": "00:09" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Dd9MDKgsQHx", "title": "Ranking of 22 calisthenics skills from beginner to elite", "t": "00:08" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DgUg16fotA5", "title": "Five skills ranked by looks versus actual difficulty" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "mAa1vY9fm3s", "title": "How To L-SIT Immediately All Day / Cheat Codes Everyone Falls For (for Insta fame)", "t": "00:19" }
+    ]
+  },
+
+  "dragon-flag": {
+    "summary": "Lying on a bench and gripping an anchor behind your head, you hold the body straight from shoulders to toes and lower it slowly toward the bench. It is one of the hardest anti-extension core exercises and teaches the abs, lats and glutes to work as one piece.",
+    "equipment": ["floor-mat", "low-bar"],
+    "muscles": { "primary": ["abs", "deep-core", "lats"], "secondary": ["glutes", "obliques", "hip-flexors", "triceps", "forearms"] },
+    "risk": "medium",
+    "steps": [
+      {
+        "id": "dragon-flag/1",
+        "name": "Anchored leg raises",
+        "how": "Lie on a bench or mat and grip something solid behind your head: a heavy bench, a post or a low bar. Raise straight legs to vertical and lower them slowly, keeping the lower back down the whole way.",
+        "benchmark": { "kind": "reps", "target": 10, "sets": 3, "from": "calym" },
+        "pose": "hollow"
+      },
+      {
+        "id": "dragon-flag/2",
+        "name": "Candlestick hold",
+        "how": "Pull on the anchor and roll up until the hips stack over the shoulders and the body points straight up. The weight rests on the upper back and shoulder blades, never on the neck.",
+        "benchmark": { "kind": "hold", "target": 15, "sets": 3, "from": "calym" }
+      },
+      {
+        "id": "dragon-flag/3",
+        "name": "Tuck dragon flag negatives",
+        "how": "From the candlestick, bend the knees but keep the hips open so the thighs stay in line with the trunk. Lower the whole piece in about five seconds until it is just above the bench.",
+        "benchmark": { "kind": "reps", "target": 5, "sets": 3, "from": "calym", "note": "5 s lowering" },
+        "pose": "hollow"
+      },
+      {
+        "id": "dragon-flag/4",
+        "name": "One-leg or straddle negatives",
+        "how": "Lower the same way with one leg straight and one tucked, or with both legs straight and spread wide. Each lengthens the lever one step at a time.",
+        "benchmark": { "kind": "reps", "target": 5, "sets": 3, "from": "calym", "note": "5 s lowering" },
+        "pose": "hollow"
+      },
+      {
+        "id": "dragon-flag/5",
+        "name": "Full dragon flag negatives",
+        "how": "Legs straight and together, glutes and legs squeezed, lower from vertical to just above the bench in about five seconds without bending at the hips.",
+        "benchmark": { "kind": "reps", "target": 5, "sets": 3, "from": "calym", "note": "5 s lowering" },
+        "pose": "hollow"
+      },
+      {
+        "id": "dragon-flag/6",
+        "name": "Dragon flag",
+        "how": "Lower under control, stop just above the bench, and lift back up to vertical with the body still straight from shoulders to toes.",
+        "benchmark": { "kind": "reps", "target": 5, "sets": 2, "from": "calym" },
+        "pose": "hollow"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My hips bend as I lower",
+        "cause": "The lever is longer than your abs and glutes can hold straight, so the body folds to make it easier.",
+        "step": "dragon-flag/5",
+        "fixes": [
+          { "name": "Tuck or straddle negatives", "dose": "3x5, 5 s down", "why": "A shorter lever lets you keep the hips straight." },
+          { "name": "Glute squeeze", "dose": "Every rep", "why": "Tight glutes lock the hips open." }
+        ]
+      },
+      {
+        "problem": "My lower back arches near the bottom",
+        "cause": "Anti-extension strength runs out where the lever is longest, just above the bench.",
+        "step": "dragon-flag/5",
+        "fixes": [
+          { "name": "Stop higher", "dose": "End each negative where the back starts to arch", "why": "Train only the range you can control." },
+          { "name": "Hollow body hold", "dose": "3x30 s", "why": "Builds the same ribs-down tension on the floor." },
+          { "name": "Ab-wheel rollout from the knees", "dose": "3x8", "why": "Another strong anti-extension drill that carries over." }
+        ]
+      },
+      {
+        "problem": "I feel it in my neck",
+        "cause": "You rolled too far onto the neck or are pushing the head into the bench.",
+        "step": "dragon-flag/2",
+        "fixes": [
+          { "name": "Upper-back contact", "dose": "Every rep", "why": "Keep the weight on the shoulder blades; the head rests, it doesn't push." },
+          { "name": "Pull the anchor toward your hips", "dose": "Every rep", "why": "Driving with the lats holds you up instead of the neck." }
+        ]
+      },
+      {
+        "problem": "I drop fast at the bottom",
+        "cause": "The lowest third is the weakest range, so the lowering speeds up there.",
+        "step": "dragon-flag/5",
+        "fixes": [
+          { "name": "Pause negatives", "dose": "3x3 with a 3 s pause halfway", "why": "Builds strength in the weak range." },
+          { "name": "Count out loud", "dose": "5 s per rep", "why": "Keeps the tempo honest." }
+        ]
+      },
+      {
+        "problem": "I can't lift back up from the bottom",
+        "cause": "Lifting is much harder than lowering; this is normal until the negatives are strong.",
+        "step": "dragon-flag/6",
+        "fixes": [
+          { "name": "Negatives only", "dose": "3x5 until they are slow all the way down", "why": "Strength from controlled lowering carries into the lift." },
+          { "name": "Tuck up, extend at the top", "dose": "3x5", "why": "Bend the knees to come up, straighten at vertical, then lower straight." }
+        ]
+      },
+      {
+        "problem": "My upper body slides or the anchor moves",
+        "cause": "The lats and grip aren't pinning you down, or the anchor isn't solid.",
+        "step": "dragon-flag/2",
+        "fixes": [
+          { "name": "Solid anchor", "dose": "Check before every session", "why": "Use a bench leg, post or heavy frame that cannot shift." },
+          { "name": "Straight-arm band pulldown", "dose": "3x12", "why": "Strengthens the lats that hold your upper body in place." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "The base shape of the whole movement." },
+      { "name": "Ab-wheel rollout from the knees", "dose": "3x8", "muscles": ["abs", "lats", "deep-core"], "why": "Anti-extension strength with the arms overhead." },
+      { "name": "Hanging leg raises", "dose": "3x8", "muscles": ["abs", "hip-flexors", "forearms"], "why": "Teaches controlling the pelvis while the legs move, without the lower back arching." },
+      { "name": "Straight-arm band pulldown", "dose": "3x12", "muscles": ["lats", "triceps"], "why": "Lat strength to pin you to the anchor." },
+      { "name": "Glute bridge hold", "dose": "3x30 s", "muscles": ["glutes", "hamstrings"], "why": "Glutes that keep the hips straight under load." }
+    ],
+    "cues": [
+      "Weight on the upper back, never the neck",
+      "Pull the anchor toward your hips",
+      "Glutes and legs tight, body in one piece",
+      "Lower slowly: five seconds",
+      "Only go as low as you can stay straight"
+    ],
+    "safety": [
+      "Use an anchor that cannot move or tip over.",
+      "Keep the load on the shoulder blades; never roll onto the neck.",
+      "End the set when the lower back arches; pain that stays means stop and get it checked.",
+      "Build up over weeks: tuck negatives before full ones."
+    ],
+    "sources": [
+      { "creator": "yellowdude", "platform": "yt", "id": "rCaaWX-V62E", "title": "Your core needs these exercises", "t": "00:23" },
+      { "creator": "yellowdude", "platform": "yt", "id": "0giOagHj2WM", "title": "I trained abs for 90 days using only calisthenics, here's what worked" }
+    ]
+  },
+
+  "vsit": {
+    "summary": "A support hold with the hips off the floor and straight legs raised well above horizontal, so the body forms a V. It needs deep compression, strong hip flexors and shoulders that push you up while leaning back, and it is ranked among the most advanced static core skills.",
+    "equipment": ["parallettes", "chair", "floor-mat"],
+    "muscles": { "primary": ["hip-flexors", "abs", "triceps"], "secondary": ["quads", "lats", "lower-traps", "rear-delts", "wrist-flexors"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "vsit/1",
+        "name": "Feet-supported V-sit",
+        "how": "Hands on books or parallettes about shoulder-width apart, fingers spread. Rest the heels on a stool or chair seat so the legs point upward, then push down hard and lift the hips.",
+        "benchmark": { "kind": "hold", "target": 15, "sets": 3, "from": "calym" },
+        "pose": "v-sit"
+      },
+      {
+        "id": "vsit/2",
+        "name": "One foot off the support",
+        "how": "In the supported position, lift one heel off the stool and hold that leg up on its own, then switch.",
+        "benchmark": { "kind": "hold", "target": 5, "sets": 3, "perSide": true, "from": "calym" },
+        "pose": "v-sit"
+      },
+      {
+        "id": "vsit/3",
+        "name": "Free V-sit on raised hands",
+        "how": "Lift both heels off the stool and hold the legs above it with nothing underneath. Stay tall through locked arms and keep the knees straight.",
+        "benchmark": { "kind": "hold", "target": 5, "sets": 3, "from": "calym" },
+        "pose": "v-sit"
+      },
+      {
+        "id": "vsit/4",
+        "name": "L-to-V raises",
+        "how": "From an L-sit on parallettes, pull the straight legs up as high as they go, pause, and lower back to the L without touching down.",
+        "benchmark": { "kind": "reps", "target": 5, "sets": 3, "from": "calym" },
+        "pose": "v-sit"
+      },
+      {
+        "id": "vsit/5",
+        "name": "V-sit",
+        "how": "Hold the legs at 45 degrees or higher with the hips off the floor, shoulders leaning back and arms locked. Parallettes count; the floor is the harder version.",
+        "benchmark": { "kind": "hold", "target": 10, "sets": 2, "from": "calym" },
+        "pose": "v-sit"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My legs drop back to an L as soon as they leave the stool",
+        "cause": "Compression strength at the top of the range is still weak; the hip flexors have to work at their very shortest length.",
+        "step": "vsit/3",
+        "fixes": [
+          { "name": "Seated pike lifts", "dose": "3x10", "why": "Builds the pull at the short end of the range." },
+          { "name": "Longer supported holds", "dose": "3x20 s with the heels on the stool", "why": "More time in the position before you take the support away." }
+        ]
+      },
+      {
+        "problem": "I can't get my hips forward of my hands",
+        "cause": "The V needs the shoulders to lean back and push while the hips travel forward; stiff shoulders or weak pushing keep you sitting back.",
+        "step": "vsit/4",
+        "fixes": [
+          { "name": "Rear support hold", "dose": "3x20 s", "why": "Hands behind you, hips up: trains pushing in this shoulder angle." },
+          { "name": "Shoulder extension stretch", "dose": "2x30 s", "why": "Opens the shoulder for the lean-back." }
+        ]
+      },
+      {
+        "problem": "My knees bend when my legs go higher",
+        "cause": "Hamstring length runs out before the legs reach the V.",
+        "step": "vsit/4",
+        "fixes": [
+          { "name": "Pike fold", "dose": "2x30 s after training", "why": "Longer hamstrings let the legs rise straight." },
+          { "name": "Slight straddle", "dose": "While you build range", "why": "Opening the legs a little eases the hamstring pull." }
+        ]
+      },
+      {
+        "problem": "My hip flexors cramp at the top",
+        "cause": "Holding the legs this high is the hardest position the hip flexors know.",
+        "step": "vsit/3",
+        "fixes": [
+          { "name": "Knees-to-chest stretch", "dose": "20-30 s between sets", "why": "Lets the cramped muscle relax before the next hold." },
+          { "name": "Short holds", "dose": "5x3 s", "why": "Builds time at the top without forcing a cramp." }
+        ]
+      },
+      {
+        "problem": "My arms bend or my shoulders shrug as I lean back",
+        "cause": "Leaning back moves more weight onto the shoulders, and once the elbows soften the hips drop.",
+        "step": "vsit/1",
+        "fixes": [
+          { "name": "Push first, then lift", "dose": "Every hold", "why": "Spread the fingers and press the floor away before the legs move." },
+          { "name": "Straight-arm support hold", "dose": "3x20 s", "why": "Builds locked-arm strength with the shoulders down." }
+        ]
+      },
+      {
+        "problem": "My wrists hurt as I lean back",
+        "cause": "Leaning back bends the wrists further under load.",
+        "step": "vsit/5",
+        "fixes": [
+          { "name": "Parallettes or books", "dose": "For most of your V-sit work", "why": "A raised grip reduces how far the wrists bend." },
+          { "name": "Wrist prep routine", "dose": "Before every session", "why": "Warms the wrists before they take your weight." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Seated pike lifts", "dose": "3x10", "muscles": ["hip-flexors", "abs"], "why": "Compression strength at short range." },
+      { "name": "Hanging leg raises to the bar", "dose": "3x6", "muscles": ["abs", "hip-flexors", "lats"], "why": "Compression with the legs travelling all the way up." },
+      { "name": "Rear support hold", "dose": "3x20 s", "muscles": ["triceps", "rear-delts", "glutes"], "why": "Pushing strength with the hands behind the hips." },
+      { "name": "Pike fold", "dose": "2x30 s", "muscles": ["hamstrings"], "why": "Hamstring length for straight legs high up." }
+    ],
+    "cues": [
+      "Spread the fingers and push the floor away",
+      "Lean the shoulders back, drive the hips forward",
+      "Pull the legs toward your face",
+      "Knees locked, toes pointed",
+      "Arms stay straight the whole hold"
+    ],
+    "safety": [
+      "Use a stool or chair that cannot slide away.",
+      "Warm up the wrists first; raised hands keep them less bent.",
+      "Sharp pain in the hips, wrists or shoulders means stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DfB4XZKucO9", "title": "V-sit from books (part 3)", "t": "00:35" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Dd9MDKgsQHx", "title": "Ranking of 22 calisthenics skills from beginner to elite", "t": "00:39" },
+      { "creator": "yellowdude", "platform": "yt", "id": "pMwUNj_l2wg", "title": "I thought it's a simplest calisthenics move (it's not)" }
+    ]
+  }
+}

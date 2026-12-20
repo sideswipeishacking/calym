@@ -1,0 +1,199 @@
+{
+ "path": "cali",
+ "branch": "mobility",
+ "evidence": {
+  "shoulder-prep": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "9X-4dGjcIcQ",
+     "title": "Full Body Flexibility / 25 of the Best Stretches",
+     "kind": "tips"
+    },
+    "notes": "Also covers pigeon, cross-shin sit, saddle, calf variations, lunge, lizard, lying quad, glute, child's pose, supine twist, neck, bicep and tricep stretches and a back-pull stretch. Holds vary from seconds to minutes depending on goals.",
+    "skill": "Shoulder Prehab",
+    "steps": [
+     {
+      "name": "Arm circles and wrist circles",
+      "how": "Simple warm-ups for the shoulder joint, which he calls one of the weakest, and for the wrists.",
+      "target": null,
+      "t": "07:35"
+     },
+     {
+      "name": "Eagle arms, cross-body and wrist stretches",
+      "how": "Wrap one arm under the other for rear delts and triceps, plus kneeling wrist stretches and a wrist pull-down.",
+      "target": null,
+      "t": "06:19"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "rear deltoids",
+     "rotator cuff",
+     "wrist flexors",
+     "triceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   }
+  ],
+  "pike-compression": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "9X-4dGjcIcQ",
+     "title": "Full Body Flexibility / 25 of the Best Stretches",
+     "kind": "tips"
+    },
+    "notes": "Also covers pigeon, cross-shin sit, saddle, calf variations, lunge, lizard, lying quad, glute, child's pose, supine twist, neck, bicep and tricep stretches and a back-pull stretch. Holds vary from seconds to minutes depending on goals.",
+    "skill": "Pike Flexibility",
+    "steps": [
+     {
+      "name": "Seated forward fold (and single-leg version)",
+      "how": "Sit and reach for the back and hamstrings; bend one leg in for a different feel.",
+      "target": null,
+      "t": "01:09"
+     },
+     {
+      "name": "Downward dog",
+      "how": "Heels toward the floor, legs, back and arms straight; hits the hamstrings and lower back.",
+      "target": null,
+      "t": "02:18"
+     }
+    ],
+    "cues": [
+     "relax and breathe even though it is uncomfortable"
+    ],
+    "faults": [],
+    "muscles": [
+     "hamstrings",
+     "lower back",
+     "calves"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "lTgiXnf9x-c",
+     "title": "More Flexible In 5 Minutes",
+     "kind": "tips"
+    },
+    "notes": "Five tips: stretch after a workout (stretching before strength work can reduce strength), compound stretches, PNF, nerve stretching (for example turning the head while the arm is on a ledge), and balanced full-body flexibility. Aimed at tricking/parkour fall resilience.",
+    "skill": "Pike Flexibility",
+    "steps": [
+     {
+      "name": "PNF hamstring stretch",
+      "how": "Stretch the hamstring to the toe and hold until it relaxes (about 20 s). Then isometrically contract the muscle without moving for 5-10 s, relax and stretch again. You should gain roughly 2-3 inches.",
+      "target": "20 s stretch, 5-10 s contract, repeat",
+      "t": "01:51"
+     }
+    ],
+    "cues": [
+     "use PNF in small doses",
+     "compound stretches, such as turning or leaning in a glute stretch to also reach the core, back or shoulder"
+    ],
+    "faults": [
+     {
+      "fault": "overusing PNF stretching",
+      "why": "pushing too far, too often creates imbalances, pulled muscles or joint injury",
+      "fix": [
+       "use it only a little at a time and with caution"
+      ]
+     },
+     {
+      "fault": "stretching only one direction (for example hamstrings and splits only)",
+      "why": "tight quads and midsection, hunched posture, imbalance",
+      "fix": [
+       "also stretch the core and the front of the body so flexibility stays even"
+      ]
+     }
+    ],
+    "muscles": [
+     "hamstrings",
+     "glutes"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "warm up before stretching",
+     "stretch gradually over time rather than forcing it",
+     "nerve stretches are for injury prevention only, never to be forced"
+    ],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "oFFtocdGCLo",
+     "title": "FASTER Flexibility - PNF Stretching",
+     "kind": "tips"
+    },
+    "notes": "PNF (hold, contract, relax, stretch deeper) is described as used since the 1940s by gymnasts and physical therapists. The same cycle applies to wide-leg (straddle) stretches and to the arms.",
+    "skill": "Pike Flexibility",
+    "steps": [
+     {
+      "name": "Seated stretch to mild discomfort",
+      "how": "Reach forward in a seated stretch until it is uncomfortable but not painful and hold it.",
+      "target": "20-40 s",
+      "t": "00:23"
+     },
+     {
+      "name": "Isometric contraction",
+      "how": "Contract the muscles being stretched (the hamstrings here) without moving, pushing against the floor. It does not need to be maximal.",
+      "target": "6-10 s (also described as about 5 s)",
+      "t": "00:47"
+     },
+     {
+      "name": "Relax and stretch deeper",
+      "how": "Release the contraction and stretch a little further, then repeat the hold and contract cycle.",
+      "target": "hold 15-40 s, repeat",
+      "t": "01:11"
+     }
+    ],
+    "cues": [
+     "stop at discomfort, never sharp pain",
+     "you should reach slightly further each round"
+    ],
+    "faults": [
+     {
+      "fault": "stretching into sharp pain",
+      "why": "forcing the muscle past discomfort",
+      "fix": [
+       "stay at discomfort",
+       "warm up first"
+      ]
+     }
+    ],
+    "muscles": [
+     "hamstrings"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "warm up before PNF stretching",
+     "do it at the end of the workout"
+    ],
+    "equipment": [
+     "none"
+    ]
+   }
+  ]
+ }
+}

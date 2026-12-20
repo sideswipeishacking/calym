@@ -1,0 +1,499 @@
+{
+ "path": "cali",
+ "branch": "mobility",
+ "nodes": [
+  {
+   "id": "wrist-prep",
+   "name": "Wrist prep",
+   "tier": 0,
+   "prereqs": [],
+   "pose": "stand",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "shoulder-prep",
+   "name": "Shoulder prep",
+   "tier": 0,
+   "prereqs": [],
+   "pose": "stand",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "pike-compression",
+   "name": "Pike compression",
+   "tier": 1,
+   "prereqs": [
+    "hollow-body"
+   ],
+   "pose": "pike-fold",
+   "risk": null,
+   "aka": null
+  }
+ ],
+ "evidence": {
+  "wrist-prep": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "xOcde9LFPJg",
+     "title": "How to Strengthen Upper Forearms/ Wrists with Homemade Device",
+     "kind": "tutorial"
+    },
+    "notes": "Aimed at breakers and handstand people with wrist trouble. Heavier loads suit performance, lighter loads and higher reps suit blood flow and recovery.",
+    "skill": "Wrist Extensor Roll-up (homemade tool)",
+    "steps": [
+     {
+      "name": "Build the tool",
+      "how": "Drill one hole in a PVC pipe about 1 to 1.5 inches wide and about a foot long, thread a rope through, secure the end with a washer, and tie the other end to a weight.",
+      "target": "Pipe about 1 to 1.5 in diameter; start with something light like 5 lb",
+      "t": "01:58"
+     },
+     {
+      "name": "Wind the weight up",
+      "how": "Hold the pipe with palms down, arms forward or lowered, and alternate rotating each hand to reel the weight up.",
+      "target": "He normally uses 10-20 lb for 3-5 sets; lighter and more reps for recovery",
+      "t": "05:44"
+     }
+    ],
+    "cues": [
+     "Holding the arms lower hits the forearms with less shoulder fatigue; try both heights",
+     "Place it at the end of a workout so the arms are fresh for skills"
+    ],
+    "faults": [
+     {
+      "fault": "Reverse curls feel awkward and may bother the wrists",
+      "why": "Awkward angle for many people",
+      "fix": [
+       "Use the roller device instead for a more natural motion of the upper forearm"
+      ]
+     }
+    ],
+    "muscles": [
+     "forearms",
+     "wrist flexors"
+    ],
+    "exercises": [
+     {
+      "name": "Rope and pipe wrist roller",
+      "dose": "3-5 sets with 10-20 lb (his usual); start lighter",
+      "purpose": "Strengthen the upper forearm/wrist extensors and wrist tendons, balancing a dominant grip side"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [
+     "Start light and increase gradually",
+     "Use lighter weight and more reps for injury recovery"
+    ],
+    "equipment": [
+     "weights"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "-XJ56ksjduQ",
+     "title": "Wrist Mobility Exercises for Recovery and Injury Prevention",
+     "kind": "tips"
+    },
+    "notes": "Between-session blood-flow routine rather than strength work; his reasoning is that muscle movement drives venous return and cartilage heals poorly with low blood supply.",
+    "skill": "Wrist Mobility",
+    "steps": [
+     {
+      "name": "Wrist circles",
+      "how": "Gentle circles using forearm muscles only, no straining.",
+      "target": "10 each direction",
+      "t": "00:45"
+     },
+     {
+      "name": "Finger spreads",
+      "how": "Spread and close fingers, stretching slightly beyond comfort but not far.",
+      "target": "about 10 reps",
+      "t": "01:07"
+     },
+     {
+      "name": "Fist circles",
+      "how": "Close the fist and make circles, giving a stronger stretch along the wrist.",
+      "target": "10 each way",
+      "t": "01:54"
+     },
+     {
+      "name": "Flex, extend and side-to-side",
+      "how": "Bongo-style taps, curl hand, extend, and move side to side; sets of 10.",
+      "target": "sets of 10",
+      "t": "04:12"
+     }
+    ],
+    "cues": [
+     "nothing strenuous, aim for blood flow not a workout",
+     "can squeeze with the other hand to open the joint gap slightly"
+    ],
+    "faults": [],
+    "muscles": [
+     "wrist flexors",
+     "forearms"
+    ],
+    "exercises": [
+     {
+      "name": "Wrist circles, finger spreads, fist circles",
+      "dose": "about 2 minutes sitting between sessions",
+      "purpose": "increase blood flow to the wrist and prevent injury"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [
+     "do not do them if you are injured and it hurts; talk to a doctor"
+    ],
+    "equipment": [
+     "none"
+    ]
+   }
+  ],
+  "shoulder-prep": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "ATvxqkpfX4Q",
+     "title": "Fix Shoulder Pain | Exercises",
+     "kind": "tips"
+    },
+    "notes": "General advice for superficial vs deep shoulder pain; not a rehab programme.",
+    "skill": "Shoulder Prehab",
+    "steps": [
+     {
+      "name": "Rear delt strengthening",
+      "how": "Light rear-delt raises, rows, recline pull-ups, pull-ups to rebalance pushing-heavy training; use very light weight, stay pain-free.",
+      "target": "12-15 reps, 3-5 sets, 1 min rest",
+      "t": "01:29"
+     },
+     {
+      "name": "Rotator cuff work",
+      "how": "Cable or light-bottle rotations inwards and outwards, lying with the arm tucked, to stimulate deep shoulder muscles.",
+      "target": "12-15 reps, 3-5 sets, 1 min rest",
+      "t": "02:35"
+     },
+     {
+      "name": "Arm circles and wall stretch",
+      "how": "Arm circles forward and back; hold a wall and turn away to stretch the front of the shoulder.",
+      "target": null,
+      "t": "04:06"
+     }
+    ],
+    "cues": [
+     "Stop on sharp pain",
+     "Warm up with arm circles"
+    ],
+    "faults": [
+     {
+      "fault": "Rounded shoulders from pushing-heavy training",
+      "why": "weak back and rear delts",
+      "fix": [
+       "more pulling work",
+       "rear-delt raises"
+      ]
+     }
+    ],
+    "muscles": [
+     "rear deltoids",
+     "rotator cuff",
+     "pecs",
+     "lats"
+    ],
+    "exercises": [
+     {
+      "name": "Rear delt raise (light)",
+      "dose": "12-15 reps x 3-5 sets",
+      "purpose": "restore shoulder balance"
+     },
+     {
+      "name": "External/internal rotation",
+      "dose": "12-15 reps x 3-5 sets",
+      "purpose": "rotator cuff strength"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [
+     "not a physical therapist; stop with sharp pain; let a pulled muscle heal"
+    ],
+    "equipment": [
+     "band",
+     "weights"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "9X-4dGjcIcQ",
+     "title": "Full Body Flexibility / 25 of the Best Stretches",
+     "kind": "tips"
+    },
+    "notes": "Also covers pigeon, cross-shin sit, saddle, calf variations, lunge, lizard, lying quad, glute, child's pose, supine twist, neck, bicep and tricep stretches and a back-pull stretch. Holds vary from seconds to minutes depending on goals.",
+    "skill": "Shoulder Prehab",
+    "steps": [
+     {
+      "name": "Arm circles and wrist circles",
+      "how": "Simple warm-ups for the shoulder joint, which he calls one of the weakest, and for the wrists.",
+      "target": null,
+      "t": "07:35"
+     },
+     {
+      "name": "Eagle arms, cross-body and wrist stretches",
+      "how": "Wrap one arm under the other for rear delts and triceps, plus kneeling wrist stretches and a wrist pull-down.",
+      "target": null,
+      "t": "06:19"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "rear deltoids",
+     "rotator cuff",
+     "wrist flexors",
+     "triceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   }
+  ],
+  "pike-compression": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "8Qt9XY2K_yY",
+     "title": "How To Develop Flexibility - FULL BODY STRETCH - Tutorial",
+     "kind": "follow-along"
+    },
+    "notes": "General full-body stretch routine written for breakdancing but usable for tumbling prep: upper body, wrists, hips, quads, glutes, calves, core, then bridge last. Most holds 10-20 s, wide-leg and child pose 20-30 s. Deep kneeling quad lean-back is called not for beginners; the standing quad pull may bother some knees.",
+    "skill": "Pike Flexibility",
+    "steps": [
+     {
+      "name": "Seated toe reach",
+      "how": "Sit with straight legs in front and reach for the toes; touching them is not required, only a light stretch in the lower back and hamstrings.",
+      "target": "10-20 s",
+      "t": "06:51"
+     },
+     {
+      "name": "Wall calf and Achilles stretch",
+      "how": "Put the ball of the foot against a wall or table edge and lean forward slowly for the lower leg.",
+      "target": "about 20 s per leg",
+      "t": "11:28"
+     }
+    ],
+    "cues": [
+     "no painful stretching"
+    ],
+    "faults": [],
+    "muscles": [
+     "hamstrings",
+     "lower back",
+     "calves"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "warm the Achilles tendon well before the calf stretch"
+    ],
+    "equipment": [
+     "wall"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "9X-4dGjcIcQ",
+     "title": "Full Body Flexibility / 25 of the Best Stretches",
+     "kind": "tips"
+    },
+    "notes": "Also covers pigeon, cross-shin sit, saddle, calf variations, lunge, lizard, lying quad, glute, child's pose, supine twist, neck, bicep and tricep stretches and a back-pull stretch. Holds vary from seconds to minutes depending on goals.",
+    "skill": "Pike Flexibility",
+    "steps": [
+     {
+      "name": "Seated forward fold (and single-leg version)",
+      "how": "Sit and reach for the back and hamstrings; bend one leg in for a different feel.",
+      "target": null,
+      "t": "01:09"
+     },
+     {
+      "name": "Downward dog",
+      "how": "Heels toward the floor, legs, back and arms straight; hits the hamstrings and lower back.",
+      "target": null,
+      "t": "02:18"
+     }
+    ],
+    "cues": [
+     "relax and breathe even though it is uncomfortable"
+    ],
+    "faults": [],
+    "muscles": [
+     "hamstrings",
+     "lower back",
+     "calves"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "lTgiXnf9x-c",
+     "title": "More Flexible In 5 Minutes",
+     "kind": "tips"
+    },
+    "notes": "Five tips: stretch after a workout (stretching before strength work can reduce strength), compound stretches, PNF, nerve stretching (for example turning the head while the arm is on a ledge), and balanced full-body flexibility. Aimed at tricking/parkour fall resilience.",
+    "skill": "Pike Flexibility",
+    "steps": [
+     {
+      "name": "PNF hamstring stretch",
+      "how": "Stretch the hamstring to the toe and hold until it relaxes (about 20 s). Then isometrically contract the muscle without moving for 5-10 s, relax and stretch again. You should gain roughly 2-3 inches.",
+      "target": "20 s stretch, 5-10 s contract, repeat",
+      "t": "01:51"
+     }
+    ],
+    "cues": [
+     "use PNF in small doses",
+     "compound stretches, such as turning or leaning in a glute stretch to also reach the core, back or shoulder"
+    ],
+    "faults": [
+     {
+      "fault": "overusing PNF stretching",
+      "why": "pushing too far, too often creates imbalances, pulled muscles or joint injury",
+      "fix": [
+       "use it only a little at a time and with caution"
+      ]
+     },
+     {
+      "fault": "stretching only one direction (for example hamstrings and splits only)",
+      "why": "tight quads and midsection, hunched posture, imbalance",
+      "fix": [
+       "also stretch the core and the front of the body so flexibility stays even"
+      ]
+     }
+    ],
+    "muscles": [
+     "hamstrings",
+     "glutes"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "warm up before stretching",
+     "stretch gradually over time rather than forcing it",
+     "nerve stretches are for injury prevention only, never to be forced"
+    ],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "oFFtocdGCLo",
+     "title": "FASTER Flexibility - PNF Stretching",
+     "kind": "tips"
+    },
+    "notes": "PNF (hold, contract, relax, stretch deeper) is described as used since the 1940s by gymnasts and physical therapists. The same cycle applies to wide-leg (straddle) stretches and to the arms.",
+    "skill": "Pike Flexibility",
+    "steps": [
+     {
+      "name": "Seated stretch to mild discomfort",
+      "how": "Reach forward in a seated stretch until it is uncomfortable but not painful and hold it.",
+      "target": "20-40 s",
+      "t": "00:23"
+     },
+     {
+      "name": "Isometric contraction",
+      "how": "Contract the muscles being stretched (the hamstrings here) without moving, pushing against the floor. It does not need to be maximal.",
+      "target": "6-10 s (also described as about 5 s)",
+      "t": "00:47"
+     },
+     {
+      "name": "Relax and stretch deeper",
+      "how": "Release the contraction and stretch a little further, then repeat the hold and contract cycle.",
+      "target": "hold 15-40 s, repeat",
+      "t": "01:11"
+     }
+    ],
+    "cues": [
+     "stop at discomfort, never sharp pain",
+     "you should reach slightly further each round"
+    ],
+    "faults": [
+     {
+      "fault": "stretching into sharp pain",
+      "why": "forcing the muscle past discomfort",
+      "fix": [
+       "stay at discomfort",
+       "warm up first"
+      ]
+     }
+    ],
+    "muscles": [
+     "hamstrings"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "warm up before PNF stretching",
+     "do it at the end of the workout"
+    ],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DeEsEP0O_FO",
+     "title": "Forward bend flexibility drill for touching the toes",
+     "kind": "tutorial"
+    },
+    "notes": "Caption-only theme is 'unlock forward bend'; the music has no teaching and no doses are given. Steps are approximate from the frames.",
+    "skill": "Pike Flexibility",
+    "steps": [
+     {
+      "name": "Fold forward with relaxed arms",
+      "how": "Stand with feet together and hinge forward.",
+      "target": null,
+      "t": "00:00"
+     },
+     {
+      "name": "Bend knees slightly and move hands down the legs",
+      "how": "Bend the knees and slide the hands down toward the floor.",
+      "target": null,
+      "t": "00:06"
+     },
+     {
+      "name": "Straighten the legs with the chest on the thighs",
+      "how": "Press the chest toward the thighs and straighten the legs.",
+      "target": null,
+      "t": "00:12"
+     },
+     {
+      "name": "Hands reach the floor",
+      "how": "Walk hands down until they touch the floor.",
+      "target": null,
+      "t": "00:18"
+     }
+    ]
+   }
+  ]
+ }
+}

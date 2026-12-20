@@ -1,0 +1,693 @@
+{
+  "squat": {
+    "summary": "The bodyweight squat: sit your hips down between your feet and stand back up with control. It builds the leg strength, ankle and hip mobility and depth that every single-leg skill on this branch needs.",
+    "aka": ["Bodyweight squat", "Air squat", "Deep squat"],
+    "equipment": ["none", "chair", "wall"],
+    "muscles": { "primary": ["quads", "glutes"], "secondary": ["hamstrings", "adductors", "calves", "abs"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "squat/1",
+        "name": "Box squat",
+        "how": "Stand in front of a sturdy chair or bench, feet about shoulder width, arms reaching forward. Sit back until you just touch the seat, then stand up without rocking forward.",
+        "benchmark": { "kind": "reps", "target": 10, "sets": 3, "from": "calym", "note": "touch the seat, do not relax onto it" },
+        "pose": "squat"
+      },
+      {
+        "id": "squat/2",
+        "name": "Bodyweight squat to parallel",
+        "how": "Feet shoulder width, toes turned out a little, abs braced. Sit your hips down between your legs until your thighs are at least parallel to the floor with the knees tracking over the toes, then drive up through the whole foot.",
+        "benchmark": { "kind": "reps", "target": 15, "sets": 3, "from": "creator", "note": "2 min rest between sets" },
+        "pose": "squat"
+      },
+      {
+        "id": "squat/3",
+        "name": "Bottom squat hold",
+        "how": "Sink into the deepest squat you can hold with heels down and a long back, elbows inside the knees if that helps. Rock gently side to side and breathe; this is where depth and ankle range are built.",
+        "benchmark": { "kind": "hold", "target": 60, "sets": 1, "from": "creator", "note": "hold a door frame if you tip back" },
+        "pose": "squat"
+      },
+      {
+        "id": "squat/4",
+        "name": "Narrow-stance squat",
+        "how": "Bring your feet close together, toes pointing forward, arms out in front. Squat until your hips are level with your knees while your torso stays upright; leaning forward is what tips you over.",
+        "benchmark": { "kind": "reps", "target": 12, "sets": 3, "from": "creator" },
+        "pose": "squat"
+      },
+      {
+        "id": "squat/5",
+        "name": "Tempo squat",
+        "how": "Lower over a slow three-count, pause for two seconds at the bottom while staying braced, then stand. Fewer reps than usual is fine; control is the point.",
+        "benchmark": { "kind": "reps", "target": 8, "sets": 3, "from": "calym", "note": "3 s down, 2 s pause" },
+        "pose": "squat"
+      },
+      {
+        "id": "squat/6",
+        "name": "Deep squat test",
+        "how": "Stand with feet shoulder width and toes turned out a touch. Sit down until your thighs touch your calves with heels flat and chest up, then stand; every rep reaches the same depth.",
+        "benchmark": { "kind": "reps", "target": 13, "sets": 1, "from": "creator", "note": "one unbroken set" },
+        "pose": "squat"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My heels lift off the floor at the bottom",
+        "cause": "Tight ankles stop your knees from travelling forward, so the heels come up to find depth.",
+        "step": "squat/6",
+        "fixes": [
+          { "name": "Wider stance, toes out", "dose": "every set until the heels stay down", "why": "A wider, turned-out stance asks less of the ankles." },
+          { "name": "Heel-raised squat", "dose": "3x10 with a thin book or plate under the heels", "why": "Lets you train full depth while the ankles catch up; lower the lift over a few weeks." },
+          { "name": "Wall calf stretch, two knee angles", "dose": "2x30 s per leg, each version", "why": "The straight-knee version reaches the big calf muscle, the bent-knee version the deeper one that limits squat depth." }
+        ]
+      },
+      {
+        "problem": "My knees cave inward when I stand up",
+        "cause": "Your hips and legs are not yet strong enough to hold the knees in line under load.",
+        "step": "squat/2",
+        "fixes": [
+          { "name": "Paused squat", "dose": "3x8, 2 s pause at the bottom", "why": "Gives you time to set the knees over the toes before you drive up." },
+          { "name": "Slow-lowering squat", "dose": "3x8, 3 s down", "why": "Control on the way down carries into the way up." }
+        ]
+      },
+      {
+        "problem": "I tip backwards at the bottom",
+        "cause": "You are going deeper than your current balance and mobility allow, so your weight drifts behind the heels.",
+        "step": "squat/3",
+        "fixes": [
+          { "name": "Counterweight squat", "dose": "3x10 holding a water bottle or light weight at arm's length", "why": "A small load in front pulls your weight back over the mid-foot." },
+          { "name": "Door-frame squat", "dose": "3x8 holding a sturdy frame", "why": "Lets you sit into depth with heels down while balance develops." },
+          { "name": "Squat to your current depth", "dose": "every set", "why": "Stop just above where you wobble; that is your depth for now and it grows with practice." }
+        ]
+      },
+      {
+        "problem": "I lose balance in the narrow-stance squat",
+        "cause": "The narrow base is less stable, and letting the chest drop forward puts your weight on the toes.",
+        "step": "squat/4",
+        "fixes": [
+          { "name": "Slightly wider narrow squat", "dose": "3x12", "why": "Open the feet a little and bring them closer again over the weeks." },
+          { "name": "Wall-side narrow squat", "dose": "3x12 next to a wall", "why": "A hand near the wall catches you without taking work off the legs." }
+        ]
+      },
+      {
+        "problem": "I bounce out of the bottom",
+        "cause": "Rushing the lowering lets momentum do the work, which skips the useful part and is rough on the knees.",
+        "step": "squat/5",
+        "fixes": [
+          { "name": "Tempo squat", "dose": "3x8, 3 s down, 2 s pause", "why": "Removes the bounce so the muscles have to handle the turnaround." }
+        ]
+      },
+      {
+        "problem": "I can't get anywhere near a deep squat",
+        "cause": "Ankle range is the usual limit, with stiff hips and calves close behind.",
+        "step": "squat/3",
+        "fixes": [
+          { "name": "Wide rocking squat", "dose": "1-2 min daily", "why": "Sit low in a wide stance and rock gently, then bring the feet closer week by week until the compact deep squat opens up." },
+          { "name": "Wall calf stretch", "dose": "2x30 s per leg", "why": "Opens the ankle, which is usually what stops depth." }
+        ]
+      },
+      {
+        "problem": "Squats got easy and my legs stopped improving",
+        "cause": "The same bodyweight set every session is no longer a challenge, and there is no load or explosive work.",
+        "fixes": [
+          { "name": "Jump squats", "dose": "3-4x10-15", "why": "Explosive work trains the fast muscle fibres that plain squats miss." },
+          { "name": "Backpack squat", "dose": "3x12 with 10-20% of bodyweight", "why": "Adds load once bodyweight reps stall." },
+          { "name": "Archer squat", "dose": "3x6 per side", "why": "Sitting down onto one leg while the other stays long moves most of the load to one side and bridges to single-leg work." },
+          { "name": "Move to split squats", "dose": "next skill", "why": "Putting more of the load on one leg is the bodyweight way to make it harder." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Jump squat", "dose": "3x12", "muscles": ["quads", "glutes", "calves"], "why": "Builds leg power; do plain squats instead until your landings are soft." },
+      { "name": "Wall-sit calf raise", "dose": "3x15-20", "muscles": ["calves", "quads"], "why": "Sit against the wall with thighs level, then lift and lower your heels slowly; strengthens the lower leg for balance and landings." },
+      { "name": "Single-leg calf raise on a step", "dose": "3x12 per leg, pause at the top", "muscles": ["calves"], "why": "Slow, full-range calf work with no bouncing." },
+      { "name": "Glute bridge with top pause", "dose": "3x12, 2 s pause", "muscles": ["glutes", "hamstrings"], "why": "Strengthens the hips that keep your knees in line." },
+      { "name": "100-squat set", "dose": "100 continuous reps, up to 3 times a week", "muscles": ["quads", "glutes", "hamstrings"], "why": "A strength-endurance test; once it is comfortable, single-leg work is the next step." },
+      { "name": "No-hands sit to stand", "dose": "3x5", "muscles": ["quads", "glutes", "adductors"], "why": "From a deep squat, sit down on the floor and get back up without using your hands; strength and control through the deepest range, and a useful way to get down and up safely." }
+    ],
+    "cues": [
+      "Feet about shoulder width, toes turned out a little",
+      "Brace your abs, then sit your hips down between your legs",
+      "Knees follow the toes; passing them is fine",
+      "Weight over the mid-foot, heels stay down",
+      "Slow on the way down, no bounce at the bottom",
+      "End the set when a rep stops looking like the first one"
+    ],
+    "safety": [
+      "Squat only as low as you can stay balanced and braced; depth grows with mobility.",
+      "Train on a non-slip floor, in shoes or bare feet rather than socks.",
+      "Sharp or lingering knee pain: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "yellowdude", "platform": "yt", "id": "QgUEtbX7_9g", "title": "You're out of excuses for the pistol squat", "t": "08:24" },
+      { "creator": "yellowdude", "platform": "yt", "id": "0RQ1uGgmJUI", "title": "Just squat and stop overthinking", "t": "05:04" },
+      { "creator": "yellowdude", "platform": "yt", "id": "ZPpti4Xxs_w", "title": "How to unlock your pistol squat? (Step by step guide)", "t": "01:30" },
+      { "creator": "yellowdude", "platform": "yt", "id": "pTZ3eji3i8Y", "title": "Fix your chicken legs with these 5 exercises", "t": "02:04" },
+      { "creator": "yellowdude", "platform": "yt", "id": "xtUsCLu6yGE", "title": "Follow along until you can do 7 of these on each leg", "t": "11:42" },
+      { "creator": "yellowdude", "platform": "yt", "id": "h4TAUUqK9L0", "title": "How to grow legs with calisthenics (no equipment)", "t": "01:09" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "Uall-ZtRr7w", "title": "Learn 5 Hard Flexible Stretches Easy - by Combining Simple Stretches", "t": "04:10" },
+      { "creator": "yellowdude", "platform": "yt", "id": "W6F5rA4bNfE", "title": "Top 3 reasons you fail at leg gains in calisthenics", "t": "02:27" },
+      { "creator": "yellowdude", "platform": "yt", "id": "iZNm0zr_gc8", "title": "Start with this calisthenics workout. Or don't.", "t": "04:02" },
+      { "creator": "yellowdude", "platform": "yt", "id": "8w3hGSDXmHY", "title": "The most ignored muscles in calisthenics leg day", "t": "03:07" },
+      { "creator": "yellowdude", "platform": "yt", "id": "fl50gc1CxjM", "title": "What 100 squats in a row do to your body", "t": "00:00" },
+      { "creator": "yellowdude", "platform": "yt", "id": "J2KfUlg1SJ0", "title": "9 minutes of workout is enough (if you do it right)", "t": "05:48" },
+      { "creator": "yellowdude", "platform": "yt", "id": "IwCyFcL6Tqg", "title": "What you REALLY need for home calisthenics (no bar needed)", "t": "05:06" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Ddbj14OMN8S", "title": "Four-exercise beginner starter routine", "t": "00:11" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DbbGWvvMzJT", "title": "Simple five-exercise bodyweight circuit for beginners", "t": "00:02" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "fqf2obtYQa0", "title": "Fall Without Faceplant  - 3 Moves Everybody Should Know", "t": "02:02" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Dei7uKaOQx8", "title": "Sixteen squat variations from basic to pistol and upside-down", "t": "00:03" }
+    ]
+  },
+
+  "split-squat": {
+    "summary": "A single-leg squat with the rear foot raised on a chair or bench. It loads one leg at a time and builds the strength and balance that the pistol squat and the Nordic curl build on.",
+    "aka": ["Rear-foot-elevated split squat"],
+    "equipment": ["chair", "box", "none"],
+    "muscles": { "primary": ["quads", "glutes"], "secondary": ["hamstrings", "adductors", "calves", "abs"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "split-squat/1",
+        "name": "Split squat",
+        "how": "Take a long step forward and keep both feet on the floor, back heel up. Lower straight down until the back knee hovers just above the floor, most of your weight on the front leg, then stand.",
+        "benchmark": { "kind": "reps", "target": 12, "sets": 1, "perSide": true, "from": "creator" },
+        "pose": "squat"
+      },
+      {
+        "id": "split-squat/2",
+        "name": "Bulgarian split squat",
+        "how": "Stand about two feet in front of a sturdy chair or bench and rest the top of your rear foot on it. Drop straight down, not forward, until the back knee is as low as is comfortable, then drive up through the front foot.",
+        "benchmark": { "kind": "reps", "target": 6, "sets": 3, "perSide": true, "from": "creator", "note": "3 min rest between sets" },
+        "pose": "squat"
+      },
+      {
+        "id": "split-squat/3",
+        "name": "Bulgarian test set",
+        "how": "After a warm-up, do one unbroken set per leg with the same depth on every rep. Passing it means you are ready for more volume.",
+        "benchmark": { "kind": "reps", "target": 7, "sets": 1, "perSide": true, "from": "creator" },
+        "pose": "squat"
+      },
+      {
+        "id": "split-squat/4",
+        "name": "Slow Bulgarian split squat",
+        "how": "Same setup, now lowering slowly until the thigh covers the calf with the front heel down. Keep the knee over the foot and the torso and front shin at a similar angle.",
+        "benchmark": { "kind": "reps", "target": 8, "sets": 3, "perSide": true, "from": "creator", "note": "slow on the way down" },
+        "pose": "squat"
+      },
+      {
+        "id": "split-squat/5",
+        "name": "Bulgarian split squat, full sets",
+        "how": "Three solid sets per leg with the back knee close to the floor and no push from the rear foot. This is the gate for the pistol squat and the Nordic curl.",
+        "benchmark": { "kind": "reps", "target": 10, "sets": 3, "perSide": true, "from": "creator", "note": "2 min rest between sets" },
+        "pose": "squat"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My front knee shoots forward and starts to ache",
+        "cause": "The front foot is too close to the bench, so you travel forward instead of down.",
+        "step": "split-squat/2",
+        "fixes": [
+          { "name": "Set the distance first", "dose": "every set", "why": "Stand about two feet in front of the bench before you place the rear foot, then check that the knee stays over the foot." },
+          { "name": "Straight-down reps", "dose": "3x6 per side, slow", "why": "Think of dropping the back knee toward the floor; a more upright front shin takes stress off the knee." }
+        ]
+      },
+      {
+        "problem": "I wobble and tip sideways",
+        "cause": "Your feet are lined up as if on a tightrope, which leaves no base.",
+        "step": "split-squat/2",
+        "fixes": [
+          { "name": "Hip-width stance", "dose": "every set", "why": "Keep the front and rear foot on separate tracks about hip width apart." },
+          { "name": "Fingertip-support split squat", "dose": "3x6 per side", "why": "Light fingertips on a wall or door frame steady you while the leg still does the work." }
+        ]
+      },
+      {
+        "problem": "My back leg ends up doing most of the work",
+        "cause": "Pushing off the rear foot shifts the load away from the front leg.",
+        "step": "split-squat/4",
+        "fixes": [
+          { "name": "Front-heel drive", "dose": "3x8 per side", "why": "Keep most of your weight on the front leg and push the floor away through the front heel; the rear foot only balances." },
+          { "name": "Gaze check", "dose": "first reps of each set", "why": "Let your gaze drop a little so you can see the front knee stay over the foot." }
+        ]
+      },
+      {
+        "problem": "I can't get my back knee low",
+        "cause": "The front of the rear hip is tight, or the stance is too short.",
+        "step": "split-squat/4",
+        "fixes": [
+          { "name": "Half-kneeling hip flexor stretch", "dose": "2x45 s per side", "why": "Opens the front of the rear hip so the back knee can drop." },
+          { "name": "Plain split squats", "dose": "1-2 weeks, back foot on the floor", "why": "Go only as low as is comfortable and add depth over time." }
+        ]
+      },
+      {
+        "problem": "My front heel lifts at the bottom",
+        "cause": "The front foot is too close to the bench or your weight drifts onto the toes.",
+        "step": "split-squat/4",
+        "fixes": [
+          { "name": "Move the front foot out", "dose": "about half a foot length", "why": "A longer stance keeps the heel down." },
+          { "name": "Heel-pressure reps", "dose": "3x6 per side", "why": "Feel the heel stay heavy for the whole rep." }
+        ]
+      },
+      {
+        "problem": "3x10 is easy now but the pistol still feels far away",
+        "cause": "Bodyweight volume alone has stopped being a challenge.",
+        "step": "split-squat/5",
+        "fixes": [
+          { "name": "Backpack Bulgarian split squat", "dose": "3x8 per side with 10-20% of bodyweight", "why": "Load keeps the leg getting stronger." },
+          { "name": "Front-foot-elevated version", "dose": "3x8 per side, front foot on a low step", "why": "More range makes the bottom harder without equipment." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Step-up onto a chair", "dose": "3x30 s per leg, slow", "muscles": ["quads", "glutes"], "why": "Teaches single-leg drive and balance at low risk." },
+      { "name": "Glute bridge with top pause", "dose": "3x12, 2 s pause", "muscles": ["glutes", "hamstrings"], "why": "Strengthens the hips for a steady front knee." },
+      { "name": "Half-kneeling hip flexor stretch", "dose": "2x45 s per side", "muscles": ["hip-flexors", "quads"], "why": "Lets the rear knee reach full depth." },
+      { "name": "Backpack Bulgarian split squat", "dose": "3x8 per side", "muscles": ["quads", "glutes", "adductors"], "why": "Progressive load once bodyweight sets are easy." }
+    ],
+    "cues": [
+      "Front foot far enough out that you stay balanced",
+      "Drop straight down, not forward",
+      "Most of your weight on the front leg",
+      "Back knee as low as is comfortable",
+      "Push up through the front heel",
+      "Same depth on the last rep as the first"
+    ],
+    "safety": [
+      "Use a sturdy chair or bench, pushed against a wall if it slides.",
+      "Check the floor: tiles and socks are a slipping risk.",
+      "Sharp knee pain: shorten the depth and check your foot position; if it continues, stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "yellowdude", "platform": "yt", "id": "xtUsCLu6yGE", "title": "Follow along until you can do 7 of these on each leg", "t": "00:49" },
+      { "creator": "yellowdude", "platform": "yt", "id": "gd6N8gagyik", "title": "You're halfway to your first pistol squat. Follow-Along Level 3", "t": "08:35" },
+      { "creator": "yellowdude", "platform": "yt", "id": "pIv78fHiZTA", "title": "Pass this one and the pistol squat is yours", "t": "10:27" },
+      { "creator": "yellowdude", "platform": "yt", "id": "ZPpti4Xxs_w", "title": "How to unlock your pistol squat? (Step by step guide)", "t": "03:46" },
+      { "creator": "yellowdude", "platform": "yt", "id": "QTeHQFN1fiE", "title": "Try this at home and tell me you still need a gym", "t": "06:21" },
+      { "creator": "yellowdude", "platform": "yt", "id": "pTZ3eji3i8Y", "title": "Fix your chicken legs with these 5 exercises", "t": "04:06" },
+      { "creator": "yellowdude", "platform": "yt", "id": "h4TAUUqK9L0", "title": "How to grow legs with calisthenics (no equipment)", "t": "01:32" },
+      { "creator": "yellowdude", "platform": "yt", "id": "W6F5rA4bNfE", "title": "Top 3 reasons you fail at leg gains in calisthenics", "t": "03:33" },
+      { "creator": "yellowdude", "platform": "yt", "id": "IwCyFcL6Tqg", "title": "What you REALLY need for home calisthenics (no bar needed)", "t": "05:06" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "TVGdDwp02sw", "title": "How to Pistol Squat | In Only 5 Minutes", "t": "00:45" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Dei7uKaOQx8", "title": "Sixteen squat variations from basic to pistol and upside-down", "t": "00:30" }
+    ]
+  },
+
+  "pistol-squat": {
+    "summary": "A full squat on one leg with the other leg held straight out in front. It needs single-leg strength, ankle mobility and balance, and is the base for the dragon squat.",
+    "aka": ["One-legged squat", "Single-leg squat"],
+    "equipment": ["none", "box", "chair", "wall", "band"],
+    "muscles": { "primary": ["quads", "glutes"], "secondary": ["hamstrings", "adductors", "calves", "hip-flexors", "abs"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "pistol-squat/1",
+        "name": "Cossack squat",
+        "how": "Feet wide, toes turned out. Shift onto one leg and sit down into it while the other leg stays straight, bent-leg heel flat and back long; the wide archer squat is the same idea. Go only as low as your hips allow.",
+        "benchmark": { "kind": "reps", "target": 7, "sets": 1, "perSide": true, "from": "creator", "note": "one unbroken set per side" },
+        "pose": "squat"
+      },
+      {
+        "id": "pistol-squat/2",
+        "name": "Box pistol",
+        "how": "Balance on one leg with a box or chair just behind you, free leg forward and arms out. Lower slowly until you touch the seat without dropping onto it, then drive up through the heel of the same leg.",
+        "benchmark": { "kind": "reps", "target": 10, "sets": 1, "perSide": true, "from": "creator", "note": "train it as 3x9 per side, 2 min rest" },
+        "pose": "pistol"
+      },
+      {
+        "id": "pistol-squat/3",
+        "name": "Eccentric pistol",
+        "how": "Lower on one leg over 3-4 seconds all the way to the bottom, free leg and arms reaching forward. Put the other foot down and stand up on both legs; a pad behind you lets you roll back safely if you lose it.",
+        "benchmark": { "kind": "reps", "target": 5, "sets": 3, "perSide": true, "from": "calym", "note": "3-4 s down" },
+        "pose": "pistol"
+      },
+      {
+        "id": "pistol-squat/4",
+        "name": "Assisted pistol",
+        "how": "Rest your fingertips on a door frame or hold a rail, band, ring or pole, and do the full pistol down and up. Use as little help as you need and less each session; the leg does the work.",
+        "benchmark": { "kind": "reps", "target": 5, "sets": 1, "perSide": true, "from": "creator" },
+        "pose": "pistol"
+      },
+      {
+        "id": "pistol-squat/5",
+        "name": "First pistol",
+        "how": "Take the support away. Free leg straight and lifted, arms forward, lower slowly until the back of the thigh meets the calf, then drive up through the heel and mid-foot.",
+        "benchmark": { "kind": "reps", "target": 1, "sets": 1, "perSide": true, "from": "creator", "note": "one clean rep on each leg" },
+        "pose": "pistol"
+      },
+      {
+        "id": "pistol-squat/6",
+        "name": "Pistol squat, five in a row",
+        "how": "Train sets of 3 per leg with 2 minutes of rest until you can string 5 clean reps together on each leg. The free leg never touches the floor.",
+        "benchmark": { "kind": "reps", "target": 5, "sets": 1, "perSide": true, "from": "creator" },
+        "pose": "pistol"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "I fall backwards at the bottom of the pistol",
+        "cause": "Tight ankles keep your knee from travelling forward, so your hips end up behind your foot.",
+        "step": "pistol-squat/5",
+        "fixes": [
+          { "name": "Heel-raised pistol", "dose": "3x3 per side with one or two folded socks or a thin plate under the heel", "why": "Lowers the ankle demand so balance and the thigh can do the job; remove the lift over a few weeks." },
+          { "name": "Counterweight box pistol", "dose": "3x5 per side holding a light weight at arm's length", "why": "Weight in front pulls your balance point over the foot." },
+          { "name": "Knee-to-wall ankle rock", "dose": "2x10 per side", "why": "Builds the ankle range a free pistol needs." }
+        ]
+      },
+      {
+        "problem": "My knee caves in as I push up",
+        "cause": "Hip control under single-leg load is still weak.",
+        "step": "pistol-squat/2",
+        "fixes": [
+          { "name": "Slow box pistol", "dose": "3x6 per side, knee over the toes", "why": "Practise the line at a height you can control." },
+          { "name": "Cossack squat", "dose": "3x8 per side", "why": "Strengthens the hips and inner thighs from side to side." }
+        ]
+      },
+      {
+        "problem": "I sink to the bottom and can't stand back up",
+        "cause": "The deepest point is the weakest, and you lose tension as your weight shifts back.",
+        "step": "pistol-squat/5",
+        "fixes": [
+          { "name": "Band or ring assisted pistol", "dose": "3x5 per side", "why": "Helps the drive up while the leg still does most of the work; do not rely on the hands." },
+          { "name": "Sit with two, stand with one", "dose": "3x30 s per side from a chair", "why": "Trains the standing-up part on one leg." },
+          { "name": "Floor-up pistol", "dose": "3x3 per side", "why": "Sit on the floor, roll forward onto your heel and stand on one leg; a little momentum is fine at first." }
+        ]
+      },
+      {
+        "problem": "My free leg drops and touches the floor",
+        "cause": "Stiff hamstrings or weak hip flexors make the straight leg hard to hold up.",
+        "step": "pistol-squat/5",
+        "fixes": [
+          { "name": "High-box pistol", "dose": "10 per side, standing on a box so the free leg hangs below", "why": "You train the full squat without the leg having to stay high." },
+          { "name": "Seated straight-leg lift", "dose": "3x10 per leg", "why": "Strengthens the hip flexors that hold the free leg up." }
+        ]
+      },
+      {
+        "problem": "I drop onto the box instead of lowering",
+        "cause": "There is no control on the way down yet.",
+        "step": "pistol-squat/2",
+        "fixes": [
+          { "name": "Tempo box pistol", "dose": "3x5 per side, 3-4 s down", "why": "Teaches the lowering that the free pistol depends on." },
+          { "name": "Higher seat", "dose": "1-2 weeks", "why": "Shortens the range to where you can still control it." },
+          { "name": "Pillow-stack pistol", "dose": "3x5 per side, one pillow fewer every week or two", "why": "Sit down onto a stack of pillows on one leg and stand; thinning the stack lowers the target in small steps at home." }
+        ]
+      },
+      {
+        "problem": "I wobble before my leg gets tired",
+        "cause": "Balance is the limit, not strength.",
+        "step": "pistol-squat/4",
+        "fixes": [
+          { "name": "Fingertip door-frame pistol", "dose": "3x5 per side", "why": "Fingertips keep you still while strength builds." },
+          { "name": "Single-leg balance", "dose": "30 s per leg", "why": "Grip the floor with your toes and shift gently from side to side." }
+        ]
+      },
+      {
+        "problem": "My back rounds and my heel lifts in the Cossack squat",
+        "cause": "Ankle and hip range run out before the bottom.",
+        "step": "pistol-squat/1",
+        "fixes": [
+          { "name": "Shallower Cossack squat", "dose": "3x6 per side", "why": "Stop where the back stays long and go deeper over the weeks." },
+          { "name": "Wider stance", "dose": "every set", "why": "A wider stance keeps the bent-leg heel down." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Cossack squat", "dose": "3x8 per side", "muscles": ["adductors", "quads", "glutes"], "why": "Single-leg strength and hip mobility in one move." },
+      { "name": "Bulgarian split squat", "dose": "3x10 per side", "muscles": ["quads", "glutes"], "why": "Keeps building the leg strength the pistol runs on." },
+      { "name": "Deep squat", "dose": "3x12", "muscles": ["quads", "glutes", "calves"], "why": "Holds the depth and ankle range of the bottom position." },
+      { "name": "Single-leg calf raise on a step", "dose": "3x12 per leg, pause at the top", "muscles": ["calves"], "why": "A steadier ankle means less wobble." },
+      { "name": "Knee-to-wall ankle rock", "dose": "2x10 per side", "muscles": ["calves", "tibialis"], "why": "Builds the forward knee travel that stops you falling back." },
+      { "name": "Seated straight-leg lift", "dose": "3x10 per leg", "muscles": ["hip-flexors", "quads"], "why": "Keeps the free leg up for the whole rep." }
+    ],
+    "cues": [
+      "Free leg straight and lifted the whole rep",
+      "Arms reach forward as a counterweight",
+      "Knee tracks over the toes; it may pass them",
+      "Grip the floor with your toes, weight mid-foot",
+      "Lower slowly and stay tight at the bottom",
+      "Drive up through the heel"
+    ],
+    "safety": [
+      "Practise next to a wall or door frame so you can grab it if you tip.",
+      "Use a non-slip floor and put a pad behind you for lowering reps.",
+      "A burn in the thigh is normal; sharp knee pain is not: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "yellowdude", "platform": "yt", "id": "ZPpti4Xxs_w", "title": "How to unlock your pistol squat? (Step by step guide)", "t": "05:20" },
+      { "creator": "yellowdude", "platform": "yt", "id": "pIv78fHiZTA", "title": "Pass this one and the pistol squat is yours", "t": "00:47" },
+      { "creator": "yellowdude", "platform": "yt", "id": "dGozX-CKs9Q", "title": "Got your first pistol squat? Now build on it", "t": "00:25" },
+      { "creator": "yellowdude", "platform": "yt", "id": "gd6N8gagyik", "title": "You're halfway to your first pistol squat. Follow-Along Level 3", "t": "00:23" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "ZHkonUYQ-kI", "title": "Pistol Squat Easily - (Progression Exercises)", "t": "03:05" },
+      { "creator": "yellowdude", "platform": "yt", "id": "QTeHQFN1fiE", "title": "Try this at home and tell me you still need a gym", "t": "06:44" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "-i1FYuPZaAE", "title": "Immediately do Pistol Squats | Secret Shoe Cheat Code ASAP", "t": "01:07" },
+      { "creator": "yellowdude", "platform": "yt", "id": "pTZ3eji3i8Y", "title": "Fix your chicken legs with these 5 exercises", "t": "05:19" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "TVGdDwp02sw", "title": "How to Pistol Squat | In Only 5 Minutes", "t": "02:41" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "u0FEbjq6Jeo", "title": "How to Pistol Squat (One Legged Squat)", "t": "00:43" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Dfl69HrOVVo", "title": "Pistol squat progression (day 3)", "t": "00:14" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DY6oaY3smDC", "title": "Ladder to a pistol squat ending on an unstable surface", "t": "00:35" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DevxQKUObIa", "title": "Superman push-up, pistol squat and crow pose (part 3)", "t": "00:25" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Dei7uKaOQx8", "title": "Sixteen squat variations from basic to pistol and upside-down", "t": "00:16" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "MG1LMEx2oQg", "title": "Learn 5 Crazy Skills Fast Using Pillow Hacks - Gymnastics & Calisthenics In Home", "t": "05:42" }
+    ]
+  },
+
+  "nordic-curl": {
+    "summary": "Kneeling with your ankles pinned, you lower your straight body toward the floor using your hamstrings, then pull back up. It is the hardest bodyweight hamstring exercise and balances all the squatting on this branch.",
+    "aka": ["Nordic hamstring curl"],
+    "equipment": ["floor-mat", "partner", "band", "low-bar"],
+    "muscles": { "primary": ["hamstrings"], "secondary": ["glutes", "calves", "lower-back", "abs"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "nordic-curl/1",
+        "name": "Single-leg hip bridge",
+        "how": "Lie on your back with one foot planted near your hips and the other leg pointing up. Drive through the heel until hips and knee are in line, pause, and lower slowly.",
+        "benchmark": { "kind": "reps", "target": 10, "sets": 3, "perSide": true, "from": "calym" }
+      },
+      {
+        "id": "nordic-curl/2",
+        "name": "Towel hamstring curl",
+        "how": "Lie on your back with your heels on a towel on a smooth floor and lift your hips. Slide the heels out until the legs are almost straight, then pull them back in without letting the hips drop.",
+        "benchmark": { "kind": "reps", "target": 8, "sets": 3, "from": "calym" }
+      },
+      {
+        "id": "nordic-curl/3",
+        "name": "Nordic lean hold",
+        "how": "Kneel on a pad with your ankles anchored under a sofa, a padded low bar or a partner's hands. Keep one straight line from knees to head with glutes squeezed, lean forward until the hamstrings work hard, and hold.",
+        "benchmark": { "kind": "hold", "target": 10, "sets": 3, "from": "calym", "note": "lean only as far as the line holds" }
+      },
+      {
+        "id": "nordic-curl/4",
+        "name": "Band-assisted Nordic negative",
+        "how": "Anchor a band high behind you and loop it around your waist. Lower as slowly as you can in one straight line, catch yourself with your hands, and come back up with the band's help.",
+        "benchmark": { "kind": "reps", "target": 5, "sets": 3, "from": "calym", "note": "3-5 s down" }
+      },
+      {
+        "id": "nordic-curl/5",
+        "name": "Nordic negative",
+        "how": "Without the band, lower all the way to the floor under control and catch yourself in a push-up. Push yourself back up to kneeling with your hands so only the lowering is hard.",
+        "benchmark": { "kind": "reps", "target": 5, "sets": 3, "from": "calym", "note": "aim for 5 s down" }
+      },
+      {
+        "id": "nordic-curl/6",
+        "name": "Nordic curl",
+        "how": "Lower slowly, then pull yourself back up to kneeling with your hamstrings, using no hands or only a light push at the very bottom. Keep your hands ready to catch.",
+        "benchmark": { "kind": "reps", "target": 3, "sets": 2, "from": "calym" }
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My hips bend and my butt sticks out as I lean forward",
+        "cause": "When the hamstrings start to give out, bending at the hips shortens the lever and the glutes switch off.",
+        "step": "nordic-curl/3",
+        "fixes": [
+          { "name": "Glute-squeeze lean hold", "dose": "3x10 s", "why": "Squeezing the glutes keeps the hips straight so the hamstrings take the load." },
+          { "name": "Shorter range", "dose": "every rep", "why": "Stop where the line breaks and train only the range you can keep straight." }
+        ]
+      },
+      {
+        "problem": "I drop fast after the first few centimetres",
+        "cause": "The lowering gets harder the further forward you lean, and the hamstrings are not yet strong in that long position.",
+        "step": "nordic-curl/5",
+        "fixes": [
+          { "name": "Band-assisted negative", "dose": "3x5, 3-5 s down", "why": "The band takes just enough weight for you to control the whole range." },
+          { "name": "Negative to a target", "dose": "3x5 onto a cushion or box in front of you", "why": "A raised target shortens the fall while you build range." }
+        ]
+      },
+      {
+        "problem": "I can't pull myself back up from the bottom",
+        "cause": "Pulling up is much harder than lowering and always comes last.",
+        "step": "nordic-curl/6",
+        "fixes": [
+          { "name": "Hand push-off", "dose": "3x3", "why": "Push off the floor like a push-up, then curl the rest of the way with the hamstrings." },
+          { "name": "Band-assisted Nordic curl", "dose": "3x3", "why": "Lets you practise the full pulling phase before you can do it alone." }
+        ]
+      },
+      {
+        "problem": "My ankles lift off the anchor",
+        "cause": "The anchor is too loose or too low to hold you as you lean.",
+        "step": "nordic-curl/3",
+        "fixes": [
+          { "name": "Solid anchor", "dose": "test before every set", "why": "Use a partner, a heavy sofa or a padded low bar over the ankles." }
+        ]
+      },
+      {
+        "problem": "My knees hurt on the floor",
+        "cause": "Your body weight presses the kneecaps into a hard floor.",
+        "fixes": [
+          { "name": "Thick knee pad", "dose": "every session", "why": "Fold a mat or cushion under the knees." }
+        ]
+      },
+      {
+        "problem": "My hamstrings are wrecked for days afterwards",
+        "cause": "Lowering work causes heavy soreness when the volume jumps.",
+        "step": "nordic-curl/5",
+        "fixes": [
+          { "name": "Start small", "dose": "2x3 negatives for the first two weeks, then add one rep a week", "why": "Lets the hamstrings adapt between sessions." }
+        ]
+      },
+      {
+        "problem": "My hamstrings cramp during the set",
+        "cause": "They are not used to working this hard at length, often without a proper warm-up.",
+        "fixes": [
+          { "name": "Bridge and towel curl warm-up", "dose": "2x10 of each before Nordics", "why": "Warms the hamstrings before the heavy lowering." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Single-leg hip bridge", "dose": "3x10 per side", "muscles": ["hamstrings", "glutes"], "why": "Basic hamstring and glute strength for the hip line." },
+      { "name": "Towel hamstring curl", "dose": "3x8", "muscles": ["hamstrings", "glutes"], "why": "Trains knee bending with the hamstrings, the same job as the Nordic." },
+      { "name": "Single-leg hip hinge", "dose": "3x8 per side, slow", "muscles": ["hamstrings", "glutes", "lower-back"], "why": "Strengthens the hamstrings in a long position with balance." },
+      { "name": "Arch hold", "dose": "3x20 s", "muscles": ["lower-back", "glutes"], "why": "Supports a straight body line from knees to head." }
+    ],
+    "cues": [
+      "Knees to head in one straight line",
+      "Squeeze your glutes the whole time",
+      "Lower as slowly as you can",
+      "Hands ready in front to catch",
+      "Breathe out slowly on the way down"
+    ],
+    "safety": [
+      "Pad your knees and test the anchor, or have a partner hold your ankles firmly.",
+      "Always catch yourself with your hands; never fall face first.",
+      "Start with low volume. A sudden sharp pain in the back of the thigh means stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "yellowdude", "platform": "yt", "id": "h4TAUUqK9L0", "title": "How to grow legs with calisthenics (no equipment)", "t": "02:42" }
+    ]
+  },
+
+  "dragon-squat": {
+    "summary": "A single-leg squat where the free leg reaches back and across behind the standing leg, as in a very low curtsy. It tests hip and ankle mobility, knee control and balance beyond the pistol.",
+    "equipment": ["none", "wall", "band"],
+    "muscles": { "primary": ["quads", "glutes"], "secondary": ["adductors", "calves", "hip-flexors", "obliques"] },
+    "risk": "medium",
+    "steps": [
+      {
+        "id": "dragon-squat/1",
+        "name": "Deep curtsy lunge",
+        "how": "Step one foot behind and across the standing leg with its toes lightly touching the floor, and sink down on the front leg. Keep the front heel down and the knee over the toes.",
+        "benchmark": { "kind": "reps", "target": 8, "sets": 3, "perSide": true, "from": "calym" },
+        "pose": "squat"
+      },
+      {
+        "id": "dragon-squat/2",
+        "name": "Supported dragon squat",
+        "how": "Hold a door frame, a stick or a band. Shift onto one leg, sweep the other behind and across, lower only as far as balance allows, then stand.",
+        "benchmark": { "kind": "reps", "target": 5, "sets": 3, "perSide": true, "from": "creator", "note": "support allowed" },
+        "pose": "pistol"
+      },
+      {
+        "id": "dragon-squat/3",
+        "name": "Dragon squat negative",
+        "how": "Without holding on, lower slowly to full depth with the free leg hovering behind you. At the bottom, take light support to stand back up.",
+        "benchmark": { "kind": "reps", "target": 3, "sets": 3, "perSide": true, "from": "calym", "note": "3 s down" },
+        "pose": "pistol"
+      },
+      {
+        "id": "dragon-squat/4",
+        "name": "Fingertip dragon squat, full depth",
+        "how": "Full depth down and up with only fingertips on the support and the free leg off the floor the whole rep.",
+        "benchmark": { "kind": "reps", "target": 8, "sets": 3, "perSide": true, "from": "creator" },
+        "pose": "pistol"
+      },
+      {
+        "id": "dragon-squat/5",
+        "name": "Dragon squat",
+        "how": "No support. Sweep the leg, lower slowly to the bottom and stand up on the same leg with control.",
+        "benchmark": { "kind": "reps", "target": 5, "sets": 3, "perSide": true, "from": "creator" },
+        "pose": "pistol"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "I fall over sideways like a tree",
+        "cause": "Hip and ankle range and balance are not yet ready for the twisted position.",
+        "step": "dragon-squat/2",
+        "fixes": [
+          { "name": "Supported reps", "dose": "3x5 per side holding a door frame, stick or band", "why": "Support lets you learn the shape before balance has to carry it." },
+          { "name": "Slow lowering", "dose": "3 s down on every rep", "why": "Slow reps give you time to correct before you tip." },
+          { "name": "Cossack squat", "dose": "3x8 per side", "why": "Builds side-to-side hip range and strength." }
+        ]
+      },
+      {
+        "problem": "My back foot keeps touching the floor",
+        "cause": "You lack the hip range or glute strength to hold the free leg up behind you.",
+        "step": "dragon-squat/4",
+        "fixes": [
+          { "name": "Curtsy lunge with toe tap", "dose": "3x8 per side", "why": "Touch more lightly each rep until the foot hovers." },
+          { "name": "90/90 hip switches", "dose": "2x8 per side", "why": "Opens the hip rotation the leg sweep needs." }
+        ]
+      },
+      {
+        "problem": "My standing heel lifts at the bottom",
+        "cause": "The ankle runs out of bend at full depth.",
+        "step": "dragon-squat/3",
+        "fixes": [
+          { "name": "Knee-to-wall ankle rock", "dose": "2x10 per side", "why": "Builds forward knee travel over a flat foot." },
+          { "name": "Wall-sit calf raise", "dose": "3x15-20", "why": "Strengthens the lower leg for a stable ankle at depth." }
+        ]
+      },
+      {
+        "problem": "My standing knee caves inward",
+        "cause": "The crossing leg pulls your hips around and the knee follows.",
+        "step": "dragon-squat/2",
+        "fixes": [
+          { "name": "Shallow supported reps", "dose": "3x5 per side", "why": "Stop above where the knee drifts and keep it over the middle toes; add depth slowly." },
+          { "name": "Single-leg balance", "dose": "30 s per leg", "why": "Teaches the hip to hold the knee in line on one foot." }
+        ]
+      },
+      {
+        "problem": "I get stuck halfway down and can't come up",
+        "cause": "You are not yet strong at depth in this angle.",
+        "step": "dragon-squat/3",
+        "fixes": [
+          { "name": "Dragon squat negative", "dose": "3x3 per side, 3 s down", "why": "Lowering work builds strength at the bottom first." },
+          { "name": "Pistol squat", "dose": "3x5 per side", "why": "More single-leg strength makes the twisted version easier." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Cossack squat", "dose": "3x8 per side", "muscles": ["adductors", "quads", "glutes"], "why": "Hip range and single-leg strength." },
+      { "name": "90/90 hip switches", "dose": "2x8 per side", "muscles": ["glutes", "hip-flexors", "adductors"], "why": "Hip rotation for the leg sweep." },
+      { "name": "Pistol squat", "dose": "3x5 per side", "muscles": ["quads", "glutes"], "why": "The strength base for the dragon squat." },
+      { "name": "Wall-sit calf raise", "dose": "3x15-20", "muscles": ["calves", "quads"], "why": "Ankle stability for balance." },
+      { "name": "Jump rope", "dose": "3x60 s", "muscles": ["calves", "tibialis"], "why": "Light, quick lower-leg work for balance and springy ankles." }
+    ],
+    "cues": [
+      "Swing the free leg back and across, as in a low curtsy",
+      "Front heel down, knee over the toes",
+      "Chest tall, arms out for balance",
+      "Lower slowly and stop where balance ends",
+      "Free leg long, toes just off the floor"
+    ],
+    "safety": [
+      "Use a door frame, stick or band until your balance is reliable.",
+      "Clear the floor around you; falls here go sideways.",
+      "Twisting or sharp knee pain: reduce the depth, and if it continues stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "yellowdude", "platform": "yt", "id": "8w3hGSDXmHY", "title": "The most ignored muscles in calisthenics leg day", "t": "03:57" },
+      { "creator": "yellowdude", "platform": "yt", "id": "pTZ3eji3i8Y", "title": "Fix your chicken legs with these 5 exercises", "t": "06:34" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Dei7uKaOQx8", "title": "Sixteen squat variations from basic to pistol and upside-down", "t": "00:41" }
+    ]
+  }
+}

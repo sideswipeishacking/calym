@@ -1,0 +1,437 @@
+{
+  "wrist-prep": {
+    "summary": "A short routine that warms, loosens and strengthens the wrists before they carry your bodyweight. Every handstand, planche lean, frog stand and floor hold depends on it.",
+    "aka": ["Wrist warm-up"],
+    "equipment": ["none", "floor-mat"],
+    "muscles": { "primary": ["wrist-flexors", "forearms"], "secondary": ["front-delts", "serratus"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "wrist-prep/1",
+        "name": "Blood-flow routine",
+        "how": "Seated or standing, make easy wrist circles, spread and close the fingers, make fist circles, then move the hands up, down and side to side. Keep it gentle: the aim is warmth, not effort.",
+        "benchmark": { "kind": "reps", "target": 10, "sets": 1, "from": "creator", "note": "10 of each drill, each direction" },
+        "pose": "stand"
+      },
+      {
+        "id": "wrist-prep/2",
+        "name": "Kneeling palm rocks",
+        "how": "On hands and knees, palms flat and fingers forward. Rock the shoulders forward past the wrists and back again, only as far as feels easy.",
+        "benchmark": { "kind": "reps", "target": 10, "sets": 2, "from": "calym" }
+      },
+      {
+        "id": "wrist-prep/3",
+        "name": "Reverse-hand stretches",
+        "how": "Still kneeling, turn the fingers to point at your knees and sit back gently, then repeat with the backs of the hands on the floor. Hold each position at a light stretch.",
+        "benchmark": { "kind": "hold", "target": 20, "sets": 2, "from": "calym", "note": "each hand position" }
+      },
+      {
+        "id": "wrist-prep/4",
+        "name": "Fingertip raises",
+        "how": "On hands and knees, lift the heels of the hands so your weight rolls onto the fingers, then lower slowly.",
+        "benchmark": { "kind": "reps", "target": 10, "sets": 2, "from": "calym" }
+      },
+      {
+        "id": "wrist-prep/5",
+        "name": "Wrist roller",
+        "how": "Tie a light weight to a rope threaded through a short pipe about 3 cm thick. Hold the pipe palms down and wind the weight up by turning one hand after the other, then lower it slowly; do it at the end of a workout so your skills get fresh arms.",
+        "benchmark": { "kind": "reps", "target": 1, "sets": 3, "from": "creator", "note": "1 rep = wind all the way up and down; start around 5 lb (2 kg)" }
+      },
+      {
+        "id": "wrist-prep/6",
+        "name": "Forward-lean hold",
+        "how": "In a straight-arm plank, shift the shoulders forward past the wrists until the wrists clearly work, and hold. This is the load that handstands and planche leans ask for.",
+        "benchmark": { "kind": "hold", "target": 30, "sets": 2, "from": "calym", "note": "pain-free the whole time" },
+        "pose": "planche-lean"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My wrists feel stiff and cold at the start of a session",
+        "cause": "The joint is cold; moving the forearm muscles is what pumps blood through it.",
+        "step": "wrist-prep/1",
+        "fixes": [
+          { "name": "Blood-flow routine", "dose": "About 2 minutes before training", "why": "Gentle movement warms the joint before it takes load." },
+          { "name": "Assisted circles", "dose": "10 each way, other hand gently squeezing the wrist", "why": "The squeeze opens the joint a touch as it moves." }
+        ]
+      },
+      {
+        "problem": "The back of my wrist pinches when I lean over my hands",
+        "cause": "You are loading the end of your wrist range before it is warm or open enough.",
+        "step": "wrist-prep/6",
+        "fixes": [
+          { "name": "Less lean", "dose": "3x20 s, stopping just before the pinch", "why": "Build range at a pain-free angle first." },
+          { "name": "Palm rocks first", "dose": "2x10 before any leaning", "why": "Opens the range gradually before holding it." },
+          { "name": "Use parallettes", "dose": "For leaning work until the flat-hand version is pain-free", "why": "A gripped handle keeps the wrist straighter and takes load off it." }
+        ]
+      },
+      {
+        "problem": "My wrists ache the day after handstand or planche work",
+        "cause": "Hand-balancing volume went up faster than the wrists can adapt.",
+        "fixes": [
+          { "name": "Blood-flow routine on rest days", "dose": "About 2 minutes, once or twice a day", "why": "Gentle movement keeps blood moving through the joint between sessions." },
+          { "name": "Light roller", "dose": "Lighter weight, more reps", "why": "Light loads suit recovery better than heavy ones." },
+          { "name": "Cut hand-balance volume", "dose": "Halve it for a week", "why": "Gives the tissue time to catch up." },
+          { "name": "Get it checked", "dose": "If the ache lasts or gets worse", "why": "Ongoing pain needs a professional look, not more drills." }
+        ]
+      },
+      {
+        "problem": "Reverse curls bother my wrists",
+        "cause": "The angle feels awkward for many people and strains the wrist.",
+        "step": "wrist-prep/5",
+        "fixes": [
+          { "name": "Wrist roller instead", "dose": "3 sets, light", "why": "Works the same upper-forearm muscles with a more natural motion." }
+        ]
+      },
+      {
+        "problem": "My shoulders tire before my forearms on the roller",
+        "cause": "Holding the arms straight out in front loads the shoulders.",
+        "step": "wrist-prep/5",
+        "fixes": [
+          { "name": "Lower the arms", "dose": "Every set", "why": "Holding the pipe lower keeps the work in the forearms." }
+        ]
+      },
+      {
+        "problem": "One wrist is weaker or stiffer than the other",
+        "cause": "Your dominant hand gets more grip work in daily life and training.",
+        "fixes": [
+          { "name": "Weaker side first", "dose": "Every drill", "why": "It gets your freshest effort and full attention." },
+          { "name": "Wrist roller", "dose": "3 sets, both hands turning equally", "why": "Evens out a dominant grip side." }
+        ]
+      },
+      {
+        "problem": "I get a sharp pain, not a stretch",
+        "cause": "Sharp pain is a warning sign, not stiffness, and stretching through it can make things worse.",
+        "fixes": [
+          { "name": "Stop the drill", "dose": "Right away", "why": "Don't push through sharp pain." },
+          { "name": "Get it checked", "dose": "If you are already hurt and the drills hurt", "why": "Skip the routine and see a doctor instead of training around it." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Wrist roller", "dose": "3-5 sets, start around 5 lb", "muscles": ["forearms", "wrist-flexors"], "why": "Strengthens the upper forearm and wrist tendons." },
+      { "name": "Fingertip raises", "dose": "2x10", "muscles": ["wrist-flexors", "forearms"], "why": "Finger strength that handstand balance relies on." },
+      { "name": "Hand-on-hand wrist presses", "dose": "10 s each direction, 2 rounds", "muscles": ["wrist-flexors", "forearms"], "why": "Gentle isometric strength in every direction." },
+      { "name": "Plank shoulder taps", "dose": "30 taps", "muscles": ["wrist-flexors", "deep-core", "front-delts"], "why": "Shifts the load from hand to hand, like small handstand corrections." }
+    ],
+    "cues": [
+      "Warm the wrists before any hand balance",
+      "Gentle first: blood flow, not a workout",
+      "Spread the fingers and press the whole hand down",
+      "Range before load: add lean slowly",
+      "Roller at the end of the session, skills first"
+    ],
+    "safety": [
+      "A light stretch is fine; sharp pain is not. Stop, and get it checked if it stays.",
+      "If you are already injured and the drills hurt, skip them and see a doctor.",
+      "Start the roller light and add weight slowly."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "-XJ56ksjduQ", "title": "Wrist Mobility Exercises for Recovery and Injury Prevention", "t": "00:45" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "xOcde9LFPJg", "title": "How to Strengthen Upper Forearms/ Wrists with Homemade Device", "t": "05:44" },
+      { "creator": "yellowdude", "platform": "yt", "id": "tIcDLLBY160", "title": "Why every calisthenics athlete needs parallettes (and how to use them)", "t": "01:33" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DbbGWvvMzJT", "title": "Simple five-exercise bodyweight circuit for beginners" }
+    ]
+  },
+
+  "shoulder-prep": {
+    "summary": "Warm-up, mobility and light strength work that keeps the shoulders balanced and ready for handstands, planche and hanging skills. It opens the range overhead and behind you and strengthens the small muscles that keep the joint centred.",
+    "equipment": ["none", "wall", "band"],
+    "muscles": { "primary": ["rotator-cuff", "rear-delts"], "secondary": ["rhomboids", "lower-traps", "pecs", "lats", "serratus", "triceps"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "shoulder-prep/1",
+        "name": "Arm circles",
+        "how": "Stand tall and make big, slow circles with straight arms, forward and then backward.",
+        "benchmark": { "kind": "reps", "target": 10, "sets": 1, "from": "calym", "note": "each direction" },
+        "pose": "stand"
+      },
+      {
+        "id": "shoulder-prep/2",
+        "name": "Wall chest stretch",
+        "how": "Put one hand on a wall at shoulder height with the arm straight, and slowly turn your body away until the front of the shoulder and chest open up.",
+        "benchmark": { "kind": "hold", "target": 30, "sets": 1, "perSide": true, "from": "calym" },
+        "pose": "stand"
+      },
+      {
+        "id": "shoulder-prep/3",
+        "name": "Cross-body and eagle-arm stretch",
+        "how": "Pull one straight arm across your chest with the other forearm, then wrap the arms with one elbow resting in the crook of the other and lift the elbows a little. This opens the back of the shoulder and the triceps that the wall stretch misses.",
+        "benchmark": { "kind": "hold", "target": 30, "sets": 1, "perSide": true, "from": "calym", "note": "each position" },
+        "pose": "stand"
+      },
+      {
+        "id": "shoulder-prep/4",
+        "name": "Side-lying external rotation",
+        "how": "Lie on your side with the top elbow tucked against the ribs and a very light weight, such as a water bottle, in that hand. Rotate the forearm up toward the ceiling and lower it slowly, staying pain-free.",
+        "benchmark": { "kind": "reps", "target": 15, "sets": 3, "perSide": true, "from": "creator", "note": "about 1 min rest between sets" }
+      },
+      {
+        "id": "shoulder-prep/5",
+        "name": "Light rear-delt raises",
+        "how": "Hinge forward with a flat back and raise very light weights or a band out to the sides, leading with the elbows. As you get stronger, add rows and inclined pull-ups to balance all your pushing.",
+        "benchmark": { "kind": "reps", "target": 15, "sets": 3, "from": "creator", "note": "about 1 min rest between sets" }
+      },
+      {
+        "id": "shoulder-prep/6",
+        "name": "Overhead wall reach",
+        "how": "Stand with your back flat against a wall, lower back touching it. Raise straight arms overhead and try to touch the wall with your thumbs without arching away from it.",
+        "benchmark": { "kind": "hold", "target": 30, "sets": 2, "from": "calym", "note": "thumbs on the wall, lower back stays on the wall" },
+        "pose": "stand"
+      },
+      {
+        "id": "shoulder-prep/7",
+        "name": "Shoulder extension stretch",
+        "how": "Sit on the floor with the hands behind you, fingers pointing back, and slowly slide the hips forward away from the hands with the chest up. This opens the range German hangs and skin the cat need.",
+        "benchmark": { "kind": "hold", "target": 30, "sets": 2, "from": "calym" }
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My shoulders round forward after lots of push work",
+        "cause": "Push-heavy training builds the chest and front of the shoulder while the upper back and rear delts fall behind.",
+        "step": "shoulder-prep/5",
+        "fixes": [
+          { "name": "Light rear-delt raises", "dose": "12-15 reps x 3-5 sets, 1 min rest", "why": "Rebuilds the back of the shoulder." },
+          { "name": "More pulling", "dose": "Match every push set with a pull set", "why": "Rows and pull-ups restore the balance." },
+          { "name": "Wall chest stretch", "dose": "30 s per side", "why": "Lets the front of the shoulder settle back." }
+        ]
+      },
+      {
+        "problem": "I feel a deep ache inside the shoulder after handstands or dips",
+        "cause": "The small rotator cuff muscles that keep the joint centred are tired or undertrained compared with the big movers.",
+        "fixes": [
+          { "name": "External and internal rotations", "dose": "12-15 reps x 3-5 sets, very light", "why": "Wakes up and strengthens the deep shoulder muscles." },
+          { "name": "Lower the volume", "dose": "Drop the exercise that triggers it for a week", "why": "Gives the joint a break while the cuff gets stronger." },
+          { "name": "Get it checked", "dose": "If the ache lasts or gets worse", "why": "Ongoing deep pain needs a professional look." }
+        ]
+      },
+      {
+        "problem": "I feel a sharp pain during a drill",
+        "cause": "Sharp pain points to a strain or irritation, not stiffness.",
+        "fixes": [
+          { "name": "Stop the drill", "dose": "Right away", "why": "Don't work through sharp pain." },
+          { "name": "Let it heal", "dose": "Rest it until it settles, and get it checked if it doesn't", "why": "A pulled muscle needs time before you load it again." }
+        ]
+      },
+      {
+        "problem": "I can't get my arms to the wall overhead without arching my back",
+        "cause": "A tight chest and lats limit how far the arms go overhead, so the lower back arches to fake the range.",
+        "step": "shoulder-prep/6",
+        "fixes": [
+          { "name": "Ribs down", "dose": "Every rep", "why": "Keeping the lower back on the wall shows your real range." },
+          { "name": "Wall chest stretch", "dose": "2x30 s per side", "why": "Frees the front of the shoulder." },
+          { "name": "Bench lat stretch", "dose": "2x30 s", "why": "Kneel with the elbows on a bench and sink the chest down to open the lats." }
+        ]
+      },
+      {
+        "problem": "The front of my shoulder pinches in the extension stretch",
+        "cause": "You went too deep too fast or let the shoulders roll forward.",
+        "step": "shoulder-prep/7",
+        "fixes": [
+          { "name": "Smaller range", "dose": "3x20 s at a mild stretch", "why": "Build the range gradually instead of forcing it." },
+          { "name": "Chest up, shoulders back", "dose": "Every hold", "why": "Keeps the stretch in the muscle rather than the front of the joint." }
+        ]
+      },
+      {
+        "problem": "My body twists or my arm swings on the rotations",
+        "cause": "The weight is too heavy for the small rotator cuff muscles.",
+        "step": "shoulder-prep/4",
+        "fixes": [
+          { "name": "Lighter weight", "dose": "Halve the load", "why": "These muscles are small; very light is correct." },
+          { "name": "Towel under the elbow", "dose": "Every set", "why": "Pins the elbow so only the forearm rotates." }
+        ]
+      },
+      {
+        "problem": "My shoulders shrug during rear-delt raises",
+        "cause": "The upper traps take over when the weight is too heavy or the reps too fast.",
+        "step": "shoulder-prep/5",
+        "fixes": [
+          { "name": "Lighter and slower", "dose": "2 s up, 2 s down", "why": "Shifts the work back to the rear delts." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Band pull-apart", "dose": "3x15", "muscles": ["rear-delts", "rhomboids"], "why": "Upper-back balance for all the pushing." },
+      { "name": "Side-lying external rotation", "dose": "3-5 sets of 12-15 per side, very light", "muscles": ["rotator-cuff"], "why": "Keeps the joint centred under load." },
+      { "name": "Australian row", "dose": "3x12-15", "muscles": ["lats", "rear-delts", "rhomboids"], "why": "Pulling volume that counters push-heavy training." },
+      { "name": "Scapular push-up", "dose": "2x10", "muscles": ["serratus"], "why": "Shoulder blade control for planche and handstand." },
+      { "name": "Prone Y raise", "dose": "2x10", "muscles": ["lower-traps", "rear-delts"], "why": "Strength in the overhead position handstands use." }
+    ],
+    "cues": [
+      "Very light weight, slow and pain-free",
+      "Arm circles first, every session",
+      "Elbow pinned to your side on rotations",
+      "Ribs down when you reach overhead",
+      "Ease into stretches, never bounce"
+    ],
+    "safety": [
+      "Stop at sharp pain.",
+      "Give a pulled muscle time to heal before you train it again.",
+      "This is prep, not rehab: pain that lasts means stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "ATvxqkpfX4Q", "title": "Fix Shoulder Pain | Exercises", "t": "01:29" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "9X-4dGjcIcQ", "title": "Full Body Flexibility / 25 of the Best Stretches", "t": "06:19" }
+    ]
+  },
+
+  "pike-compression": {
+    "summary": "Folding forward over straight legs and, just as important, actively pulling the legs toward the body. The press to handstand and the V-sit both need this mix of flexibility and compression strength.",
+    "equipment": ["floor-mat", "wall"],
+    "muscles": { "primary": ["hamstrings", "hip-flexors", "abs"], "secondary": ["lower-back", "calves", "quads"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "pike-compression/1",
+        "name": "Seated toe reach",
+        "how": "Sit with straight legs together and reach toward the toes until you feel a light stretch in the hamstrings and lower back. You don't need to touch the toes yet.",
+        "benchmark": { "kind": "hold", "target": 20, "sets": 2, "from": "creator" },
+        "pose": "pike-fold"
+      },
+      {
+        "id": "pike-compression/2",
+        "name": "Standing fold to the floor",
+        "how": "Feet together, hinge forward and bend the knees enough to lay the chest on the thighs. Slide the hands down, then slowly straighten the legs while keeping the chest close, until the fingertips touch the floor.",
+        "benchmark": { "kind": "hold", "target": 30, "sets": 2, "from": "calym", "note": "legs straight, fingertips on the floor" },
+        "pose": "pike-fold"
+      },
+      {
+        "id": "pike-compression/3",
+        "name": "Seated pike lifts",
+        "how": "Sit tall in a pike with the hands flat on the floor beside the hips. Lift both straight legs a few centimetres off the floor, hold a moment, and lower.",
+        "benchmark": { "kind": "reps", "target": 10, "sets": 3, "from": "creator" }
+      },
+      {
+        "id": "pike-compression/4",
+        "name": "Seated compression hold",
+        "how": "Sit tall, reach both arms forward past the knees, and lift the straight legs off the floor using only the front of the hips and the abs. Hold without leaning back.",
+        "benchmark": { "kind": "hold", "target": 20, "sets": 2, "from": "creator" }
+      },
+      {
+        "id": "pike-compression/5",
+        "name": "Palms-flat fold",
+        "how": "Standing with straight legs, fold until both palms rest flat on the floor. Breathe out to sink a little deeper on each breath; never bounce.",
+        "benchmark": { "kind": "hold", "target": 30, "sets": 2, "from": "calym", "note": "palms flat, knees straight" },
+        "pose": "pike-fold"
+      },
+      {
+        "id": "pike-compression/6",
+        "name": "Hands-by-knees pike lifts",
+        "how": "Sit in a pike with the hands flat on the floor next to the knees, lean forward over the legs and lift both heels off the floor. This is the compression a press to handstand uses.",
+        "benchmark": { "kind": "reps", "target": 8, "sets": 3, "from": "calym", "note": "heels clear the floor, 1 s pause" }
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My lower back rounds and I can't get near my toes",
+        "cause": "Tight hamstrings make you fold from the waist instead of the hips.",
+        "step": "pike-compression/2",
+        "fixes": [
+          { "name": "Bent-knee fold first", "dose": "3x30 s, chest on thighs, then straighten slowly", "why": "Teaches folding from the hips before the hamstrings are long." },
+          { "name": "Light toe reach", "dose": "2x10-20 s", "why": "Only a light stretch; touching the toes is not the goal yet." },
+          { "name": "Single-leg fold", "dose": "2x30 s per side", "why": "With one knee bent in, you fold over the straight leg against less pull and learn to hinge from the hips." }
+        ]
+      },
+      {
+        "problem": "I feel pulling or tingling behind the knee or down the leg",
+        "cause": "The stretch is loading more than the hamstring, usually from forcing locked knees or pulling the toes back hard.",
+        "fixes": [
+          { "name": "Back off", "dose": "Bend the knees slightly and relax the feet", "why": "Keeps the stretch in the muscle." },
+          { "name": "Get it checked", "dose": "If tingling or numbness stays after you stop", "why": "That is not normal stretch feeling." }
+        ]
+      },
+      {
+        "problem": "My heels won't leave the floor in seated pike lifts",
+        "cause": "The hip flexors and abs are weak at their shortest length, and tight hamstrings resist the lift.",
+        "step": "pike-compression/3",
+        "fixes": [
+          { "name": "Single-leg lifts", "dose": "3x8 per side", "why": "Lifting one leg at a time is easier and builds the same pull." },
+          { "name": "Hands on books", "dose": "3x10", "why": "Raised hands give the legs more room to clear." },
+          { "name": "Toe leans", "dose": "2x10", "why": "Sitting tall and reaching to the toes trains the folded position actively." }
+        ]
+      },
+      {
+        "problem": "My hip flexors cramp during compression work",
+        "cause": "They are working at their shortest length, which they aren't used to yet.",
+        "step": "pike-compression/4",
+        "fixes": [
+          { "name": "Knees-to-chest stretch", "dose": "20-30 s between sets", "why": "Lets the cramped muscle relax." },
+          { "name": "Shorter holds", "dose": "4x8 s", "why": "Builds time without forcing the cramp." }
+        ]
+      },
+      {
+        "problem": "My calves and ankles pull before my hamstrings do",
+        "cause": "Tight calves and Achilles limit the fold, especially if you pull the toes back.",
+        "step": "pike-compression/2",
+        "fixes": [
+          { "name": "Wall calf stretch", "dose": "About 20 s per leg", "why": "Ball of the foot against a wall, lean in slowly to open the lower leg." },
+          { "name": "Downward dog", "dose": "3x20 s, heels pressing toward the floor", "why": "Straight legs, back and arms stretch the calves, hamstrings and lower back in one position." },
+          { "name": "Warm up first", "dose": "A few minutes of easy movement", "why": "A warm Achilles tendon stretches more safely." }
+        ]
+      },
+      {
+        "problem": "I'm flexible in the fold but still can't lift my legs in a pike",
+        "cause": "Being folded by gravity (passive flexibility) is not the same as pulling yourself into the fold (active compression).",
+        "step": "pike-compression/6",
+        "fixes": [
+          { "name": "Seated compression hold", "dose": "3x20 s", "why": "Trains holding the fold with your own muscles." },
+          { "name": "Seated pike lifts", "dose": "3x10", "why": "Strength through the short range the press needs." }
+        ]
+      },
+      {
+        "problem": "I bounce to reach further",
+        "cause": "Bouncing forces range the muscle hasn't given yet.",
+        "step": "pike-compression/5",
+        "fixes": [
+          { "name": "Slow exhale holds", "dose": "30 s, folding a little more on each breath out", "why": "Relaxed holds build range without strain." },
+          { "name": "Pain-free range only", "dose": "Every stretch", "why": "A painful stretch makes the muscle tighten up instead of letting go." }
+        ]
+      },
+      {
+        "problem": "My fold has stopped improving even though I stretch often",
+        "cause": "Long passive holds let the hamstrings guard at the same point every time; they need a signal to let go further.",
+        "step": "pike-compression/5",
+        "fixes": [
+          { "name": "Contract-relax (PNF) fold", "dose": "2-3 rounds after training: 20-40 s stretch, 5-10 s contraction, relax", "why": "Hold the seated fold at mild discomfort, press the heels into the floor without moving, then relax and reach a little further; each round usually gives a bit more range." },
+          { "name": "Keep PNF in small doses", "dose": "A few rounds, a few times a week", "why": "Pushing contract-relax too hard or too often is how hamstrings get pulled." },
+          { "name": "Stretch after strength work", "dose": "Every session", "why": "Deep stretching right before strength training can leave you weaker for it, and warm muscles give range more easily." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Seated pike lifts", "dose": "3x10", "muscles": ["hip-flexors", "abs"], "why": "Compression strength at short range." },
+      { "name": "Lying leg raises", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Hip flexor strength through the full range." },
+      { "name": "Hanging leg raises", "dose": "3x8", "muscles": ["abs", "hip-flexors", "forearms"], "why": "Compression with no floor support." },
+      { "name": "Wall calf stretch", "dose": "About 20 s per leg", "muscles": ["calves"], "why": "Removes the lower-leg limit on the fold." },
+      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "The abs that pull the trunk toward the legs." },
+      { "name": "Contract-relax (PNF) hamstring stretch", "dose": "2-3 rounds: 20-40 s stretch, 5-10 s contraction", "muscles": ["hamstrings"], "why": "Adds range faster than passive holds alone; keep it to the end of the session." }
+    ],
+    "cues": [
+      "Fold from the hips, not the waist",
+      "Chest to thighs first, then straighten the legs",
+      "Light stretch only, never painful",
+      "Pull the legs in with your abs, don't wait for gravity",
+      "Knees locked and toes pointed in the lifts",
+      "Breathe slowly and let each breath out take you a little deeper"
+    ],
+    "safety": [
+      "Warm up first, especially before stretching the calves and Achilles.",
+      "Never bounce into a stretch.",
+      "Tingling, numbness or sharp pain means stop, and get it checked if it stays.",
+      "Save deep stretching and contract-relax work for the end of a workout, and stop at discomfort, never sharp pain."
+    ],
+    "sources": [
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DeEsEP0O_FO", "title": "Forward bend flexibility drill for touching the toes", "t": "00:06" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "8Qt9XY2K_yY", "title": "How To Develop Flexibility - FULL BODY STRETCH - Tutorial", "t": "06:51" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "oFFtocdGCLo", "title": "FASTER Flexibility - PNF Stretching", "t": "00:47" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "lTgiXnf9x-c", "title": "More Flexible In 5 Minutes", "t": "01:51" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "9X-4dGjcIcQ", "title": "Full Body Flexibility / 25 of the Best Stretches", "t": "02:18" },
+      { "creator": "yellowdude", "platform": "yt", "id": "pMwUNj_l2wg", "title": "I thought it's a simplest calisthenics move (it's not)" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DZHQ9t-MSrn", "title": "Fingertip L-sit ladder from floor holds to fingertip push-ups", "t": "00:07" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Dfyyxy-Ik-w", "title": "Floor L-sit progression with leg raises and toe leans (day 8)", "t": "00:18" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DbbGWvvMzJT", "title": "Simple five-exercise bodyweight circuit for beginners" }
+    ]
+  }
+}

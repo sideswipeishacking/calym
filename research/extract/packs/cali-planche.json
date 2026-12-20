@@ -1,0 +1,3893 @@
+{
+ "path": "cali",
+ "branch": "planche",
+ "nodes": [
+  {
+   "id": "planche-lean",
+   "name": "Planche lean",
+   "tier": 1,
+   "prereqs": [
+    "pushup",
+    "wrist-prep"
+   ],
+   "pose": "planche-lean",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "frog-stand",
+   "name": "Frog stand",
+   "tier": 1,
+   "prereqs": [
+    "wrist-prep"
+   ],
+   "pose": "crow",
+   "risk": null,
+   "aka": [
+    "Crow pose"
+   ]
+  },
+  {
+   "id": "pseudo-planche-pushup",
+   "name": "Pseudo planche push-up",
+   "tier": 2,
+   "prereqs": [
+    "planche-lean"
+   ],
+   "pose": "planche-lean",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "elbow-lever",
+   "name": "Elbow lever",
+   "tier": 2,
+   "prereqs": [
+    "frog-stand"
+   ],
+   "pose": "elbow-lever",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "tuck-planche",
+   "name": "Tuck planche",
+   "tier": 3,
+   "prereqs": [
+    "planche-lean",
+    "frog-stand"
+   ],
+   "pose": "tuck-planche",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "one-arm-elbow-lever",
+   "name": "One-arm elbow lever",
+   "tier": 3,
+   "prereqs": [
+    "elbow-lever"
+   ],
+   "pose": "elbow-lever",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "bent-arm-planche",
+   "name": "Bent-arm planche",
+   "tier": 3,
+   "prereqs": [
+    "elbow-lever",
+    "planche-lean"
+   ],
+   "pose": "tuck-planche",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "adv-tuck-planche",
+   "name": "Advanced tuck planche",
+   "tier": 4,
+   "prereqs": [
+    "tuck-planche",
+    "pseudo-planche-pushup"
+   ],
+   "pose": "adv-tuck-planche",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "airchair",
+   "name": "Airchair",
+   "tier": 4,
+   "prereqs": [
+    "one-arm-elbow-lever"
+   ],
+   "pose": "elbow-lever",
+   "risk": "medium",
+   "aka": null
+  },
+  {
+   "id": "ninety-degree-pushup",
+   "name": "90Â° push-up",
+   "tier": 5,
+   "prereqs": [
+    "bent-arm-planche",
+    "wall-hspu"
+   ],
+   "pose": "hspu",
+   "risk": "medium",
+   "aka": null
+  },
+  {
+   "id": "straddle-planche",
+   "name": "Straddle planche",
+   "tier": 5,
+   "prereqs": [
+    "adv-tuck-planche"
+   ],
+   "pose": "straddle-planche",
+   "risk": "medium",
+   "aka": null
+  },
+  {
+   "id": "full-planche",
+   "name": "Full planche",
+   "tier": 6,
+   "prereqs": [
+    "straddle-planche"
+   ],
+   "pose": "planche",
+   "risk": "medium",
+   "aka": null
+  }
+ ],
+ "evidence": {
+  "planche-lean": [
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DfbyfA3OHmI",
+     "title": "Full-body beginner calisthenics routine",
+     "kind": "follow-along"
+    },
+    "notes": "Circuit also includes 3x12 explosive squats, 3x15 shoulder taps (on knees if hard) and 3x12 single leg raises (on knees if hard). Rest 2 minutes, then repeat the circuit once.",
+    "skill": "Planche Lean",
+    "steps": [
+     {
+      "name": "Planche leans",
+      "how": "Lean forward over the hands; lean less if too hard.",
+      "target": "3x10s",
+      "t": "00:40"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "wrist flexors",
+     "serratus anterior"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dd9MDKgsQHx",
+     "title": "Ranking of 22 calisthenics skills from beginner to elite",
+     "kind": "progression"
+    },
+    "notes": "List-only reel. Also lists a frog-to-handstand press, handstand push-up walk-off, high handstand press and shoulder-tap handstand push-up as hard skills. The audio line is unrelated.",
+    "skill": "Planche Lean",
+    "steps": [
+     {
+      "name": "Two-finger planche lean",
+      "how": "Level: master.",
+      "target": null,
+      "t": "00:32"
+     }
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dd4CE-ksmwF",
+     "title": "Beginner foundation exercises for people who feel too weak",
+     "kind": "tips"
+    },
+    "notes": "Lists pike walks, wrist circles, scapula push-ups, leg raises, knee push-ups, shoulder taps, scissor kicks and planche leans with no sets or reps given.",
+    "skill": "Planche Lean",
+    "steps": [
+     {
+      "name": "Planche lean",
+      "how": "Lean the shoulders forward over the hands in a plank.",
+      "target": null,
+      "t": "00:23"
+     }
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "CHuKBugD8Zk",
+     "title": "You're not too weak for the planche",
+     "kind": "progression"
+    },
+    "notes": "Four-gate ladder. Cites a study on 12 weeks of isometric training raising tendon stiffness (20 s holds). Skipped stages show up as elbow pain. Most people quit at stage one.",
+    "skill": "Planche Lean",
+    "steps": [
+     {
+      "name": "Planche lean",
+      "how": "Hands on floor, shoulders pushed forward past the wrists, body straight, feet down. Actively protract the shoulder blades (push the floor away).",
+      "target": "20 s, elbows locked, full lean, no wobble",
+      "t": "02:14"
+     },
+     {
+      "name": "Pseudo planche push-ups",
+      "how": "Used to build the lean position; technique first, 3 sets.",
+      "target": "3 sets",
+      "t": "03:21"
+     }
+    ],
+    "cues": [
+     "protract the shoulder blades",
+     "elbows locked"
+    ],
+    "faults": [
+     {
+      "fault": "cannot hold the lean at all",
+      "why": "not enough strength to find the position",
+      "fix": [
+       "loop a band around something sturdy in front of you and lean against its pull to feel the shape"
+      ]
+     },
+     {
+      "fault": "lazy shoulders, no protraction",
+      "why": "weight collapses into the joint capsule instead of bone and tendon",
+      "fix": [
+       "push the floor away throughout every lean"
+      ]
+     },
+     {
+      "fault": "rushing stages",
+      "why": "load goes into the elbow",
+      "fix": [
+       "respect each hold-time gate before moving on"
+      ]
+     }
+    ],
+    "muscles": [
+     "front deltoids",
+     "serratus anterior",
+     "wrist flexors",
+     "rectus abdominis"
+    ],
+    "exercises": [
+     {
+      "name": "Pseudo planche push-up",
+      "dose": "3 sets",
+      "purpose": "load the lean position"
+     },
+     {
+      "name": "Wrist rotations plus gentle body-weight loading",
+      "dose": null,
+      "purpose": "warm wrists before any lean"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [
+     "warm up wrists thoroughly, not a quick shake; weak wrists dump twisting force into the elbow"
+    ],
+    "equipment": [
+     "floor-mat",
+     "band"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "ZmG6jt432Y8",
+     "title": "You're already strong enough for a planche",
+     "kind": "tips"
+    },
+    "notes": "Three plateau causes: buying seconds instead of position, wrist ceiling, and tendon timeline. Contains a nutrition-app sponsor segment.",
+    "skill": "Planche Lean",
+    "steps": [
+     {
+      "name": "Lean progression by position, not seconds",
+      "how": "Film a side view and mark where shoulders sit over the wrists; progress by moving shoulders further past the hands, even a hand width, accepting that hold time drops (e.g. 20 s to 8 s) and rebuilding.",
+      "target": "20 s was the gate to tuck, not the goal",
+      "t": "01:11"
+     },
+     {
+      "name": "Load the wrist as training",
+      "how": "Bear weight on palms and bend the wrist back a little further under load as its own set; use parallettes so the wrist stays straighter.",
+      "target": null,
+      "t": "05:05"
+     },
+     {
+      "name": "Hold the load steady when the elbow complains",
+      "how": "If a dull ache sits inside the elbow the day after, keep angle and seconds unchanged for a few weeks; tendons adapt slowly (about 12+ weeks of heavy loading).",
+      "target": "same angle, same seconds for a few weeks",
+      "t": "07:06"
+     }
+    ],
+    "cues": [
+     "note where the block is: burn in shoulders/chest is fine, pinch at the heel of the hand is the wrist"
+    ],
+    "faults": [
+     {
+      "fault": "lean looks the same for weeks while hold time grows",
+      "why": "strength gained is specific to the position held, so longer holds do not carry to the next stage",
+      "fix": [
+       "push shoulders further forward and accept shorter holds",
+       "film and compare mark each session"
+      ]
+     },
+     {
+      "fault": "hard stop at the base of the palm in a deep lean",
+      "why": "wrist extension is the ceiling, not shoulders",
+      "fix": [
+       "train wrist as a loaded set",
+       "use parallettes"
+      ]
+     },
+     {
+      "fault": "dull inner-elbow ache the next morning",
+      "why": "tendon lags behind muscle recovery",
+      "fix": [
+       "freeze load and angle for a few weeks"
+      ]
+     }
+    ],
+    "muscles": [
+     "front deltoids",
+     "wrist flexors",
+     "forearms",
+     "serratus anterior",
+     "pecs"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "57% of 321 planche-type athletes reported ongoing wrist pain in a survey cited",
+     "do not push through elbow tendon pain"
+    ],
+    "equipment": [
+     "floor-mat",
+     "parallettes"
+    ]
+   }
+  ],
+  "frog-stand": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "iT1q1Ff02mk",
+     "title": "Tucked Planche Progressions Fix",
+     "kind": "progression"
+    },
+    "notes": "Transitional drills for people who have strength but cannot find the balance.",
+    "skill": "Frog Stand",
+    "steps": [
+     {
+      "name": "Frog stand",
+      "how": "Knees on the elbows, lean to balance, straighten arms.",
+      "target": null,
+      "t": "01:55"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "forearms",
+     "front deltoids"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "iJBNoRPZlWY",
+     "title": "10 Easier Ways To Learn to Hold A Handstand",
+     "kind": "tips"
+    },
+    "notes": "Ten beginner aids for balance; a full two-elbow stand is called harder than the one-elbow variant. Promotes his 12-week bodyweight program at the end.",
+    "skill": "Frog Stand",
+    "steps": [
+     {
+      "name": "Frog stand",
+      "how": "Squat deep, rest the upper arm backs on the inner thighs with fingers pointing forward and spread, lean forward and lift one foot at a time.",
+      "target": null,
+      "t": "05:29"
+     }
+    ],
+    "cues": [
+     "spread fingers for a bigger base"
+    ],
+    "faults": [],
+    "muscles": [
+     "forearms",
+     "wrist flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DgUg16fotA5",
+     "title": "Five skills ranked by looks versus actual difficulty",
+     "kind": "tips"
+    },
+    "notes": "Creator's personal ratings out of 10.",
+    "skill": "Crow Pose",
+    "steps": [],
+    "cues": [
+     "rated looks 4/10, actual difficulty 1/10"
+    ],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DgEyvgLowIc",
+     "title": "Frog stand tutorial using a pillow",
+     "kind": "progression"
+    },
+    "notes": null,
+    "skill": "Frog Stand",
+    "steps": [
+     {
+      "name": "Pillow in front",
+      "how": "Place a pillow in front, hands shoulder-width.",
+      "target": null,
+      "t": "00:07"
+     },
+     {
+      "name": "High tuck, bend arms slightly",
+      "how": "High tuck position with slightly bent arms.",
+      "target": null,
+      "t": "00:12"
+     },
+     {
+      "name": "Inner thighs on elbows",
+      "how": "Rest inner thighs on elbows, head on pillow.",
+      "target": null,
+      "t": "00:17"
+     },
+     {
+      "name": "Lift feet, head up",
+      "how": "Lift feet and raise head.",
+      "target": null,
+      "t": "00:23"
+     },
+     {
+      "name": "Remove pillow",
+      "how": "Take the pillow away.",
+      "target": null,
+      "t": "00:27"
+     }
+    ],
+    "cues": [
+     "inner thighs on elbows"
+    ],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DfeUZYuOUzp",
+     "title": "Crow pose with a pillow (beginner)",
+     "kind": "progression"
+    },
+    "notes": "",
+    "skill": "Crow Pose",
+    "steps": [
+     {
+      "name": "Pillow in front",
+      "how": "Place a pillow where your head would land.",
+      "target": null,
+      "t": "00:07"
+     },
+     {
+      "name": "Claw the fingers",
+      "how": "Curl the fingers into claws for grip.",
+      "target": null,
+      "t": "00:11"
+     },
+     {
+      "name": "Hands shoulder width, arms slightly bent",
+      "how": "Set up on feet with bent arms.",
+      "target": null,
+      "t": "00:14"
+     },
+     {
+      "name": "Knee on elbow",
+      "how": "Place one knee on the same-side elbow.",
+      "target": null,
+      "t": "00:22"
+     },
+     {
+      "name": "Other knee",
+      "how": "Place the second knee.",
+      "target": null,
+      "t": "00:25"
+     },
+     {
+      "name": "Lift head up",
+      "how": "Look up and lift the head off the pillow.",
+      "target": null,
+      "t": "00:31"
+     },
+     {
+      "name": "Hold",
+      "how": "Balance for the target time.",
+      "target": "10s",
+      "t": "00:35"
+     },
+     {
+      "name": "Remove the pillow",
+      "how": "Take away the safety cushion.",
+      "target": null,
+      "t": "00:37"
+     }
+    ],
+    "cues": [
+     "claw fingers",
+     "arms slightly bent"
+    ],
+    "faults": [],
+    "muscles": [
+     "wrist flexors",
+     "forearms",
+     "rectus abdominis",
+     "triceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "place a pillow under your head"
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DevxQKUObIa",
+     "title": "Superman push-up, pistol squat and crow pose (part 3)",
+     "kind": "progression"
+    },
+    "notes": "",
+    "skill": "Crow Pose",
+    "steps": [
+     {
+      "name": "Claw fingers, bend arms",
+      "how": "Prepare.",
+      "target": null,
+      "t": "00:42"
+     },
+     {
+      "name": "Knee on elbow, other knee",
+      "how": "Place knees.",
+      "target": null,
+      "t": "00:46"
+     },
+     {
+      "name": "Lift one foot, then other",
+      "how": "Lift.",
+      "target": null,
+      "t": "00:50"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DebZH_1uxJB",
+     "title": "Rep-gated progression toward the frog stand (knees on elbows)",
+     "kind": "progression"
+    },
+    "notes": "Gate rule: do the stated number of reps of each drill before moving to the next. Exact drill names are not stated on screen; descriptions are from the frames and approximate.",
+    "skill": "Frog Stand",
+    "steps": [
+     {
+      "name": "Start: base exercise at 10 reps",
+      "how": "A plank-style push-up variation. Reach 10 reps before moving on.",
+      "target": "10 reps",
+      "t": "00:00"
+     },
+     {
+      "name": "Second drill at 8 reps",
+      "how": "Plank with the weight moved forward over the hands. Reach 8 reps.",
+      "target": "8 reps",
+      "t": "00:03"
+     },
+     {
+      "name": "Third drill at 6 reps",
+      "how": "Further lean with the hips lifted and the feet starting to come off. Reach 6 reps.",
+      "target": "6 reps",
+      "t": "00:07"
+     },
+     {
+      "name": "Fourth drill at 5 reps",
+      "how": "Knees start to move toward the arms. Reach 5 reps.",
+      "target": "5 reps",
+      "t": "00:11"
+     },
+     {
+      "name": "Fifth drill at 4 reps",
+      "how": "Knees closer to the elbows, feet lightly touching. Reach 4 reps.",
+      "target": "4 reps",
+      "t": "00:16"
+     },
+     {
+      "name": "Sixth drill at 3 reps",
+      "how": "Feet barely on the floor, weight mostly on the hands. Reach 3 reps.",
+      "target": "3 reps",
+      "t": "00:21"
+     },
+     {
+      "name": "Frog stand",
+      "how": "Knees rest on the upper arms and the feet leave the floor.",
+      "target": null,
+      "t": "00:30"
+     }
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dd9MDKgsQHx",
+     "title": "Ranking of 22 calisthenics skills from beginner to elite",
+     "kind": "progression"
+    },
+    "notes": "List-only reel. Also lists a frog-to-handstand press, handstand push-up walk-off, high handstand press and shoulder-tap handstand push-up as hard skills. The audio line is unrelated.",
+    "skill": "Crow Pose",
+    "steps": [
+     {
+      "name": "Crow pose",
+      "how": "Level: beginner.",
+      "target": null,
+      "t": "00:00"
+     }
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DcTVn2gMpaQ",
+     "title": "Suggested order of the first ten calisthenics skills for beginners",
+     "kind": "progression"
+    },
+    "notes": "Ordering list only, no coaching detail; his opinion on beginner sequencing.",
+    "skill": "Crow Pose",
+    "steps": [
+     {
+      "name": "Skill 1 in the order",
+      "how": "First skill to learn.",
+      "target": null,
+      "t": "00:03"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DZMh7eWMLd0",
+     "title": "Five-move beginner push workout with easier fallbacks",
+     "kind": "follow-along"
+    },
+    "notes": "Workout order: push-ups, scissor kicks 3x20 (bent-knee version if too hard), frog pose, pike push-ups, wall handstand. Text-only reel.",
+    "skill": "Frog Stand",
+    "steps": [
+     {
+      "name": "Frog pose",
+      "how": "Crouch on the hands with the knees resting on the arms.",
+      "target": "2x20s",
+      "t": "00:15"
+     }
+    ],
+    "cues": [],
+    "faults": [
+     {
+      "fault": "frog pose is too hard",
+      "why": "wrist and balance strength not there yet",
+      "fix": [
+       "toe taps 2x15"
+      ]
+     }
+    ],
+    "muscles": [
+     "wrist flexors",
+     "forearms",
+     "core"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   }
+  ],
+  "pseudo-planche-pushup": [
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DdQ2MNju8u_",
+     "title": "Five-step push-up technique with turned-out hands",
+     "kind": "tutorial"
+    },
+    "notes": "Uncertain what the exact skill is; the hand rotation and forward lean look like pseudo planche push-up technique. No numbers given.",
+    "skill": "Pseudo Planche Push-up",
+    "steps": [
+     {
+      "name": "Hands turned outward",
+      "how": "Place the hands and rotate the fingers outward.",
+      "target": null,
+      "t": "00:00"
+     },
+     {
+      "name": "Hands rotate further",
+      "how": "Increase the rotation.",
+      "target": null,
+      "t": "00:04"
+     },
+     {
+      "name": "Lean forward",
+      "how": "Shift the shoulders ahead of the hands.",
+      "target": null,
+      "t": "00:09"
+     },
+     {
+      "name": "Lower with the chest forward",
+      "how": "Lower while the body stays in a lean.",
+      "target": null,
+      "t": "00:15"
+     },
+     {
+      "name": "Press back up",
+      "how": "Push the floor away and keep the lean.",
+      "target": null,
+      "t": "00:20"
+     }
+    ],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DcTVn2gMpaQ",
+     "title": "Suggested order of the first ten calisthenics skills for beginners",
+     "kind": "progression"
+    },
+    "notes": "Ordering list only, no coaching detail; his opinion on beginner sequencing.",
+    "skill": "Pseudo Planche Push-up",
+    "steps": [
+     {
+      "name": "Skill 4 in the order",
+      "how": "Fourth skill.",
+      "target": null,
+      "t": "00:12"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "_cz0ijnYBJ4",
+     "title": "Your chest needs these exercises",
+     "kind": "progression"
+    },
+    "notes": "Compares dips versus push-ups for chest; four push-up levels: normal, pseudo planche, weighted normal, weighted pseudo planche; bonus pike push-up as the step toward handstand push-ups.",
+    "skill": "Pseudo Planche Push-up",
+    "steps": [
+     {
+      "name": "Normal push-up",
+      "how": "Hands below chest, elbows close, 2 s down, 1 s pause at bottom.",
+      "target": null,
+      "t": "01:10"
+     },
+     {
+      "name": "Pseudo planche push-up",
+      "how": "Lean forward, hands by the waist at the bottom, keep the lean throughout.",
+      "target": null,
+      "t": "01:33"
+     },
+     {
+      "name": "Weighted versions",
+      "how": "Add a weight vest to the normal push-up, then to the pseudo planche push-up; more lean means more shoulder load.",
+      "target": null,
+      "t": "01:33"
+     }
+    ],
+    "cues": [
+     "do not lean back while lowering"
+    ],
+    "faults": [],
+    "muscles": [
+     "pecs",
+     "front deltoids",
+     "triceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "weights"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "-4_hLGqfgPs",
+     "title": "5 levels of push-ups",
+     "kind": "progression"
+    },
+    "notes": "Short ladder with no numeric standards.",
+    "skill": "Pseudo Planche Push-up",
+    "steps": [
+     {
+      "name": "Level 3 pseudo planche",
+      "how": "Lean forward until shoulders pass the fingertips, lower with elbows close to the sides.",
+      "target": null,
+      "t": "00:44"
+     }
+    ],
+    "cues": [
+     "keep the lean throughout"
+    ],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "pecs",
+     "triceps"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "Wide Push-up"
+    ],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   }
+  ],
+  "elbow-lever": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "U2s9uJGG3fA",
+     "title": "How to Elbow Lever to Handstand | Learn in 5 Minutes Progressions",
+     "kind": "progression"
+    },
+    "notes": "Five one-minute blocks.",
+    "skill": "Elbow Lever",
+    "steps": [
+     {
+      "name": "Elbow lever",
+      "how": "One hand turned 90 degrees, elbow in the stomach, abs flexed.",
+      "target": null,
+      "t": "01:07"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dg9d7sQI43E",
+     "title": "Tilted elbow lever on parallettes, step-by-step tutorial",
+     "kind": "progression"
+    },
+    "notes": "Tilted elbow lever uses angled parallettes; wording on screen says the 5 s hold gates the move to parallettes.",
+    "skill": "Elbow Lever",
+    "steps": [
+     {
+      "name": "Hands together, turned slightly",
+      "how": "Place the hands together on the floor and rotate them slightly outward.",
+      "target": null,
+      "t": "00:06"
+     },
+     {
+      "name": "Legs together, elbows under belly",
+      "how": "Keep legs together and set the elbows under the stomach.",
+      "target": null,
+      "t": "00:15"
+     },
+     {
+      "name": "Head up, lean forward",
+      "how": "Lift the head and lean forward until the feet lift.",
+      "target": "hold 5 s",
+      "t": "00:21"
+     },
+     {
+      "name": "Move to high parallettes",
+      "how": "Once comfortable on the floor, repeat on tall parallettes.",
+      "target": null,
+      "t": "00:29"
+     }
+    ],
+    "cues": [
+     "lift the head up",
+     "lean forward until the feet come off"
+    ],
+    "faults": [],
+    "muscles": [
+     "forearms",
+     "wrist flexors",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat",
+     "parallettes"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DgUg16fotA5",
+     "title": "Five skills ranked by looks versus actual difficulty",
+     "kind": "tips"
+    },
+    "notes": "Creator's personal ratings out of 10.",
+    "skill": "Elbow Lever",
+    "steps": [],
+    "cues": [
+     "rated looks 7/10, actual difficulty 2/10"
+    ],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Df9EUyrO5rF",
+     "title": "Elbow lever tutorial using a pillow",
+     "kind": "progression"
+    },
+    "notes": null,
+    "skill": "Elbow Lever",
+    "steps": [
+     {
+      "name": "Push-up position, hands together",
+      "how": "Hands close together and wrists turned around.",
+      "target": null,
+      "t": "00:09"
+     },
+     {
+      "name": "Pillow in front, head into pillow",
+      "how": "Place a pillow and lower the head in, then lift the head.",
+      "target": null,
+      "t": "00:15"
+     },
+     {
+      "name": "Remove pillow, toe taps",
+      "how": "Remove pillow, do 10 toe taps.",
+      "target": "10 toe taps",
+      "t": "00:21"
+     },
+     {
+      "name": "Lean forward",
+      "how": "Lean forward.",
+      "target": null,
+      "t": "00:26"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "De8vMvnun0H",
+     "title": "Elbow lever to one-arm elbow lever with a pillow (part 1)",
+     "kind": "progression"
+    },
+    "notes": "",
+    "skill": "Elbow Lever",
+    "steps": [
+     {
+      "name": "Spread fingers, turn wrists",
+      "how": "Spread fingers and turn wrists.",
+      "target": null,
+      "t": "00:12"
+     },
+     {
+      "name": "Pillow, hands close",
+      "how": "Place a pillow in front.",
+      "target": null,
+      "t": "00:14"
+     },
+     {
+      "name": "Elbows under tummy, lean into pillow",
+      "how": "Lean forward.",
+      "target": null,
+      "t": "00:18"
+     },
+     {
+      "name": "Remove pillow, head up",
+      "how": "Remove the pillow.",
+      "target": null,
+      "t": "00:23"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "wrist flexors",
+     "forearms",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "use a pillow"
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DeoRfqqubaG",
+     "title": "Handstand, elbow lever and behind-the-back clap push-up (part 1)",
+     "kind": "progression"
+    },
+    "notes": "",
+    "skill": "Elbow Lever",
+    "steps": [
+     {
+      "name": "Hands close, elbows under tummy",
+      "how": "Set.",
+      "target": null,
+      "t": "00:22"
+     },
+     {
+      "name": "Head up, lean and float",
+      "how": "Float.",
+      "target": null,
+      "t": "00:26"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dd9MDKgsQHx",
+     "title": "Ranking of 22 calisthenics skills from beginner to elite",
+     "kind": "progression"
+    },
+    "notes": "List-only reel. Also lists a frog-to-handstand press, handstand push-up walk-off, high handstand press and shoulder-tap handstand push-up as hard skills. The audio line is unrelated.",
+    "skill": "Elbow Lever",
+    "steps": [
+     {
+      "name": "Elbow lever",
+      "how": "Level: beginner.",
+      "target": null,
+      "t": "00:05"
+     }
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DcTVn2gMpaQ",
+     "title": "Suggested order of the first ten calisthenics skills for beginners",
+     "kind": "progression"
+    },
+    "notes": "Ordering list only, no coaching detail; his opinion on beginner sequencing.",
+    "skill": "Elbow Lever",
+    "steps": [
+     {
+      "name": "Skill 2 in the order",
+      "how": "Second skill.",
+      "target": null,
+      "t": "00:06"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [
+     "Crow Pose"
+    ],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DY_wkpeMWAQ",
+     "title": "Ladder to an unstable one-arm elbow lever",
+     "kind": "progression"
+    },
+    "notes": "Text-only. The exact early-rung exercises are inferred from the frames and not named; the end goal is an unstable one-arm elbow lever.",
+    "skill": "Elbow Lever",
+    "steps": [
+     {
+      "name": "Early base hold (floor balance hold)",
+      "how": "Time-based hold to build the base.",
+      "target": "30 s",
+      "t": "00:00"
+     },
+     {
+      "name": "Shorter hold with lean",
+      "how": "Reduce time as the position gets harder.",
+      "target": "20 s",
+      "t": "00:03"
+     },
+     {
+      "name": "Hold with more lean",
+      "how": "Hands under the hips, weight forward.",
+      "target": "15 s",
+      "t": "00:06"
+     },
+     {
+      "name": "Harder hold",
+      "how": "Same family of hold.",
+      "target": "12 s",
+      "t": "00:10"
+     },
+     {
+      "name": "Repetition drill",
+      "how": "Short reps into the position.",
+      "target": "10 reps",
+      "t": "00:15"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "forearms",
+     "wrist flexors",
+     "obliques",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   }
+  ],
+  "tuck-planche": [
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "yt",
+     "id": "b9PNF0X-hoY",
+     "title": "My 18 Month Calisthenics Transformation",
+     "kind": "transformation"
+    },
+    "notes": "Mostly an on-screen timeline of dated clips (Jan 2025 to Aug 2026). Early frog stand 20 s and basic elbow lever at the start. Lessons stated: master basics first, ignore mobility excuses for the press, consistency. Also mentions one-arm elbow lever, V-sit and bent-arm planche reached late.",
+    "skill": "Tuck Planche",
+    "steps": [
+     {
+      "name": "Early attempts",
+      "how": "Started trying tuck planche in February with many attempts; got better but not high enough.",
+      "target": null,
+      "t": "00:14"
+     },
+     {
+      "name": "Basics first",
+      "how": "Decided to master basics before advanced moves, then focused on pulling and pseudo push-ups.",
+      "target": null,
+      "t": "00:40"
+     },
+     {
+      "name": "Strength block",
+      "how": "Own plan focused on pushing, pulling and planche. Tuck planche without parallettes lasted 2.5 s at the start and reached 15 s about 3 months later.",
+      "target": "2.5 s to 15 s",
+      "t": "02:00"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "serratus anterior",
+     "wrist flexors",
+     "rectus abdominis"
+    ],
+    "exercises": [
+     {
+      "name": "Pseudo planche push-up",
+      "dose": null,
+      "purpose": "lean-strength base for tuck planche"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "parallettes",
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "iT1q1Ff02mk",
+     "title": "Tucked Planche Progressions Fix",
+     "kind": "progression"
+    },
+    "notes": "Transitional drills for people who have strength but cannot find the balance.",
+    "skill": "Tuck Planche",
+    "steps": [
+     {
+      "name": "Hamstring and lower back stretches",
+      "how": "Loosen hamstrings and hip extensors so the hips can flex, and stretch the lower back, ending balled up.",
+      "target": null,
+      "t": "00:49"
+     },
+     {
+      "name": "Frog stand",
+      "how": "Hands wider than shoulders, fingers spread to grip the floor, inside of the thighs on the elbows; lean forward to the balance point, then straighten the arms.",
+      "target": null,
+      "t": "01:55"
+     },
+     {
+      "name": "Single-leg tuck",
+      "how": "One knee on the elbow in frog position, the other leg in the middle; enter by dropping one leg or jumping into it.",
+      "target": null,
+      "t": "03:09"
+     },
+     {
+      "name": "Lift one leg at a time",
+      "how": "Keep one foot on the ground and lift the other, flexing the abs.",
+      "target": null,
+      "t": "04:21"
+     },
+     {
+      "name": "Tuck planche",
+      "how": "Push arms out, abs flexed, then lift both.",
+      "target": null,
+      "t": "04:45"
+     }
+    ],
+    "cues": [
+     "push the shoulder blades out so the upper back does not sag"
+    ],
+    "faults": [
+     {
+      "fault": "sagging between the shoulders",
+      "why": "not pushing the scapula out",
+      "fix": [
+       "scapular protraction cue in frog stand"
+      ]
+     },
+     {
+      "fault": "cannot tuck tight",
+      "why": "tight hamstrings and lower back",
+      "fix": [
+       "stretching before holds"
+      ]
+     }
+    ],
+    "muscles": [
+     "front deltoids",
+     "serratus anterior",
+     "rectus abdominis",
+     "hip flexors",
+     "wrist flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "decent upper body strength"
+    ],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "Ap-CQUT79aY",
+     "title": "Tuck Planche Too Hard? Try These Chair Progressions",
+     "kind": "progression"
+    },
+    "notes": "An intermediate step between no planche and a tuck planche. He notes his program only uses tuck planche in later phases.",
+    "skill": "Tuck Planche",
+    "steps": [
+     {
+      "name": "Chair-assisted lean-out",
+      "how": "Hand on a folding chair seat in a push-up position, other arm planted on the floor with the shoulder girdle pushed out, and lift off at a slight angle; this is easier than a full tuck planche.",
+      "target": null,
+      "t": "01:11"
+     },
+     {
+      "name": "One-foot-on-ground hops",
+      "how": "Push-up position on the chair, shoulder girdle protracted, one foot on the floor; hop repeatedly while keeping the body tight; do both sides.",
+      "target": null,
+      "t": "01:56"
+     },
+     {
+      "name": "Make it harder",
+      "how": "Move the chair further away or lean to the side to load the lats more.",
+      "target": null,
+      "t": "02:43"
+     }
+    ],
+    "cues": [
+     "push the shoulders out (protract) instead of letting them sag",
+     "get maximum clearance off the ground"
+    ],
+    "faults": [
+     {
+      "fault": "sagging shoulders, cannot lift off",
+      "why": "shoulder girdle collapsed instead of pushed out",
+      "fix": [
+       "protract the shoulder girdle, and use the chair progressions"
+      ]
+     }
+    ],
+    "muscles": [
+     "front deltoids",
+     "serratus anterior",
+     "rectus abdominis",
+     "triceps"
+    ],
+    "exercises": [
+     {
+      "name": "Chair planche lean-out",
+      "dose": null,
+      "purpose": "partial-load planche strength"
+     },
+     {
+      "name": "One-foot hops on chair",
+      "dose": null,
+      "purpose": "core and shoulder strength with assistance"
+     }
+    ],
+    "prerequisites": [
+     "push-up strength"
+    ],
+    "safety": [
+     "use a stable chair"
+    ],
+    "equipment": [
+     "chair"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "MG1LMEx2oQg",
+     "title": "Learn 5 Crazy Skills Fast Using Pillow Hacks - Gymnastics & Calisthenics In Home",
+     "kind": "tips"
+    },
+    "notes": "The shared idea is regressing range with a stack that you thin out; the video is quick and shows few specifics, so treat doses as unspecified.",
+    "skill": "Tuck Planche",
+    "steps": [
+     {
+      "name": "Hands on a pillow stack, pull yourself off",
+      "how": "Remove pillows one by one until you can hold the tuck planche with none.",
+      "target": null,
+      "t": "05:19"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "serratus anterior",
+     "wrist flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "YojVLZ-_AcQ",
+     "title": "Abs Workout In Only 5 Minutes / Follow Along In Home ASAP",
+     "kind": "follow-along"
+    },
+    "notes": "Five-minute follow-along taken from the Bodyweight Beast programme. Sequence: mountain climbers 30 s, flutter kicks 30 s, side plank 30 s per side, L-sit 20 s, mountain climbers, short rest, tuck planche 20 s, mountain climbers, switch crunches 30 s, plank to the end. He says abs also need a structured diet to show.",
+    "skill": "Tuck Planche",
+    "steps": [
+     {
+      "name": "Tuck planche hold",
+      "how": "Try holding a tuck planche and squeeze the abs; he calls this the advanced part and says to try it even if you cannot hold it.",
+      "target": "20 s",
+      "t": "03:12"
+     }
+    ],
+    "cues": [
+     "squeeze the abs"
+    ],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "rectus abdominis",
+     "serratus anterior"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "yt",
+     "id": "b9aosg9Cgzk",
+     "title": "How I ACTUALLY Did it (MY FAST TRANSFORMATION)",
+     "kind": "transformation"
+    },
+    "notes": "Five factors: not training hard (never to failure, treat skills like practice), mastering the basic layer (weighted basics protect joints and tendons), linking training tightly to a specific goal, recording everything for technique and motivation, and very high frequency. The high-frequency approach only works with no failure and no hypertrophy goal; otherwise injury risk rises.",
+    "skill": "Tuck Planche",
+    "steps": [
+     {
+      "name": "Planche leans as the base",
+      "how": "About 80 percent of his planche work was plain planche leans; he also did tuck planche attempts and banded holds.",
+      "target": null,
+      "t": "01:31"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [
+     {
+      "name": "Planche lean",
+      "dose": null,
+      "purpose": "foundation for the planche"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat",
+     "band"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DgZZWHjonoK",
+     "title": "Tuck planche tutorial (part 2)",
+     "kind": "progression"
+    },
+    "notes": null,
+    "skill": "Tuck Planche",
+    "steps": [
+     {
+      "name": "High plank, tuck knees in",
+      "how": "Start in high plank and tuck the knees in.",
+      "target": null,
+      "t": "00:07"
+     },
+     {
+      "name": "Fingers spread, arms straight, hands 45 degrees out",
+      "how": "Spread fingers, straighten arms, turn hands 45 degrees outward.",
+      "target": "45 degrees",
+      "t": "00:13"
+     },
+     {
+      "name": "Pull shoulders back, push into ground",
+      "how": "Pull shoulders back, push into ground, engage core and glutes.",
+      "target": null,
+      "t": "00:27"
+     },
+     {
+      "name": "Lean forward slightly",
+      "how": "Lean forward slightly to float the feet.",
+      "target": null,
+      "t": "00:34"
+     }
+    ],
+    "cues": [
+     "warm up 5 minutes first",
+     "engage core and glutes"
+    ],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "wrist flexors",
+     "rectus abdominis",
+     "glutes"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "warm up for 5 minutes first"
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dft5TJKOXuJ",
+     "title": "Fingertip tuck planche from kneeling (day 6)",
+     "kind": "progression"
+    },
+    "notes": "Fingertip variation of the tuck planche; the toe-tap count of 8 is the target before the hold is considered learned.",
+    "skill": "Tuck Planche",
+    "steps": [
+     {
+      "name": "Hands shoulder width, arms straight",
+      "how": "Kneel with arms locked.",
+      "target": null,
+      "t": "00:09"
+     },
+     {
+      "name": "Turn wrists 45 degrees",
+      "how": "Rotate the hands outward slightly.",
+      "target": null,
+      "t": "00:11"
+     },
+     {
+      "name": "Tuck knees from push-up position",
+      "how": "Move into a push-up and pull the knees under the chest.",
+      "target": null,
+      "t": "00:16"
+     },
+     {
+      "name": "Push shoulders back, push into ground",
+      "how": "Depress and push the shoulders away from the floor.",
+      "target": null,
+      "t": "00:19"
+     },
+     {
+      "name": "Lean forward",
+      "how": "Shift weight forward over the hands.",
+      "target": null,
+      "t": "00:25"
+     },
+     {
+      "name": "Fingertip strength",
+      "how": "Build up on the fingers with foot lifts.",
+      "target": "8 toe taps",
+      "t": "00:29"
+     }
+    ],
+    "cues": [
+     "arms straight",
+     "push into the ground"
+    ],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "wrist flexors",
+     "forearms",
+     "serratus anterior"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "De_UMELu_aJ",
+     "title": "Tuck planche push-up progression (part 2)",
+     "kind": "progression"
+    },
+    "notes": "",
+    "skill": "Tuck Planche",
+    "steps": [
+     {
+      "name": "Hands shoulder width, arms straight",
+      "how": "Spread the fingers.",
+      "target": null,
+      "t": "00:06"
+     },
+     {
+      "name": "Turn wrists 45 degrees",
+      "how": "Turn the wrists.",
+      "target": null,
+      "t": "00:12"
+     },
+     {
+      "name": "Tuck knees from push-up position",
+      "how": "Bring knees in.",
+      "target": null,
+      "t": "00:14"
+     },
+     {
+      "name": "Depress shoulders, push, lean",
+      "how": "Push down and lean forward.",
+      "target": "5s hold",
+      "t": "00:16"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "wrist flexors",
+     "serratus anterior"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DeyY5_FOOgL",
+     "title": "Bent-arm handstand, cartwheel and tuck planche (part 4)",
+     "kind": "progression"
+    },
+    "notes": "",
+    "skill": "Tuck Planche",
+    "steps": [
+     {
+      "name": "Wrists 45 degrees, arms straight",
+      "how": "Prepare.",
+      "target": null,
+      "t": "00:42"
+     },
+     {
+      "name": "Tuck legs, shoulders back",
+      "how": "Tuck.",
+      "target": null,
+      "t": "00:46"
+     },
+     {
+      "name": "Push down and lean",
+      "how": "Lean.",
+      "target": null,
+      "t": "00:49"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DeHiq7pMWkT",
+     "title": "Tuck planche tutorial built from hand placement and lean",
+     "kind": "tutorial"
+    },
+    "notes": "No text or speech beyond the closing line; steps are inferred from frames and approximate. No sets, reps or times.",
+    "skill": "Tuck Planche",
+    "steps": [
+     {
+      "name": "Hands wide, body in plank",
+      "how": "Start in a plank with the hands turned out to the sides.",
+      "target": null,
+      "t": "00:00"
+     },
+     {
+      "name": "Lean forward",
+      "how": "Shift the shoulders ahead of the hands.",
+      "target": null,
+      "t": "00:06"
+     },
+     {
+      "name": "Knees toward chest",
+      "how": "Bring the knees in and lift the feet.",
+      "target": null,
+      "t": "00:16"
+     },
+     {
+      "name": "Hold the tuck",
+      "how": "Hold the balanced tuck with the hips above the hands.",
+      "target": null,
+      "t": "00:32"
+     }
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dd9MDKgsQHx",
+     "title": "Ranking of 22 calisthenics skills from beginner to elite",
+     "kind": "progression"
+    },
+    "notes": "List-only reel. Also lists a frog-to-handstand press, handstand push-up walk-off, high handstand press and shoulder-tap handstand push-up as hard skills. The audio line is unrelated.",
+    "skill": "Tuck Planche",
+    "steps": [
+     {
+      "name": "Tuck planche",
+      "how": "Level: advanced.",
+      "target": null,
+      "t": "00:21"
+     }
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dc1Imn2MBY6",
+     "title": "Rep-target ladder leading to the tuck planche push-up",
+     "kind": "progression"
+    },
+    "notes": "No speech; the contact sheet shows floor-based forward-lean tuck variations but the exact exercise at each stage could not be identified from frames, so stage names are generic.",
+    "skill": "Tuck Planche Push-up",
+    "steps": [
+     {
+      "name": "Stage 1: entry-level forward-leaning tuck push-up",
+      "how": "Floor push-up variation with the knees tucked and the weight shifted forward over the hands; build it to 10 reps.",
+      "target": "10 reps",
+      "t": "00:00"
+     },
+     {
+      "name": "Stage 2: harder tuck-lean push-up",
+      "how": "A more demanding variation of the same family; move on once 8 reps of the previous stage are clean.",
+      "target": "8 reps",
+      "t": "00:05"
+     },
+     {
+      "name": "Stage 3: harder variation",
+      "how": "Next variation in the chain, trained to 6 reps.",
+      "target": "6 reps",
+      "t": "00:09"
+     },
+     {
+      "name": "Stage 4: harder variation",
+      "how": "Trained to 5 reps before moving on.",
+      "target": "5 reps",
+      "t": "00:14"
+     },
+     {
+      "name": "Stage 5: harder variation",
+      "how": "Trained to 4 reps before moving on.",
+      "target": "4 reps",
+      "t": "00:19"
+     },
+     {
+      "name": "Stage 6: last pre-requisite variation",
+      "how": "Trained to 3 reps, after which the full move becomes possible.",
+      "target": "3 reps",
+      "t": "00:24"
+     },
+     {
+      "name": "Tuck planche push-up",
+      "how": "Push-up performed in the tuck planche position with the feet off the floor.",
+      "target": null,
+      "t": "00:27"
+     }
+    ],
+    "cues": [
+     "each stage is only unlocked by hitting the previous stage's rep target"
+    ],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "pecs",
+     "triceps",
+     "serratus anterior",
+     "wrist flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "10 reps of the first stage"
+    ],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DcTVn2gMpaQ",
+     "title": "Suggested order of the first ten calisthenics skills for beginners",
+     "kind": "progression"
+    },
+    "notes": "Ordering list only, no coaching detail; his opinion on beginner sequencing.",
+    "skill": "Tuck Planche",
+    "steps": [
+     {
+      "name": "Skill 6 in the order",
+      "how": "Sixth skill.",
+      "target": null,
+      "t": "00:17"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DW6wC9xjH9Y",
+     "title": "Thirteen-level calisthenics push and handstand progression",
+     "kind": "progression"
+    },
+    "notes": "Text-only with level labels, no reps. I could not read levels 3, 7 from the frames, and the move names for 6, 8 and 9 are best guesses.",
+    "skill": "Tuck Planche",
+    "steps": [
+     {
+      "name": "Level 8-9 planche-lean and tuck-style holds",
+      "how": "Forward lean on the hands, later on parallettes with the knees tucked.",
+      "target": null,
+      "t": "00:21"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "rectus abdominis",
+     "wrist flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "parallettes"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "CHuKBugD8Zk",
+     "title": "You're not too weak for the planche",
+     "kind": "progression"
+    },
+    "notes": "Four-gate ladder. Cites a study on 12 weeks of isometric training raising tendon stiffness (20 s holds). Skipped stages show up as elbow pain. Most people quit at stage one.",
+    "skill": "Tuck Planche",
+    "steps": [
+     {
+      "name": "Tuck planche",
+      "how": "Knees to chest, hips lift, feet off ground; shoulders take real load. Build with tuck holds on parallettes with feet resting on a box behind.",
+      "target": "10-15 s clean, no hip sag or rounding",
+      "t": "04:08"
+     }
+    ],
+    "cues": [
+     "protract rather than just brace the upper back"
+    ],
+    "faults": [
+     {
+      "fault": "hips sag in the tuck",
+      "why": "core lets go once the feet leave the floor",
+      "fix": [
+       "tuck holds on parallettes with feet on a box behind you"
+      ]
+     },
+     {
+      "fault": "upper back collapses",
+      "why": "bracing instead of protracting",
+      "fix": [
+       "keep pushing shoulder blades apart"
+      ]
+     }
+    ],
+    "muscles": [
+     "front deltoids",
+     "serratus anterior",
+     "rectus abdominis",
+     "wrist flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "20 s planche lean"
+    ],
+    "safety": [],
+    "equipment": [
+     "parallettes",
+     "box"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "Ij1GYWjvoQQ",
+     "title": "Build strong functional arms",
+     "kind": "tips"
+    },
+    "notes": "Brief overview only. Protein guidance 1.6 g per kg bodyweight with food examples.",
+    "skill": "Tuck Planche",
+    "steps": [
+     {
+      "name": "Tuck planche",
+      "how": "Hands on the ground, lift feet and tuck knees to chest.",
+      "target": null,
+      "t": "00:46"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "triceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   }
+  ],
+  "one-arm-elbow-lever": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "rGLQDrfBao0",
+     "title": "Learn The Elbow Lever | In Only 5 Minutes",
+     "kind": "progression"
+    },
+    "notes": "Minute-by-minute.",
+    "skill": "One-arm Elbow Lever",
+    "steps": [
+     {
+      "name": "Turtle freeze",
+      "how": "Both elbows into the stomach above the navel, flex the abs, push out; lift the feet after about 30 s.",
+      "target": "1 min",
+      "t": "00:21"
+     },
+     {
+      "name": "One-arm technique",
+      "how": "One hand turned in, other hand out to the side, lean and push.",
+      "target": "1 min",
+      "t": "00:44"
+     },
+     {
+      "name": "Lift feet",
+      "how": "Lift one foot for 15 s, then the other, then both.",
+      "target": "15 s each",
+      "t": "01:31"
+     },
+     {
+      "name": "Reduce support hand",
+      "how": "Go from handstand-like support to two fingers then one finger.",
+      "target": "30 s",
+      "t": "02:18"
+     },
+     {
+      "name": "Straighten the legs",
+      "how": "Core tight, glutes flexed.",
+      "target": null,
+      "t": "03:24"
+     }
+    ],
+    "cues": [
+     "keep the arm tight"
+    ],
+    "faults": [],
+    "muscles": [
+     "rectus abdominis",
+     "front deltoids",
+     "forearms"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "hz8aHK2DFPc",
+     "title": "How to Parkour: One Arm Elbow Lever",
+     "kind": "progression"
+    },
+    "notes": "Helper-hand fade is the main progression method.",
+    "skill": "One-arm Elbow Lever",
+    "steps": [
+     {
+      "name": "Two-arm turtle freeze",
+      "how": "Start from the two-arm version first.",
+      "target": null,
+      "t": "00:00"
+     },
+     {
+      "name": "Set the stabbing arm",
+      "how": "Turn the supporting hand out, bring the arm in, tighten the core, rest the upper arm against the body and push back to avoid loading the elbow joint.",
+      "target": null,
+      "t": "00:23"
+     },
+     {
+      "name": "Lean in on all fours",
+      "how": "Stand on toes with the other hand pressing, sink into the one arm, lift one foot then the other.",
+      "target": null,
+      "t": "01:08"
+     },
+     {
+      "name": "Feet off, both hands down",
+      "how": "Lift feet off the ground while balancing with both hands.",
+      "target": null,
+      "t": "01:30"
+     },
+     {
+      "name": "Fingertips then finger and thumb",
+      "how": "Reduce the helper hand to fingertips, then to a finger and thumb, putting weight onto the main arm.",
+      "target": null,
+      "t": "02:17"
+     },
+     {
+      "name": "Take the hand off",
+      "how": "Lift the helper hand while keeping tight.",
+      "target": null,
+      "t": "02:39"
+     }
+    ],
+    "cues": [
+     "rest on the whole upper arm, not just the elbow point",
+     "push back to spare the elbow joint"
+    ],
+    "faults": [
+     {
+      "fault": "too much pressure on the elbow joint",
+      "why": "wrong arm placement",
+      "fix": [
+       "push back and lie on the upper arm"
+      ]
+     }
+    ],
+    "muscles": [
+     "forearms",
+     "obliques",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "two-arm elbow lever",
+     "calisthenics strength"
+    ],
+    "safety": [
+     "build strength first on all-fours stages"
+    ],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "yU1nY1SiikA",
+     "title": "Bboy Trick Hack / Elbow to One Arm Easy",
+     "kind": "tips"
+    },
+    "notes": "A bboy power-move transition from one elbow to a locked-out one-arm support, filed under the nearest calisthenics skill. Quick hack for anyone stuck on the last lockout phase.",
+    "skill": "One-arm Elbow Lever",
+    "steps": [
+     {
+      "name": "Raise the elbow with folded T-shirts",
+      "how": "Fold one or two T-shirts to make roughly 1 to 2 inches of clearance and rest the elbow on them. The elbow is already partly extended, so the lockout is closer.",
+      "target": "1 to 2 inches of shirts",
+      "t": "01:09"
+     },
+     {
+      "name": "Drop the helper hand",
+      "how": "Once the shirts stop slipping, do the transition from one elbow to one locked-out hand without the other hand. Later practise with the helper hand, then with neither.",
+      "target": null,
+      "t": "02:20"
+     }
+    ],
+    "cues": [
+     "feel the one-arm lockout",
+     "line the lower body up over the arm"
+    ],
+    "faults": [
+     {
+      "fault": "relying on the free hand to start the jump",
+      "why": "the one-arm version felt wrong because he could never lock it out",
+      "fix": [
+       "raise the elbow on folded shirts so the lockout feels reachable",
+       "then remove the shirts"
+      ]
+     },
+     {
+      "fault": "unstable on the shirts at first",
+      "why": "shirts shift when pressed",
+      "fix": [
+       "fold them and get them stable before attempting reps"
+      ]
+     }
+    ],
+    "muscles": [
+     "triceps",
+     "front deltoids",
+     "forearms",
+     "obliques"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dg9d7sQI43E",
+     "title": "Tilted elbow lever on parallettes, step-by-step tutorial",
+     "kind": "progression"
+    },
+    "notes": "Tilted elbow lever uses angled parallettes; wording on screen says the 5 s hold gates the move to parallettes.",
+    "skill": "Tilted Elbow Lever",
+    "steps": [
+     {
+      "name": "Turn grips 45 degrees outward",
+      "how": "On parallettes rotate the handles roughly 45 degrees outward.",
+      "target": "45 degrees",
+      "t": "00:35"
+     },
+     {
+      "name": "Tilt the handles upward",
+      "how": "Angle the parallette handles so they tilt up.",
+      "target": null,
+      "t": "00:38"
+     },
+     {
+      "name": "Squeeze hard and tuck elbows",
+      "how": "Squeeze the elbows in as hard as possible.",
+      "target": null,
+      "t": "00:42"
+     },
+     {
+      "name": "Lean forward",
+      "how": "Tuck the elbows in and lean forward to float.",
+      "target": null,
+      "t": "00:48"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "forearms",
+     "wrist flexors",
+     "obliques"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "Elbow Lever hold for 5 s"
+    ],
+    "safety": [],
+    "equipment": [
+     "parallettes"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DgwnrLmI5y4",
+     "title": "One-arm elbow lever tutorial",
+     "kind": "progression"
+    },
+    "notes": null,
+    "skill": "One-arm Elbow Lever",
+    "steps": [
+     {
+      "name": "Hands together, spread fingers, arms straight",
+      "how": "Start with hands together, fingers spread and arms straight, legs in a straddle.",
+      "target": null,
+      "t": "00:07"
+     },
+     {
+      "name": "Turn one hand",
+      "how": "Rotate one hand, squeeze the core fully, and place the other hand in front.",
+      "target": null,
+      "t": "00:20"
+     },
+     {
+      "name": "Elbow under belly, lean forward",
+      "how": "Set the working elbow under the stomach and lean forward.",
+      "target": null,
+      "t": "00:30"
+     },
+     {
+      "name": "Assist with fingertips, legs together",
+      "how": "Keep the assisting hand on its fingertips and bring the legs together.",
+      "target": null,
+      "t": "00:37"
+     },
+     {
+      "name": "Lean more, remove assist",
+      "how": "Lean further forward, then lift the assisting hand off.",
+      "target": null,
+      "t": "00:43"
+     }
+    ],
+    "cues": [
+     "squeeze the core fully",
+     "elbow under the stomach"
+    ],
+    "faults": [],
+    "muscles": [
+     "forearms",
+     "wrist flexors",
+     "obliques",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "Elbow Lever"
+    ],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Df1YHrLOZyF",
+     "title": "One-arm elbow lever while solving a Rubik's cube",
+     "kind": "progression"
+    },
+    "notes": "A novelty reel: a one-arm elbow lever held on parallettes while working a Rubik's cube. The cube-solving is treated as a separate skill that is mixed in at the end.",
+    "skill": "One-arm Elbow Lever",
+    "steps": [
+     {
+      "name": "Rotate one wrist",
+      "how": "From the floor, turn one hand around so fingers point back toward you.",
+      "target": null,
+      "t": "00:12"
+     },
+     {
+      "name": "Squeeze core, elbow under belly",
+      "how": "Brace the core and set that elbow under the stomach.",
+      "target": null,
+      "t": "00:14"
+     },
+     {
+      "name": "Assisting hand in front",
+      "how": "Place the other hand forward on the floor as a prop.",
+      "target": null,
+      "t": "00:18"
+     },
+     {
+      "name": "Lean forward to float",
+      "how": "Shift weight forward until the feet leave the floor.",
+      "target": null,
+      "t": "00:22"
+     },
+     {
+      "name": "Practice on one hand",
+      "how": "Repeat while holding the same position and taking away the prop hand.",
+      "target": null,
+      "t": "00:24"
+     },
+     {
+      "name": "Hold without assisting hand",
+      "how": "Remove the helper hand fully and balance.",
+      "target": null,
+      "t": "00:26"
+     }
+    ],
+    "cues": [
+     "squeeze core",
+     "elbow under tummy"
+    ],
+    "faults": [],
+    "muscles": [
+     "wrist flexors",
+     "forearms",
+     "rectus abdominis",
+     "front deltoids"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat",
+     "parallettes"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "De8vMvnun0H",
+     "title": "Elbow lever to one-arm elbow lever with a pillow (part 1)",
+     "kind": "progression"
+    },
+    "notes": "",
+    "skill": "One-arm Elbow Lever",
+    "steps": [
+     {
+      "name": "One hand to middle, straddle legs",
+      "how": "Move one hand to the middle.",
+      "target": null,
+      "t": "00:27"
+     },
+     {
+      "name": "Assisting hand on fingertips",
+      "how": "Place the assisting hand forward.",
+      "target": null,
+      "t": "00:33"
+     },
+     {
+      "name": "One fingertip, legs together",
+      "how": "Reduce to one fingertip.",
+      "target": "5s hold",
+      "t": "00:38"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "wrist flexors",
+     "forearms",
+     "rectus abdominis",
+     "obliques"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DetLGDeOEji",
+     "title": "L-sit, one-arm elbow lever and press to handstand (part 2)",
+     "kind": "progression"
+    },
+    "notes": "",
+    "skill": "One-arm Elbow Lever",
+    "steps": [
+     {
+      "name": "Push-up position, rotate wrist",
+      "how": "Rotate.",
+      "target": null,
+      "t": "00:24"
+     },
+     {
+      "name": "Hand to middle, elbow under tummy",
+      "how": "Place.",
+      "target": null,
+      "t": "00:27"
+     },
+     {
+      "name": "Assisting arm in front, then off floor",
+      "how": "Remove.",
+      "target": null,
+      "t": "00:30"
+     },
+     {
+      "name": "Lean forward and float",
+      "how": "Float.",
+      "target": null,
+      "t": "00:34"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dd9MDKgsQHx",
+     "title": "Ranking of 22 calisthenics skills from beginner to elite",
+     "kind": "progression"
+    },
+    "notes": "List-only reel. Also lists a frog-to-handstand press, handstand push-up walk-off, high handstand press and shoulder-tap handstand push-up as hard skills. The audio line is unrelated.",
+    "skill": "One-arm Elbow Lever",
+    "steps": [
+     {
+      "name": "One-arm full elbow lever",
+      "how": "Listed after the master tier.",
+      "target": null,
+      "t": "00:45"
+     }
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DcTVn2gMpaQ",
+     "title": "Suggested order of the first ten calisthenics skills for beginners",
+     "kind": "progression"
+    },
+    "notes": "Ordering list only, no coaching detail; his opinion on beginner sequencing.",
+    "skill": "One-arm Elbow Lever",
+    "steps": [
+     {
+      "name": "Skill 10 in the order",
+      "how": "Tenth skill.",
+      "target": null,
+      "t": "00:28"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DcA4GhxOspC",
+     "title": "Rep-target ladder to the full one-arm elbow lever",
+     "kind": "progression"
+    },
+    "notes": "Silent reel filmed on grass; early stages are push-up and lean variations that could not be named precisely.",
+    "skill": "One-arm Elbow Lever",
+    "steps": [
+     {
+      "name": "Stage 1: starting variation",
+      "how": "Entry exercise performed with the body leaning forward over the hands; 10 reps.",
+      "target": "10 reps",
+      "t": "00:00"
+     },
+     {
+      "name": "Stage 2",
+      "how": "Harder variation; 8 reps to move on.",
+      "target": "8 reps",
+      "t": "00:05"
+     },
+     {
+      "name": "Stage 3",
+      "how": "Harder variation; 6 reps to move on.",
+      "target": "6 reps",
+      "t": "00:10"
+     },
+     {
+      "name": "Stage 4: one hand reaching out to the side",
+      "how": "Weight shifts toward one arm; 4 reps.",
+      "target": "4 reps",
+      "t": "00:15"
+     },
+     {
+      "name": "Stage 5: more weight on one arm",
+      "how": "3 reps to unlock the hold.",
+      "target": "3 reps",
+      "t": "00:21"
+     },
+     {
+      "name": "One-arm elbow lever short hold",
+      "how": "Hold the position for the first time.",
+      "target": "1 s",
+      "t": "00:24"
+     },
+     {
+      "name": "One-arm elbow lever longer hold",
+      "how": "Extend the hold.",
+      "target": "6 s",
+      "t": "00:26"
+     },
+     {
+      "name": "Full one-arm elbow lever",
+      "how": "Body balanced on one arm braced against the hip.",
+      "target": null,
+      "t": "00:28"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "wrist flexors",
+     "forearms",
+     "obliques",
+     "front deltoids"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "warm up the wrists"
+    ],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dae-pH4MLZE",
+     "title": "Five steps toward a one-arm elbow lever",
+     "kind": "progression"
+    },
+    "notes": "Targets fall as support is removed. Shown on outdoor blocks and benches.",
+    "skill": "One-arm Elbow Lever",
+    "steps": [
+     {
+      "name": "Elbow raises",
+      "how": "Floor drill to get used to loading the elbow-lever position; the setup is not narrated.",
+      "target": "15 reps",
+      "t": "00:04"
+     },
+     {
+      "name": "Toe taps",
+      "how": "In the elbow lever lean, alternately lift and tap the feet to learn to shift weight while balanced.",
+      "target": "12 reps",
+      "t": "00:08"
+     },
+     {
+      "name": "Elbow lever hold",
+      "how": "Two-arm elbow lever with the body horizontal, shown on a table or bench.",
+      "target": "10 s",
+      "t": "00:13"
+     },
+     {
+      "name": "One-arm assisted hold",
+      "how": "One arm in the elbow lever, the other hand resting on a block for support.",
+      "target": "8 s",
+      "t": "00:19"
+     },
+     {
+      "name": "Fingertip assist hold",
+      "how": "Support hand reduced to the fingertips on the ground while the main arm carries the body.",
+      "target": "6 s",
+      "t": "00:29"
+     }
+    ],
+    "cues": [
+     "each stage reduces the support from the free hand",
+     "less strength is needed than it looks"
+    ],
+    "faults": [],
+    "muscles": [
+     "forearms",
+     "wrist flexors",
+     "obliques",
+     "rectus abdominis",
+     "front deltoids"
+    ],
+    "exercises": [
+     {
+      "name": "Elbow raise",
+      "dose": "15 reps",
+      "purpose": "elbow-lever loading"
+     },
+     {
+      "name": "Toe tap",
+      "dose": "12 reps",
+      "purpose": "weight shift"
+     }
+    ],
+    "prerequisites": [
+     "10 s two-arm elbow lever"
+    ],
+    "safety": [],
+    "equipment": [
+     "none",
+     "box"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DY_wkpeMWAQ",
+     "title": "Ladder to an unstable one-arm elbow lever",
+     "kind": "progression"
+    },
+    "notes": "Text-only. The exact early-rung exercises are inferred from the frames and not named; the end goal is an unstable one-arm elbow lever.",
+    "skill": "One-arm Elbow Lever",
+    "steps": [
+     {
+      "name": "One-arm elbow lever",
+      "how": "Balance on one hand and elbow with the body parallel to the floor.",
+      "target": "8 s",
+      "t": "00:21"
+     },
+     {
+      "name": "One-arm hold, shorter",
+      "how": "Keep the hold but reduce the time as it gets harder.",
+      "target": "7 s",
+      "t": "00:28"
+     },
+     {
+      "name": "One-arm hold harder",
+      "how": "Continue.",
+      "target": "6 s",
+      "t": "00:34"
+     },
+     {
+      "name": "One-arm hold hardest",
+      "how": "Last timed rung.",
+      "target": "5 s",
+      "t": "00:41"
+     },
+     {
+      "name": "Unstable one-arm elbow lever",
+      "how": "Do the lever on a wobbly surface such as a spring rider.",
+      "target": null,
+      "t": "00:47"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "forearms",
+     "wrist flexors",
+     "obliques",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   }
+  ],
+  "bent-arm-planche": [
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DghKVd2IvFd",
+     "title": "Bent-arm planche tutorial",
+     "kind": "progression"
+    },
+    "notes": null,
+    "skill": "Bent-arm Planche",
+    "steps": [
+     {
+      "name": "Turn wrists 45 degrees",
+      "how": "Rotate the hands 45 degrees outward and lift the knees.",
+      "target": "45 degrees",
+      "t": "00:08"
+     },
+     {
+      "name": "Bend arms, shoulders back",
+      "how": "Bend the arms, pull shoulders back and push into the ground.",
+      "target": null,
+      "t": "00:11"
+     },
+     {
+      "name": "Tuck knees, hold 5 s",
+      "how": "Tuck knees and hold 5 s.",
+      "target": "5 s",
+      "t": "00:17"
+     },
+     {
+      "name": "Straddle legs, lean forward",
+      "how": "Straddle the legs, lean forward.",
+      "target": null,
+      "t": "00:22"
+     },
+     {
+      "name": "Legs together, lean more",
+      "how": "Bring legs together and lean further.",
+      "target": null,
+      "t": "00:28"
+     }
+    ],
+    "cues": [
+     "pull shoulders back",
+     "push into the ground"
+    ],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "wrist flexors",
+     "rectus abdominis",
+     "pecs"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DfWeeajuDsb",
+     "title": "Fingertip bent-arm planche from kneeling",
+     "kind": "progression"
+    },
+    "notes": "",
+    "skill": "Bent-arm Planche",
+    "steps": [
+     {
+      "name": "Hands close, fingers spread",
+      "how": "Kneel with hands close together and fingers spread.",
+      "target": null,
+      "t": "00:13"
+     },
+     {
+      "name": "Turn wrists",
+      "how": "Rotate hands so fingers point sideways or back.",
+      "target": null,
+      "t": "00:20"
+     },
+     {
+      "name": "Into plank, elbows tucked",
+      "how": "Move into a plank with elbows tucked in.",
+      "target": null,
+      "t": "00:24"
+     },
+     {
+      "name": "Knees up, head up",
+      "how": "Raise the knees and keep the head up.",
+      "target": null,
+      "t": "00:29"
+     },
+     {
+      "name": "Straighten legs, bring together",
+      "how": "Extend the legs back and bring them together.",
+      "target": null,
+      "t": "00:36"
+     },
+     {
+      "name": "Build finger strength",
+      "how": "Train the fingers as the load sits on them.",
+      "target": null,
+      "t": "00:44"
+     },
+     {
+      "name": "Elbows on the sides",
+      "how": "Finish with the elbows at the sides of the body.",
+      "target": null,
+      "t": "00:49"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "wrist flexors",
+     "forearms",
+     "front deltoids",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DeMRlvpOVpV",
+     "title": "Rep-gated progression to the fingertip bent-arm planche",
+     "kind": "progression"
+    },
+    "notes": "Rep counts decrease 20, 12, 10, 8, 6, 5, 4, 3, 2 as drills get harder. Individual drills are not named; they look like bent-arm low push-up variants with progressively straighter legs.",
+    "skill": "Bent-arm Planche",
+    "steps": [
+     {
+      "name": "Start: push-up style drill",
+      "how": "Low push-up style exercise performed for 20 reps.",
+      "target": "20 reps",
+      "t": "00:00"
+     },
+     {
+      "name": "Next drill at 12 reps",
+      "how": "A harder push-up variation with the feet or hips changed. Reach 12 reps.",
+      "target": "12 reps",
+      "t": "00:03"
+     },
+     {
+      "name": "Next drill at 10 reps",
+      "how": "Reach 10 reps.",
+      "target": "10 reps",
+      "t": "00:07"
+     },
+     {
+      "name": "Next drill at 8 reps",
+      "how": "Reach 8 reps.",
+      "target": "8 reps",
+      "t": "00:11"
+     },
+     {
+      "name": "Next drill at 6 reps",
+      "how": "Reach 6 reps.",
+      "target": "6 reps",
+      "t": "00:15"
+     },
+     {
+      "name": "Next drill at 5 reps",
+      "how": "Reach 5 reps.",
+      "target": "5 reps",
+      "t": "00:20"
+     },
+     {
+      "name": "Next drill at 4 reps",
+      "how": "Reach 4 reps.",
+      "target": "4 reps",
+      "t": "00:25"
+     },
+     {
+      "name": "Next drill at 3 reps",
+      "how": "Reach 3 reps.",
+      "target": "3 reps",
+      "t": "00:31"
+     },
+     {
+      "name": "Next drill at 2 reps",
+      "how": "Reach 2 reps.",
+      "target": "2 reps",
+      "t": "00:39"
+     },
+     {
+      "name": "Fingertip bent-arm planche",
+      "how": "Hold with the hands turned to fingertips and the body low and straight.",
+      "target": null,
+      "t": "00:46"
+     }
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dd9MDKgsQHx",
+     "title": "Ranking of 22 calisthenics skills from beginner to elite",
+     "kind": "progression"
+    },
+    "notes": "List-only reel. Also lists a frog-to-handstand press, handstand push-up walk-off, high handstand press and shoulder-tap handstand push-up as hard skills. The audio line is unrelated.",
+    "skill": "Bent-arm Planche",
+    "steps": [
+     {
+      "name": "Fingertip bent-arm planche",
+      "how": "Level: master.",
+      "target": null,
+      "t": "00:42"
+     }
+    ]
+   }
+  ],
+  "adv-tuck-planche": [
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "CHuKBugD8Zk",
+     "title": "You're not too weak for the planche",
+     "kind": "progression"
+    },
+    "notes": "Four-gate ladder. Cites a study on 12 weeks of isometric training raising tendon stiffness (20 s holds). Skipped stages show up as elbow pain. Most people quit at stage one.",
+    "skill": "Advanced Tuck Planche",
+    "steps": [
+     {
+      "name": "Advanced tuck (optional)",
+      "how": "Knees open slightly; a useful in-between step rather than a required stage.",
+      "target": null,
+      "t": "04:32"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "tuck planche"
+    ],
+    "safety": [],
+    "equipment": [
+     "parallettes"
+    ]
+   }
+  ],
+  "airchair": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "G9nkwW4w2-I",
+     "title": "Advanced Airchair - How to Hold it For a Long Time",
+     "kind": "tips"
+    },
+    "notes": "Breakdance freeze shown by a b-boy coach with a trainee; Airchair is in the vocabulary so kept relevant. The batch line has a garbled source field (it holds a title-like string); recorded as given. Hand position is fingertips, and the frames show the trainee failing then succeeding late in the video.",
+    "skill": "Airchair",
+    "steps": [
+     {
+      "name": "Build the fingertip base",
+      "how": "Balance through the fingertips, the way a handstand relies on its hands; weak finger control means you simply fall.",
+      "target": null,
+      "t": "00:13"
+     },
+     {
+      "name": "Practice with legs spread and free arm behind",
+      "how": "Open the legs and swing the free arm back as a counterweight so you do not tip forward; do not tuck everything together at first.",
+      "target": null,
+      "t": "00:29"
+     },
+     {
+      "name": "Tiptoe into it",
+      "how": "Lift one foot at a time and hold for only a second or two; repeat to build muscle memory.",
+      "target": "1-2 s holds at first",
+      "t": "02:45"
+     },
+     {
+      "name": "Teeter between positions",
+      "how": "Rock between the seated and raised position to learn the balance point instead of committing to a full attempt.",
+      "target": null,
+      "t": "01:14"
+     },
+     {
+      "name": "Make it your own",
+      "how": "Once a spread-leg airchair is solid, play with the position and rhythm, for example timing it to music.",
+      "target": null,
+      "t": "03:19"
+     }
+    ],
+    "cues": [
+     "fingertips are the foundation",
+     "free arm back as counterweight",
+     "legs spread first"
+    ],
+    "faults": [
+     {
+      "fault": "overconfidence, going straight to a full attempt",
+      "why": "balance and counterweight are not learned yet",
+      "fix": [
+       "spread the legs and teeter",
+       "lift one foot at a time for a second or two",
+       "repeat consistently"
+      ]
+     },
+     {
+      "fault": "all weight stacked on top with limbs scrunched together",
+      "why": "no counterweight to hold the chest up",
+      "fix": [
+       "spread legs",
+       "send the free arm behind"
+      ]
+     }
+    ],
+    "muscles": [
+     "triceps",
+     "front deltoids",
+     "pecs",
+     "forearms",
+     "wrist flexors",
+     "obliques"
+    ],
+    "exercises": [
+     {
+      "name": "Airchair push-up",
+      "dose": null,
+      "purpose": "triceps and shoulder strength for the airchair: crab-style position, legs up, lower into the chair with a straight back"
+     },
+     {
+      "name": "Wrist stretch",
+      "dose": null,
+      "purpose": "wrist flexibility"
+     },
+     {
+      "name": "Shoulder-to-wall stretch",
+      "dose": null,
+      "purpose": "open the front delt and chest for shoulder flexibility, not dislocating the shoulder"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "6DczXw_ywAs",
+     "title": "How to Airchair | In Only 5 Minutes ASAP",
+     "kind": "progression"
+    },
+    "notes": "A freeze for dance.",
+    "skill": "Airchair",
+    "steps": [
+     {
+      "name": "Minute 1: turtle freeze and one-arm elbow lever",
+      "how": "Elbows in, hand turned 90, flex the abs, other hand down.",
+      "target": "about 1 min",
+      "t": "00:46"
+     },
+     {
+      "name": "Minute 2: side-chair lean",
+      "how": "Flex the arm, turn toward the side, press out.",
+      "target": "about 1 min",
+      "t": "01:35"
+     },
+     {
+      "name": "Minute 3: crab-walk hips turn",
+      "how": "Turn the hips up with palms grabbing the floor and arm flexed.",
+      "target": "about 1 min",
+      "t": "02:47"
+     },
+     {
+      "name": "Minute 4: open the chest, feet down",
+      "how": "Bring the free arm up and feel the tension.",
+      "target": "about 1 min",
+      "t": "03:10"
+     },
+     {
+      "name": "Minute 5: commit",
+      "how": "Take a break then freeze.",
+      "target": "about 1 min",
+      "t": "03:33"
+     }
+    ],
+    "cues": [
+     "flex the arm first then turn"
+    ],
+    "faults": [
+     {
+      "fault": "shoulder injury",
+      "why": "relaxing then tightening mid-move",
+      "fix": [
+       "flex first"
+      ]
+     }
+    ],
+    "muscles": [
+     "rotator cuff",
+     "obliques",
+     "wrist flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "upper body strength",
+     "flexibility"
+    ],
+    "safety": [
+     "many shoulder injuries happen here"
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "G9nkwW4w2-I",
+     "title": "Advanced Airchair | How to Hold it For a Long Time",
+     "kind": "tips"
+    },
+    "notes": "Guest-led and the captions are rough; wall shoulder stretch and chest opening suggested.",
+    "skill": "Airchair",
+    "steps": [
+     {
+      "name": "Fingertip foundation",
+      "how": "Use the fingertips as the base, as in a handstand.",
+      "target": null,
+      "t": "00:02"
+     },
+     {
+      "name": "Counterweight with spread legs",
+      "how": "Early on keep the legs spread and the free arm behind, so the weight is not all on top and you do not tip forward.",
+      "target": null,
+      "t": "00:23"
+     },
+     {
+      "name": "Tiptoe in",
+      "how": "Lift one foot at a time and go up a little; repeat consistently.",
+      "target": null,
+      "t": "02:41"
+     }
+    ],
+    "cues": [
+     "fingertips as foundation",
+     "weight toward the back"
+    ],
+    "faults": [
+     {
+      "fault": "tipping forward",
+      "why": "no counterweight",
+      "fix": [
+       "spread legs, arm behind"
+      ]
+     },
+     {
+      "fault": "overconfident jump-in",
+      "why": "too fast",
+      "fix": [
+       "tiptoe in one foot at a time"
+      ]
+     }
+    ],
+    "muscles": [
+     "triceps",
+     "front deltoids",
+     "forearms"
+    ],
+    "exercises": [
+     {
+      "name": "Air chair push-up style",
+      "dose": null,
+      "purpose": "build triceps strength"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none",
+     "wall"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DgmbrzloRmc",
+     "title": "Baki pose tutorial with finger assist",
+     "kind": "progression"
+    },
+    "notes": "Baki pose is a sideways crow-like balance with fingertip or one-finger assist; the exact variation could not be confirmed from the frames.",
+    "skill": "Baki Pose",
+    "steps": [
+     {
+      "name": "Arms straight, hands shoulder width",
+      "how": "Spread fingers, straight arms, hands shoulder-width, knees off floor.",
+      "target": null,
+      "t": "00:07"
+     },
+     {
+      "name": "Legs sideways",
+      "how": "Turn legs sideways and bend arms slightly.",
+      "target": null,
+      "t": "00:18"
+     },
+     {
+      "name": "Knees on elbows, feet forward",
+      "how": "Place knees on the elbows and bring feet forward.",
+      "target": null,
+      "t": "00:24"
+     },
+     {
+      "name": "Push into ground, feet off floor",
+      "how": "Press into the floor until the feet leave it.",
+      "target": null,
+      "t": "00:30"
+     },
+     {
+      "name": "Fingertips assist",
+      "how": "Lift down to fingertips, then a single finger.",
+      "target": null,
+      "t": "00:37"
+     },
+     {
+      "name": "Finger taps",
+      "how": "Aim for 5 finger taps before removing.",
+      "target": "5 taps",
+      "t": "00:46"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "forearms",
+     "rectus abdominis",
+     "obliques"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "Crow Pose"
+    ],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   }
+  ],
+  "ninety-degree-pushup": [
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DfrE5E-uW6K",
+     "title": "Freestanding handstand push-up to straddle 90-degree push-up (day 5)",
+     "kind": "progression"
+    },
+    "notes": "Uses the 5 handstand push-ups as the gate before tucking and straddling the legs.",
+    "skill": "90-degree Push-up",
+    "steps": [
+     {
+      "name": "Tuck 90-degree push-up",
+      "how": "Tuck the legs while lowering in a handstand push-up.",
+      "target": null,
+      "t": "00:28"
+     },
+     {
+      "name": "Straddle 90-degree push-up",
+      "how": "Straddle the legs in the lowering to reach the full skill.",
+      "target": null,
+      "t": "00:35"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "triceps",
+     "pecs",
+     "serratus anterior"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "5 freestanding handstand push-ups"
+    ],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DdL_ZYYsgrS",
+     "title": "Rep-gated progression to the tiger-bend handstand push-up",
+     "kind": "progression"
+    },
+    "notes": "Counts are quoted from on-screen text; drill names are matched from frames and approximate. Tiger-bend is not in the skill vocabulary.",
+    "skill": "Tiger Bend Handstand Push-up",
+    "steps": [
+     {
+      "name": "Hands-elevated push-up",
+      "how": "Push-ups with the hands on a raised surface.",
+      "target": "20 reps",
+      "t": "00:00"
+     },
+     {
+      "name": "Next drill",
+      "how": "Lower-body push-up variation.",
+      "target": "12 reps",
+      "t": "00:03"
+     },
+     {
+      "name": "Next drill",
+      "how": "Standard push-up.",
+      "target": "10 reps",
+      "t": "00:07"
+     },
+     {
+      "name": "Next drill",
+      "how": "Low push-up with the chest near the floor.",
+      "target": "8 reps",
+      "t": "00:10"
+     },
+     {
+      "name": "Pike push-up",
+      "how": "Hips high, head toward the floor.",
+      "target": "6 reps",
+      "t": "00:15"
+     },
+     {
+      "name": "Pike push-up variation",
+      "how": "Harder pike push-up.",
+      "target": "5 reps",
+      "t": "00:22"
+     },
+     {
+      "name": "Feet-elevated pike",
+      "how": "Raise the feet for a steeper angle.",
+      "target": "4 reps",
+      "t": "00:28"
+     },
+     {
+      "name": "Wall-supported handstand push-up",
+      "how": "Handstand push-up with support.",
+      "target": "3 reps",
+      "t": "00:35"
+     },
+     {
+      "name": "Handstand push-up",
+      "how": "Lower and press out of handstand.",
+      "target": "2 reps",
+      "t": "00:43"
+     },
+     {
+      "name": "Tiger-bend handstand push-up",
+      "how": "Handstand push-up that bends the elbows forward and lower.",
+      "target": null,
+      "t": "00:49"
+     }
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Db6DcMeMhR_",
+     "title": "Rep-target ladder to the 90-degree handstand push-up",
+     "kind": "progression"
+    },
+    "notes": "Frames for the middle stages are ambiguous between pike and wall-assisted work; stage names are low confidence.",
+    "skill": "90-degree Push-up",
+    "steps": [
+     {
+      "name": "Incline push-up on a chair",
+      "how": "Hands on the chair seat, body straight.",
+      "target": "20 reps",
+      "t": "00:00"
+     },
+     {
+      "name": "Floor push-up",
+      "how": "Standard push-up after the incline reaches 20.",
+      "target": "10 reps",
+      "t": "00:04"
+     },
+     {
+      "name": "Pike push-up",
+      "how": "Hips high, head lowering between the hands.",
+      "target": "8 reps",
+      "t": "00:10"
+     },
+     {
+      "name": "Deeper pike push-up",
+      "how": "Head lowered further, shoulders pressing past the hands; move on once 8 reps feel easy.",
+      "target": "6 reps",
+      "t": "00:17"
+     },
+     {
+      "name": "Wall handstand push-up",
+      "how": "Handstand facing the wall with a controlled lowering.",
+      "target": "4 reps",
+      "t": "00:24"
+     },
+     {
+      "name": "Deeper handstand push-up",
+      "how": "Lower further toward the floor.",
+      "target": "3 reps",
+      "t": "00:29"
+     },
+     {
+      "name": "Deepest handstand push-up",
+      "how": "Final prep level before the 90-degree version.",
+      "target": "2 reps",
+      "t": "00:36"
+     },
+     {
+      "name": "90-degree handstand push-up",
+      "how": "Push-up from the handstand with the body rotating toward horizontal on parallettes.",
+      "target": null,
+      "t": "00:41"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "triceps",
+     "upper chest",
+     "lower traps"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "20 incline push-ups"
+    ],
+    "safety": [],
+    "equipment": [
+     "chair",
+     "wall",
+     "parallettes"
+    ]
+   }
+  ],
+  "straddle-planche": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "BNr8a1LODeo",
+     "title": "Learn to Achieve a Straddle Planche - Hacks Make it Easy!",
+     "kind": "progression"
+    },
+    "notes": "This is an easier, bent-arm and low-hip version he calls a hack straddle planche, not a strict straight-arm planche.",
+    "skill": "Straddle Planche",
+    "steps": [
+     {
+      "name": "Warm up and stretch",
+      "how": "Warm up first; more leg flexibility makes it easier because weight spreads sideways.",
+      "target": null,
+      "t": "00:22"
+     },
+     {
+      "name": "Frog pose balance",
+      "how": "Squat with pelvis between the feet, hands shoulder width or slightly wider, fingers forward or slightly out; rest thighs above the elbows and lean forward, taking one foot off first if nervous.",
+      "target": null,
+      "t": "00:44"
+     },
+     {
+      "name": "Brace the shoulders",
+      "how": "Try to twist the hands outward without letting them move so the armpits lock into the body.",
+      "target": null,
+      "t": "02:14"
+     },
+     {
+      "name": "Turtle freeze",
+      "how": "Push the arms out, elbows into the core, flex the core and lift off the knees with hips low (easier balance).",
+      "target": "30 s on the 45-degree finger variant",
+      "t": "02:36"
+     },
+     {
+      "name": "Frog with one leg out",
+      "how": "Extend one leg at a time to learn balance counter-weights; weight shifting to the opposite arm is fine.",
+      "target": "about 1 minute",
+      "t": "04:52"
+     },
+     {
+      "name": "Both legs out",
+      "how": "From a tight frog with a tight core, extend both legs for a straddle planche with hips low and elbows slightly bent.",
+      "target": null,
+      "t": "05:40"
+     },
+     {
+      "name": "Straighten later",
+      "how": "Over time lift the hips and extend the arms; also try entering from a handstand.",
+      "target": null,
+      "t": "06:04"
+     }
+    ],
+    "cues": [
+     "Push the arms out, then squeeze them in tight",
+     "Hips lower is easier",
+     "Use fingers to push back if falling forward"
+    ],
+    "faults": [
+     {
+      "fault": "Falling forward in frog",
+      "why": "weight over the fingers",
+      "fix": [
+       "push with the fingers",
+       "lean slightly back"
+      ]
+     },
+     {
+      "fault": "Straight arms are hard",
+      "why": "needs very good wrist flexibility",
+      "fix": [
+       "accept slight elbow bend while learning",
+       "work on straightening later"
+      ]
+     }
+    ],
+    "muscles": [
+     "front deltoids",
+     "rectus abdominis",
+     "glutes",
+     "forearms"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "warm wrists and shoulders"
+    ],
+    "safety": [
+     "warm up before loading wrists",
+     "bent-arm version saves the wrists during learning"
+    ],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "5bb-6PCUOGI",
+     "title": "Straddle Planche Progression",
+     "kind": "transformation"
+    },
+    "notes": "Not much instruction; mainly a motivational progress montage. His advice is to keep going and record attempts; he also mentions managing bodyweight in a roughly 10 lb range to keep power moves possible.",
+    "skill": "Straddle Planche",
+    "steps": [
+     {
+      "name": "Frequent attempts over months",
+      "how": "He attempts it about five times a week alongside push-ups and general bodyweight work, and sees the back straightening and the body getting more horizontal over several months.",
+      "target": "About 5 attempts per week",
+      "t": "03:15"
+     }
+    ],
+    "cues": [
+     "Film attempts periodically so you can see progress"
+    ],
+    "faults": [
+     {
+      "fault": "Bent elbows during attempts",
+      "why": "He finds it helps him, though viewers say to lock them out",
+      "fix": [
+       "He aims to keep the arms straighter"
+      ]
+     }
+    ],
+    "muscles": [
+     "front deltoids",
+     "pecs",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": []
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "CHuKBugD8Zk",
+     "title": "You're not too weak for the planche",
+     "kind": "progression"
+    },
+    "notes": "Four-gate ladder. Cites a study on 12 weeks of isometric training raising tendon stiffness (20 s holds). Skipped stages show up as elbow pain. Most people quit at stage one.",
+    "skill": "Straddle Planche",
+    "steps": [
+     {
+      "name": "Straddle planche",
+      "how": "Legs wide, which shortens the lever and is easier on the hips. Build with straddle planche push-ups on parallettes with feet lightly on a low box; lower the box as it gets easier.",
+      "target": "5-8 s with hips level",
+      "t": "06:05"
+     }
+    ],
+    "cues": [],
+    "faults": [
+     {
+      "fault": "hips drop in straddle",
+      "why": "legs opened wide before the shoulders were ready, faking the lever",
+      "fix": [
+       "use the box-assisted straddle push-ups and lower the box gradually"
+      ]
+     }
+    ],
+    "muscles": [
+     "front deltoids",
+     "serratus anterior",
+     "rectus abdominis"
+    ],
+    "exercises": [
+     {
+      "name": "Straddle planche push-up (feet on low box)",
+      "dose": null,
+      "purpose": "control how much weight you carry"
+     }
+    ],
+    "prerequisites": [
+     "10-15 s tuck planche"
+    ],
+    "safety": [],
+    "equipment": [
+     "parallettes",
+     "box"
+    ]
+   }
+  ],
+  "full-planche": [
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "yt",
+     "id": "GnIS8tnoytM",
+     "title": "The 10 Calisthenics MISTAKES Destroying YOUR Progress",
+     "kind": "tips"
+    },
+    "notes": "Ten mistakes and fixes: no video analysis (film every session and compare to yourself and to elite form); skipping basics; no plan or structure; comparing to social media highlights; no written goals (pick 2-3 realistic but ambitious goals for the next year and build the plan from them); not using grease the groove; poor sleep; inconsistency in training, sleep, diet and warm-up; not learning technique and progressions (study several creators and look for common points); not enjoying the process. He says he went from no wall handstand to clapping handstand push-ups in about a year.",
+    "skill": "Full Planche",
+    "steps": [],
+    "cues": [
+     "protract the scapula",
+     "depress the shoulders",
+     "posterior pelvic tilt"
+    ],
+    "faults": [
+     {
+      "fault": "Diving into planche or muscle-up work with no strength base",
+      "why": "joints and tendons are loaded before they are ready",
+      "fix": [
+       "weighted pull-ups",
+       "weighted dips",
+       "learn planche principles first"
+      ]
+     }
+    ],
+    "muscles": [
+     "serratus anterior",
+     "front deltoids"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "weighted dips near half bodyweight",
+     "weighted pull-ups near half bodyweight"
+    ],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "De_UMELu_aJ",
+     "title": "Tuck planche push-up progression (part 2)",
+     "kind": "progression"
+    },
+    "notes": "",
+    "skill": "Planche Push-up",
+    "steps": [
+     {
+      "name": "Controlled negatives",
+      "how": "Lower slowly in tuck planche.",
+      "target": null,
+      "t": "00:23"
+     },
+     {
+      "name": "Hold the bottom",
+      "how": "Hold at the bottom.",
+      "target": "5s",
+      "t": "00:31"
+     },
+     {
+      "name": "Dead press",
+      "how": "Work on dead press.",
+      "target": null,
+      "t": "00:35"
+     },
+     {
+      "name": "Straight arm raise",
+      "how": "Straight-arm raise.",
+      "target": null,
+      "t": "00:41"
+     },
+     {
+      "name": "Full tuck planche push-up",
+      "how": "Complete the push-up.",
+      "target": null,
+      "t": "00:44"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "triceps",
+     "pecs"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "CHuKBugD8Zk",
+     "title": "You're not too weak for the planche",
+     "kind": "progression"
+    },
+    "notes": "Four-gate ladder. Cites a study on 12 weeks of isometric training raising tendon stiffness (20 s holds). Skipped stages show up as elbow pain. Most people quit at stage one.",
+    "skill": "Full Planche",
+    "steps": [
+     {
+      "name": "Close the straddle gradually",
+      "how": "From straddle, bring legs together a few inches at a time, holding each width until clean, rather than jumping to legs together.",
+      "target": "1 clean second with a genuinely straight body",
+      "t": "06:50"
+     }
+    ],
+    "cues": [
+     "straight body first, time after"
+    ],
+    "faults": [
+     {
+      "fault": "piked half planche counted as a full",
+      "why": "hips high to cheat the lever",
+      "fix": [
+       "accept short clean holds; count only straight-body seconds"
+      ]
+     }
+    ],
+    "muscles": [
+     "front deltoids",
+     "serratus anterior",
+     "rectus abdominis",
+     "wrist flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "5-8 s straddle planche"
+    ],
+    "safety": [
+     "3-4 short low-fatigue sessions a week beats one brutal session"
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   }
+  ]
+ }
+}

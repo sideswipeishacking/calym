@@ -1,0 +1,131 @@
+[
+  {
+    "source": "focusedlucas",
+    "id": "Af3WVBMOMLk",
+    "url": "https://www.youtube.com/watch?v=Af3WVBMOMLk",
+    "title": "Get Your First Muscle Up in 5 Easy Steps",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Muscle-up",
+        "path": "calisthenics",
+        "steps": [
+          { "name": "Get a resistance band", "how": "Loop a cheap band over the bar with two loops hanging down and put your feet in it, so it takes some of your bodyweight in every later step. Hold the band's loose end clear so it does not snap back at your face.", "target": null, "t": "00:24" },
+          { "name": "Explosive chest pull-up", "how": "Stop doing slow pull-ups and pull fast and hard toward the chest; the speed of the pull is what carries you up to the bar. Band assistance makes this easier to practise.", "target": null, "t": "00:52" },
+          { "name": "Explosive pull-up with a release", "how": "Once the fast chest pull is solid, pull so high that your hands let go of the bar at the top, which trains pulling the body away from the bar with the lats.", "target": null, "t": "01:15" },
+          { "name": "Bar dip", "how": "Jump up into the support position over the bar, then work on pushing out of the bottom quickly with the triceps, since you must be able to dip on the bar to finish a muscle-up.", "target": null, "t": "01:27" },
+          { "name": "Timing with a swing", "how": "Add a kip to the pull-up: begin the explosive chest pull exactly as the swing turns from forward to backward. The momentum carries you over the bar. Doing this with the band makes it easier.", "target": null, "t": "01:43" },
+          { "name": "One-arm-first transition (hustle-up)", "how": "If the full muscle-up still will not come, pull explosively and throw one arm over the bar first, then the other, one at a time, using the dominant arm first. This gives a first rep and the confidence to clean it up later.", "target": null, "t": "02:25" }
+        ],
+        "cues": [
+          "Start the pull as the swing reverses direction",
+          "Pull fast, not slow and strict, for the first muscle-up",
+          "Pull the knees in slightly on the upswing to briefly lighten yourself",
+          "Throw one arm over, then the other"
+        ],
+        "faults": [
+          { "fault": "Pulling up slowly so there is no momentum to reach the bar", "why": "Lack of explosive pulling power and no swing timing", "fix": ["Band-assisted explosive chest pull-ups", "Explosive pull-up with hands releasing at the top", "Practise starting the pull on the backswing"] },
+          { "fault": "Cannot get over the bar even when the pull reaches the chest", "why": "Transition is not yet coordinated", "fix": ["One-arm-first hustle-up to learn the transition", "Band-assisted muscle-up attempts", "Bar dip and explosive dip work"] }
+        ],
+        "muscles": ["lats", "biceps", "triceps", "pecs"],
+        "exercises": [
+          { "name": "Band-assisted explosive chest pull-up", "dose": null, "purpose": "build pulling speed with reduced load" },
+          { "name": "Explosive pull-up with hands releasing at top", "dose": null, "purpose": "pull the body out from the bar using the lats" },
+          { "name": "Jump-to-support bar dip and explosive dip", "dose": null, "purpose": "triceps power for the push over the bar" },
+          { "name": "Kipping swing into explosive chest pull-up", "dose": null, "purpose": "timing and momentum" },
+          { "name": "Hustle-up (one arm over first)", "dose": null, "purpose": "learn the transition and get a first rep" }
+        ],
+        "prerequisites": ["Can already do a pull-up"],
+        "safety": ["Keep the band end controlled so it does not hit your face"],
+        "equipment": ["bar", "band"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Casual, kipping-friendly approach aimed at getting a first rep; the creator says strict form is not required here. No set or rep numbers are given. Chest-pull explosiveness and swing timing are named the keys."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "WWy789KFOME",
+    "url": "https://www.youtube.com/watch?v=WWy789KFOME",
+    "title": "Teaching Billy to Backflip - Landed Under 5 Minutes!",
+    "kind": "other",
+    "relevant": false,
+    "notes": "Comedy sketch parodying instant-backflip tutorials. Real content is only a passing mention of prerequisites (bridge stretch, backward roll, general fitness) and a mattress against a wall as a landing pad; no actual technique, numbers or faults are taught."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "mAa1vY9fm3s",
+    "url": "https://www.youtube.com/watch?v=mAa1vY9fm3s",
+    "title": "How To L-SIT Immediately All Day / Cheat Codes Everyone Falls For (for Insta fame)",
+    "kind": "tips",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "L-sit",
+        "path": "calisthenics",
+        "steps": [
+          { "name": "Angle the hands inward to squeeze the body", "how": "For someone who can already lift into a short L-sit, turn the hands slightly in so the forearms press against the torso; this adds leverage and the body partly rests on the arms, lowering the core demand.", "target": null, "t": "00:19" }
+        ],
+        "cues": [
+          "Hands angled inward, forearms squeezing the sides",
+          "Sit on the arms rather than holding the legs by core strength alone"
+        ],
+        "faults": [
+          { "fault": "Fake-looking L-sit using tricks (one leg on the floor, looped video, a book under the hips)", "why": "These are camera and leverage cheats that hide the lack of core and compression strength", "fix": ["Build real strength with consistent hard training instead of cheating the hold"] }
+        ],
+        "muscles": ["hip flexors", "rectus abdominis", "triceps", "front deltoids"],
+        "exercises": [],
+        "prerequisites": ["Can lift the body off the floor for a brief L-sit"],
+        "safety": [],
+        "equipment": ["parallettes"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Mostly a satire of fake social-media L-sits (one leg down, looping the clip, sitting on a book). Only the inward-hand squeeze is a genuine leverage aid, and the closing message is that real strength needs real work. Low training value; no numbers given."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "zNwqcJZVdNE",
+    "url": "https://www.youtube.com/watch?v=zNwqcJZVdNE",
+    "title": "Approach To Learning A Move - Swipes - Try To Feel The Example",
+    "kind": "tips",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Flip Conditioning",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Gather resources and a practice space", "how": "Pick a safe place to practise and find a free tutorial on the move that actually shows the move being performed, not only talk.", "target": null, "t": "00:35" },
+          { "name": "Watch the tutorial before trying", "how": "Watch it through, ideally twice or at least once fully before the first attempt, and note the instructor's tips.", "target": "2 viewings", "t": "01:16" },
+          { "name": "Mentally become the demonstrator", "how": "While watching, imagine yourself performing the movement as the person in the video, feeling each limb placement and motion from the inside, then visualise it before you go.", "target": null, "t": "01:28" },
+          { "name": "Film a first attempt", "how": "Set up a camera and attempt the move, expecting it to look rough.", "target": null, "t": "02:09" },
+          { "name": "Review footage against the example", "how": "Watch your clip beside the tutorial, and identify the specific differences such as hip height or foot placement.", "target": null, "t": "04:06" },
+          { "name": "Correct and re-attempt", "how": "Pick one fix (for example, thrust the hips higher), visualise the example again, then try again and re-film. Repeat the review cycle.", "target": null, "t": "05:12" },
+          { "name": "Practise on a schedule", "how": "Set a fixed practice schedule and stick to it, and avoid long gaps, because stopping loses progress and focus.", "target": null, "t": "07:25" }
+        ],
+        "cues": [
+          "Feel like you are the one doing the example",
+          "Compare your footage to the reference and fix one difference at a time",
+          "Copy the general idea, own style appears naturally later",
+          "Be consistent"
+        ],
+        "faults": [
+          { "fault": "Attempting a move blind with no reference", "why": "No clear picture of the target movement", "fix": ["Watch a good tutorial first, ideally the whole thing", "Visualise yourself performing it before attempting"] },
+          { "fault": "Not seeing your own errors", "why": "You cannot see yourself while moving", "fix": ["Film every attempt and compare with the example"] },
+          { "fault": "Irregular practice", "why": "Skipping weeks causes loss of progress and focus", "fix": ["Set a practice schedule and follow it"] }
+        ],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": ["Practise in a safe, clear space"],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "The creator admits he cannot do the swipe (a breakdance move), so the video is a general method for learning any new skill: study a reference, mentally embody it, film yourself, compare, adjust, repeat on a schedule. Swipe technique itself is not taught beyond a hip-height fix."
+  }
+]

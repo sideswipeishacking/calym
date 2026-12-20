@@ -1,0 +1,1359 @@
+{
+  "spin-360": {
+    "summary": "A straight jump that turns one full circle in the air and lands facing the way you started. Every twisting flip on this branch is this spin made faster, tilted or added to a flip, so a sharp, controlled 360 is the base of all of them.",
+    "aka": ["360 spin", "Jump 360"],
+    "equipment": ["none", "floor-mat"],
+    "muscles": { "primary": ["obliques", "quads", "glutes"], "secondary": ["calves", "abs", "deep-core", "front-delts", "lats"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "spin-360/1",
+        "name": "Half-turn jumps",
+        "how": "Swing your arms up and jump a half turn, landing softly facing the other way, then jump back. Go both directions and land balanced without an extra step.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "perSide": true, "from": "calym", "note": "on grass or a mat" },
+        "pose": "tuck-jump"
+      },
+      {
+        "id": "spin-360/2",
+        "name": "360 both ways, then pick your side",
+        "how": "Jump a full turn to the left and to the right. Keep the direction that feels more natural: it becomes your twist side for every spin, twist and hack flip that follows.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "perSide": true, "from": "creator", "note": "on grass or a mat, landing facing the front" },
+        "pose": "tuck-jump"
+      },
+      {
+        "id": "spin-360/3",
+        "name": "Arms-in 360",
+        "how": "Start with the arms wide, turn the head and shoulders as your feet push off and snap the arms into your chest so the turn finishes early. Hold the whole body tight from head to feet, open the arms as you come round and stick the landing.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on your side, on grass or a mat, no hop on landing" },
+        "pose": "tuck-jump"
+      },
+      {
+        "id": "spin-360/4",
+        "name": "Power 360 set",
+        "how": "Do ten spins to your side, each a little faster and snappier than the last, with about ten seconds of rest between them. You are hunting for the moment in the jump where pulling in gives the quickest turn.",
+        "benchmark": { "kind": "clean", "target": 10, "sets": 1, "from": "creator", "note": "about 10 s rest between spins, on grass or a mat" },
+        "pose": "tuck-jump"
+      },
+      {
+        "id": "spin-360/5",
+        "name": "540",
+        "how": "Add another half turn so you land facing back the way you came. If it will not come round, spin the 360 and flow straight into a half-turn step, then shrink the step until the whole turn happens in the air.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on grass or a mat, balanced landing" },
+        "pose": "tuck-jump"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My spin stops short and I land sideways",
+        "cause": "The arms stay wide or pull in late, so the turn is too slow to finish.",
+        "step": "spin-360/3",
+        "fixes": [
+          { "name": "Arms to the chest", "dose": "every rep", "why": "Pulling the arms in close speeds the turn and leaves time to open before landing." },
+          { "name": "Head leads", "dose": "every rep", "why": "Look over your shoulder toward the landing spot and the body follows." }
+        ]
+      },
+      {
+        "problem": "My shoulders turn but my legs lag behind",
+        "cause": "The body fires in pieces: the jump happens first and the twist comes late, or only the upper body twists.",
+        "step": "spin-360/3",
+        "fixes": [
+          { "name": "Locked straight jumps", "dose": "2x10", "why": "Jump up and down with the body braced from head to toes so it moves as one piece." },
+          { "name": "Twist during the push", "dose": "every rep", "why": "Start the turn while the feet are still pushing, not after you have left the floor." }
+        ]
+      },
+      {
+        "problem": "I spin past 360 and stumble on landing",
+        "cause": "The arms stay in after the turn is complete, or you have been playing with extra rotations.",
+        "step": "spin-360/4",
+        "fixes": [
+          { "name": "Open on time", "dose": "every rep", "why": "Spread the arms as you face the front again; they act as a brake." },
+          { "name": "Only whole turns for now", "dose": "until 360s and 540s stick", "why": "Clean single turns teach your body where to stop; 720s can wait." }
+        ]
+      },
+      {
+        "problem": "I drift off the spot or land on one leg",
+        "cause": "One foot is ahead of the other at take-off, or you lean into the turn.",
+        "step": "spin-360/2",
+        "fixes": [
+          { "name": "Feet level", "dose": "every rep", "why": "Both feet side by side and equally loaded give a straight, upright spin line." },
+          { "name": "Land on a mark", "dose": "2x5", "why": "Take off from and land on the same tape cross so any drift is obvious." }
+        ]
+      },
+      {
+        "problem": "My jump is too low to finish the turn",
+        "cause": "The arm swing and the leg push are not timed together.",
+        "step": "spin-360/1",
+        "fixes": [
+          { "name": "Arm-swing jumps", "dose": "3x5", "why": "Swing up and stop the arms sharply just as the legs push; the jump goes higher." },
+          { "name": "Tuck jumps", "dose": "3x5", "why": "Builds the explosive take-off the spin needs." }
+        ]
+      },
+      {
+        "problem": "I get dizzy and every rep gets sloppier",
+        "cause": "Spins are chained with no rest.",
+        "fixes": [
+          { "name": "Rest between spins", "dose": "about 10 s between reps, 1-2 min between sets", "why": "Short pauses keep each rep sharp." },
+          { "name": "Stop when the room moves", "dose": "always", "why": "Dizzy reps teach bad landings and roll ankles." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Tuck jumps", "dose": "3x5", "muscles": ["quads", "glutes", "calves", "abs"], "why": "Explosive height to fit the turn in." },
+      { "name": "Pogo jumps", "dose": "3x15", "muscles": ["calves", "quads"], "why": "Stiff, springy ankles for a quick take-off." },
+      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A braced body spins as one unit." },
+      { "name": "Lying windshield wipers", "dose": "3x6 per side", "muscles": ["obliques", "abs", "hip-flexors"], "why": "Trunk rotation that starts and stops the twist." },
+      { "name": "One-foot balance", "dose": "2x15 s per leg", "muscles": ["calves", "glutes", "tibialis"], "why": "Ankle and knee stability for twisting landings." }
+    ],
+    "cues": [
+      "Pick one side and keep it",
+      "Head and shoulders turn first",
+      "Snap the arms into your chest",
+      "Tight from head to feet",
+      "Open and stick, facing the front"
+    ],
+    "safety": [
+      "Spin on grass, a mat or a sprung floor; you land on it every rep.",
+      "Rest between spin sets and stop when dizzy.",
+      "Land with the knees pointing over the toes, never twisting on a planted foot.",
+      "Knee or ankle pain from spinning landings: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "WxEavgk3jr4", "title": "The Secret to Learning Flips, Breakdance, Gymnastics - Good Momentum Control", "t": "06:06" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "fGreiXuearo", "title": "BETTER Corks - Tricking Help", "t": "03:13" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "L3EObKYmDdk", "title": "Learn How to HackFlip in 5 Minutes | ASAP", "t": "00:26" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "CLNJb3YK8pw", "title": "3 Huge Problems With Beginners Learning to do Flips & How to Fix", "t": "01:30" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "rsHMmCD5IA8", "title": "How to Learn THE CORK On a Trampoline & Then The Ground", "t": "00:45" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "zlbOQVY9UAs", "title": "Learn How to Flip Without Doing A Flip - The Cool Parkour Side Tuck - Not Scary", "t": "00:46" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "E3cWeeRW-tw", "title": "Better Flips in 5 Minutes / In Home Workout", "t": "03:20" }
+    ]
+  },
+
+  "arabian": {
+    "summary": "A jump that takes off backward, turns a half twist and finishes as a front tuck, so you land facing the way you were travelling. It joins a backward take-off, a twist and a forward flip in one move and is the stepping stone to the front full.",
+    "equipment": ["floor-mat", "trampoline", "crash-mat"],
+    "muscles": { "primary": ["abs", "hip-flexors", "obliques", "quads"], "secondary": ["glutes", "calves", "deep-core", "front-delts"] },
+    "risk": "high",
+    "steps": [
+      {
+        "id": "arabian/1",
+        "name": "Turning front roll",
+        "how": "Choose your turn side and do a plain front roll, then angle it a little more each rep until you come out of the roll with a full half turn. Add the arm swing: down, up, then down into the roll.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat or soft grass" },
+        "pose": "forward-roll"
+      },
+      {
+        "id": "arabian/2",
+        "name": "Front half on a trampoline",
+        "how": "Bounce from the knees into a sideways roll that ends facing the other way, then go knees to knees with a tight tuck toward the opposite knee, then feet to feet. That last version is a front flip with a half twist, the forward-take-off cousin of the Arabian, and you can see the bed the whole time.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a safety net, feet to feet" },
+        "pose": "front-flip"
+      },
+      {
+        "id": "arabian/3",
+        "name": "Hand-down half turn",
+        "how": "Set one hand down behind you as in a macaco, swing the other arm over and turn only a half twist so you roll out forward like a dive roll. Then jump into it from standing and let the hands touch more lightly each rep, keeping the elbows soft.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat, hands touching lightly" },
+        "pose": "forward-roll"
+      },
+      {
+        "id": "arabian/4",
+        "name": "Jump, turn, tuck into soft landing",
+        "how": "Jump with the arms, finish the half turn first, then lift the hips and pull into a tight front tuck. Keep your height before you tuck.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "into a foam pit or onto stacked crash mats" },
+        "pose": "front-flip"
+      },
+      {
+        "id": "arabian/5",
+        "name": "Arabian onto a crash mat",
+        "how": "Set up like a backflip with the arms back, jump, wrap the arms up and around into the turn and finish with the front tuck. A small scoot step beforehand gives extra momentum while you learn.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "crash mat on soft ground" },
+        "pose": "front-flip"
+      },
+      {
+        "id": "arabian/6",
+        "name": "Arabian on flat ground",
+        "how": "Repeat standing Arabians on soft grass or a sprung floor until the timing of the turn settles.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "soft grass or sprung floor, after the crash-mat version is consistent" },
+        "pose": "front-flip"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "I start flipping before I've turned",
+        "cause": "The twist starts late, so the front flip begins while you still face backward.",
+        "step": "arabian/4",
+        "fixes": [
+          { "name": "Turn first, then flip", "dose": "every rep", "why": "Finish the half turn before the tuck begins." },
+          { "name": "Hand-down half turns", "dose": "3x5", "why": "Rehearse the turn with the hands as a guide." }
+        ]
+      },
+      {
+        "problem": "My twist timing changes every rep",
+        "cause": "You turn too early or too late off the jump.",
+        "step": "arabian/6",
+        "fixes": [
+          { "name": "Many easy reps on soft ground", "dose": "several sessions", "why": "Timing settles with calm repetition, not with bigger throws." }
+        ]
+      },
+      {
+        "problem": "My first landings are low and I feel lost in the air",
+        "cause": "Backward take-off and forward rotation are mixed in one move, which is disorienting at first.",
+        "step": "arabian/5",
+        "fixes": [
+          { "name": "Thick mats", "dose": "until you land on your feet", "why": "Early attempts can end on your back." },
+          { "name": "Stacked landing", "dose": "every rep", "why": "Land with ankles, knees and hips in line and the knees not caving in." }
+        ]
+      },
+      {
+        "problem": "My tuck is loose and slow",
+        "cause": "The tuck comes too long after take-off.",
+        "step": "arabian/4",
+        "fixes": [
+          { "name": "Knees up straight away", "dose": "every rep", "why": "Drive the knees to the chest right after you leave the ground." },
+          { "name": "Tuck jumps", "dose": "3x5", "why": "A fast, tight tuck on demand." }
+        ]
+      },
+      {
+        "problem": "I tuck before I'm high enough",
+        "cause": "Rushing the flip cuts the jump short.",
+        "step": "arabian/4",
+        "fixes": [
+          { "name": "Height first", "dose": "every rep", "why": "Reach the top of the jump, then tuck." }
+        ]
+      },
+      {
+        "problem": "Jumping backward into it scares me",
+        "cause": "The backward take-off feels blind.",
+        "step": "arabian/2",
+        "fixes": [
+          { "name": "Trampoline front halves", "dose": "a few sessions", "why": "You see the bed throughout and land facing it." },
+          { "name": "Gainer route", "dose": "3x5, if you have a cheat gainer", "why": "Land a cheat gainer with a half-turn pivot, make the pivot lighter, then move it into the air until it becomes a gainer Arabian." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Tuck jumps", "dose": "3x5", "muscles": ["quads", "glutes", "abs", "hip-flexors"], "why": "A tight tuck right after a high jump." },
+      { "name": "V-ups", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "A quick pull of the knees to the chest." },
+      { "name": "Arm-swing jumps", "dose": "3x5", "muscles": ["quads", "glutes", "front-delts"], "why": "Height from a well-timed arm swing." },
+      { "name": "Lying windshield wipers", "dose": "3x6 per side", "muscles": ["obliques", "abs"], "why": "Starts and stops the half twist." }
+    ],
+    "cues": [
+      "Arms back, then swing up and around",
+      "Turn first, flip second",
+      "Height before the tuck",
+      "Knees to chest right after take-off",
+      "See the floor, land with stacked joints"
+    ],
+    "safety": [
+      "High-risk skill: never skip steps, and do each step only on the surface it names: mat for rolls, trampoline with a net, foam pit or crash mats for the first full attempts.",
+      "Early full attempts can land on your back; use a gym, a pit or very soft mats, never hard or wet ground.",
+      "Keep the neck braced and never throw low, skimming flips on the trampoline.",
+      "Neck, back or knee pain: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "uJTX8_H_nAc", "title": "Learn How to Arabian (Backflip 180) - In 5 Minutes", "t": "02:44" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "JJrFN3Qe880", "title": "Cooler than A Backflip But Harder - Arabian Flip - Learn Easy with Front Roll Hack", "t": "00:40" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "gPv6u2Ip8kQ", "title": "The Easiest Flip to Learn Ever - How to do Fast on Trampoline Tutorial", "t": "01:22" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "jLbbsoVf7ao", "title": "Learning The Backflip 180 In One Hour", "t": "02:27" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "F0f8io_GLb4", "title": "How to Turn a Less Scary Frontflip into A Backflip", "t": "04:43" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "8uAJu370M-Q", "title": "An \"Easy Flip\" That Has Been So Hard For Me...", "t": "01:14" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "MRDcWYV0WLk", "title": "Learn 5 Awesome Spinning \"Flips\" that are NOT SCARY and easy to learn", "t": "05:21" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "V69jZQn5bYo", "title": "Learn 5 Easy Flips ASAP - How to Do Without Just Sending!", "t": "08:03" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "R566ij76q64", "title": "25 Trampoline Flips - Anyone Can Learn Easy!", "t": "02:40" }
+    ]
+  },
+
+  "b-twist": {
+    "summary": "A butterfly kick with a full twist: you dip the chest, kick the back leg high and jump off the front foot, so the body spins one full turn while lying almost flat in the air. It is the friendliest horizontal twist and teaches the tilted-spin feeling that the cork, cart full and other twisting flips rely on.",
+    "aka": ["Butterfly twist"],
+    "equipment": ["floor-mat", "box", "trampoline", "crash-mat"],
+    "muscles": { "primary": ["obliques", "hip-flexors", "quads", "glutes"], "secondary": ["hamstrings", "abs", "deep-core", "calves", "front-delts"] },
+    "risk": "high",
+    "steps": [
+      {
+        "id": "b-twist/1",
+        "name": "Stance, dip and kick",
+        "how": "Twist toward your 360 side. Point the front foot the way you will travel with the back foot behind it at roughly a right angle, drop your chest over the back leg, sweep it round toward the front leg, and as you push off send the back leg up behind you: a low butterfly-kick half turn with no twist yet.",
+        "benchmark": { "kind": "clean", "target": 8, "sets": 1, "from": "calym", "note": "flat ground or a mat, chest low, back leg high" },
+        "pose": "aerial"
+      },
+      {
+        "id": "b-twist/2",
+        "name": "Dipped 540",
+        "how": "Join the dip to your arms-in spin: dip, kick the back leg a little, jump off the front foot and add the 360 to the dip's half turn, landing facing where you came from. Each rep, dip a bit lower and kick a bit harder so the spin tilts.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat ground or a mat, tilted but not yet flat" },
+        "pose": "tuck-jump"
+      },
+      {
+        "id": "b-twist/3",
+        "name": "Roll over a padded barrier",
+        "how": "Set up a sturdy box with padding on top, about hip high, about 1.2 m long and no wider than about 60 cm, with a mat beyond it. Front foot toward the barrier, dip the outside arm so that shoulder lands on the pad, roll across your back and spin off to your feet; then kick the back leg first, jump off the front foot and touch the pad less each rep.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "padded hip-high barrier with a mat beyond" },
+        "pose": "aerial"
+      },
+      {
+        "id": "b-twist/4",
+        "name": "B-twist on a trampoline",
+        "how": "Front foot pointing to the middle of the bed, dip, pop the hips up, wrap the full turn with the arms tucked, then open and land. Land on your back or knees for the first tries and on your feet once the turn comes round.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a safety net, feet landings" },
+        "pose": "aerial"
+      },
+      {
+        "id": "b-twist/5",
+        "name": "Over a cushion stack onto a mattress",
+        "how": "On a mattress or crash mat, clear a low stack of cushions, kick the back leg up and leave the ground last with the front foot. Land on your knees facing where you came from, then remove the cushions one by one, imagine they are still there and land on your feet.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "crash mat or mattress, feet landings" },
+        "pose": "aerial"
+      },
+      {
+        "id": "b-twist/6",
+        "name": "B-twist on flat ground",
+        "how": "Wind up, plant, dip, then jump and kick in the same instant, wrap the arms in once the twist has started, open and spot the floor. An optional pivot before the dip adds momentum.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "grass or sprung floor, only after the mattress version lands every time" },
+        "pose": "aerial"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "I just do an upright 360, not a flat twist",
+        "cause": "The back leg is not kicked, so nothing lifts the hips and the body stays vertical.",
+        "step": "b-twist/2",
+        "fixes": [
+          { "name": "Kick the back leg harder", "dose": "every rep", "why": "The kick raises the hips and lays the body flat." },
+          { "name": "Dip-and-jump alone", "dose": "3x5", "why": "Practise the dip and the take-off without the twist until they feel natural." }
+        ]
+      },
+      {
+        "problem": "I'm too low on the ground",
+        "cause": "There is no bounce on the floor, and the jump and the kick happen one after the other.",
+        "step": "b-twist/6",
+        "fixes": [
+          { "name": "Jump and kick together", "dose": "every rep", "why": "Firing both at the same moment gives the most height." },
+          { "name": "Start from the dip", "dose": "every rep", "why": "Swing down first, then drive up." },
+          { "name": "Pivot wind-up", "dose": "3x3", "why": "Pivoting a half turn away and back in loads more momentum." }
+        ]
+      },
+      {
+        "problem": "I take off square and spin off my line",
+        "cause": "The front foot is not pointing along the direction of travel.",
+        "step": "b-twist/1",
+        "fixes": [
+          { "name": "Pivot-and-jump drill", "dose": "3x5", "why": "Plant, pivot and jump with the front foot aimed where you are going while the back leg kicks." }
+        ]
+      },
+      {
+        "problem": "I'm scared to go horizontal",
+        "cause": "Jumping straight to the full move with nothing to lean on.",
+        "step": "b-twist/3",
+        "fixes": [
+          { "name": "Ground roll route", "dose": "a few sessions", "why": "Roll sideways on the ground from lying, then from a squat, kneeling and standing, then do the same roll upright before anything touches down." },
+          { "name": "Double-hand method", "dose": "3x5 on a mat", "why": "Start facing your twist direction, plant a hand with the fingers turned in, roll from shoulder to opposite hip while the back leg kicks, and catch the last half turn on the other hand; lighten the hands each session." }
+        ]
+      },
+      {
+        "problem": "I don't make it all the way round",
+        "cause": "The arms stay out, or early tries simply run out of turn.",
+        "step": "b-twist/4",
+        "fixes": [
+          { "name": "Arms in after the twist starts", "dose": "every rep", "why": "Wrapping in speeds up the spin." },
+          { "name": "Speed up gradually", "dose": "over weeks", "why": "Stopping short is normal at first; stay on the soft surface and add speed a little at a time." }
+        ]
+      },
+      {
+        "problem": "My landing foot sticks and my knee twists",
+        "cause": "A grippy surface holds the foot while the body is still turning.",
+        "step": "b-twist/5",
+        "fixes": [
+          { "name": "Softer, looser surface", "dose": "until landings are clean", "why": "Sand or a soft mattress gives under a twisting foot better than a sticky gym mat." },
+          { "name": "Finish the turn in the air", "dose": "every rep", "why": "Open and spot before landing so the knee points over the toes." }
+        ]
+      },
+      {
+        "problem": "I clip the barrier or end up sitting on it",
+        "cause": "Heavy contact, or a barrier that is too wide.",
+        "step": "b-twist/3",
+        "fixes": [
+          { "name": "Narrow barrier", "dose": "about 60 cm wide at most", "why": "A wide top catches you instead of letting you roll over." },
+          { "name": "Lighter each rep", "dose": "every rep", "why": "Tuck the arms and legs sooner and touch less." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Jump lunges", "dose": "3x8 per side", "muscles": ["quads", "glutes", "calves"], "why": "Single-leg power for the take-off." },
+      { "name": "Back-leg swings", "dose": "2x10 per leg", "muscles": ["glutes", "hamstrings", "hip-flexors"], "why": "A high, loose back-leg kick." },
+      { "name": "Single-leg bounds", "dose": "3x6 per leg", "muscles": ["quads", "glutes", "calves"], "why": "Explosive push off the front foot." },
+      { "name": "Side plank with rotation", "dose": "3x8 per side", "muscles": ["obliques", "deep-core"], "why": "Trunk control while tilted." },
+      { "name": "Power 360 set", "dose": "10 spins, about 10 s rest", "muscles": ["obliques", "quads"], "why": "Keeps the spin quick." }
+    ],
+    "cues": [
+      "Front foot points where you travel",
+      "Chest down over the back leg, then sweep",
+      "Kick and jump at the same instant",
+      "Arms up for lift, then wrap in",
+      "Spot the floor, then land"
+    ],
+    "safety": [
+      "High-risk skill: do each step only on the surface it names (mat, padded barrier, trampoline with a net, mattress) and move on only when the current step lands every time.",
+      "Build the barrier stable and padded, with clear space around it.",
+      "Land with the knee over the toes; a soft, giving surface protects a twisting foot.",
+      "Knee, ankle or back pain: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "t8R_hOSqklo", "title": "Learn How to B-Twist - In 1 Day - Using Double Hand Method", "t": "05:42" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "4uxX7IMleMk", "title": "How to B-Twist Tutorial", "t": "01:09" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "V69jZQn5bYo", "title": "Learn 5 Easy Flips ASAP - How to Do Without Just Sending!", "t": "05:24" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "q7smJAjjtpY", "title": "Learn How to B-Twist on the Trampoline and Then The Ground", "t": "03:30" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "2-iPq2KA1R4", "title": "Learn How to Spin Sideways in Air (B-Twist) ASAP - Backyard Hack", "t": "01:05" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "QVt_THbBbEA", "title": "Learn B-Twist Inside your House", "t": "01:55" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "0pHYOqVKOE4", "title": "How to B-Twist In Only 5 Minutes | Secret Tutorial", "t": "00:22" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "15ogxEnx_4M", "title": "Learn How to B-Twist Easily - Turn a Roll on Ground Into a Roll in Air", "t": "01:32" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "aitsYQMHTtI", "title": "Turn a 360 into a B-Twist - Tutorial", "t": "00:28" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "R566ij76q64", "title": "25 Trampoline Flips - Anyone Can Learn Easy!", "t": "06:11" }
+    ]
+  },
+
+  "a-twist": {
+    "summary": "An aerial with a full twist: from a dip over the front leg you kick the back leg high and spin one full turn while the body passes close to upside down. It joins the aerial's leg drive to the 360's spin, and a rough, bent-legged version still counts.",
+    "aka": ["Front twist flip", "Aerial twist"],
+    "equipment": ["floor-mat", "trampoline", "crash-mat", "partner"],
+    "muscles": { "primary": ["obliques", "hip-flexors", "quads", "glutes"], "secondary": ["hamstrings", "adductors", "abs", "calves", "front-delts"] },
+    "risk": "high",
+    "steps": [
+      {
+        "id": "a-twist/1",
+        "name": "Front-foot dip half turn",
+        "how": "Twist toward your aerial side and put that foot forward. Walk the back leg over and dip the chest straight toward the front leg for a half turn, then step or pivot into it for more momentum, using the arms to speed it up.",
+        "benchmark": { "kind": "clean", "target": 8, "sets": 1, "from": "calym", "note": "flat ground or a mat" },
+        "pose": "aerial"
+      },
+      {
+        "id": "a-twist/2",
+        "name": "Invert with a hand catch",
+        "how": "Dip, kick the back leg higher every rep and let the body tip further upside down as it turns. A hand may touch down to catch you; keep that elbow soft.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat, hand catch allowed" },
+        "pose": "aerial"
+      },
+      {
+        "id": "a-twist/3",
+        "name": "Spins off the front foot",
+        "how": "Leave the dip out and spin 180, then 360, then 540 off the front foot. Then put the dip back into each turn.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat ground or a mat, 540 with the dip" },
+        "pose": "tuck-jump"
+      },
+      {
+        "id": "a-twist/4",
+        "name": "No hands with help",
+        "how": "Combine the inverted dip with the full spin where a miss is soft: on a trampoline, or with a trained spotter at your hips. Kick hard, wrap the arms in and spot the landing.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a net, or a trained spotter on a mat" },
+        "pose": "aerial"
+      },
+      {
+        "id": "a-twist/5",
+        "name": "A-twist on a thick mat",
+        "how": "Short walk-in or pivot, dip, kick and twist with no hands, landing one foot after the other with soft knees.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "thick crash mat, nothing hard nearby" },
+        "pose": "aerial"
+      },
+      {
+        "id": "a-twist/6",
+        "name": "A-twist on flat ground",
+        "how": "Move to grass or a sprung floor only when the mat version lands every time. Same entry, eyes on the floor from the top of the twist.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "grass or sprung floor, after the mat version is consistent" },
+        "pose": "aerial"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "It stays a flat spin and never goes upside down",
+        "cause": "The back leg kicks too low and the chest stays up.",
+        "step": "a-twist/2",
+        "fixes": [
+          { "name": "Kick to the sky", "dose": "every rep", "why": "A higher back-leg kick lifts the hips over the head." },
+          { "name": "Lean to the front foot", "dose": "every rep", "why": "Drop the chest toward the toes of the front leg, as in your aerial." }
+        ]
+      },
+      {
+        "problem": "It looks like a B-twist instead",
+        "cause": "The chest dips sideways across the body instead of straight down over the front leg.",
+        "step": "a-twist/1",
+        "fixes": [
+          { "name": "Straight dip", "dose": "3x5", "why": "Dip toward the front foot, not around it." },
+          { "name": "Aerial warm-up", "dose": "3 clean aerials before each session", "why": "Reminds the body of the upside-down path." }
+        ]
+      },
+      {
+        "problem": "I keep putting a hand down",
+        "cause": "Not enough lift, or fear of the inverted spin.",
+        "step": "a-twist/4",
+        "fixes": [
+          { "name": "Lighten gradually", "dose": "every session", "why": "Go from a full hand to fingertips to hovering." },
+          { "name": "Trampoline reps", "dose": "a few sessions", "why": "Extra air time lets you feel the whole twist." }
+        ]
+      },
+      {
+        "problem": "I run out of momentum from a stand",
+        "cause": "No wind-up, so the spin has nothing to start from.",
+        "step": "a-twist/3",
+        "fixes": [
+          { "name": "Step or pivot in", "dose": "every rep", "why": "A step or pivot before the dip adds turning speed." },
+          { "name": "Arms drive the spin", "dose": "every rep", "why": "Swing the arms through, then wrap them in." }
+        ]
+      },
+      {
+        "problem": "I land crooked and tweak an ankle or knee",
+        "cause": "You lose sight of the floor or land on a straight leg while still turning.",
+        "step": "a-twist/5",
+        "fixes": [
+          { "name": "Spot the floor", "dose": "every rep", "why": "Find the landing spot from the top of the twist." },
+          { "name": "Soft first foot", "dose": "every rep", "why": "Land on the ball of the foot with a bent knee pointing over the toes." }
+        ]
+      },
+      {
+        "problem": "My hand jams when it catches me",
+        "cause": "A locked elbow takes the whole impact.",
+        "step": "a-twist/2",
+        "fixes": [
+          { "name": "Soft elbow", "dose": "every rep", "why": "A slight bend lets the arm absorb the catch." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Jump lunges", "dose": "3x8 per side", "muscles": ["quads", "glutes", "calves"], "why": "Single-leg power for the take-off." },
+      { "name": "Front-to-back leg swings", "dose": "2x10 per leg", "muscles": ["hip-flexors", "hamstrings", "glutes"], "why": "A high, free back-leg kick." },
+      { "name": "Single-leg bounds", "dose": "3x6 per leg", "muscles": ["quads", "glutes", "calves"], "why": "Explosive push off the front foot." },
+      { "name": "Side plank with top-leg lift", "dose": "3x10 per side", "muscles": ["obliques", "glutes", "adductors"], "why": "Trunk and hip control while tilted." },
+      { "name": "Power 360 set", "dose": "10 spins, about 10 s rest", "muscles": ["obliques", "quads"], "why": "A quick, well-timed spin." }
+    ],
+    "cues": [
+      "Twist-side foot in front",
+      "Dip straight over the front leg",
+      "Back leg kicks to the sky",
+      "Arms drive, then wrap in",
+      "Eyes find the floor",
+      "Land one foot at a time"
+    ],
+    "safety": [
+      "High-risk skill: never skip steps, and do each step only on the surface it names: mat for the hand-catch drills, trampoline or trained spotter for the first no-hands tries, thick mat before grass.",
+      "Warm up the hips and groin first; the kick is big.",
+      "Keep the elbows soft whenever a hand catches you.",
+      "Knee, ankle, groin or neck pain: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "khBWP96RuxU", "title": "Learn The Awesome Front Twist Flip Easy - Turn a 360 into A-Twist", "t": "01:34" }
+    ]
+  },
+
+  "back-full": {
+    "summary": "A backflip with one full twist: you take off like your backflip, start the turn with the arms and head, wrap in tight to finish it and open to land facing where you started. It is the classic twisting flip, learned here with a setup such as a pivot or step, and it leads to the standing full.",
+    "aka": ["Full", "Backflip 360"],
+    "equipment": ["floor-mat", "trampoline", "crash-mat", "partner"],
+    "muscles": { "primary": ["obliques", "abs", "quads", "glutes"], "secondary": ["hip-flexors", "calves", "deep-core", "front-delts", "lats"] },
+    "risk": "high",
+    "steps": [
+      {
+        "id": "back-full/1",
+        "name": "Pivot 540 with a quarter set",
+        "how": "Pick the shoulder you twist toward. From your tight 360, pivot a half turn first and carry it into a 540, then turn the upper body a quarter before you leave the ground and snap the arms in.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat ground or a mat" },
+        "pose": "tuck-jump"
+      },
+      {
+        "id": "back-full/2",
+        "name": "Half-turned shoulder roll",
+        "how": "Your lead arm is the one on the side away from your twisting shoulder. Start already turned half way, roll over the lead-arm shoulder diagonally to the far hip and come up turning onto your feet with the arms wrapping in, then add a jump into the roll.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat or soft grass" },
+        "pose": "forward-roll"
+      },
+      {
+        "id": "back-full/3",
+        "name": "Double-hand back full",
+        "how": "Jump over the twisting shoulder; the lead hand pushes you round while the other hand takes your weight as you turn out, elbows soft and ready. Landing a quarter short is fine at first; turn a little more each rep and stay low.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat, hands guiding and catching" },
+        "pose": "backflip"
+      },
+      {
+        "id": "back-full/4",
+        "name": "Back full on a trampoline",
+        "how": "Spin a 360 that bounces onto your back, then turn half and roll, then finish the turn after the back bounce, then finish it in the air landing on the knees. With enough height and a tight tuck, land on your feet.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a safety net, feet landings" },
+        "pose": "backflip"
+      },
+      {
+        "id": "back-full/5",
+        "name": "No hands onto a crash mat",
+        "how": "Fade the hands out of the ground version, aiming the throw upward over the shoulder instead of down at the floor. As the throw gets higher, land on a crash mat or work with a trained spotter beside you.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "crash mat, or a trained spotter on a mat" },
+        "pose": "backflip"
+      },
+      {
+        "id": "back-full/6",
+        "name": "Back full on flat ground",
+        "how": "Use your setup (a pivot, a step-in, or a round-off if you have one), jump up first, then wrap the arms into the chest, open when you see the floor and land facing front.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "grass or sprung floor, after the crash-mat version is consistent" },
+        "pose": "backflip"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My full goes sideways like a B-twist",
+        "cause": "You turn around your side instead of going over the shoulder.",
+        "step": "back-full/1",
+        "fixes": [
+          { "name": "Face backward first", "dose": "3x5", "why": "Pivot a half turn so you face backward before the jump, then go over the shoulder." },
+          { "name": "Over the shoulder", "dose": "every rep", "why": "Send the hips up and over the twisting shoulder, lifting the legs during the spin." }
+        ]
+      },
+      {
+        "problem": "I land low in the hand-down version",
+        "cause": "The hands guide you down instead of you throwing up.",
+        "step": "back-full/3",
+        "fixes": [
+          { "name": "Throw up, not down", "dose": "every rep", "why": "Aim the body up and over the shoulder." },
+          { "name": "Fade the hands", "dose": "each session", "why": "Use them less once you trust the path." },
+          { "name": "Pad under you", "dose": "as height grows", "why": "Add a mattress or crash mat before throwing higher." }
+        ]
+      },
+      {
+        "problem": "My elbows jam when I catch",
+        "cause": "The arms are locked straight.",
+        "step": "back-full/3",
+        "fixes": [
+          { "name": "Soft elbows", "dose": "every rep", "why": "A slight bend absorbs the catch and keeps you ready to fall safely." }
+        ]
+      },
+      {
+        "problem": "The twist is too slow and I land short",
+        "cause": "Arms and legs stay wide.",
+        "step": "back-full/5",
+        "fixes": [
+          { "name": "Arms-in 360s", "dose": "3x5", "why": "Pull in hard so the twist finishes early and leaves time to open." },
+          { "name": "Legs in too", "dose": "every rep", "why": "A smaller body spins faster." }
+        ]
+      },
+      {
+        "problem": "I'm scared to twist upside down",
+        "cause": "Turning in the air while flipping is new.",
+        "step": "back-full/4",
+        "fixes": [
+          { "name": "Turn before you jump", "dose": "on the trampoline", "why": "Starting the turn first takes most of the fear away." },
+          { "name": "Knee landings", "dose": "first sessions", "why": "Land on the knees until the feet come round." },
+          { "name": "Sideways first", "dose": "a few sessions", "why": "A tilted, B-twist-like spin that you slowly turn backward teaches spinning and flipping together." }
+        ]
+      },
+      {
+        "problem": "My flip gets low because I twist off the floor",
+        "cause": "Throwing the twist before you have left the ground cuts the height.",
+        "step": "back-full/6",
+        "fixes": [
+          { "name": "Up first, then twist", "dose": "every rep", "why": "Set the backflip jump, then bring the arms in." },
+          { "name": "Backflip check", "dose": "3 clean backflips to warm up", "why": "A high, consistent backflip comes first." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Power 360 set", "dose": "10 spins, about 10 s rest", "muscles": ["obliques", "quads"], "why": "Spin speed and timing." },
+      { "name": "Tuck jumps", "dose": "3x5", "muscles": ["quads", "glutes", "abs"], "why": "Height and a fast pull-in." },
+      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A tight body spins as one piece." },
+      { "name": "Lying windshield wipers", "dose": "3x6 per side", "muscles": ["obliques", "abs", "hip-flexors"], "why": "Trunk rotation that drives the twist." }
+    ],
+    "cues": [
+      "Pick your shoulder and your lead arm",
+      "Up first, then twist",
+      "Arms rip up, then wrap to the chest",
+      "Tight from head to toes",
+      "Open when you see the floor",
+      "Land facing where you started"
+    ],
+    "safety": [
+      "High-risk skill: never skip steps, and do each step only on the surface it names: mat for rolls and hand-down drills, trampoline with a net, crash mat or trained spotter for the first no-hands tries.",
+      "Keep the elbows soft in every hand-down drill.",
+      "Warm up first, stop when dizzy, and wear long trousers for knee landings on the trampoline.",
+      "Neck, back or knee pain: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "InIHPI1sx7A", "title": "Learn How to Do A BackFull (Backflip 360) - At Home Fast - Using The D.H.M.", "t": "03:23" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "kxnLJFd6UyM", "title": "Learn Back Full Fast by Turning a 360 Into a Backflip Spin", "t": "02:50" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "vY77H8b8nyc", "title": "How to Back Full on the Trampoline Easy Today - Turning a 360 Upside Down Hack", "t": "01:56" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "HVY7Ame1mUk", "title": "Learn Backflip 360 On A Trampoline In 5 Minutes Easy", "t": "03:31" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "grGNKliEzIE", "title": "Learn to BackFull Easy - Parkour At Home - Turn a Front Roll Into A Backflip 360", "t": "00:58" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "4kgcgVcAW18", "title": "Teaching Wife how to Cork", "t": "02:04" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "R566ij76q64", "title": "25 Trampoline Flips - Anyone Can Learn Easy!", "t": "03:27" }
+    ]
+  },
+
+  "cart-full": {
+    "summary": "A cartwheel that flows straight into a two-foot jump in which the hips flip up sideways while the body twists a full turn. It turns the cartwheel's speed into a twisting flip and is a common first full for trickers; early versions that land a little sideways are fine to start with.",
+    "aka": ["Cartwheel full"],
+    "equipment": ["floor-mat", "box", "crash-mat"],
+    "muscles": { "primary": ["obliques", "quads", "glutes", "hip-flexors"], "secondary": ["front-delts", "triceps", "abs", "calves", "adductors"] },
+    "risk": "high",
+    "steps": [
+      {
+        "id": "cart-full/1",
+        "name": "Matched cartwheel into a 360",
+        "how": "Cartwheel with the first hand on the side you twist toward, and as the second hand lifts, jump and turn with it. Then chain the cartwheel into a standing 360, slowly and without worrying about power, coming in at about a 45 degree angle.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat ground or a mat" },
+        "pose": "cartwheel"
+      },
+      {
+        "id": "cart-full/2",
+        "name": "Turning shoulder roll",
+        "how": "Front roll from a squat over one shoulder to the opposite hip, adding a quarter turn before the roll and a half turn as you come out. Make it faster and tighter using the shoulders, then put a cartwheel in front of it.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat or soft grass" },
+        "pose": "forward-roll"
+      },
+      {
+        "id": "cart-full/3",
+        "name": "Double-hand cart full",
+        "how": "From a deep squat, place the hand opposite your twist out to the front and side and walk, then jump, around it, landing further round each rep. Catch with the other hand to the side so it pulls you through the last half turn, then add the cartwheel in front and lighten the hands.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat, elbows soft, hands light" },
+        "pose": "cartwheel"
+      },
+      {
+        "id": "cart-full/4",
+        "name": "Over a padded barrier",
+        "how": "Use a sturdy, padded, waist-high barrier about 60 cm wide and 1.2 m long with a mat beyond. Side-on, wrap the outside shoulder in, set the elbow on the pad and jump off both feet onto your back and twist off; then cartwheel in, pause and jump, then drop the pause and use the barrier less until it is gone.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "padded waist-high barrier with a mat beyond" },
+        "pose": "side-flip"
+      },
+      {
+        "id": "cart-full/5",
+        "name": "Cart full onto a crash mat",
+        "how": "With no barrier, cartwheel in at an angle, jump straight up off both feet, reach one arm up and across, lift the hips and wrap the full turn tucked. Spot the landing, then drop the legs; knee landings are fine for the first tries.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "crash mat or mattress, feet landings" },
+        "pose": "side-flip"
+      },
+      {
+        "id": "cart-full/6",
+        "name": "Cart full on flat ground",
+        "how": "Take it to grass or a sprung floor once the crash-mat version lands on the feet every time. Tuck the upper body tighter at take-off and the full gets more upside down with practice.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "grass or sprung floor, after the crash-mat version is consistent" },
+        "pose": "side-flip"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "The twist feels wrong and fights the cartwheel",
+        "cause": "The cartwheel turns one way and the twist the other.",
+        "step": "cart-full/1",
+        "fixes": [
+          { "name": "Match the first hand", "dose": "decide before you start", "why": "The first hand of the cartwheel goes on the side you twist toward; the leg that swings through sets the direction." },
+          { "name": "Cartwheel-to-360 chains", "dose": "3x5", "why": "Makes the two halves one motion." }
+        ]
+      },
+      {
+        "problem": "I get no pop off the cartwheel",
+        "cause": "The cartwheel's speed is not turned upward, and linking the two takes time.",
+        "step": "cart-full/5",
+        "fixes": [
+          { "name": "45 degree entry", "dose": "every rep", "why": "Coming in at an angle turns forward speed into height and hang time." },
+          { "name": "Coordination first", "dose": "first sessions", "why": "Chain the arms and jump straight after the cartwheel; the pop comes later." }
+        ]
+      },
+      {
+        "problem": "My first cart fulls are barely upside down",
+        "cause": "The tuck and shoulder drive are still weak.",
+        "step": "cart-full/6",
+        "fixes": [
+          { "name": "Tuck at take-off", "dose": "every rep", "why": "Curl the upper body in as you jump." },
+          { "name": "Faster rolls", "dose": "3x5", "why": "Quicker, tighter turning rolls on the mat build the shoulder drive." }
+        ]
+      },
+      {
+        "problem": "I hit the barrier",
+        "cause": "The cartwheel ends too close to it.",
+        "step": "cart-full/4",
+        "fixes": [
+          { "name": "Cartwheel out, then in", "dose": "3x3", "why": "Cartwheel away from the barrier first to find your take-off spot." },
+          { "name": "Pause first", "dose": "first sessions", "why": "Cartwheel, pause, then jump until the distance is automatic." }
+        ]
+      },
+      {
+        "problem": "I end up sitting on top of the barrier",
+        "cause": "The barrier is too wide.",
+        "step": "cart-full/4",
+        "fixes": [
+          { "name": "Narrow barrier", "dose": "about 60 cm wide", "why": "Narrow enough to roll over, not onto." }
+        ]
+      },
+      {
+        "problem": "I can't finish the last half turn",
+        "cause": "Coming fully round while the hands are still guiding is awkward.",
+        "step": "cart-full/3",
+        "fixes": [
+          { "name": "Pivot out on landing", "dose": "every rep", "why": "Finish facing the other way with a pivot, then make the pivot smaller." },
+          { "name": "Hands light and ready", "dose": "every rep", "why": "Lighter hands leave room for the turn." }
+        ]
+      },
+      {
+        "problem": "My wrist or elbow jams on the hand catch",
+        "cause": "The hand slams down with a locked elbow.",
+        "step": "cart-full/3",
+        "fixes": [
+          { "name": "Soft hands", "dose": "every rep", "why": "Set the hand down smoothly with a slight bend in the elbow." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Tuck jumps", "dose": "3x5", "muscles": ["quads", "glutes", "abs", "hip-flexors"], "why": "Two-foot pop and a fast tuck." },
+      { "name": "Power 360 set", "dose": "10 spins, about 10 s rest", "muscles": ["obliques", "quads"], "why": "A quick, snappy twist." },
+      { "name": "Handstand snap-downs", "dose": "3x5", "muscles": ["front-delts", "triceps", "abs"], "why": "The shoulder push out of the cartwheel." },
+      { "name": "V-ups", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Pulling the hips up and in." },
+      { "name": "Side plank", "dose": "3x20 s per side", "muscles": ["obliques", "deep-core"], "why": "Sideways trunk control." }
+    ],
+    "cues": [
+      "First hand on your twist side",
+      "Come in at about 45 degrees",
+      "Cartwheel and jump are one motion",
+      "Arm up and over, hips pop",
+      "Wrap tight, spot, then drop the legs"
+    ],
+    "safety": [
+      "High-risk skill: never skip steps, and do each step only on the surface it names: mat for the hand drills, padded barrier with a mat beyond, then a crash mat before grass.",
+      "Build the barrier stable, and indoors check the ceiling height and nearby furniture first.",
+      "Keep the elbows soft whenever the hands catch you.",
+      "Neck, back, wrist or knee pain: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "SlEc_kZteM0", "title": "How To Cart Full | In Only 5 Minutes", "t": "02:19" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "UMD4QoL-6qM", "title": "Cart \"Full\" Help - Trick", "t": "03:09" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "h82XBB6qjqk", "title": "Learn how to Cart Full ASAP - With Double Hand Method", "t": "01:31" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "64qG8INx0-Y", "title": "Learn how to Cart Full - In Backyard Hack", "t": "01:55" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "Hf4m6W8H6ZU", "title": "Learn How to Cart Full Easy way - Turn a FrontRoll into a Spinning Flip", "t": "00:22" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "sNT_Kk_JunQ", "title": "Learn How to: Cart Full Inside the House", "t": "03:06" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "87Jhk--iPj4", "title": "Turn A 360 into a Cart Full - Slow Motion Tutorial", "t": "03:54" }
+    ]
+  },
+
+  "corkscrew": {
+    "summary": "A cheat gainer taken flat with a full twist: from a J-step you kick over the opposite shoulder, lay out horizontally and spin one full turn, landing on the take-off foot. It is the classic tricking twist and needs both a solid cheat gainer and a sharp 360.",
+    "aka": ["Cork"],
+    "equipment": ["floor-mat", "box", "trampoline", "crash-mat"],
+    "muscles": { "primary": ["obliques", "hip-flexors", "quads", "glutes"], "secondary": ["abs", "deep-core", "hamstrings", "adductors", "calves"] },
+    "risk": "high",
+    "steps": [
+      {
+        "id": "corkscrew/1",
+        "name": "J-step power 360s",
+        "how": "Step out with the kick leg and arms forward, plant the jump foot at about 45 degrees with the arms back, then swing arms and kick leg up together and spin a plain 360, pulling everything in. Make each spin a little faster than the last.",
+        "benchmark": { "kind": "clean", "target": 10, "sets": 1, "from": "creator", "note": "flat ground, about 10 s rest between spins" },
+        "pose": "tuck-jump"
+      },
+      {
+        "id": "corkscrew/2",
+        "name": "Half cork",
+        "how": "From the J-step, kick toward the opposite shoulder and lean back off the jump leg a little more each rep. Tuck slightly, turn part of the way, then open and spot the floor without going fully over.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat or soft grass" },
+        "pose": "backflip"
+      },
+      {
+        "id": "corkscrew/3",
+        "name": "Cork over a padded barrier",
+        "how": "Set a sturdy, padded barrier at hip height with a mat beyond it. J-step toward its corner, look at it early and turn the upper body in, roll across the top and off the far corner; then kick harder, touch less and roll quicker until you barely feel it.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "padded hip-high barrier with a mat beyond" },
+        "pose": "backflip"
+      },
+      {
+        "id": "corkscrew/4",
+        "name": "Cork on a trampoline",
+        "how": "Spin a fast 360, then take the arms to the twisting shoulder, pivot and toss yourself over, starting from the knees if a two-foot jump is too much. Finish the extra half turn off the bounce and land on your side, then your knees, then your feet from a two-foot J-step hop.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a safety net, feet landings" },
+        "pose": "backflip"
+      },
+      {
+        "id": "corkscrew/5",
+        "name": "Cork onto a crash mat or up a soft slope",
+        "how": "Take the J-step cork to the ground, landing on a crash mat or up a soft uphill slope so the floor arrives sooner. Chest back and up, jump foot lands first.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "crash mat or soft uphill slope" },
+        "pose": "backflip"
+      },
+      {
+        "id": "corkscrew/6",
+        "name": "Cork on flat ground",
+        "how": "Move to grass or a sprung floor only when the crash-mat version is consistent. Do your power 360s first, rest a minute or two, then cork with the same pull-in timing.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "dry grass or sprung floor, after the crash-mat version is consistent" },
+        "pose": "backflip"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My spin is slow and the cork lands low",
+        "cause": "The arms stay wide, or pull in at the wrong moment of the jump.",
+        "step": "corkscrew/1",
+        "fixes": [
+          { "name": "Power 360 set", "dose": "10 spins with about 10 s rest, then 1-2 min before the cork", "why": "Finds the pull-in moment that gives the fastest spin." },
+          { "name": "Arms to the middle", "dose": "every rep", "why": "Wrap them tight to the trunk, then open." }
+        ]
+      },
+      {
+        "problem": "My chest stays low and I travel forward",
+        "cause": "You never get the chest back and up during the rotation.",
+        "step": "corkscrew/5",
+        "fixes": [
+          { "name": "Chest back and up", "dose": "every rep", "why": "Lean back off the jump leg as you throw." },
+          { "name": "Half corks", "dose": "3x5", "why": "Practise the lean and the open with less at stake." }
+        ]
+      },
+      {
+        "problem": "I spin past one full twist",
+        "cause": "Practising extra rotations, or opening late.",
+        "step": "corkscrew/4",
+        "fixes": [
+          { "name": "Only single 360s", "dose": "for now", "why": "Train the one turn and open as soon as it completes." }
+        ]
+      },
+      {
+        "problem": "I have no height on the ground",
+        "cause": "There is no bounce, and the swing kick and the arms are not timed together.",
+        "step": "corkscrew/6",
+        "fixes": [
+          { "name": "Kick and arms together", "dose": "every rep", "why": "They rise together toward the opposite shoulder." },
+          { "name": "Angled J-step", "dose": "every rep", "why": "Coming in at a slight angle blocks forward speed into height." }
+        ]
+      },
+      {
+        "problem": "My corks drift sideways or land at an angle",
+        "cause": "The jump foot lands too far in front of or beside your path in the J-step.",
+        "step": "corkscrew/1",
+        "fixes": [
+          { "name": "Film the J-step", "dose": "3 reps", "why": "Shows where the jump foot really lands." }
+        ]
+      },
+      {
+        "problem": "I landed it once and now it feels out of control again",
+        "cause": "The feel for the cork is not there yet; one landing is not consistency.",
+        "step": "corkscrew/5",
+        "fixes": [
+          { "name": "Chest out on landing", "dose": "every rep", "why": "One clear focus: chest proud as the feet arrive." },
+          { "name": "Steady practice", "dose": "weekly, over months", "why": "A reliable cork can take months; keep the soft landing until it comes." }
+        ]
+      },
+      {
+        "problem": "I'm scared to send it without support",
+        "cause": "The upside-down spin is unfamiliar.",
+        "step": "corkscrew/3",
+        "fixes": [
+          { "name": "Barrier rolls", "dose": "3x5", "why": "You feel the path without going fully upside down." },
+          { "name": "Hands-down cork", "dose": "3x5 on soft grass", "why": "Let both hands touch down with soft elbows so you feel the whole rotation, then fade them out." },
+          { "name": "Trampoline first", "dose": "a few sessions", "why": "Landing it there first makes the ground far less scary." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "J-step kicks", "dose": "3x8", "muscles": ["hip-flexors", "quads", "glutes"], "why": "Kick and arms rising together for lift." },
+      { "name": "Power 360 set", "dose": "10 spins, about 10 s rest", "muscles": ["obliques", "quads"], "why": "Spin speed and timing." },
+      { "name": "Across-body leg swings", "dose": "2x10 per leg", "muscles": ["hip-flexors", "adductors", "glutes"], "why": "Room to kick toward the opposite shoulder." },
+      { "name": "Lying leg raises", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Pulls the legs into the tuck." },
+      { "name": "Side plank", "dose": "3x20 s per side", "muscles": ["obliques", "deep-core"], "why": "Trunk control while laid out." }
+    ],
+    "cues": [
+      "Kick over the opposite shoulder",
+      "Arms go with the kick",
+      "One throw plus one spin",
+      "Wrap tight, open when you see the floor",
+      "Chest up, jump foot lands first"
+    ],
+    "safety": [
+      "High-risk skill: never skip steps, and do each step only on the surface it names: padded barrier with a mat, trampoline with a net, crash mat or soft slope, then grass.",
+      "Warm up for 10 to 15 minutes and empty your pockets before you start.",
+      "Avoid wet or muddy ground; a slipping take-off foot throws the cork off line.",
+      "Stop when dizzy, and get any neck, back or knee pain checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "h-qHWPOl6u8", "title": "How To Cork Screw (Flip/ Twist/ Kick) - Tutorial", "t": "01:33" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "6yvOSUAHgtE", "title": "Learn Corkscrew in Only 5 Minutes | How to ASAP", "t": "01:55" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "F8lWjbtKYms", "title": "How to Cork | First Person Point Of View Tutorial", "t": "02:20" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "rsHMmCD5IA8", "title": "How to Learn THE CORK On a Trampoline & Then The Ground", "t": "01:55" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "fGreiXuearo", "title": "BETTER Corks - Tricking Help", "t": "03:13" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "oG9F4dHW5Zg", "title": "Learn How to Cork in Backyard Fast - Easy Hack Eliminates Fear", "t": "04:08" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "URXLiSYe_Bo", "title": "Learn to Cork On Trampoline Can Be So Easy - 360 Sideways Progression", "t": "03:06" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "qsE0OITMV7o", "title": "Learning a New Way to Learn the Cork", "t": "07:33" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "JPZqfaH1Yns", "title": "Learn to do a Cork Fast - By Morphing a Simple Front Roll Into A Spin Twist", "t": "02:16" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "9s43rrhM4CI", "title": "8 Easy Flips You Can Learn At Home Using Snow", "t": "06:28" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "-6QFlUKOpig", "title": "My Flipping Progression 2019! - Stunts/ Flips/ Breakdancing?", "t": "07:57" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "ExD1V81nLv0", "title": "Corkscrew Flip - Progression 7 months (high definition)", "t": "00:58" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "IY9W4ZQP3Dc", "title": "5 Year Flip Progression - Me Vs. Me" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "CLNJb3YK8pw", "title": "3 Huge Problems With Beginners Learning to do Flips & How to Fix" }
+    ]
+  },
+
+  "front-full": {
+    "summary": "A front flip with one full twist, landing facing forward. It stretches the Arabian's half turn into a full one and is learned almost entirely on a trampoline before it moves to a pit, a crash mat and the floor.",
+    "aka": ["Front 360"],
+    "equipment": ["trampoline", "crash-mat", "floor-mat"],
+    "muscles": { "primary": ["abs", "obliques", "hip-flexors", "quads"], "secondary": ["glutes", "calves", "deep-core", "front-delts"] },
+    "risk": "high",
+    "steps": [
+      {
+        "id": "front-full/1",
+        "name": "Set-arm 360s and shoulder rolls",
+        "how": "Spin 360s toward your side with one arm raised on the side away from the turn and the other held a little low. Then do front rolls that drive one shoulder across toward the opposite leg, from a squat and then from standing.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat ground and a mat" },
+        "pose": "forward-roll"
+      },
+      {
+        "id": "front-full/2",
+        "name": "Roll path on the trampoline",
+        "how": "Copy that roll in the air: bounce onto your back, then on to your feet. For an easier version, go from the back to the knees, tucking in after the knee bounce and turning half out.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a safety net, go slowly" },
+        "pose": "forward-roll"
+      },
+      {
+        "id": "front-full/3",
+        "name": "Knees to knees with a three-quarter turn",
+        "how": "From the knees, do the same motion without touching your back, turning about three-quarters so the knees land comfortably. Look toward the spin and tuck the arms tighter if the turn stalls.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline, knee landings" },
+        "pose": "front-flip"
+      },
+      {
+        "id": "front-full/4",
+        "name": "Front full on the trampoline",
+        "how": "Go from the knees to the feet, then feet to feet with the full turn. Pick a point ahead and about 45 degrees below eye level and open as it comes into view, so you neither under- nor over-rotate.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a safety net, feet to feet" },
+        "pose": "front-flip"
+      },
+      {
+        "id": "front-full/5",
+        "name": "Front full into a pit or onto a crash mat",
+        "how": "Use your front flip take-off, standing or from a short run with a good block, and twist into a foam pit or onto stacked crash mats. Start the twist as you leave the ground, shoulder toward the opposite leg.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "foam pit or stacked crash mats" },
+        "pose": "front-flip"
+      },
+      {
+        "id": "front-full/6",
+        "name": "Front full on flat ground",
+        "how": "Move to grass or a sprung floor once the crash-mat version lands on the feet every time, using the same take-off.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "grass or sprung floor, after the crash-mat version is consistent" },
+        "pose": "front-flip"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "I don't turn far enough in the twist",
+        "cause": "Loose arms, or you look away from the spin.",
+        "step": "front-full/3",
+        "fixes": [
+          { "name": "Arms tighter", "dose": "every rep", "why": "A smaller shape turns faster." },
+          { "name": "Look into the spin", "dose": "every rep", "why": "The head leads the body round." }
+        ]
+      },
+      {
+        "problem": "A full turn onto the knees feels awkward",
+        "cause": "Knee landings suit a shorter turn.",
+        "step": "front-full/3",
+        "fixes": [
+          { "name": "Three-quarter turn on the knees", "dose": "until it flows", "why": "Save the full turn for landings on the feet." }
+        ]
+      },
+      {
+        "problem": "I over- or under-rotate the flip",
+        "cause": "You have no clear moment to open.",
+        "step": "front-full/4",
+        "fixes": [
+          { "name": "45 degree marker", "dose": "every rep", "why": "Open when your chosen point comes into view." },
+          { "name": "Plain front flips", "dose": "3x5 on the trampoline", "why": "Rehearse the opening moment without the twist." }
+        ]
+      },
+      {
+        "problem": "I twist late and land on my side",
+        "cause": "The twist starts after most of the flip is already done.",
+        "step": "front-full/5",
+        "fixes": [
+          { "name": "Twist from the take-off", "dose": "every rep", "why": "Bring the shoulder across toward the opposite leg as you leave the ground." },
+          { "name": "Arabian warm-up", "dose": "3 clean Arabians", "why": "Reminds the body to start the turn early." }
+        ]
+      },
+      {
+        "problem": "I lose height when I leave the trampoline",
+        "cause": "There is no bounce on the ground and the take-off does not block.",
+        "step": "front-full/5",
+        "fixes": [
+          { "name": "Blocking jumps", "dose": "3x5", "why": "Feet planted slightly ahead of the hips turn forward speed into height." },
+          { "name": "Keep the pit", "dose": "until the twist finishes high", "why": "Stay on the soft landing until there is time to spare." }
+        ]
+      },
+      {
+        "problem": "It gets wild when I go higher",
+        "cause": "Height is added before the shape is clean.",
+        "step": "front-full/2",
+        "fixes": [
+          { "name": "Low and slow", "dose": "first sessions", "why": "Start small and add height only once the twist lands cleanly." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Tuck jumps", "dose": "3x5", "muscles": ["quads", "glutes", "abs", "hip-flexors"], "why": "Height and a fast tuck." },
+      { "name": "V-ups", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Quick pull into the flip." },
+      { "name": "Power 360 set", "dose": "10 spins, about 10 s rest", "muscles": ["obliques", "quads"], "why": "Twist speed." },
+      { "name": "Hollow rocks", "dose": "3x15", "muscles": ["abs", "deep-core"], "why": "A tight, round shape in the air." }
+    ],
+    "cues": [
+      "Shoulder across toward the opposite leg",
+      "Look into the spin",
+      "Arms tight to finish the turn",
+      "Open when the floor comes into view",
+      "Low and slow before high"
+    ],
+    "safety": [
+      "High-risk skill: never skip steps, and do each step only on the surface it names: trampoline with a net, then a foam pit or crash mat, then grass or a sprung floor.",
+      "Keep the neck braced and never throw low, skimming flips on the trampoline.",
+      "Start low and slow and add height only when the shape is clean.",
+      "Neck, back or knee pain: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "MhYtvUIgOBE", "title": "Learn the Coolest Flip that is NOT Scary", "t": "03:04" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "AuFZpJ4pJmk", "title": "Cool Trampoline Flip You Can Learn ASAP", "t": "02:18" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "R566ij76q64", "title": "25 Trampoline Flips - Anyone Can Learn Easy!", "t": "03:05" }
+    ]
+  },
+
+  "h-twist": {
+    "summary": "A horizontal twist from a plain stance: you lean over the front leg and jump off it while the back leg kicks up at the same instant, so a standing 540 tips over and turns flat in the air. Its creator presents it as a gentler cousin of the B-twist because it needs no dip and no upside-down phase; on this map it follows the B-twist, so you arrive with the flat-spin feel and use it to twist flatter and higher straight from the stance.",
+    "aka": ["Horizontal twist"],
+    "equipment": ["floor-mat", "trampoline", "crash-mat"],
+    "muscles": { "primary": ["obliques", "quads", "glutes", "hip-flexors"], "secondary": ["hamstrings", "calves", "abs", "deep-core"] },
+    "risk": "high",
+    "steps": [
+      {
+        "id": "h-twist/1",
+        "name": "Standing 540",
+        "how": "Jump and turn one and a half times, pulling the arms in to the centre to turn faster, and land facing the way you came.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat ground or a mat" },
+        "pose": "tuck-jump"
+      },
+      {
+        "id": "h-twist/2",
+        "name": "Twist stance",
+        "how": "To twist left, put the left foot in front pointing into the twist and the back foot at about a right angle or turned slightly in. Spin your 540 from this stance; a half-turn pivot on the back foot and back in adds momentum but is optional.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat ground or a mat" },
+        "pose": "tuck-jump"
+      },
+      {
+        "id": "h-twist/3",
+        "name": "Lean and kick together",
+        "how": "Lean over the front leg and jump off it while the back leg kicks up at the same moment, not one after the other. Keep the tilt small at first.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat, slightly tilted" },
+        "pose": "aerial"
+      },
+      {
+        "id": "h-twist/4",
+        "name": "Flatter on a trampoline",
+        "how": "Lean further and kick harder each rep until it stops feeling like a spin and starts feeling like a twisting flip. Land on your back or knees first, then on your feet.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a safety net, feet landings" },
+        "pose": "aerial"
+      },
+      {
+        "id": "h-twist/5",
+        "name": "H-twist onto a crash mat",
+        "how": "Take the flat version to the ground, landing on a crash mat, with the arms wrapping in once the twist starts and opening to land.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "crash mat" },
+        "pose": "aerial"
+      },
+      {
+        "id": "h-twist/6",
+        "name": "H-twist on flat ground",
+        "how": "Go to grass or a sprung floor only when the crash-mat version lands on the feet every time.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "grass or sprung floor, after the crash-mat version is consistent" },
+        "pose": "aerial"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "It stays an upright spin",
+        "cause": "The back leg kicks weakly or late, so the hips never rise.",
+        "step": "h-twist/3",
+        "fixes": [
+          { "name": "Kick harder", "dose": "every rep", "why": "The kick lifts the pelvis and tips the body flat." },
+          { "name": "A little more lean", "dose": "each set", "why": "More lean over the front leg, balanced by the kick." }
+        ]
+      },
+      {
+        "problem": "I'm low because I jump first and kick after",
+        "cause": "Splitting the jump and the kick wastes power.",
+        "step": "h-twist/3",
+        "fixes": [
+          { "name": "Same instant", "dose": "every rep", "why": "Push and kick together for the most height." }
+        ]
+      },
+      {
+        "problem": "I tip over the front leg and fall forward",
+        "cause": "You lean without enough back-leg kick to balance it.",
+        "step": "h-twist/3",
+        "fixes": [
+          { "name": "Kick balances the lean", "dose": "every rep", "why": "The lower the chest goes, the harder the back leg must kick." }
+        ]
+      },
+      {
+        "problem": "The turn comes up short",
+        "cause": "The arms stay out after take-off.",
+        "step": "h-twist/1",
+        "fixes": [
+          { "name": "Arms to the centre", "dose": "every rep", "why": "As in your 540, pulling in speeds the turn." },
+          { "name": "Back to plain spins", "dose": "3x5 each of 360 and 540", "why": "Rebuild the spin whenever the twist feels slow." }
+        ]
+      },
+      {
+        "problem": "It keeps turning into my B-twist",
+        "cause": "Habit pulls you into a dip before take-off.",
+        "step": "h-twist/2",
+        "fixes": [
+          { "name": "No-dip stance reps", "dose": "3x5", "why": "Spin from the tall stance, chest staying up until the lean." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Single-leg bounds", "dose": "3x6 per leg", "muscles": ["quads", "glutes", "calves"], "why": "Explosive push off the front foot." },
+      { "name": "Back-leg swings", "dose": "2x10 per leg", "muscles": ["glutes", "hamstrings", "hip-flexors"], "why": "A high back-leg kick." },
+      { "name": "Power 360 set", "dose": "10 spins, about 10 s rest", "muscles": ["obliques", "quads"], "why": "A quick spin." },
+      { "name": "Side plank with rotation", "dose": "3x8 per side", "muscles": ["obliques", "deep-core"], "why": "Trunk control while tilted." }
+    ],
+    "cues": [
+      "Front foot points into the twist",
+      "Lean over the front leg",
+      "Jump and kick at the same instant",
+      "Arms pull to the centre",
+      "No dip"
+    ],
+    "safety": [
+      "High-risk skill: never skip steps, and do each step only on the surface it names: mat, trampoline with a net, crash mat, then grass.",
+      "Land with the knee over the toes; a sticky surface can trap a twisting foot.",
+      "Knee, ankle or back pain: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "SD8mJa8W9tE", "title": "Learn the Easiest But Cool Horizontal Twist \"Flip\" - H-Twist in 5 Minutes", "t": "02:14" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "MRDcWYV0WLk", "title": "Learn 5 Awesome Spinning \"Flips\" that are NOT SCARY and easy to learn", "t": "06:29" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "0pHYOqVKOE4", "title": "How to B-Twist In Only 5 Minutes | Secret Tutorial" }
+    ]
+  },
+
+  "standing-full": {
+    "summary": "A full-twisting backflip from a still, two-footed stand, with no step, pivot or round-off to lend momentum. All the height and twist come from your arm swing and jump, which makes it the last and hardest twist on this branch.",
+    "aka": ["Standing back full"],
+    "equipment": ["trampoline", "crash-mat", "floor-mat", "partner"],
+    "muscles": { "primary": ["quads", "glutes", "obliques", "abs"], "secondary": ["calves", "hip-flexors", "deep-core", "front-delts", "lats"] },
+    "risk": "high",
+    "steps": [
+      {
+        "id": "standing-full/1",
+        "name": "Big-swing backward 360s",
+        "how": "Bend the knees slightly, swing the arms out and up, then pull them in tight and spin a 360 that travels a little backward.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat ground or a mat" },
+        "pose": "tuck-jump"
+      },
+      {
+        "id": "standing-full/2",
+        "name": "High standing backflips",
+        "how": "Do standing backflips where you reach full height with the arms up before you tuck, landing on or just behind your take-off spot. This is the height the twist will need.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "grass or sprung floor, a backflip you already own" },
+        "pose": "backflip"
+      },
+      {
+        "id": "standing-full/3",
+        "name": "Standing full on a trampoline",
+        "how": "From one small bounce, set up like your standing backflip: throw the body up first, then wrap the arms in and twist, then open and land.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a safety net" },
+        "pose": "backflip"
+      },
+      {
+        "id": "standing-full/4",
+        "name": "Standing full off a low raised mat",
+        "how": "Stand on a firm, stable mat no higher than your knees and do the standing full down onto a crash mat. The drop buys time for the twist to finish.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "from a firm raised mat onto a crash mat" },
+        "pose": "backflip"
+      },
+      {
+        "id": "standing-full/5",
+        "name": "Standing full onto a crash mat",
+        "how": "Take off from the floor, level with the landing, onto a crash mat, with a trained spotter beside you for the first tries if you have one.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "level crash mat, trained spotter if available" },
+        "pose": "backflip"
+      },
+      {
+        "id": "standing-full/6",
+        "name": "Standing full on flat ground",
+        "how": "Move to grass or a sprung floor only when the crash-mat version lands on the feet every time. Feet together, up first, twist, spot, land facing front.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "grass or sprung floor, after the crash-mat version is consistent" },
+        "pose": "backflip"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "I twist off the floor and the flip goes low",
+        "cause": "The twist starts before the jump has finished, so the body never rises.",
+        "step": "standing-full/5",
+        "fixes": [
+          { "name": "Up first, then twist", "dose": "every rep", "why": "Throw the body up, then pull the legs and arms in." },
+          { "name": "High standing backflips", "dose": "3x3", "why": "Rebuild the height before adding the turn." }
+        ]
+      },
+      {
+        "problem": "It travels backward and flat like a cork",
+        "cause": "Leaning back and throwing over the shoulder, as in the tricking version of the standing full.",
+        "step": "standing-full/3",
+        "fixes": [
+          { "name": "Chest tall", "dose": "every rep", "why": "A tall chest at take-off keeps the twist around an upright line." },
+          { "name": "Set, then twist", "dose": "every rep", "why": "In the taller version the body rises first and the arms come in after." }
+        ]
+      },
+      {
+        "problem": "I land awkwardly on my ankles or flat-footed",
+        "cause": "The end of the twist comes before you see the floor.",
+        "step": "standing-full/4",
+        "fixes": [
+          { "name": "Pads down", "dose": "until landings are consistent", "why": "Keep a crash mat under you while the finish is unreliable." },
+          { "name": "Spot the floor", "dose": "every rep", "why": "Find the landing early and open to meet it." }
+        ]
+      },
+      {
+        "problem": "I can't get enough height without a setup",
+        "cause": "The arm swing and the leg drive are not timed together.",
+        "step": "standing-full/2",
+        "fixes": [
+          { "name": "Arm-swing jumps", "dose": "3x5", "why": "Stop the arms sharply at the top as the legs push." },
+          { "name": "Squat jumps", "dose": "3x5", "why": "Raw two-foot power." }
+        ]
+      },
+      {
+        "problem": "The twist finishes late and I land short",
+        "cause": "The arms come in slowly or the legs drift apart.",
+        "step": "standing-full/3",
+        "fixes": [
+          { "name": "Power 360 set", "dose": "10 spins, about 10 s rest", "why": "Sharpens the pull-in." },
+          { "name": "Feet together", "dose": "every rep", "why": "A narrow shape spins faster." }
+        ]
+      },
+      {
+        "problem": "Without my usual setup I freeze",
+        "cause": "The familiar step or pivot is gone.",
+        "step": "standing-full/4",
+        "fixes": [
+          { "name": "Raised-mat reps", "dose": "3x3", "why": "The small drop gives you time back while you get used to the plain stand." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Squat jumps", "dose": "3x5", "muscles": ["quads", "glutes", "calves"], "why": "Two-foot power from a still stand." },
+      { "name": "Arm-swing jumps", "dose": "3x5", "muscles": ["quads", "glutes", "front-delts"], "why": "Linking the arm swing to the jump." },
+      { "name": "Power 360 set", "dose": "10 spins, about 10 s rest", "muscles": ["obliques", "quads"], "why": "A fast pull-in." },
+      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A tight body spins as one piece." },
+      { "name": "Tuck jumps", "dose": "3x5", "muscles": ["quads", "abs", "hip-flexors"], "why": "Height with a quick knee pull." }
+    ],
+    "cues": [
+      "Arms swing big, then pull in tight",
+      "Up first, then twist",
+      "Chest tall at take-off",
+      "Feet together in the air",
+      "Spot the floor, land facing front"
+    ],
+    "safety": [
+      "High-risk skill: never skip steps, and do each step only on the surface it names: trampoline with a net, raised mat onto a crash mat, crash mat with a spotter, then grass.",
+      "Put pads down and protect your ankles; the end of the twist is hard to see.",
+      "Never practise it tired or dizzy.",
+      "Neck, back or ankle pain: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "1pzF6__al-o", "title": "Learn Standing Full | In Only 5 Minutes", "t": "03:46" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "HVY7Ame1mUk", "title": "Learn Backflip 360 On A Trampoline In 5 Minutes Easy", "t": "03:31" }
+    ]
+  }
+}

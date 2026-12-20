@@ -1,0 +1,1227 @@
+{
+ "path": "gym",
+ "branch": "wall",
+ "nodes": [
+  {
+   "id": "wall-spin",
+   "name": "Wall spin",
+   "tier": 2,
+   "prereqs": [
+    "spin-360",
+    "cartwheel"
+   ],
+   "pose": "cartwheel",
+   "risk": "medium",
+   "aka": null
+  },
+  {
+   "id": "wall-flip",
+   "name": "Wall flip",
+   "tier": 3,
+   "prereqs": [
+    "backward-roll",
+    "tuck-jump"
+   ],
+   "pose": "wall-flip",
+   "risk": "high",
+   "aka": null
+  },
+  {
+   "id": "palm-flip",
+   "name": "Palm flip",
+   "tier": 4,
+   "prereqs": [
+    "wall-flip"
+   ],
+   "pose": "wall-flip",
+   "risk": "high",
+   "aka": null
+  }
+ ],
+ "evidence": {
+  "wall-spin": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "-a5A2o7ZO7c",
+     "title": "Learn Parkour Easy - by Turning a 360 into a Wall Spin",
+     "kind": "progression"
+    },
+    "notes": "The OCR calls the end skill a palm spin; the title says wall spin. Only on-screen text and frames were available (no speech). Surface is grass against a brick wall.",
+    "skill": "Wall Spin",
+    "steps": [
+     {
+      "name": "Low 360 spin on the ground",
+      "how": "Start from the plain 360 turn, then drop it low into a squat so the hands can reach the ground.",
+      "target": null,
+      "t": "00:10"
+     },
+     {
+      "name": "Hands in front, 180 jump around them, pivot out",
+      "how": "Squat, plant both hands in front of you, jump your body 180 degrees around the hands, then pivot another 180 to come out facing the start.",
+      "target": null,
+      "t": "00:28"
+     },
+     {
+      "name": "Same drill with a walk-in",
+      "how": "Walk into the squat-and-hop-around instead of starting from standing still.",
+      "target": null,
+      "t": "00:44"
+     },
+     {
+      "name": "One hand on the wall, other on the ground",
+      "how": "Put one hand on the wall and keep the other on the floor, jump 180 through the hands, then pivot 180 out.",
+      "target": null,
+      "t": "01:00"
+     },
+     {
+      "name": "Go over both hands like a cartwheel",
+      "how": "Lift the hips above the hands in a cartwheel-style path, then take the upper hand off the wall as the legs cross over while the lower hand stays down.",
+      "target": null,
+      "t": "01:32"
+     },
+     {
+      "name": "Walk into it, then add speed and jump",
+      "how": "Repeat with a walk-in, then speed up and jump more into the hands.",
+      "target": null,
+      "t": "02:14"
+     },
+     {
+      "name": "Jump-push 180 off the wall",
+      "how": "Practise pushing a 180 off the wall with the lower hand placed ahead of the upper hand, then return to the ground.",
+      "target": null,
+      "t": "02:36"
+     },
+     {
+      "name": "Quicker and lighter, pull then push",
+      "how": "Speed it up and lighten the hands: a slight pull of the body up toward the wall followed by a push away from it.",
+      "target": null,
+      "t": "02:56"
+     },
+     {
+      "name": "Same motion jumping up the wall",
+      "how": "When ready, jump up the wall with the same pull-then-push pattern; the first attempts look sloppy.",
+      "target": null,
+      "t": "03:18"
+     },
+     {
+      "name": "Full spin on the wall",
+      "how": "Lower hand in front, jump up and pull yourself over your hands exactly like the earlier steps but faster.",
+      "target": null,
+      "t": "03:30"
+     }
+    ],
+    "cues": [
+     "keep the lower hand on the ground while the upper hand leaves the wall",
+     "lower hand goes ahead of the upper hand",
+     "light hands: pull up slightly, then push off"
+    ],
+    "faults": [],
+    "muscles": [
+     "triceps",
+     "front deltoids",
+     "obliques",
+     "hip flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "cartwheel-style hand placement",
+     "comfortable 360 turn"
+    ],
+    "safety": [],
+    "equipment": [
+     "wall",
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "zvGMibwh9R0",
+     "title": "Learn 5 Easy Parkour Tricks - Inside The House ASAP",
+     "kind": "tutorial"
+    },
+    "notes": "Also shows the Kong vault (tiny barrier, then one hand to squeeze through, then two hands with more speed) and the lazy vault (swing the inner leg through, hand guides over); these are parkour vaults, left out of the skill list on purpose.",
+    "skill": "Wall Spin",
+    "steps": [
+     {
+      "name": "Hand placement drill",
+      "how": "Mattress against the wall with a barrier touching the wall; the lower hand faces down and stays planted, the upper hand sits to the side to guide the turn.",
+      "target": null,
+      "t": "05:23"
+     },
+     {
+      "name": "Jump around the barrier",
+      "how": "Rotate over the planted lower hand, removing the upper hand as you cross it, then add speed and flow.",
+      "target": null,
+      "t": "06:08"
+     },
+     {
+      "name": "Sideways cushion on the wall, then the wall itself",
+      "how": "Use a cushion turned sideways against the wall to get closer to the real position, then move both hands to the wall.",
+      "target": null,
+      "t": "06:29"
+     },
+     {
+      "name": "Move the mattress back",
+      "how": "Start jumping from the ground onto the mattress to build flow, then drop the padding.",
+      "target": null,
+      "t": "06:52"
+     }
+    ],
+    "cues": [
+     "stay low and slow first",
+     "keep the bottom hand firm"
+    ],
+    "faults": [],
+    "muscles": [
+     "triceps",
+     "front deltoids"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "pad the wall base"
+    ],
+    "equipment": [
+     "wall",
+     "floor-mat",
+     "box"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "R_7Bh1iwWXE",
+     "title": "Learning Parkour - Teaching Myself How to: Wall Spin",
+     "kind": "progression"
+    },
+    "notes": "Vlog format; he also splits training into push, pull and legs days. Limited technique detail.",
+    "skill": "Wall Spin",
+    "steps": [
+     {
+      "name": "Use a slanted surface",
+      "how": "A slanted mattress makes it easier because you can sit into it instead of dropping straight down; move it closer to the wall over attempts.",
+      "target": null,
+      "t": "01:28"
+     },
+     {
+      "name": "Get higher",
+      "how": "Reviewing footage showed he was too low; jumping higher solved it and gave his first landing.",
+      "target": null,
+      "t": "03:19"
+     },
+     {
+      "name": "Move to a real wall",
+      "how": "Try it on an actual wall later, wearing shoes.",
+      "target": null,
+      "t": "09:27"
+     }
+    ],
+    "cues": [
+     "jump higher"
+    ],
+    "faults": [
+     {
+      "fault": "Too low to the ground",
+      "why": "not enough jump height for the rotation",
+      "fix": [
+       "jump higher",
+       "use a slanted mattress to ease in"
+      ]
+     }
+    ],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "wall",
+     "floor-mat"
+    ]
+   }
+  ],
+  "wall-flip": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "PNL7EyBXOGI",
+     "title": "Learn Superhero Parkour Wall Backflip - Turn a 360 into a Double Punch Wall Flip",
+     "kind": "progression"
+    },
+    "notes": "No speech; 'double punch' means both feet punching the wall. Steps from on-screen captions.",
+    "skill": "Wall Flip",
+    "steps": [
+     {
+      "name": "360 jump facing the wall",
+      "how": "Practice a standing 360 facing the wall, then time a jump to the wall.",
+      "target": null,
+      "t": "00:18"
+     },
+     {
+      "name": "Both legs off the wall at 45 degrees",
+      "how": "Jump with both legs off the wall at about a 45-degree angle, doing a 360 jump off the wall.",
+      "target": null,
+      "t": "00:42"
+     },
+     {
+      "name": "Lean over the spin shoulder",
+      "how": "Start low and put a hand down, doing a 360 around the hand.",
+      "target": null,
+      "t": "01:26"
+     },
+     {
+      "name": "Hand down facing wall, feet up",
+      "how": "With the hand down facing the wall jump the feet up to the wall and go more upside down.",
+      "target": null,
+      "t": "01:52"
+     },
+     {
+      "name": "Run-jump 360, over-the-shoulder technique",
+      "how": "Back to the run-jump 360 but apply the over-the-shoulder technique, putting the hands down if needed.",
+      "target": null,
+      "t": "02:30"
+     },
+     {
+      "name": "Increase the backward angle",
+      "how": "Gradually lean more backward and jump up more than out.",
+      "target": null,
+      "t": "02:58"
+     }
+    ],
+    "cues": [
+     "jump more up than out"
+    ],
+    "faults": [
+     {
+      "fault": "launching outward from the wall",
+      "why": "too much horizontal drive",
+      "fix": [
+       "try to jump more up than out"
+      ]
+     }
+    ],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [
+     "360 jump"
+    ],
+    "safety": [
+     "practice safely; hands can go down if needed"
+    ],
+    "equipment": [
+     "wall",
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "2KlwOdvtKh4",
+     "title": "Learn Parkour Wallflip Easy - By Turning a 360 Into A 2-Step Wall Flip",
+     "kind": "progression"
+    },
+    "notes": "Pure on-screen text video, no spoken teaching. The creator turns a 360 into a 2-step wall flip. Some OCR is garbled, so the exact ordering of the 1-step/2-step ladder is as read from the captions.",
+    "skill": "Wall Flip",
+    "steps": [
+     {
+      "name": "Pick the turn direction",
+      "how": "Decide which foot you want to be the last one to leave the ground; you turn your 360 toward that side (for him the final jump foot is the left, so the turn goes left).",
+      "target": null,
+      "t": "00:38"
+     },
+     {
+      "name": "Wall-facing 360 warm-up ladder",
+      "how": "Practise the turn in stages against the wall: 1 step up the wall plus a 360, then 2 steps plus a 180, then 2 steps plus a 360, so the spin and the wall steps get linked gradually.",
+      "target": null,
+      "t": "01:08"
+     },
+     {
+      "name": "Hand-down walk-around",
+      "how": "Stand about 1 ft from the wall. Put the hand on the roll side down behind you with the fingers pointing inward and walk your feet around that planted hand.",
+      "target": "start ~1 ft from the wall",
+      "t": "01:38"
+     },
+     {
+      "name": "Jump foot on the wall, push around the hand",
+      "how": "Place the final jumping foot on the wall first and push off around the planted hand, then repeat stepping the other foot up first and jumping around the hand.",
+      "target": null,
+      "t": "02:10"
+     },
+     {
+      "name": "Lean over the shoulder more",
+      "how": "Keep staying tight and send your body further over the shoulder of the planted arm, then work on speed.",
+      "target": null,
+      "t": "02:42"
+     },
+     {
+      "name": "Do it from standing",
+      "how": "Take the same movement from a stand: it is a 2-step wall flip, so the last foot off the ground must be the jumping foot.",
+      "target": null,
+      "t": "03:08"
+     },
+     {
+      "name": "Approach at an angle first",
+      "how": "Run at the wall from an angle with 2 steps plus the turn, lean over the shoulder as if the hand were still down, then slowly approach straighter on until it becomes the flip.",
+      "target": null,
+      "t": "04:08"
+     },
+     {
+      "name": "Timing",
+      "how": "Work on timing and step further up the wall before the flip begins.",
+      "target": null,
+      "t": "05:14"
+     }
+    ],
+    "cues": [
+     "last foot to leave the ground is the jump foot",
+     "stay tight and lean over the shoulder as you go around",
+     "step up the wall more before you flip"
+    ],
+    "faults": [
+     {
+      "fault": "not rotating enough over the shoulder",
+      "why": "body stays upright instead of leaning around the planted-hand line",
+      "fix": [
+       "repeat the hand-down walk-around against the wall",
+       "lean over the shoulder more, as if the hand were still down, during the angled approach"
+      ]
+     },
+     {
+      "fault": "flip stalls or feels unready when approaching straight on",
+      "why": "timing and wall height are not yet established",
+      "fix": [
+       "go back to the angled approach",
+       "step up the wall more before starting the flip"
+      ]
+     }
+    ],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "practise safely and build the turn in stages"
+    ],
+    "equipment": [
+     "wall"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "G18MSEyqvNk",
+     "title": "Learn Awesome Parkour 2-Step Flip Easy - Turn Back Roll into Air Roll off Wall",
+     "kind": "progression"
+    },
+    "notes": "On-screen text only. The final tip suggests doing a 360 first as an aid, which links to the companion video that turns a 360 into the same wall flip.",
+    "skill": "Wall Flip",
+    "steps": [
+     {
+      "name": "Back roll over one side",
+      "how": "Choose a side and squat down about an arm's length from a wall or tree, then roll back over that side, holding that side's hand out in front and pushing up with it.",
+      "target": null,
+      "t": "00:10"
+     },
+     {
+      "name": "Feet on the wall, same roll",
+      "how": "Place your feet on the wall and repeat the roll over the same side; the fingers of the hand stay pointing inward.",
+      "target": null,
+      "t": "01:12"
+     },
+     {
+      "name": "Hand-down hold, no roll",
+      "how": "Take that arm through its range, plant it firmly on the ground behind you and push up with the legs into that position. Hold tight until you feel confident, first without and then with the feet on the wall.",
+      "target": "hold until confident",
+      "t": "01:42"
+     },
+     {
+      "name": "Walk up with the hand down",
+      "how": "It is a 2-step flip, so walk up the wall first with the leg on the side opposite the roll, then practise walking up with the hand down in back.",
+      "target": null,
+      "t": "02:36"
+     },
+     {
+      "name": "Push off the wall with the jump leg",
+      "how": "Carry yourself over the planted arm and push away from the wall with the jump leg; going to the side at first is fine, then try to go more vertical and speed up.",
+      "target": null,
+      "t": "03:06"
+     },
+     {
+      "name": "Add the run-up",
+      "how": "Start from a lower squat, time the walk-up slowly, plant the hand and push over, and make it smoother.",
+      "target": null,
+      "t": "04:04"
+     },
+     {
+      "name": "Go up more and follow through",
+      "how": "When ready to send it you need to go up the wall more; practise a few walk-ups pushing up the wall, then follow through into the 2-step wall flip.",
+      "target": null,
+      "t": "05:20"
+     }
+    ],
+    "cues": [
+     "the final leg to leave the ground should be the jumping leg on the same side as the roll",
+     "plant the hand behind you with fingers facing in and hold it tight",
+     "carry yourself over the arm on the ground"
+    ],
+    "faults": [
+     {
+      "fault": "not enough height on the wall",
+      "why": "stepping up too little before sending",
+      "fix": [
+       "practise a few walk-ups pushing up the wall",
+       "go up the wall more before the push"
+      ]
+     },
+     {
+      "fault": "movement looks choppy or uncontrolled",
+      "why": "run-up and walk-up timing not yet smooth",
+      "fix": [
+       "start from a lower squat",
+       "time the walk-up slowly then speed it up"
+      ]
+     }
+    ],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [
+     "comfortable back roll over one side"
+    ],
+    "safety": [],
+    "equipment": [
+     "wall"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "_Em2H62HjJU",
+     "title": "Learn to Wall Flip Fast by Turning a 360 into a Flip Off a Wall",
+     "kind": "progression"
+    },
+    "notes": "No speech, all instruction is on-screen text and was read from garbled OCR; the order of the final steps is inferred from the contact sheet and caption timing. Shows the optional arm-planted drill between roughly 3:16 and 4:30.",
+    "skill": "Wall Flip",
+    "steps": [
+     {
+      "name": "Ground 360 spin",
+      "how": "Practise a plain standing 360 turn first so the spin itself is comfortable before any wall is involved.",
+      "target": null,
+      "t": "00:14"
+     },
+     {
+      "name": "360 facing the wall",
+      "how": "Stand facing the wall and do the same spin there. Pick the spin direction you naturally turn toward.",
+      "target": null,
+      "t": "00:26"
+     },
+     {
+      "name": "Choose the wall foot",
+      "how": "Spin toward your left shoulder and the left foot goes on the wall; spin toward your right shoulder and the right foot goes on the wall.",
+      "target": null,
+      "t": "00:36"
+     },
+     {
+      "name": "Walk into the wall and jump the 360",
+      "how": "Step up to the wall, plant the chosen foot on it and jump while turning the 360.",
+      "target": null,
+      "t": "01:26"
+     },
+     {
+      "name": "Drive the other leg up",
+      "how": "Swing the free leg up hard as you leave the wall, then drive it even more as the spin develops.",
+      "target": null,
+      "t": "01:54"
+     },
+     {
+      "name": "Start leaning back over the shoulder",
+      "how": "Gradually lean back over the shoulder on the spin side while the free leg keeps driving up, so the sideways 360 turns into a sloppy wall flip.",
+      "target": null,
+      "t": "02:10"
+     },
+     {
+      "name": "Swing the arms through",
+      "how": "Let the arms swing through to help carry the rotation round.",
+      "target": null,
+      "t": "03:04"
+     },
+     {
+      "name": "Lean back more and jump higher",
+      "how": "With each repetition lean back further and aim to get more height off the wall until it becomes a full wall flip.",
+      "target": null,
+      "t": "04:48"
+     }
+    ],
+    "cues": [
+     "Lean back over the shoulder, not just sideways",
+     "Drive the non-wall leg up harder",
+     "Aim to jump up more, not only around"
+    ],
+    "faults": [
+     {
+      "fault": "Spin stays flat and sideways like a sloppy 360",
+      "why": "Not leaning back over the shoulder and not driving the free leg enough",
+      "fix": [
+       "Lean back further each attempt",
+       "Drive the free leg higher",
+       "Try the arm-around fear-reducing drill below"
+      ]
+     },
+     {
+      "fault": "Scared of going upside down",
+      "why": "Unfamiliar inverted feeling",
+      "fix": [
+       "Optional fear-reducing drill: arm down on the wall side, wall foot placed on the wall, 360 around the planted arm, kicking the other leg up more each rep"
+      ]
+     }
+    ],
+    "muscles": [
+     "quads",
+     "glutes",
+     "obliques",
+     "hip flexors"
+    ],
+    "exercises": [
+     {
+      "name": "360 around a planted arm with wall foot on wall",
+      "dose": null,
+      "purpose": "get used to the upside-down feeling before the flip"
+     }
+    ],
+    "prerequisites": [
+     "Comfortable standing 360 turn"
+    ],
+    "safety": [
+     "Practice safely",
+     "Use the optional fear-reducing progression if the full jump feels too fast"
+    ],
+    "equipment": [
+     "wall"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "gGe6HOQIS-Y",
+     "title": "How to Wall Flip Parkour - At Home Easy - Turning a Backroll into a Backflip off Wall",
+     "kind": "progression"
+    },
+    "notes": "On-screen text only, no speech. Title says backroll into backflip, body shows a side-ways roll variant against the wall; fine details of arm placement read from sparse captions.",
+    "skill": "Wall Flip",
+    "steps": [
+     {
+      "name": "Seated wall-foot roll",
+      "how": "Sit facing the wall, squat down, put the foot on the same side as your roll direction on the wall (left foot if you roll left), then kick off and roll while swinging the other leg through.",
+      "target": null,
+      "t": "00:10"
+     },
+     {
+      "name": "Hand overhead, roll out and push",
+      "how": "Put the hand on the wall-foot side up over your head, roll out and push up with that hand.",
+      "target": null,
+      "t": "01:00"
+     },
+     {
+      "name": "Reset by walking around the hand",
+      "how": "Walk around the outside of the planted hand with the fingers pointing inward to return to the start easily.",
+      "target": null,
+      "t": "01:44"
+     },
+     {
+      "name": "Kick through and around the hand",
+      "how": "Squat back down with the hand and foot planted firmly, kick through and around the hand, trying to kick higher each time.",
+      "target": null,
+      "t": "02:02"
+     },
+     {
+      "name": "Help with the free arm and bridge the hips",
+      "how": "Use the other arm to swing with the swing leg and push the hips up in a bridge to gain height.",
+      "target": null,
+      "t": "02:46"
+     },
+     {
+      "name": "Walk-up approach",
+      "how": "Add a walk up to the wall; the last foot on the ground is the swing-through leg. Find a comfortable spacing from the wall using this.",
+      "target": null,
+      "t": "03:24"
+     },
+     {
+      "name": "Slow approach and squat to hand",
+      "how": "Come in slowly and squat to the hand, then kick and turn off the wall once comfortable.",
+      "target": null,
+      "t": "04:00"
+     },
+     {
+      "name": "Turn over the arm without placing the hand",
+      "how": "When ready, kick and turn over the arm without putting it down, going further over each time until it is a wall flip.",
+      "target": null,
+      "t": "04:20"
+     }
+    ],
+    "cues": [
+     "Keep hand and foot firmly planted during the kick-around",
+     "Kick up higher each time",
+     "Swing-through leg is last foot on the ground"
+    ],
+    "faults": [
+     {
+      "fault": "Not enough height on the kick around the hand",
+      "why": "Hips low and free arm not helping",
+      "fix": [
+       "Bridge the hips up",
+       "Swing the other arm with the swing leg"
+      ]
+     },
+     {
+      "fault": "Wrong distance from the wall on the walk up",
+      "why": "No reference spacing",
+      "fix": [
+       "Use the planted-hand drill to find comfortable spacing before the walk up"
+      ]
+     }
+    ],
+    "muscles": [
+     "glutes",
+     "quads",
+     "triceps",
+     "obliques"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "Practice safely"
+    ],
+    "equipment": [
+     "wall"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "vcHh5u7qJo0",
+     "title": "Learn How to: Wall Flip - Inside the House",
+     "kind": "progression"
+    },
+    "notes": "Wall flip is taught as a cheat gainer with a wall step. Indoor drywall risk is stressed.",
+    "skill": "Wall Flip",
+    "steps": [
+     {
+      "name": "Jump-kick-arm timing",
+      "how": "Practice stepping out on the jumping foot and swinging the kicking leg and arms through together, as in a cheat gainer.",
+      "target": null,
+      "t": "00:46"
+     },
+     {
+      "name": "Apparatus without the wall",
+      "how": "Build a waist-high platform beside the wall, put the jumping foot on it and kick through into a mattress, over to the side you prefer, hack-flip style.",
+      "target": null,
+      "t": "01:54"
+     },
+     {
+      "name": "Wall macaco",
+      "how": "With the palm turned toward your hips, put the jumping foot lightly on the wall, kick through and jump around, hand down if needed.",
+      "target": null,
+      "t": "05:43"
+     },
+     {
+      "name": "Light foot on the wall",
+      "how": "Replace the platform with a light wall touch, lean back as the kicking leg goes through; mattress away once close.",
+      "target": null,
+      "t": "06:50"
+     },
+     {
+      "name": "On the ground, wall flip",
+      "how": "Kicking leg takes the last step a couple feet from the wall, jump foot goes on the wall, jump and lean back, kick through and bring momentum around.",
+      "target": null,
+      "t": "07:36"
+     }
+    ],
+    "cues": [
+     "go light on the wall; the kick and arm swing do the work",
+     "the hardest part is the breakthrough moment"
+    ],
+    "faults": [
+     {
+      "fault": "pushing through the wall",
+      "why": "punching hard off the wall foot",
+      "fix": [
+       "practice barely pressing; wall macaco and platform stages",
+       "place foot over a stud, found by stud finder or by tapping for a firm sound"
+      ]
+     },
+     {
+      "fault": "not committing to the lean",
+      "why": "fear going backwards",
+      "fix": [
+       "hack-flip style over the shoulder spotting the ground",
+       "use hands down to land at first"
+      ]
+     }
+    ],
+    "muscles": [
+     "quads",
+     "glutes",
+     "hip flexors"
+    ],
+    "exercises": [
+     {
+      "name": "Jump kick drill",
+      "dose": null,
+      "purpose": "timing kick and arm swing"
+     }
+    ],
+    "prerequisites": [
+     "cheat gainer helpful"
+    ],
+    "safety": [
+     "creator does not recommend wall flips on drywall",
+     "mattress or couch cushions for early falls",
+     "keep the ceiling and room clear"
+    ],
+    "equipment": [
+     "wall",
+     "crash-mat",
+     "box"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "RBEdgfhjrCI",
+     "title": "Learning the Wall Flip in Under 5 Minutes!",
+     "kind": "progression"
+    },
+    "notes": "Improvised session; the second half is a program ad. Mentions wall walks and wall handstands for handstand grip strength.",
+    "skill": "Wall Flip",
+    "steps": [
+     {
+      "name": "Practice the motion on a flat surface",
+      "how": "Do the take-off motion on a trampoline or flat surface first.",
+      "target": null,
+      "t": "00:45"
+     },
+     {
+      "name": "Trampoline against the wall",
+      "how": "Stand the trampoline up beside the wall so there is a soft landing, and test the wall before use.",
+      "target": null,
+      "t": "01:42"
+     },
+     {
+      "name": "Macaco-style wall flip",
+      "how": "Take off from the tricking foot, push off the wall like a macaco and go backward.",
+      "target": null,
+      "t": "02:57"
+     },
+     {
+      "name": "Clean up on the ground",
+      "how": "Move to the ground with the same cartwheel to backflip approach and tidy the form.",
+      "target": null,
+      "t": "04:20"
+     }
+    ],
+    "cues": [
+     "jump off the wall; never stay against it"
+    ],
+    "faults": [
+     {
+      "fault": "no room to go forward and landing on the head",
+      "why": "wall blocks travel when you do not push off it",
+      "fix": [
+       "always push away from the wall",
+       "bail option on soft surface"
+      ]
+     },
+     {
+      "fault": "fear of coming down on the head",
+      "why": "first wall flip is unfamiliar",
+      "fix": [
+       "trampoline first"
+      ]
+     }
+    ],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [
+     "backflip"
+    ],
+    "safety": [
+     "always test the wall",
+     "use soft surface",
+     "worst case is a bashed knee on the ground"
+    ],
+    "equipment": [
+     "trampoline",
+     "wall"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "7N1st_zvVTI",
+     "title": "Learn how to Wall Flip FAST - 10 Wall Flip HACKS!",
+     "kind": "tips"
+    },
+    "notes": "Ten regression hacks. Some ideas are risky (hill: rolling back could hurt the neck); he says they are for education.",
+    "skill": "Wall Flip",
+    "steps": [
+     {
+      "name": "Wall macaco",
+      "how": "Stand about a foot from the wall, plant the jump foot on it with the same-side hand behind you, and kick through supporting yourself on the hand.",
+      "target": null,
+      "t": "00:24"
+     },
+     {
+      "name": "Turn a 360 into a wall flip",
+      "how": "Lean and kick further over the shoulder each time until you go almost upside down and then fully over.",
+      "target": null,
+      "t": "00:48"
+     },
+     {
+      "name": "Trampoline against the wall",
+      "how": "Bounce into the wall flip for extra height and a softer landing; run-up or two-foot bounce both work.",
+      "target": null,
+      "t": "01:10"
+     },
+     {
+      "name": "Arc angle",
+      "how": "Approach the wall at an angle like a 360 off the wall, then straighten the approach over time.",
+      "target": null,
+      "t": "02:23"
+     },
+     {
+      "name": "Corner crook",
+      "how": "Use the corner of a building so the kicking foot has nothing to hit.",
+      "target": null,
+      "t": "03:11"
+     },
+     {
+      "name": "Slanted wall, tree, ledge",
+      "how": "A slanted wall or grippy tree feels less intimidating; a ledge makes the foot placement similar and lets you build off a backflip.",
+      "target": null,
+      "t": "03:34"
+     },
+     {
+      "name": "Trampoline as the wall, steep hill",
+      "how": "Place a mini trampoline on an angle, or send a gainer up a steep hill to mimic the feel.",
+      "target": null,
+      "t": "05:04"
+     }
+    ],
+    "cues": [
+     "choose a solid grippy surface with an even face"
+    ],
+    "faults": [
+     {
+      "fault": "scared of hitting the wall",
+      "why": "nowhere to fall forward",
+      "fix": [
+       "use corner, slant, tree or ledge variants",
+       "start with wall macaco"
+      ]
+     },
+     {
+      "fault": "foot slips on the surface",
+      "why": "uneven or smooth surface, especially trees",
+      "fix": [
+       "pick a grippy surface; check the tree face"
+      ]
+     }
+    ],
+    "muscles": [
+     "glutes",
+     "quads",
+     "hip flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "backflip is helpful but not required"
+    ],
+    "safety": [
+     "practice at your own risk, take proper precautions",
+     "trees and walls can be uneven"
+    ],
+    "equipment": [
+     "wall",
+     "trampoline"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "KMqBnVoYZWg",
+     "title": "Learn to Wall Flip In 5 Minutes | ASAP",
+     "kind": "progression"
+    },
+    "notes": "He claims the wall flip is easier than the backflip for some and can be a prerequisite to it.",
+    "skill": "Wall Flip",
+    "steps": [
+     {
+      "name": "Learn the basic wall foot pattern",
+      "how": "Choose a jump foot on the wall and a swing-through foot; arms back as the foot lands on the wall, then swing arms up, lean back and kick through.",
+      "target": "about 1 minute",
+      "t": "00:45"
+     },
+     {
+      "name": "Wall macaco",
+      "how": "On hands and feet near the wall, plant the jumping foot and throw the kicking leg through, going to the side first then evolving to over backward.",
+      "target": "about 1 minute",
+      "t": "01:31"
+     },
+     {
+      "name": "Add the run-up",
+      "how": "Last foot on the ground before the wall should be the swing-through foot; practice low and with two hands like a cartwheel off the wall if needed.",
+      "target": "about 1 minute",
+      "t": "02:16"
+     },
+     {
+      "name": "No hands to the side",
+      "how": "Do a light 180 off the wall, then swing through toward the shoulder and eventually further back.",
+      "target": "about 1 minute",
+      "t": "02:42"
+     },
+     {
+      "name": "Commit",
+      "how": "Plant the jumping foot, swing arms through, bring the leg over and tuck while keeping the swing-through leg slightly bent so it does not hit the wall.",
+      "target": "about 1 minute",
+      "t": "03:48"
+     }
+    ],
+    "cues": [
+     "jump foot = the foot you cheat gainer from",
+     "keep the swing-through leg slightly bent"
+    ],
+    "faults": [
+     {
+      "fault": "fear because there is nowhere to fall forward",
+      "why": "wall is in the way",
+      "fix": [
+       "wall macaco",
+       "cheat gainers first so you can imagine a 270 version"
+      ]
+     }
+    ],
+    "muscles": [
+     "glutes",
+     "quads"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "cheat gainer is helpful"
+    ],
+    "safety": [
+     "use a solid, grippy, even wall so you do not twist an ankle",
+     "shoes or barefoot as comfortable"
+    ],
+    "equipment": [
+     "wall"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "gYJ3WXZ-T9I",
+     "title": "Teaching Myself Parkour - 2-Step Wall Flip - in Backyard",
+     "kind": "progression"
+    },
+    "notes": "Mostly a vlog with little technique; the video also covers a joint supplement and a gym session, ignored here. Weak transcript.",
+    "skill": "Wall Flip",
+    "steps": [
+     {
+      "name": "Trampoline against the house first",
+      "how": "He learns the two-step version the same way he learned the one-step wall flip: with the trampoline pushed up against the wall for safe practice.",
+      "target": null,
+      "t": "00:22"
+     },
+     {
+      "name": "Move to the ground on soft, dry ground",
+      "how": "He picked ground that was not cement and not wet before trying it for real.",
+      "target": null,
+      "t": "02:46"
+     }
+    ],
+    "cues": [],
+    "faults": [
+     {
+      "fault": "Fear at an unfamiliar spot",
+      "why": "confidence tied to a known location",
+      "fix": [
+       "use the spot where you feel confident"
+      ]
+     }
+    ],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [
+     "one-step wall flip"
+    ],
+    "safety": [
+     "soft ground",
+     "avoid wet footing"
+    ],
+    "equipment": [
+     "trampoline",
+     "wall"
+    ]
+   }
+  ],
+  "palm-flip": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "ktVK_NjGvQU",
+     "title": "Learning Palm Flip in Only 1 Hour - Scariest Parkour for me Yet",
+     "kind": "progression"
+    },
+    "notes": "Mostly a vlog-style learning attempt; creator reports 22:22 of actual practice time and about 1:15 total. Progression order is inferred from the contact sheet (trampoline, pad stacked against a wall, sloped blue mat toward a wall) and the closing summary; timestamps approximate. Palm Flip is partly a parkour move, here kept as a flip-with-hands skill.",
+    "skill": "Palm Flip",
+    "steps": [
+     {
+      "name": "Try it on the ground first",
+      "how": "Initial attempts on flat ground to feel the move, including a one-arm cheat variation; this was too frightening to commit to.",
+      "target": null,
+      "t": "01:10"
+     },
+     {
+      "name": "Wall-assisted attempts",
+      "how": "Use a wall to get over the fear, trying the movement close to the wall. He compares it to a Cody off the wall.",
+      "target": null,
+      "t": "01:45"
+     },
+     {
+      "name": "Side 180 first",
+      "how": "Learn the side 180 entry before the full rotation.",
+      "target": null,
+      "t": "02:13"
+     },
+     {
+      "name": "Elevated soft pad",
+      "how": "Stack a crash pad with another mat on top so there is a higher soft surface to land on, which gives some jump and reduces fear, then practise onto it.",
+      "target": null,
+      "t": "03:00"
+     },
+     {
+      "name": "Lower the surface to the ground",
+      "how": "Slowly take pillows and layers out to lower the landing surface gradually back to ground level.",
+      "target": null,
+      "t": "05:55"
+     },
+     {
+      "name": "Trampoline practice",
+      "how": "Practise on a trampoline with some bounce to get used to the movement and lose the fear quickly.",
+      "target": null,
+      "t": "08:23"
+     }
+    ],
+    "cues": [
+     "Be aggressive with the movement",
+     "More flow, less hesitation",
+     "Do not overthink it"
+    ],
+    "faults": [
+     {
+      "fault": "Fear stops the commitment, hesitating or bailing",
+      "why": "Heavy fear of landing on the head or hands on a hard surface",
+      "fix": [
+       "Practise first on a trampoline",
+       "Use a raised soft pad with an extra mat",
+       "Lower the surface slowly to the ground",
+       "Take layers away one by one"
+      ]
+     },
+     {
+      "fault": "Slippery trampoline net surface makes landing awkward",
+      "why": "Net on the trampoline surface is slick",
+      "fix": [
+       "Remove the net if possible",
+       "Move to the elevated pad stage"
+      ]
+     }
+    ],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "Soft landing surfaces while fear is high",
+     "Take pads away gradually"
+    ],
+    "equipment": [
+     "trampoline",
+     "crash-mat",
+     "wall",
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "ktVK_NjGvQU",
+     "title": "Learning Palm Flip in Only 1 Hour - Scariest Parkour for me Yet",
+     "kind": "progression"
+    },
+    "notes": "Largely unintelligible captions during the demonstration; the takeaways are only the final summary (elevated crash pad then lowering, trampoline). Details of technique not recoverable.",
+    "skill": "Palm Flip",
+    "steps": [
+     {
+      "name": "Use an elevated soft crash pad",
+      "how": "Practice on a stack of crash mats plus another mat so you still get some jump, then slowly lower the height toward the ground.",
+      "target": null,
+      "t": "08:30"
+     },
+     {
+      "name": "Trampoline bounce",
+      "how": "A trampoline's bounce helped him get over the fear quicker than other progressions.",
+      "target": null,
+      "t": "08:07"
+     }
+    ],
+    "cues": [
+     "do not overthink it",
+     "attack it aggressively"
+    ],
+    "faults": [
+     {
+      "fault": "fear of the move",
+      "why": "scary flip of this kind",
+      "fix": [
+       "soft elevated crash pad lowered over time",
+       "trampoline bounce"
+      ]
+     },
+     {
+      "fault": "slippery net on trampoline",
+      "why": "net surface slides underfoot",
+      "fix": [
+       "watch footing when landing on the net"
+      ]
+     }
+    ],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "learn on crash pads or trampoline",
+     "he took about 1 hour 22 minutes in the video"
+    ],
+    "equipment": [
+     "crash-mat",
+     "trampoline",
+     "wall"
+    ]
+   }
+  ]
+ }
+}

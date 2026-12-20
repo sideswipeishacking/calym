@@ -1,0 +1,1103 @@
+[
+  {
+    "source": "focusedlucas",
+    "id": "pgOI9w_n05M",
+    "url": "https://www.youtube.com/watch?v=pgOI9w_n05M",
+    "title": "5 Rare Bodyweight Exercises You Should Learn Now",
+    "kind": "tips",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Wall Handstand Push-up",
+        "path": "calisthenics",
+        "steps": [
+          { "name": "Build up with push-ups, then incline push-ups, then pike push-ups", "how": "He could not do a wall handstand push-up at first; working through this ladder first made the wall version repeatable.", "target": null, "t": "01:09" },
+          { "name": "Strict wall handstand push-up, no kip", "how": "Press up against a wall without kicking or kipping; the limited range still builds a lot of strength and shoulder stability.", "target": null, "t": "01:09" },
+          { "name": "Deeper range (optional)", "how": "Stack plates or another solid surface at your sides so the head can travel lower, though he says this is not required.", "target": null, "t": "02:16" }
+        ],
+        "cues": ["no kipping", "limited range of motion is still worth doing"],
+        "faults": [
+          { "fault": "Wall handstand push-up feels impossible at the start", "why": "pressing strength and shoulder strength not yet built", "fix": ["push-ups", "incline push-ups", "pike push-ups"] }
+        ],
+        "muscles": ["front deltoids", "triceps", "upper traps"],
+        "exercises": [
+          { "name": "Pike push-up", "dose": null, "purpose": "bridge between push-ups and the wall handstand push-up" }
+        ],
+        "prerequisites": ["push-ups", "pike push-ups"],
+        "safety": ["work up to advanced versions gradually", "get back into basic fitness first if out of shape"],
+        "equipment": ["wall"]
+      },
+      {
+        "skill": "Kip-up",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Get a comfortable, low deep squat first", "how": "Do not attempt kip-up into a deep squat until a deep squat is easy and low.", "target": null, "t": "03:00" },
+          { "name": "Back roll to deep squat, stand up", "how": "The simplest version: roll back, land in a deep squat and walk out; it trains flexibility, coordination and momentum control.", "target": null, "t": "03:22" },
+          { "name": "Kip-up variations into deep squat then standing", "how": "Explore different safe ways to get from your back or side to your feet; he says the more variations you own, the better you can recover from a bad landing.", "target": null, "t": "04:07" }
+        ],
+        "cues": ["progress slowly and stay comfortable before advancing"],
+        "faults": [],
+        "muscles": ["hip flexors", "quads", "glutes"],
+        "exercises": [],
+        "prerequisites": ["comfortable deep squat"],
+        "safety": [],
+        "equipment": ["none"]
+      },
+      {
+        "skill": "Dead Hang",
+        "path": "calisthenics",
+        "steps": [
+          { "name": "Hang for time", "how": "Hang from a bar or branch; he found it feels easy until around 45 seconds, after which the struggle starts and it becomes a mental test as well as a grip and wrist drill.", "target": "45s+ before it gets hard", "t": "04:29" },
+          { "name": "Vary the difficulty", "how": "Change the bar thickness, use a bar that spins, hang from rings or branches, or add static holds such as a tuck hang or tuck L-hang.", "target": null, "t": "05:37" }
+        ],
+        "cues": [],
+        "faults": [],
+        "muscles": ["forearms", "wrist flexors", "lats"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["bar", "rings"]
+      }
+    ],
+    "warmup": ["3 to 5 deep breaths before training"],
+    "level_benchmarks": [],
+    "notes": "Also recommends jump switch lunges done explosively (after working up safely) for jump height and sprint speed, and simple neck range-of-motion work (side to side, up and down, light stretching) for posture and crash resilience."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "LKNhneTAA0k",
+    "url": "https://www.youtube.com/watch?v=LKNhneTAA0k",
+    "title": "Finally! CAN I DO IT?! Learning 3 New Tricks I Should Have Learned Long Ago - At Home ASAP",
+    "kind": "other",
+    "relevant": false,
+    "notes": "Tricking content only (front sweep, cheat 720 with hook kick, cart twist attempt that was not landed); no calisthenics or gymnastics skill is taught."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "SleLfZbdUyw",
+    "url": "https://www.youtube.com/watch?v=SleLfZbdUyw",
+    "title": "How I Achieved Full Splits In Only 1 Week - Fast Flexibility ASAP (Full Routine)",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Middle Split",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Five deep breaths", "how": "Four-count in, four-count out before any stretching to settle into a relaxed state.", "target": "5 breaths", "t": "01:07" },
+          { "name": "Quad stretch first", "how": "Stretch the muscles opposite to the split muscles before the split work, to protect against imbalance and help flexibility.", "target": "30s", "t": "01:31" },
+          { "name": "Seated straddle, toes pulled outward", "how": "Keep the toes turned out rather than pointing inward so the hamstrings take more of the stretch; stay at comfortable tension, no sharp pain.", "target": "1 min", "t": "02:20" },
+          { "name": "Pigeon, then adductor rotation", "how": "Pigeon each side, then rotate the knee and foot to isolate the groin along the long side.", "target": "30s per side each", "t": "02:43" },
+          { "name": "Wall straddle stretch", "how": "Lie with legs on a wall and let gravity pull them apart without forcing, then bend the knees into a wall butterfly, optionally pressing lightly on the thighs.", "target": "1 min", "t": "03:07" },
+          { "name": "Lizard (days 1-4)", "how": "Hits similar areas to pigeon from a different angle.", "target": "30s per side", "t": "03:54" },
+          { "name": "Side-leg split attempts (days 5-7)", "how": "Replace the lizard with attempts at the split on each leg, going as deep as possible without pain.", "target": "30s per attempt", "t": "04:19" },
+          { "name": "Final long straddle, then middle-split attempts (days 5-7)", "how": "Straddle with toes relaxed for a minute, then attempt the straight middle split only to a comfortable depth.", "target": "1 min straddle", "t": "04:42" },
+          { "name": "Afternoon after-workout block (days 1, 3, 5, 6)", "how": "Done only once warm: a minute of moving around in a deep squat, a light PNF straddle, glute stretch, quad stretch, IT-band foam rolling, about 2 minutes of freestyle stretching, a long straddle, then 1 to 5 minutes lying relaxed on the back.", "target": null, "t": "05:52" }
+        ],
+        "cues": ["stretch to a comfortable discomfort", "relax into the position, do not force it"],
+        "faults": [
+          { "fault": "Expecting to drop into the splits cold on the last day", "why": "flexibility peaks during the session and falls back overnight; day 7 still needed the whole morning routine first", "fix": ["do the full routine before each attempt", "expect more than 7 days if you start less flexible"] },
+          { "fault": "Pushing into sharp pain", "why": "forcing the stretch risks injury", "fix": ["stay at mild discomfort", "go at your own pace"] }
+        ],
+        "muscles": ["hamstrings", "adductors", "glutes", "quads"],
+        "exercises": [
+          { "name": "PNF straddle", "dose": "hold about 10s, very light flex about 7s, relax and sink deeper, 3 rounds", "purpose": "gain a bit more depth in the straddle; he calls it effective but to be done cautiously" },
+          { "name": "Quad stretch", "dose": "30s", "purpose": "opposing muscle group" },
+          { "name": "IT band foam roll", "dose": "30-60s per side", "purpose": "release lateral hip" }
+        ],
+        "prerequisites": [],
+        "safety": ["only use the PNF trick on the straddle, with very light muscle tension", "never push to sharp pain"],
+        "equipment": ["wall", "floor-mat"]
+      },
+      {
+        "skill": "Front Split",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Side-leg split attempts", "how": "During days 5 to 7 he attempted the split on each leg, holding each try about 30 seconds; by day 7 he reached both sides.", "target": "30s per attempt", "t": "04:19" }
+        ],
+        "cues": [],
+        "faults": [],
+        "muscles": ["hamstrings", "hip flexors", "quads"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": ["5 deep breaths, 4 counts in and 4 out", "deep squat movement for about a minute before the afternoon block"],
+    "level_benchmarks": ["He started from decent flexibility and reached both full splits in 7 days; he warns beginners may need longer."],
+    "notes": "Morning session done daily for 7 days; the afternoon block only on days 1, 3, 5 and 6. Treat the seven-day claim as the creator's own result, not a promise."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "e_vPktLDtJo",
+    "url": "https://www.youtube.com/watch?v=e_vPktLDtJo",
+    "title": "How to Learn 5 Awesome Ground Tricks Easily - At Home ASAP",
+    "kind": "tutorial",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Front Headspring",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Smooth front rolls on a soft surface", "how": "Roll straight down the back (soft surface only), kick up with one foot and jump with the other to start the roll.", "target": null, "t": "00:45" },
+          { "name": "Deep squat with feet turned out", "how": "Get a low squat with feet apart and turned slightly out; this lets the pelvis sit low and makes landing forward flips easier.", "target": null, "t": "01:08" },
+          { "name": "Roll over a barrier into a sit, then into a deep squat", "how": "Start the roll in front of a low barrier so you swoop over it, first landing seated, then landing in the squat.", "target": null, "t": "01:52" },
+          { "name": "Soft head placement and kip at the top", "how": "Place the head lightly using arm strength, keep weight on the shoulders and tension in the arms, then kick and push through the shoulders to throw over the barrier with an arch.", "target": null, "t": "02:36" },
+          { "name": "Take it to the ground starting nearly kneeling", "how": "Begin extremely low, hands firm, head light, kick with one leg and jump with the other, arch over into the squat; reduce the barrier gradually and mind height differences between surfaces.", "target": null, "t": "03:44" }
+        ],
+        "cues": ["go very low and very slow", "never slam or jam the head", "legs apart to land deep"],
+        "faults": [
+          { "fault": "Slamming the head down", "why": "arms not controlling the descent", "fix": ["use shoulder and arm strength to lower the head softly", "extra cushion under the head while learning"] },
+          { "fault": "Cannot land in the squat", "why": "poor hip mobility for a deep squat", "fix": ["warm up hips", "work the deep squat with feet turned out"] }
+        ],
+        "muscles": ["triceps", "front deltoids", "hip flexors", "lower back"],
+        "exercises": [],
+        "prerequisites": ["smooth front roll", "comfortable deep squat"],
+        "safety": ["learn on a mattress or cushions first", "control the head contact, never jam it"],
+        "equipment": ["floor-mat", "box"]
+      },
+      {
+        "skill": "Kip-up",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Roll to upper shoulders, snap the legs", "how": "Sitting on a mattress, roll back to the shoulders and quickly kick the legs out then bring them in, so you feel your back lift; it is the childhood motion.", "target": null, "t": "05:39" },
+          { "name": "Hand placement", "how": "Turn the fingers inward, not straight back, with the hands by the ears; this protects the fingers and gives better push.", "target": null, "t": "06:26" },
+          { "name": "Push with the hands as the legs kip", "how": "A quick, not exaggerated push, with a similar arch to the front deep squat but from the back.", "target": null, "t": "06:50" },
+          { "name": "Barrier of cushions", "how": "Sit on the edge of stacked cushions with legs over the side and kip up from there so the barrier does half the work; then rely more on momentum and abs, and remove the barrier.", "target": null, "t": "07:12" },
+          { "name": "Do it on the ground, landing wide", "how": "Land with legs apart and the pelvis low rather than legs together and high.", "target": null, "t": "08:20" }
+        ],
+        "cues": ["the key is controlling the momentum change", "land low with legs spread"],
+        "faults": [
+          { "fault": "Legs too close together and landing too high", "why": "pelvis cannot get low enough to absorb the arrival", "fix": ["land with legs wider", "develop a deep squat with the pelvis low"] },
+          { "fault": "Fingers thrown straight back", "why": "poor wrist position", "fix": ["turn the fingers inward"] }
+        ],
+        "muscles": ["rectus abdominis", "hip flexors", "triceps", "front deltoids"],
+        "exercises": [],
+        "prerequisites": ["deep squat"],
+        "safety": ["learn on a soft surface"],
+        "equipment": ["floor-mat", "box"]
+      },
+      {
+        "skill": "Backward Roll to Handstand",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Back roll over your stronger arm side", "how": "Roll diagonally from one hip through the back over the stronger shoulder; the arm on that side bends so the forearm lands on the ground, the other hand follows.", "target": null, "t": "09:13" },
+          { "name": "Forearm to hand push-off", "how": "Do not stay on the forearm; push up quickly to the hand and use the other hand to help.", "target": null, "t": "10:01" },
+          { "name": "Kneeling leg kip", "how": "From kneeling with the forearm and hand down, kip the legs up and out (not fully straight) and bring them in, then push through the forearm as you feel the lift.", "target": null, "t": "10:24" },
+          { "name": "Add the kip to the back roll", "how": "Start the kip right when you reach the forearm so the roll and the kip combine; then speed up the roll and the push.", "target": null, "t": "11:10" },
+          { "name": "Adjust momentum, then go to the ground", "how": "If you travel too far forward pull your momentum back, and the reverse; remove the mattress when ready.", "target": null, "t": "11:58" }
+        ],
+        "cues": ["kip with the legs so you do not muscle it all with the shoulders"],
+        "faults": [
+          { "fault": "Going too far forward or too far back at the top", "why": "momentum direction off", "fix": ["shift your momentum the opposite way next attempt"] }
+        ],
+        "muscles": ["front deltoids", "triceps", "rectus abdominis"],
+        "exercises": [],
+        "prerequisites": ["back roll", "handstand balance for holding it"],
+        "safety": ["start on a mattress"],
+        "equipment": ["floor-mat"]
+      }
+    ],
+    "warmup": ["warm up the hips before deep squat landings"],
+    "level_benchmarks": [],
+    "notes": "Also covers the coin drop (side-fall roll over the arm with leg sweep behind, smooth and tight, rug burn on carpet) and a power-move prep he calls the spin up (roll, whip of the legs, roll to the front with an arm ramp); both are breaking moves and not treated as separate skills here."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "_FHgRrGwvLE",
+    "url": "https://www.youtube.com/watch?v=_FHgRrGwvLE",
+    "title": "Learn The Incredible Secret Falling Tricks Now (Very Important) - Teach Yourself Parkour Anywhere",
+    "kind": "tutorial",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Safe Falling",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Shoulder mobility check", "how": "Stand with your back on a wall and slide your hands up the wall to touch above the head and back down, with the back staying on the wall and no pinching.", "target": null, "t": "00:46" },
+          { "name": "Sideways fall to the back, against a wall", "how": "Stand sideways about an arm's length from the wall, hand toward it, and drop onto the wall with a curved path through hand, elbow and upper back, keeping the elbow slightly bent.", "target": null, "t": "01:30" },
+          { "name": "Same fall on the ground or a mattress", "how": "From all fours, roll from hand through arm to upper shoulder and back in one smooth curve; then walk into it, then jump into it, bending the legs slightly to cushion.", "target": null, "t": "03:06" },
+          { "name": "Falling backward over one shoulder", "how": "Drill the arm path against a wall first, then practise jumping back over one shoulder, landing on a slightly bent arm that bends further like a spring, with the other hand guiding the follow-through.", "target": null, "t": "10:18" }
+        ],
+        "cues": ["stay curved like a ball", "never lock the elbow", "do not stop the momentum mid-fall", "cup the ground with turned-in fingers"],
+        "faults": [
+          { "fault": "Slamming elbow or hand into the ground", "why": "linear hard impact rather than a curved one", "fix": ["use a continuous curved path", "practise on a wall, then a mattress"] },
+          { "fault": "Stopping the fall midway", "why": "all the force lands in one spot", "fix": ["keep rolling and follow through with momentum"] },
+          { "fault": "Fingers pointing straight at the ground going backward", "why": "jams the fingers", "fix": ["turn fingers inward and scoop the ground"] }
+        ],
+        "muscles": ["rotator cuff", "triceps", "serratus anterior", "upper traps"],
+        "exercises": [],
+        "prerequisites": ["decent shoulder mobility"],
+        "safety": ["warm up the shoulders, wrists, arms and back", "practise both sides eventually, since falls are unpredictable", "do not knee yourself in the face when tucking legs in"],
+        "equipment": ["wall", "floor-mat"]
+      },
+      {
+        "skill": "Dive Roll",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Low and slow roll", "how": "Pick one shoulder and roll diagonally to the opposite hip; place the hand on the rolling side first, bend that arm, then roll onto the shoulder smoothly.", "target": null, "t": "05:47" },
+          { "name": "Stand and jump into the roll", "how": "Gradually stand taller until you can jump into the roll; it does not need to look pretty, only to be automatic.", "target": null, "t": "06:56" }
+        ],
+        "cues": ["keep it curved", "keep momentum going through the roll"],
+        "faults": [],
+        "muscles": ["triceps", "rotator cuff"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["floor-mat"]
+      }
+    ],
+    "warmup": ["warm up shoulders at minimum, ideally wrists, arms, chest and back"],
+    "level_benchmarks": ["Shoulder mobility check: hands slide up a wall overhead with back flat and no impingement"],
+    "notes": "The same arm-catch idea helps when a side flip or B-twist comes up short. He suggests his momentum-control video for more on following through."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "zvGMibwh9R0",
+    "url": "https://www.youtube.com/watch?v=zvGMibwh9R0",
+    "title": "Learn 5 Easy Parkour Tricks - Inside The House ASAP",
+    "kind": "tutorial",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Dive Roll",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Basic roll from one shoulder to the opposite hip", "how": "Start on a mattress.", "target": null, "t": "04:12" },
+          { "name": "Roll over a ramp-shaped barrier", "how": "Build a small angled ramp and toss the arm out as you jump, keeping the roll smooth.", "target": null, "t": "04:12" },
+          { "name": "Clear a low object", "how": "Remove the ramp part and clear the object, rolling quickly with no pause on any body part; pausing is what causes a big impact.", "target": null, "t": "04:38" }
+        ],
+        "cues": ["smooth and fairly quick", "do not stall on one body part"],
+        "faults": [
+          { "fault": "Pausing during the roll", "why": "concentrates impact", "fix": ["roll quickly and smoothly"] }
+        ],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": ["learn on a mattress"],
+        "equipment": ["floor-mat", "box"]
+      },
+      {
+        "skill": "Wall Spin",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Hand placement drill", "how": "Mattress against the wall with a barrier touching the wall; the lower hand faces down and stays planted, the upper hand sits to the side to guide the turn.", "target": null, "t": "05:23" },
+          { "name": "Jump around the barrier", "how": "Rotate over the planted lower hand, removing the upper hand as you cross it, then add speed and flow.", "target": null, "t": "06:08" },
+          { "name": "Sideways cushion on the wall, then the wall itself", "how": "Use a cushion turned sideways against the wall to get closer to the real position, then move both hands to the wall.", "target": null, "t": "06:29" },
+          { "name": "Move the mattress back", "how": "Start jumping from the ground onto the mattress to build flow, then drop the padding.", "target": null, "t": "06:52" }
+        ],
+        "cues": ["stay low and slow first", "keep the bottom hand firm"],
+        "faults": [],
+        "muscles": ["triceps", "front deltoids"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": ["pad the wall base"],
+        "equipment": ["wall", "floor-mat", "box"]
+      },
+      {
+        "skill": "Side Flip",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Arm up, down, then into a roll on a mattress", "how": "Pick a side, bring that arm up and over into a simple sideways roll.", "target": null, "t": "07:42" },
+          { "name": "Step into the roll over a small barrier", "how": "Step in at an angle (called blocking), which turns horizontal speed into height and rotation.", "target": null, "t": "08:10" },
+          { "name": "Rotate so you almost land over your back", "how": "Rotate until you are nearly over the back as you touch the barrier, then lighten the barrier until you barely use it.", "target": null, "t": "08:34" },
+          { "name": "Attempt on the ground", "how": "Once comfortable and confident, remove the barrier.", "target": null, "t": "08:57" }
+        ],
+        "cues": ["step in on an angle for height", "feel the momentum in the air"],
+        "faults": [],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": ["make sure there is enough clearance"],
+        "equipment": ["floor-mat", "box"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Also shows the Kong vault (tiny barrier, then one hand to squeeze through, then two hands with more speed) and the lazy vault (swing the inner leg through, hand guides over); these are parkour vaults, left out of the skill list on purpose."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "dnwAj_qh2bg",
+    "url": "https://www.youtube.com/watch?v=dnwAj_qh2bg",
+    "title": "Better at Everything / 5 Epic Bodyweight Only Exercises to Become a Weapon",
+    "kind": "tips",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Plank",
+        "path": "calisthenics",
+        "steps": [
+          { "name": "Reach plank", "how": "From a forearm plank lift one arm and the opposite leg at the same time and hold steady with the core; he rates it above a normal plank for teaching force transfer from legs to arms.", "target": null, "t": "00:23" },
+          { "name": "Switch plank variation", "how": "Add movement by bringing the lifted arm's elbow to the lifted knee, then back out, keeping the core stable; do both sides.", "target": null, "t": "01:08" }
+        ],
+        "cues": ["stay steady through the core", "do both sides"],
+        "faults": [],
+        "muscles": ["rectus abdominis", "obliques", "transverse abdominis", "glutes"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      },
+      {
+        "skill": "Hanging Knee Raise",
+        "path": "calisthenics",
+        "steps": [
+          { "name": "Hang and bring the knees up to the elbows", "how": "Hang from a bar or branch, pull the knees up by the elbows, hold, then lower slowly.", "target": null, "t": "01:32" }
+        ],
+        "cues": ["slow release back down"],
+        "faults": [],
+        "muscles": ["rectus abdominis", "hip flexors", "forearms", "lats"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["bar"]
+      },
+      {
+        "skill": "Tuck L-sit",
+        "path": "calisthenics",
+        "steps": [
+          { "name": "Hands beside the hips, push off the floor", "how": "Sit, place palms at the sides and push up with shoulders tucked in; legs can be straight (L-sit) or tucked so the butt is off the ground.", "target": null, "t": "02:41" },
+          { "name": "Hold without sagging", "how": "Squeeze with the abs, press down through the arms and think about squeezing the armpits in; he credits this with better shoulder stability.", "target": null, "t": "03:03" }
+        ],
+        "cues": ["do not sag", "squeeze the armpits in"],
+        "faults": [
+          { "fault": "Sagging between the shoulders", "why": "shoulders not pressing down and tucked", "fix": ["push the floor away and keep shoulders tucked in"] }
+        ],
+        "muscles": ["rectus abdominis", "hip flexors", "triceps", "serratus anterior"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["floor-mat"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Suggested dosing: 3 sets of 10 reps, or 3 sets of 10 with a 10 to 20 second hold for the isometric ones. The other two picks are jump switch lunges (explode up, arms swing up, switch legs, absorb slowly) and sprints, ideally barefoot on safe ground."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "WxEavgk3jr4",
+    "url": "https://www.youtube.com/watch?v=WxEavgk3jr4",
+    "title": "The Secret to Learning Flips, Breakdance, Gymnastics - Good Momentum Control",
+    "kind": "tutorial",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Flip Conditioning",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Back bounce off the bed using only leg swing", "how": "Lying on a soft surface, legs up in the air (not pushing off the bed), swing the legs and stop them sharply so the momentum change lifts the back off the surface. Quick and precise works; slow or sloppy does not.", "target": "10 reps, each bounce higher and snappier", "t": "02:16" },
+          { "name": "Bring the legs back in at the top", "how": "Kick up, feel the body lift, then pull the legs back in; he calls this the missed kip-up basics.", "target": null, "t": "04:31" },
+          { "name": "Basic 360 spins both directions", "how": "Jump, turn and land; tighten the arms in and time the jump with the twist so it feels like a fast, snappy whip (enough that loose sunglasses would fly off).", "target": "5 each way", "t": "06:06" },
+          { "name": "Arm swing jump", "how": "Swing the arms up and stop them sharply so the force lifts the body, keep the core tight, and time the jump with the swing peak for the highest jump.", "target": null, "t": "10:09" },
+          { "name": "Add a tuck without flipping", "how": "Jump with the arm swing, tuck the knees and land under control to show you still control the body after leaving the ground.", "target": null, "t": "13:08" }
+        ],
+        "cues": ["stop the motion sharply to transfer momentum", "tight core, controlled legs", "time the arms with the jump"],
+        "faults": [
+          { "fault": "Floppy, unsnappy flips, flopping sideways or forwards", "why": "poor timing and momentum control through the body", "fix": ["bed bounce drill", "basic 360 spins both ways", "arm-swing jump with a tuck"] },
+          { "fault": "Overthinking the physics", "why": "too much thought slows the instinct", "fix": ["repeat basic spins until timing is automatic"] }
+        ],
+        "muscles": ["rectus abdominis", "hip flexors", "front deltoids", "quads"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": ["do them on a soft surface because you land on it each rep", "do not get too dizzy, rest between spin sets"],
+        "equipment": ["floor-mat"]
+      },
+      {
+        "skill": "Kip-up",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Leg-swing bounce as kip-up groundwork", "how": "The back-bounce drill teaches the snap and leg-return that people try to skip, before worrying about hand position and arch.", "target": null, "t": "04:31" }
+        ],
+        "cues": ["snap and bring the legs back in"],
+        "faults": [],
+        "muscles": ["rectus abdominis", "hip flexors"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["floor-mat"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "He says good momentum control separates clean and sloppy versions of the 360, backflip, side flip and kip-up. The channel offers a backflip program, mentioned only in passing."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "dD593zvlbB0",
+    "url": "https://www.youtube.com/watch?v=dD593zvlbB0",
+    "title": "Learn to 540 Kick Easy - Parkour Inside The House Tutorial",
+    "kind": "tutorial",
+    "relevant": false,
+    "notes": "Tricking kick (540 kick) taught with a pillow barrier; no calisthenics or gymnastics skill."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "MG1LMEx2oQg",
+    "url": "https://www.youtube.com/watch?v=MG1LMEx2oQg",
+    "title": "Learn 5 Crazy Skills Fast Using Pillow Hacks - Gymnastics & Calisthenics In Home",
+    "kind": "tips",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Bridge",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Pre-bridge with feet on stacked pillows", "how": "Stack pillows, stretch the front of the core, then place the feet on the pillows for a deeper arch; the pillows under you also cushion a fall onto the head.", "target": null, "t": "00:22" },
+          { "name": "Work toward the full bridge", "how": "Over time progress to a full bridge with the pillows beneath you for support.", "target": null, "t": "01:11" }
+        ],
+        "cues": ["firm but soft pillows work best"],
+        "faults": [],
+        "muscles": ["lower back", "front deltoids", "hip flexors", "glutes"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": ["pillows under you in case you fall on your head"],
+        "equipment": ["none"]
+      },
+      {
+        "skill": "Back Walkover",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Heel hook off a pillow on a wall", "how": "Put a pillow against a wall and use it as a heel hook so kicking over is easier than from flat ground.", "target": null, "t": "01:39" },
+          { "name": "Remove the pillow and wall", "how": "Practise until comfortable and quick, then do the walkover without them; it is a prerequisite for the back handspring and helps with fear.", "target": null, "t": "02:02" }
+        ],
+        "cues": [],
+        "faults": [],
+        "muscles": ["lower back", "front deltoids", "glutes"],
+        "exercises": [],
+        "prerequisites": ["bridge"],
+        "safety": [],
+        "equipment": ["wall"]
+      },
+      {
+        "skill": "Kip-up",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Squeeze between two firm cushions and rock", "how": "Rock back and forth to pull yourself up to your feet; then add a kick and push down on the cushions with the arms.", "target": null, "t": "02:27" },
+          { "name": "Stack the pillows, hips hanging over the edge", "how": "Kick up to your feet to feel the pelvis come forward.", "target": null, "t": "02:52" },
+          { "name": "Pillow under the back, kick over it", "how": "Combine both feelings, with the pillow guarding against slamming the butt; remove it when confident.", "target": null, "t": "03:14" }
+        ],
+        "cues": [],
+        "faults": [],
+        "muscles": ["rectus abdominis", "hip flexors"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      },
+      {
+        "skill": "Side Flip",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Guide the flip over a pillow barrier", "how": "Flip over pillows, jumping higher each time with the same technique, then take it to the ground without them.", "target": null, "t": "03:37" }
+        ],
+        "cues": [],
+        "faults": [],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": ["pillows protect valuables and the landing"],
+        "equipment": ["none"]
+      },
+      {
+        "skill": "One-arm Push-up",
+        "path": "calisthenics",
+        "steps": [
+          { "name": "Pillow stack so you do a quarter rep", "how": "Remove one pillow at a time so the range grows to half, three-quarter and finally full, building strength and coordination.", "target": null, "t": "04:27" }
+        ],
+        "cues": [],
+        "faults": [],
+        "muscles": ["pecs", "triceps", "front deltoids", "obliques"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      },
+      {
+        "skill": "Tuck Planche",
+        "path": "calisthenics",
+        "steps": [
+          { "name": "Hands on a pillow stack, pull yourself off", "how": "Remove pillows one by one until you can hold the tuck planche with none.", "target": null, "t": "05:19" }
+        ],
+        "cues": [],
+        "faults": [],
+        "muscles": ["front deltoids", "serratus anterior", "wrist flexors"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      },
+      {
+        "skill": "Pistol Squat",
+        "path": "calisthenics",
+        "steps": [
+          { "name": "Sit down onto a pillow stack and rise", "how": "Do half reps onto pillows, then lower the stack gradually as strength and balance improve.", "target": null, "t": "05:42" }
+        ],
+        "cues": [],
+        "faults": [],
+        "muscles": ["quads", "glutes", "calves"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "The shared idea is regressing range with a stack that you thin out; the video is quick and shows few specifics, so treat doses as unspecified."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "RU3L-PIjEi8",
+    "url": "https://www.youtube.com/watch?v=RU3L-PIjEi8",
+    "title": "No Gymnastics Center Flips Practice",
+    "kind": "motivation",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Backflip",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Trampoline 360 into a backflip", "how": "He plans a trampoline progression from a 360 into a backflip, saying the trampoline makes this one of the smoothest ways to do it.", "target": null, "t": "04:21" }
+        ],
+        "cues": ["connect mind and body: focus fully on the task", "practise simple balance poses like tree pose to train focus"],
+        "faults": [
+          { "fault": "Taking long to learn a move", "why": "attention is scattered and the mind wanders", "fix": ["dial in on one movement and feel every part working", "balance on one foot as a focus drill"] }
+        ],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["trampoline"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Mostly a park-session vlog; the useful part is the mindset section near 07:07 on how focus speeds up learning. He also admits his fear on the trampoline. Weak transcript for skill data."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "mU08JEGr43I",
+    "url": "https://www.youtube.com/watch?v=mU08JEGr43I",
+    "title": "Flip Practice While Isolated At Home...",
+    "kind": "other",
+    "relevant": false,
+    "notes": "Daily vlog (grass flips after a leg workout, cooking, shopping); no teachable skill content."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "es-zUm96o6c",
+    "url": "https://www.youtube.com/watch?v=es-zUm96o6c",
+    "title": "If You Can Do this Stretch then You Can Do A Backflip",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Back Walkover",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Pre-bridge stretch from a squat", "how": "Squat with one hand out and fingers pointing in, push the hips up and set the other arm over and back to reach a bridge; the opposite-side leg and arm do the work.", "target": null, "t": "00:00" },
+          { "name": "Kick and swing over from the stretch", "how": "From the pre-bridge, kick the same-side leg and thrust the same-side arm; if going upside down is confusing, walk around on the hands first and then kick toward that shoulder.", "target": null, "t": "00:51" },
+          { "name": "Arm path with fingers turned in", "how": "Arm goes up and around, sideways in front and behind, fingers pointing inward, one continuous drive and kick over.", "target": null, "t": "01:51" },
+          { "name": "Do it from standing", "how": "Enter the pre-bridge from standing, only a second in the position, kick around the side and gradually go more upside down.", "target": null, "t": "02:25" }
+        ],
+        "cues": ["keep following through", "go slow at first"],
+        "faults": [],
+        "muscles": ["lower back", "front deltoids", "glutes"],
+        "exercises": [],
+        "prerequisites": ["pre-bridge stretch"],
+        "safety": [],
+        "equipment": ["floor-mat"]
+      },
+      {
+        "skill": "Back Handspring",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Throw the second hand over as well, feet together", "how": "Increase aggression on the jump, drive both arms over and close the gap between the legs; this gives a first, wobbly handspring.", "target": null, "t": "02:51" }
+        ],
+        "cues": [],
+        "faults": [
+          { "fault": "Handspring still wobbly", "why": "not enough speed and control yet", "fix": ["clean up with more repetitions", "lean farther back as you work the jump"] }
+        ],
+        "muscles": ["front deltoids", "glutes"],
+        "exercises": [],
+        "prerequisites": ["back walkover"],
+        "safety": [],
+        "equipment": ["floor-mat"]
+      },
+      {
+        "skill": "Backflip",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Remove the hands, tuck tight and follow through", "how": "Take the hand-contact away, tuck tightly and keep following through, going low and slow first, then lean back more and work on the jump.", "target": null, "t": "03:14" }
+        ],
+        "cues": ["always follow through", "do not rush", "think positive"],
+        "faults": [
+          { "fault": "Mind clogged with fear", "why": "mental blocks slow learning", "fix": ["take your time", "repeat, but do not get stuck", "positive mindset"] }
+        ],
+        "muscles": ["quads", "glutes", "rectus abdominis"],
+        "exercises": [],
+        "prerequisites": ["back walkover", "back handspring feeling"],
+        "safety": ["attempt at your own risk, with soft landing available"],
+        "equipment": ["floor-mat"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Clickbait three-minute claim; he adds that you should take your time. Short transcript, steps are described loosely."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "ZntmfInqnGA",
+    "url": "https://www.youtube.com/watch?v=ZntmfInqnGA",
+    "title": "Teaching Myself Sketchy Parkour From My Future Tutorial",
+    "kind": "other",
+    "relevant": false,
+    "notes": "Vlog: relearning a palm spin briefly, then building a workbench; no usable instruction."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "Syrd0aAKIdc",
+    "url": "https://www.youtube.com/watch?v=Syrd0aAKIdc",
+    "title": "Getting Higher Flips",
+    "kind": "other",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Double Backflip",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Feel both flips in the air", "how": "He throws it low and back on purpose to learn where he is in both rotations, so he knows when to open.", "target": null, "t": "01:48" }
+        ],
+        "cues": ["the aim is awareness of position through the whole second rotation"],
+        "faults": [
+          { "fault": "Not knowing where you are in the air", "why": "no sense of the two rotations means opening up at the wrong time", "fix": ["repeat the low attempts until you can feel half-way", "get familiar with the single flip first"] }
+        ],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": ["consistent backflip"],
+        "safety": ["he mentions slippery floors as his main fear"],
+        "equipment": ["trampoline"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Mostly a vlog. The one lesson is on recovery: stacking too many hard sessions in a row (trampoline, tricking, gym) left him fatigued, so he plans rest days and alternating tricking, power moves and calisthenics. Weak transcript."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "k3X7tMuQmUw",
+    "url": "https://www.youtube.com/watch?v=k3X7tMuQmUw",
+    "title": "Staying in \"Flip Shape\" During The Winter",
+    "kind": "tips",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Flip Conditioning",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Throw a flip before each power-move set", "how": "Indoors on a hard floor he adds a flip in front of a power-move combo, a lighter way to keep flipping than full tricking passes.", "target": null, "t": "05:13" },
+          { "name": "Short power and flip sessions", "how": "When sore, he cuts the session to around 30 minutes and does calisthenics with form, contractions and mobility instead.", "target": "30 min", "t": "08:51" },
+          { "name": "Maintain neck strength", "how": "He does a head spin about a couple of times a week to keep the neck conditioned.", "target": "about 2x per week", "t": "08:04" }
+        ],
+        "cues": ["focus on form and squeezing muscles in calisthenics days"],
+        "faults": [
+          { "fault": "Fatigue after hard flip days", "why": "stacked training with little recovery", "fix": ["shorter next session", "swap to calisthenics for form and mobility"] }
+        ],
+        "muscles": ["neck"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": ["he trains on a hard floor and says a gym would be better but is inconvenient"],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Vlog-style; the takeaway is to keep flips ticking over in short, low-intensity doses in winter and rest when sore. Not a verified programme."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "gYJ3WXZ-T9I",
+    "url": "https://www.youtube.com/watch?v=gYJ3WXZ-T9I",
+    "title": "Teaching Myself Parkour - 2-Step Wall Flip - in Backyard",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Wall Flip",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Trampoline against the house first", "how": "He learns the two-step version the same way he learned the one-step wall flip: with the trampoline pushed up against the wall for safe practice.", "target": null, "t": "00:22" },
+          { "name": "Move to the ground on soft, dry ground", "how": "He picked ground that was not cement and not wet before trying it for real.", "target": null, "t": "02:46" }
+        ],
+        "cues": [],
+        "faults": [
+          { "fault": "Fear at an unfamiliar spot", "why": "confidence tied to a known location", "fix": ["use the spot where you feel confident"] }
+        ],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": ["one-step wall flip"],
+        "safety": ["soft ground", "avoid wet footing"],
+        "equipment": ["trampoline", "wall"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Mostly a vlog with little technique; the video also covers a joint supplement and a gym session, ignored here. Weak transcript."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "fqf2obtYQa0",
+    "url": "https://www.youtube.com/watch?v=fqf2obtYQa0",
+    "title": "Fall Without Faceplant  - 3 Moves Everybody Should Know",
+    "kind": "tips",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Forward Roll",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Roll both directions, from any angle", "how": "If you can only roll one way, learn it; then practise the opposite way about one in ten reps, and also side and back rolls so you can roll out of any fall.", "target": "about 1 in 10 reps the opposite way", "t": "00:52" }
+        ],
+        "cues": ["you cannot choose the way you fall"],
+        "faults": [
+          { "fault": "Only practising one direction", "why": "the body is trained for one pattern", "fix": ["occasionally roll the other way", "learn side and back rolls"] }
+        ],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": ["start slow and low to the ground"],
+        "equipment": ["floor-mat"]
+      },
+      {
+        "skill": "Squat",
+        "path": "calisthenics",
+        "steps": [
+          { "name": "Deep squat with heels down and joints stacked", "how": "Sink all the way down comfortably with heels flat and knees not buckling inward; the extra range gives a longer path for deceleration and helps avoid injury.", "target": null, "t": "02:02" },
+          { "name": "Harder: sit on the butt and stand with no hands", "how": "From a deep squat sit down, then get back up without hands, playing with momentum to do it.", "target": null, "t": "03:08" }
+        ],
+        "cues": [],
+        "faults": [
+          { "fault": "Cannot get all the way down", "why": "tight calves and hips; knees collapse inward", "fix": ["work on mobility and flexibility", "use his 25-stretch routine"] }
+        ],
+        "muscles": ["quads", "glutes", "calves", "adductors"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      },
+      {
+        "skill": "Cartwheel",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Shift weight from hands to feet in any direction", "how": "It does not need to be pretty; the point is being able to pass the body over the hands when rolling would be unsafe, e.g. glass or debris on the ground.", "target": null, "t": "03:30" }
+        ],
+        "cues": ["start slow and low, do not add full momentum at first"],
+        "faults": [],
+        "muscles": ["front deltoids", "obliques"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": ["start low and slow"],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": ["Can deep squat with heels down and stand from a seated position with no hands (his advanced check)."],
+    "notes": "Framed around surviving trips and shoves in daily life; the three picks are rolls both ways, a deep squat and a cartwheel-style weight shift."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "8uAJu370M-Q",
+    "url": "https://www.youtube.com/watch?v=8uAJu370M-Q",
+    "title": "An \"Easy Flip\" That Has Been So Hard For Me...",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Arabian",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Practise onto a pad first", "how": "He had only ever landed it off a scoot before; this time he used a crash-pad style surface, then moved to grass for the first standing landing on the ground.", "target": null, "t": "01:14" }
+        ],
+        "cues": [],
+        "faults": [
+          { "fault": "Turning too late or too early", "why": "timing of the twist off the jump", "fix": ["repeat standing Arabians on grass until timing settles"] }
+        ],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": ["soft grass or a pad for landings"],
+        "equipment": ["crash-mat"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Mainly a vlog: first standing Arabian landed on grass, then a calisthenics day. Little technique detail. Weak transcript."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "C5sginkUUkk",
+    "url": "https://www.youtube.com/watch?v=C5sginkUUkk",
+    "title": "Way Less Scared on Trampoline After This...",
+    "kind": "other",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Double Backflip",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Install a safety net, then train", "how": "A net around the trampoline gives a calmer, safer feeling, so he feels more confident trying the fear-heavy flips; he adjusted to it in under a minute.", "target": null, "t": "06:36" },
+          { "name": "Land the double low first", "how": "He prefers to do the double back from a low height until he trusts it, and only later add height.", "target": null, "t": "07:28" }
+        ],
+        "cues": ["fear, not jump height, was what held back the move"],
+        "faults": [
+          { "fault": "Stuck at back 1.5 and cannot go over twice", "why": "fear blocking the commit, not lack of height", "fix": ["gain confidence with safety aids", "low-height reps before high"] }
+        ],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": ["back 1.5"],
+        "safety": ["net around the trampoline", "net should not cover the springs"],
+        "equipment": ["trampoline"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Mostly an installation and review of a trampoline safety net; the skill content is the fear discussion. Weak transcript."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "4jnfqBUw6gg",
+    "url": "https://www.youtube.com/watch?v=4jnfqBUw6gg",
+    "title": "Finally The Double Backflip Breakthrough...",
+    "kind": "motivation",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Double Backflip",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Break the fear block with extra protection", "how": "After months stuck at the back 1.5 on the trampoline, he built a padded body suit that supported his back and under his arms, landed the double back in it, then repeated it without the suit.", "target": null, "t": "00:45" },
+          { "name": "Remove the suit and repeat", "how": "He then did the double back without the suit once the fear was gone.", "target": null, "t": "04:49" }
+        ],
+        "cues": ["he found the double back easier to land than the double front or double side, but scarier"],
+        "faults": [
+          { "fault": "Cannot commit to the second rotation", "why": "fear of breaking his neck backward or landing on his head", "fix": ["use a safety aid that removes the fear", "then remove it step by step"] }
+        ],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": ["back 1.5"],
+        "safety": ["improvised gear is no guarantee; he still hurt when landing on his head in the suit"],
+        "equipment": ["trampoline"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "The takeaway is psychological: the block was mental, not strength. Do not copy the homemade suit without proper coaching and equipment."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "722ZLi8uumY",
+    "url": "https://www.youtube.com/watch?v=722ZLi8uumY",
+    "title": "Achieving The Full Splits in One Day",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Middle Split",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Light long holds when cold", "how": "Hold basic positions about 100 seconds each, relaxed, with no hard pushing; this works tendons and joint capsules gently.", "target": "100s per position", "t": "02:23" },
+          { "name": "Stretch repeatedly through the day", "how": "Between training sets, target the groin and hamstrings with seated straddle, butterfly, frog and split attempts.", "target": null, "t": "00:44" },
+          { "name": "PNF in a straddle", "how": "Sit comfortably in the stretch, flex the muscles being stretched for 10 to 20 seconds, relax, then go a bit deeper; also useful with a partner you trust.", "target": "hold ~30s, flex 10-20s", "t": "07:26" },
+          { "name": "Foam roller on the stretched muscle", "how": "Place the roller on the muscle being stretched and hold; it helped get the last centimetre.", "target": null, "t": "13:56" },
+          { "name": "Attempt a few times with breaks", "how": "Rest about a minute between tries, treating it like an exercise because the muscle is strained.", "target": "1 min breaks", "t": "19:35" }
+        ],
+        "cues": ["relax into the stretch", "stay hydrated", "stay careful with PNF"],
+        "faults": [
+          { "fault": "Stretching too fast raises injury risk", "why": "tendons and ligaments are loaded with muscles; he warns against rushing", "fix": ["go slower than he did", "relax rather than force"] },
+          { "fault": "Constant stretching between sets leaves you too relaxed", "why": "stretching mid-workout lowers drive for the next set", "fix": ["only do this if very inflexible"] }
+        ],
+        "muscles": ["hamstrings", "adductors", "hip flexors"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": ["PNF is dangerous if rushed", "control the flex so you do not cramp"],
+        "equipment": ["none"]
+      },
+      {
+        "skill": "Front Split",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Lunge-way split", "how": "The one he found easier at first but neglected; after the day of straddle work it felt about the same, which shows opposing muscles need stretching too.", "target": null, "t": "17:13" }
+        ],
+        "cues": [],
+        "faults": [],
+        "muscles": ["hip flexors", "hamstrings", "quads"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": ["lunges and light movement before PNF"],
+    "level_benchmarks": ["He went from near-splits to touching down in about 5 hours (1:30 to about 6:40), starting from already above-average flexibility."],
+    "notes": "He says explicitly that he would not recommend pushing flexibility this fast. Techniques covered: cold long holds, stretching while warm, PNF, foam roller, and repeated attempts."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "9X-4dGjcIcQ",
+    "url": "https://www.youtube.com/watch?v=9X-4dGjcIcQ",
+    "title": "Full Body Flexibility / 25 of the Best Stretches",
+    "kind": "tips",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Middle Split",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Bound angle (butterfly)", "how": "Feet together, lean forward; hits the groin and lower back.", "target": null, "t": "00:00" },
+          { "name": "Seated straddle", "how": "His favourite; go straight down the middle, arch from side to side, or lean to each leg; stretches hamstrings, groin and lower back.", "target": null, "t": "00:23" },
+          { "name": "Frog", "how": "Hip and groin flexibility, also decompresses the lower back.", "target": null, "t": "03:27" },
+          { "name": "Deep sumo squat", "how": "Sit in the squat, keep the joints stacked and breathe.", "target": null, "t": "03:49" }
+        ],
+        "cues": ["relax and breathe into the stretch"],
+        "faults": [],
+        "muscles": ["adductors", "hamstrings", "lower back"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      },
+      {
+        "skill": "Pike Flexibility",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Seated forward fold (and single-leg version)", "how": "Sit and reach for the back and hamstrings; bend one leg in for a different feel.", "target": null, "t": "01:09" },
+          { "name": "Downward dog", "how": "Heels toward the floor, legs, back and arms straight; hits the hamstrings and lower back.", "target": null, "t": "02:18" }
+        ],
+        "cues": ["relax and breathe even though it is uncomfortable"],
+        "faults": [],
+        "muscles": ["hamstrings", "lower back", "calves"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      },
+      {
+        "skill": "Bridge",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Sphinx first, then the bridge stretch", "how": "Work on the sphinx (hands under shoulders, spine evenly arched) before going into a full bridge stretch; a partial bridge builds front-chain flexibility.", "target": null, "t": "05:01" }
+        ],
+        "cues": [],
+        "faults": [],
+        "muscles": ["lower back", "rectus abdominis", "hip flexors"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      },
+      {
+        "skill": "Shoulder Prehab",
+        "path": "calisthenics",
+        "steps": [
+          { "name": "Arm circles and wrist circles", "how": "Simple warm-ups for the shoulder joint, which he calls one of the weakest, and for the wrists.", "target": null, "t": "07:35" },
+          { "name": "Eagle arms, cross-body and wrist stretches", "how": "Wrap one arm under the other for rear delts and triceps, plus kneeling wrist stretches and a wrist pull-down.", "target": null, "t": "06:19" }
+        ],
+        "cues": [],
+        "faults": [],
+        "muscles": ["rear deltoids", "rotator cuff", "wrist flexors", "triceps"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": ["arm circles", "wrist circles", "cat-cow about 10 reps"],
+    "level_benchmarks": [],
+    "notes": "Also covers pigeon, cross-shin sit, saddle, calf variations, lunge, lizard, lying quad, glute, child's pose, supine twist, neck, bicep and tricep stretches and a back-pull stretch. Holds vary from seconds to minutes depending on goals."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "MaBv9c7fIIE",
+    "url": "https://www.youtube.com/watch?v=MaBv9c7fIIE",
+    "title": "How Jaclyn Landed The Front Flip Her First Try (On Ground)",
+    "kind": "tips",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Front Flip",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Front flips on a trampoline", "how": "Get used to feet going over the head and landing; timing differs on the ground but that comes later. A mattress or couch is the fallback.", "target": null, "t": "00:48" },
+          { "name": "Take a small step into it on the trampoline", "how": "Land a bit lower and spin faster, training you to whip fast for the ground impact.", "target": null, "t": "01:11" },
+          { "name": "Round-off with a front-flip block", "how": "Run up and block as if flipping and throw the arms down hard, but turn it into a rough round-off to learn the whip without committing.", "target": null, "t": "01:33" },
+          { "name": "Short run-up, hop, throw arms down, tuck below the knees", "how": "A long run-up pulled her forward instead of up; she tucks lower and slightly out to the side because she cannot bring the legs high.", "target": null, "t": "02:21" },
+          { "name": "Roll and pop up into a squat", "how": "Mentally prepare for a low landing, since the front flip is forceful and you may land lower than expected.", "target": null, "t": "03:31" }
+        ],
+        "cues": ["whip the arms down", "short run-up", "be ready for a low landing"],
+        "faults": [
+          { "fault": "Long run-up", "why": "moves you forward more than up", "fix": ["short run-up and a hop"] },
+          { "fault": "Landing lower than expected", "why": "front flip impact is forceful for beginners", "fix": ["practise roll to a squat pop-up", "mentally rehearse a low landing"] },
+          { "fault": "Fear of committing", "why": "unfamiliar rotation and impact", "fix": ["trampoline one-step front flips to build confidence"] }
+        ],
+        "muscles": ["quads", "glutes", "rectus abdominis"],
+        "exercises": [],
+        "prerequisites": ["round-off", "front flips on a trampoline"],
+        "safety": ["start on a trampoline or soft surface"],
+        "equipment": ["trampoline", "floor-mat"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Advice from a beginner who landed it first try on the ground; the creator says he finds it harder than a backflip."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "R_7Bh1iwWXE",
+    "url": "https://www.youtube.com/watch?v=R_7Bh1iwWXE",
+    "title": "Learning Parkour - Teaching Myself How to: Wall Spin",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Wall Spin",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Use a slanted surface", "how": "A slanted mattress makes it easier because you can sit into it instead of dropping straight down; move it closer to the wall over attempts.", "target": null, "t": "01:28" },
+          { "name": "Get higher", "how": "Reviewing footage showed he was too low; jumping higher solved it and gave his first landing.", "target": null, "t": "03:19" },
+          { "name": "Move to a real wall", "how": "Try it on an actual wall later, wearing shoes.", "target": null, "t": "09:27" }
+        ],
+        "cues": ["jump higher"],
+        "faults": [
+          { "fault": "Too low to the ground", "why": "not enough jump height for the rotation", "fix": ["jump higher", "use a slanted mattress to ease in"] }
+        ],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["wall", "floor-mat"]
+      },
+      {
+        "skill": "Aerial",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Approach it from the side-flip leg arrangement", "how": "He switched legs: kick the left leg up hard and jump off the right, like a cartwheel; extra speed and focusing on the stretch helped him get around and clean it up.", "target": null, "t": "06:08" }
+        ],
+        "cues": ["kick the front leg up hard", "carry more speed"],
+        "faults": [
+          { "fault": "Sloppy legs", "why": "approaching from the B-kick leg setup", "fix": ["switch legs and use the side-flip approach"] }
+        ],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": ["He estimated roughly 12 minutes (4 minutes of actual attempts) to land his first wall spin."],
+    "notes": "Vlog format; he also splits training into push, pull and legs days. Limited technique detail."
+  }
+]

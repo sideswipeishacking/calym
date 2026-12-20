@@ -1,0 +1,1396 @@
+{
+ "path": "gym",
+ "branch": "ground",
+ "nodes": [
+  {
+   "id": "forward-roll",
+   "name": "Forward roll",
+   "tier": 0,
+   "prereqs": [],
+   "pose": "forward-roll",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "backward-roll",
+   "name": "Backward roll",
+   "tier": 0,
+   "prereqs": [],
+   "pose": "backward-roll",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "safe-falling",
+   "name": "Falling safely",
+   "tier": 1,
+   "prereqs": [],
+   "pose": "backward-roll",
+   "risk": null,
+   "aka": [
+    "Breakfalls"
+   ]
+  },
+  {
+   "id": "bridge",
+   "name": "Bridge",
+   "tier": 1,
+   "prereqs": [],
+   "pose": "bridge",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "handstand-kickup",
+   "name": "Handstand kick-up",
+   "tier": 1,
+   "prereqs": [
+    "forward-roll"
+   ],
+   "pose": "handstand",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "dive-roll",
+   "name": "Dive roll",
+   "tier": 2,
+   "prereqs": [
+    "forward-roll"
+   ],
+   "pose": "forward-roll",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "back-roll-handstand",
+   "name": "Back roll to handstand",
+   "tier": 3,
+   "prereqs": [
+    "backward-roll",
+    "handstand-kickup"
+   ],
+   "pose": "backward-roll",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "macaco",
+   "name": "Macaco",
+   "tier": 3,
+   "prereqs": [
+    "backward-roll",
+    "bridge"
+   ],
+   "pose": "back-walkover",
+   "risk": "medium",
+   "aka": null
+  }
+ ],
+ "evidence": {
+  "forward-roll": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "fqf2obtYQa0",
+     "title": "Fall Without Faceplant  - 3 Moves Everybody Should Know",
+     "kind": "tips"
+    },
+    "notes": "Framed around surviving trips and shoves in daily life; the three picks are rolls both ways, a deep squat and a cartwheel-style weight shift.",
+    "skill": "Forward Roll",
+    "steps": [
+     {
+      "name": "Roll both directions, from any angle",
+      "how": "If you can only roll one way, learn it; then practise the opposite way about one in ten reps, and also side and back rolls so you can roll out of any fall.",
+      "target": "about 1 in 10 reps the opposite way",
+      "t": "00:52"
+     }
+    ],
+    "cues": [
+     "you cannot choose the way you fall"
+    ],
+    "faults": [
+     {
+      "fault": "Only practising one direction",
+      "why": "the body is trained for one pattern",
+      "fix": [
+       "occasionally roll the other way",
+       "learn side and back rolls"
+      ]
+     }
+    ],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "start slow and low to the ground"
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   }
+  ],
+  "backward-roll": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "G18MSEyqvNk",
+     "title": "Learn Awesome Parkour 2-Step Flip Easy - Turn Back Roll into Air Roll off Wall",
+     "kind": "progression"
+    },
+    "notes": "On-screen text only. The final tip suggests doing a 360 first as an aid, which links to the companion video that turns a 360 into the same wall flip.",
+    "skill": "Backward Roll",
+    "steps": [
+     {
+      "name": "Side-biased back roll",
+      "how": "Roll back over one chosen shoulder rather than straight back, keeping the hand of that side out in front and pushing up with it.",
+      "target": null,
+      "t": "00:30"
+     }
+    ],
+    "cues": [
+     "focus on the arm and hand of the side you roll over"
+    ],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "W6SsNs5IyZc",
+     "title": "How to Turn a Backroll into a Cheat Gainer Easy",
+     "kind": "progression"
+    },
+    "notes": "No speech; all steps from on-screen text and frames. Filmed outdoors on snowy ground.",
+    "skill": "Backward Roll",
+    "steps": [
+     {
+      "name": "Backroll over the side",
+      "how": "Squat and roll back over one side as the starting drill for the cheat gainer.",
+      "target": null,
+      "t": "00:34"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   }
+  ],
+  "safe-falling": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "rAVvxdV6Igg",
+     "title": "I Spent 8 Years Learning Enhanced Body Awareness On The Trampoline - A Forgotten Skill",
+     "kind": "tips"
+    },
+    "notes": "Mostly personal-experience talk about benefits (body connection, spatial awareness, falling, dynamic strength, neck and core strength from g-force). Contains a sponsor/affiliate section for a trampoline brand which was ignored. Not a drill-based tutorial, so thin.",
+    "skill": "Safe Falling",
+    "steps": [
+     {
+      "name": "Practise falling on the trampoline",
+      "how": "Intentional and accidental falls on the softer trampoline surface let you repeat falling scenarios without ground impact, which he felt improved his ability to fall elsewhere.",
+      "target": null,
+      "t": "01:58"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "Always follow proper safety precautions on a trampoline"
+    ],
+    "equipment": [
+     "trampoline"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "_FHgRrGwvLE",
+     "title": "Learn The Incredible Secret Falling Tricks Now (Very Important) - Teach Yourself Parkour Anywhere",
+     "kind": "tutorial"
+    },
+    "notes": "The same arm-catch idea helps when a side flip or B-twist comes up short. He suggests his momentum-control video for more on following through.",
+    "skill": "Safe Falling",
+    "steps": [
+     {
+      "name": "Shoulder mobility check",
+      "how": "Stand with your back on a wall and slide your hands up the wall to touch above the head and back down, with the back staying on the wall and no pinching.",
+      "target": null,
+      "t": "00:46"
+     },
+     {
+      "name": "Sideways fall to the back, against a wall",
+      "how": "Stand sideways about an arm's length from the wall, hand toward it, and drop onto the wall with a curved path through hand, elbow and upper back, keeping the elbow slightly bent.",
+      "target": null,
+      "t": "01:30"
+     },
+     {
+      "name": "Same fall on the ground or a mattress",
+      "how": "From all fours, roll from hand through arm to upper shoulder and back in one smooth curve; then walk into it, then jump into it, bending the legs slightly to cushion.",
+      "target": null,
+      "t": "03:06"
+     },
+     {
+      "name": "Falling backward over one shoulder",
+      "how": "Drill the arm path against a wall first, then practise jumping back over one shoulder, landing on a slightly bent arm that bends further like a spring, with the other hand guiding the follow-through.",
+      "target": null,
+      "t": "10:18"
+     }
+    ],
+    "cues": [
+     "stay curved like a ball",
+     "never lock the elbow",
+     "do not stop the momentum mid-fall",
+     "cup the ground with turned-in fingers"
+    ],
+    "faults": [
+     {
+      "fault": "Slamming elbow or hand into the ground",
+      "why": "linear hard impact rather than a curved one",
+      "fix": [
+       "use a continuous curved path",
+       "practise on a wall, then a mattress"
+      ]
+     },
+     {
+      "fault": "Stopping the fall midway",
+      "why": "all the force lands in one spot",
+      "fix": [
+       "keep rolling and follow through with momentum"
+      ]
+     },
+     {
+      "fault": "Fingers pointing straight at the ground going backward",
+      "why": "jams the fingers",
+      "fix": [
+       "turn fingers inward and scoop the ground"
+      ]
+     }
+    ],
+    "muscles": [
+     "rotator cuff",
+     "triceps",
+     "serratus anterior",
+     "upper traps"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "decent shoulder mobility"
+    ],
+    "safety": [
+     "warm up the shoulders, wrists, arms and back",
+     "practise both sides eventually, since falls are unpredictable",
+     "do not knee yourself in the face when tucking legs in"
+    ],
+    "equipment": [
+     "wall",
+     "floor-mat"
+    ]
+   }
+  ],
+  "bridge": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "8Qt9XY2K_yY",
+     "title": "How To Develop Flexibility - FULL BODY STRETCH - Tutorial",
+     "kind": "follow-along"
+    },
+    "notes": "General full-body stretch routine written for breakdancing but usable for tumbling prep: upper body, wrists, hips, quads, glutes, calves, core, then bridge last. Most holds 10-20 s, wide-leg and child pose 20-30 s. Deep kneeling quad lean-back is called not for beginners; the standing quad pull may bother some knees.",
+    "skill": "Bridge",
+    "steps": [
+     {
+      "name": "Prone press-up arch",
+      "how": "Lie face down, push up with the arms, then switch from pointed toes to toes tucked under to move from a front arch into a downward-dog style stretch; this opens the front of the core before a full bridge.",
+      "target": "about 30 s per phase",
+      "t": "12:16"
+     },
+     {
+      "name": "Bridge stretch with feet far from hands",
+      "how": "Palms on the floor with fingers pointing toward the feet, push up into an arch. The farther the hands are from the feet, the easier the arch is, so start wide and walk the hands in as flexibility improves.",
+      "target": "hold about 20 s",
+      "t": "14:37"
+     },
+     {
+      "name": "Roll into a ball afterwards",
+      "how": "After the bridge, curl into a ball and sit up slowly to let the spine settle before standing.",
+      "target": null,
+      "t": "15:00"
+     }
+    ],
+    "cues": [
+     "breathe and do not push into pain",
+     "bridge is a more advanced stretch, beginners may not get it at first"
+    ],
+    "faults": [
+     {
+      "fault": "cannot get into the bridge as a beginner",
+      "why": "limited spine, shoulder and hip flexor flexibility",
+      "fix": [
+       "do the prone press-up arch first",
+       "start with hands far from the feet and shorten the distance gradually"
+      ]
+     }
+    ],
+    "muscles": [
+     "rectus abdominis",
+     "hip flexors",
+     "lower back",
+     "front deltoids"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "fully warmed up"
+    ],
+    "safety": [
+     "warm up 10-15 minutes before stretching",
+     "do not stretch into pain"
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "6sNWhD33YeU",
+     "title": "How to Bridge (stretch) Tutorial and Progression Exercises",
+     "kind": "progression"
+    },
+    "notes": "Bridge flexibility is said to help back handsprings, front handspring arch and backflip fear. Covered mostly as a safe progression order.",
+    "skill": "Bridge",
+    "steps": [
+     {
+      "name": "Prone press-up arch",
+      "how": "Push-up position starting from the ground, push up into a smooth arch and think of a quarter circle across the whole spine, not a sharp bend at the lower back. Alternate with a child-like rest.",
+      "target": "10-20 s holds",
+      "t": "01:57"
+     },
+     {
+      "name": "Hip lift on upper shoulders",
+      "how": "Lie on the back, lift the hips so the body is straight, staying on the upper shoulders. Then slide the arms under for more stretch.",
+      "target": null,
+      "t": "03:53"
+     },
+     {
+      "name": "Hands down, roll onto head",
+      "how": "Place the hands as for a bridge, push up and roll onto the head with the hands taking weight. Use a soft surface. When lowering, tuck the chin.",
+      "target": null,
+      "t": "05:02"
+     },
+     {
+      "name": "Full bridge",
+      "how": "Hands by the ears with fingers toward the feet, push up. Feet farther away makes it easier on flexibility but harder to hold.",
+      "target": null,
+      "t": "06:57"
+     }
+    ],
+    "cues": [
+     "fluid arch with no kink",
+     "chin tucked on the way down"
+    ],
+    "faults": [
+     {
+      "fault": "over-arching the lower back",
+      "why": "bending at the bottom of the spine instead of spreading the arch",
+      "fix": [
+       "loosen the core and think quarter-circle arch",
+       "start with feet wider to reduce arch demand"
+      ]
+     },
+     {
+      "fault": "landing on the head when coming down",
+      "why": "looking back and falling in",
+      "fix": [
+       "tuck the chin when lowering"
+      ]
+     }
+    ],
+    "muscles": [
+     "rectus abdominis",
+     "front deltoids",
+     "hip flexors",
+     "glutes",
+     "lower back"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "warm up before starting"
+    ],
+    "safety": [
+     "soft surface, carpet or mat, not concrete",
+     "warm up first"
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "J8ahVPxZf1E",
+     "title": "How to Bridge ASAP | 3 Simple Steps",
+     "kind": "progression"
+    },
+    "notes": "Total of about five minutes across the steps.",
+    "skill": "Bridge",
+    "steps": [
+     {
+      "name": "Abdominal and hip stretches",
+      "how": "All-fours stretch with arms reaching forward and shoulders pressed out, child pose, then sit on the toes and push the pelvis up; chair-assisted version for those who can't.",
+      "target": "10 seconds each; 10-20 second holds, about 3 times",
+      "t": "00:45"
+     },
+     {
+      "name": "Wrist and arm stretch against a wall",
+      "how": "Place the palm up with fingers on the wall, walk in and turn over the shoulder; or both hands on wall.",
+      "target": "15-20 seconds per arm",
+      "t": "02:25"
+     },
+     {
+      "name": "Head-supported bridge",
+      "how": "Feet out, palms beside head, push the butt up and lift the chest with the head still on the ground.",
+      "target": "About 20 seconds",
+      "t": "03:35"
+     },
+     {
+      "name": "Full bridge",
+      "how": "Press up from the head-supported position.",
+      "target": null,
+      "t": "04:11"
+     }
+    ],
+    "cues": [
+     "Bend evenly through the whole spine",
+     "Press the shoulders open"
+    ],
+    "faults": [
+     {
+      "fault": "Bending in only one spot of the spine",
+      "why": "Stiff elsewhere, especially thoracic",
+      "fix": [
+       "Do abdominal and shoulder stretches first to spread the bend"
+      ]
+     }
+    ],
+    "muscles": [
+     "rectus abdominis",
+     "front deltoids",
+     "hip flexors",
+     "lower back"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "Bending at one point risks compressing vertebrae and nerve openings"
+    ],
+    "equipment": [
+     "chair",
+     "wall"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "Uall-ZtRr7w",
+     "title": "Learn 5 Hard Flexible Stretches Easy - by Combining Simple Stretches",
+     "kind": "progression"
+    },
+    "notes": "Stretch compilation: shoulders, deep squat, bridge, lateral twist (revolved side angle) and splits, each built from easier stretches. Repeated rule: mild stretch only, never sharp pain.",
+    "skill": "Bridge",
+    "steps": [
+     {
+      "name": "Cobra pose on elbows, later on hands",
+      "how": "Open the front of the trunk by lying face down and pressing up, starting on the forearms and moving to straight arms only when comfortable.",
+      "target": null,
+      "t": "05:14"
+     },
+     {
+      "name": "Kneeling quad and hip flexor lean-back",
+      "how": "Kneel with feet straight behind and lean back, first to the hands, later to elbows, and eventually to the upper back as flexibility allows.",
+      "target": null,
+      "t": "05:40"
+     },
+     {
+      "name": "Tabletop hold",
+      "how": "Hands and feet on the floor, belly up, fingers toward the feet; press hips up and hold to stretch the shoulders and wake up core and legs.",
+      "target": null,
+      "t": "06:03"
+     },
+     {
+      "name": "One-sided pre-bridge",
+      "how": "Plant one hand, push the pelvis up into an arch, and slowly sweep the free arm up and back without needing the second hand on the floor yet.",
+      "target": null,
+      "t": "06:24"
+     },
+     {
+      "name": "Full bridge",
+      "how": "Push up from the floor with both hands once the pre-bridge feels easy; aim for an even curve from toes to hands with no sharp bend in one spot.",
+      "target": null,
+      "t": "07:08"
+     }
+    ],
+    "cues": [
+     "no sharp pain, only a mild stretch",
+     "even arch from toes to hands"
+    ],
+    "faults": [
+     {
+      "fault": "bend concentrates in one spot instead of an even arch",
+      "why": "tight hip flexors, quads or shoulders",
+      "fix": [
+       "kneeling quad and hip flexor lean-back",
+       "tabletop hold",
+       "one-sided pre-bridge"
+      ]
+     }
+    ],
+    "muscles": [
+     "hip flexors",
+     "quads",
+     "rectus abdominis",
+     "front deltoids",
+     "lower back"
+    ],
+    "exercises": [
+     {
+      "name": "Pre-bridge (one hand planted)",
+      "dose": null,
+      "purpose": "builds bridge flexibility with less demand than the full bridge; he also uses it in backflip and macaco lessons"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [
+     "stop at sharp pain; stretch should feel mild"
+    ],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "MG1LMEx2oQg",
+     "title": "Learn 5 Crazy Skills Fast Using Pillow Hacks - Gymnastics & Calisthenics In Home",
+     "kind": "tips"
+    },
+    "notes": "The shared idea is regressing range with a stack that you thin out; the video is quick and shows few specifics, so treat doses as unspecified.",
+    "skill": "Bridge",
+    "steps": [
+     {
+      "name": "Pre-bridge with feet on stacked pillows",
+      "how": "Stack pillows, stretch the front of the core, then place the feet on the pillows for a deeper arch; the pillows under you also cushion a fall onto the head.",
+      "target": null,
+      "t": "00:22"
+     },
+     {
+      "name": "Work toward the full bridge",
+      "how": "Over time progress to a full bridge with the pillows beneath you for support.",
+      "target": null,
+      "t": "01:11"
+     }
+    ],
+    "cues": [
+     "firm but soft pillows work best"
+    ],
+    "faults": [],
+    "muscles": [
+     "lower back",
+     "front deltoids",
+     "hip flexors",
+     "glutes"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "pillows under you in case you fall on your head"
+    ],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "9X-4dGjcIcQ",
+     "title": "Full Body Flexibility / 25 of the Best Stretches",
+     "kind": "tips"
+    },
+    "notes": "Also covers pigeon, cross-shin sit, saddle, calf variations, lunge, lizard, lying quad, glute, child's pose, supine twist, neck, bicep and tricep stretches and a back-pull stretch. Holds vary from seconds to minutes depending on goals.",
+    "skill": "Bridge",
+    "steps": [
+     {
+      "name": "Sphinx first, then the bridge stretch",
+      "how": "Work on the sphinx (hands under shoulders, spine evenly arched) before going into a full bridge stretch; a partial bridge builds front-chain flexibility.",
+      "target": null,
+      "t": "05:01"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "lower back",
+     "rectus abdominis",
+     "hip flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "KZEtHFkXGl0",
+     "title": "Bridge Stretch Help and Bboy Hollowback Exercises - Flexibility Help",
+     "kind": "progression"
+    },
+    "notes": "Aimed at breakdance hollowbacks. He also shows hollowback drills (put the weight on the hands, feet on a chair, hops, one leg at a time) and advises mastering the bridge before them; those are bboy-specific and not recorded as a skill.",
+    "skill": "Bridge",
+    "steps": [
+     {
+      "name": "Prone abdominal stretch",
+      "how": "Lie face down and press up, stretching abs and arms. You may go onto the toes. Also stretch the opposite direction to avoid imbalance. Hold each about 20 s.",
+      "target": "about 20 s",
+      "t": "00:23"
+     },
+     {
+      "name": "Shoulder and arm opening",
+      "how": "Do simple arm flies after warming up, or hold a wall stretch with the palms on the wall behind you and lean back, stepping a leg back if you feel you will fall.",
+      "target": null,
+      "t": "01:36"
+     },
+     {
+      "name": "Bridge stretch from the floor",
+      "how": "Feet on the floor, fingers pointing toward the feet and palms by the head. Push the pelvis up and roll back onto the head first rather than throwing yourself up, putting pressure through the palms. Push up when ready and hold.",
+      "target": "about 20 s",
+      "t": "02:23"
+     }
+    ],
+    "cues": [
+     "roll back onto the head slowly",
+     "tuck the chin if you are afraid of the neck",
+     "do not need to fully extend the first time"
+    ],
+    "faults": [
+     {
+      "fault": "neck strain or fear of collapsing on the way up",
+      "why": "arms give out or the entry is jerky",
+      "fix": [
+       "tuck the chin so a collapse lands on the upper back",
+       "roll up slowly and go step by step"
+      ]
+     },
+     {
+      "fault": "stiff shoulders or abs limiting the bridge",
+      "why": "tight front of the body and shoulders",
+      "fix": [
+       "prone abdominal stretch and the wall stretch",
+       "warm up 5 to 10 minutes before stretching"
+      ]
+     }
+    ],
+    "muscles": [
+     "rectus abdominis",
+     "front deltoids",
+     "hip flexors",
+     "lower back"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "warm up at least 5 to 10 minutes before stretching",
+     "do not stretch cold muscles",
+     "go slowly and take neck precautions"
+    ],
+    "equipment": [
+     "none",
+     "wall",
+     "chair"
+    ]
+   }
+  ],
+  "handstand-kickup": [],
+  "dive-roll": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "_FHgRrGwvLE",
+     "title": "Learn The Incredible Secret Falling Tricks Now (Very Important) - Teach Yourself Parkour Anywhere",
+     "kind": "tutorial"
+    },
+    "notes": "The same arm-catch idea helps when a side flip or B-twist comes up short. He suggests his momentum-control video for more on following through.",
+    "skill": "Dive Roll",
+    "steps": [
+     {
+      "name": "Low and slow roll",
+      "how": "Pick one shoulder and roll diagonally to the opposite hip; place the hand on the rolling side first, bend that arm, then roll onto the shoulder smoothly.",
+      "target": null,
+      "t": "05:47"
+     },
+     {
+      "name": "Stand and jump into the roll",
+      "how": "Gradually stand taller until you can jump into the roll; it does not need to look pretty, only to be automatic.",
+      "target": null,
+      "t": "06:56"
+     }
+    ],
+    "cues": [
+     "keep it curved",
+     "keep momentum going through the roll"
+    ],
+    "faults": [],
+    "muscles": [
+     "triceps",
+     "rotator cuff"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "zvGMibwh9R0",
+     "title": "Learn 5 Easy Parkour Tricks - Inside The House ASAP",
+     "kind": "tutorial"
+    },
+    "notes": "Also shows the Kong vault (tiny barrier, then one hand to squeeze through, then two hands with more speed) and the lazy vault (swing the inner leg through, hand guides over); these are parkour vaults, left out of the skill list on purpose.",
+    "skill": "Dive Roll",
+    "steps": [
+     {
+      "name": "Basic roll from one shoulder to the opposite hip",
+      "how": "Start on a mattress.",
+      "target": null,
+      "t": "04:12"
+     },
+     {
+      "name": "Roll over a ramp-shaped barrier",
+      "how": "Build a small angled ramp and toss the arm out as you jump, keeping the roll smooth.",
+      "target": null,
+      "t": "04:12"
+     },
+     {
+      "name": "Clear a low object",
+      "how": "Remove the ramp part and clear the object, rolling quickly with no pause on any body part; pausing is what causes a big impact.",
+      "target": null,
+      "t": "04:38"
+     }
+    ],
+    "cues": [
+     "smooth and fairly quick",
+     "do not stall on one body part"
+    ],
+    "faults": [
+     {
+      "fault": "Pausing during the roll",
+      "why": "concentrates impact",
+      "fix": [
+       "roll quickly and smoothly"
+      ]
+     }
+    ],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "learn on a mattress"
+    ],
+    "equipment": [
+     "floor-mat",
+     "box"
+    ]
+   }
+  ],
+  "back-roll-handstand": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "giJOqfEU9mU",
+     "title": "How to Rollback To Handstand - Tutorial",
+     "kind": "tutorial"
+    },
+    "notes": "",
+    "skill": "Backward Roll to Handstand",
+    "steps": [
+     {
+      "name": "Hand placement",
+      "how": "Palms forward then tilted slightly backward; hands wider than normal makes it easier.",
+      "target": null,
+      "t": "00:22"
+     },
+     {
+      "name": "Smooth rolling motion",
+      "how": "Arch the back and roll from the butt to the upper shoulder blades like a wheel, rocking back and forth.",
+      "target": null,
+      "t": "00:44"
+     },
+     {
+      "name": "Front roll then backward roll",
+      "how": "Do front rolls first (stronger going down), tucking the chin, then backward rolls with palms landing the same way; roll slightly onto one shoulder to avoid the head.",
+      "target": null,
+      "t": "01:31"
+     },
+     {
+      "name": "Higher rolls and a hip pop",
+      "how": "Roll higher, pushing back toward the feet; build a small hip pop.",
+      "target": null,
+      "t": "02:42"
+     },
+     {
+      "name": "Push harder toward handstand",
+      "how": "Push up with more arm control, falling forward or to the side if you miss.",
+      "target": null,
+      "t": "03:04"
+     },
+     {
+      "name": "Roll down from handstand and back up",
+      "how": "Tuck chin, roll smoothly to the butt with an arch, then match the hip pop to the arm push and straighten into a handstand.",
+      "target": null,
+      "t": "03:51"
+     }
+    ],
+    "cues": [
+     "Sync the hip pop with the arm push",
+     "Lock out and balance, then step out or roll forward"
+    ],
+    "faults": [
+     {
+      "fault": "Can hold a handstand but cannot reach it from a rollback",
+      "why": "Not used to the roll yet",
+      "fix": [
+       "Practice several more reps of the roll up"
+      ]
+     },
+     {
+      "fault": "Head hitting the floor",
+      "why": "Rolling straight over the head",
+      "fix": [
+       "Roll onto a dominant shoulder, chin tucked"
+      ]
+     }
+    ],
+    "muscles": [
+     "triceps",
+     "front deltoids",
+     "rectus abdominis",
+     "hip flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "A decent handstand",
+     "Front roll and backward roll"
+    ],
+    "safety": [
+     "Never arch or crank the neck",
+     "Warm up wrist, back, core"
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "e_vPktLDtJo",
+     "title": "How to Learn 5 Awesome Ground Tricks Easily - At Home ASAP",
+     "kind": "tutorial"
+    },
+    "notes": "Also covers the coin drop (side-fall roll over the arm with leg sweep behind, smooth and tight, rug burn on carpet) and a power-move prep he calls the spin up (roll, whip of the legs, roll to the front with an arm ramp); both are breaking moves and not treated as separate skills here.",
+    "skill": "Backward Roll to Handstand",
+    "steps": [
+     {
+      "name": "Back roll over your stronger arm side",
+      "how": "Roll diagonally from one hip through the back over the stronger shoulder; the arm on that side bends so the forearm lands on the ground, the other hand follows.",
+      "target": null,
+      "t": "09:13"
+     },
+     {
+      "name": "Forearm to hand push-off",
+      "how": "Do not stay on the forearm; push up quickly to the hand and use the other hand to help.",
+      "target": null,
+      "t": "10:01"
+     },
+     {
+      "name": "Kneeling leg kip",
+      "how": "From kneeling with the forearm and hand down, kip the legs up and out (not fully straight) and bring them in, then push through the forearm as you feel the lift.",
+      "target": null,
+      "t": "10:24"
+     },
+     {
+      "name": "Add the kip to the back roll",
+      "how": "Start the kip right when you reach the forearm so the roll and the kip combine; then speed up the roll and the push.",
+      "target": null,
+      "t": "11:10"
+     },
+     {
+      "name": "Adjust momentum, then go to the ground",
+      "how": "If you travel too far forward pull your momentum back, and the reverse; remove the mattress when ready.",
+      "target": null,
+      "t": "11:58"
+     }
+    ],
+    "cues": [
+     "kip with the legs so you do not muscle it all with the shoulders"
+    ],
+    "faults": [
+     {
+      "fault": "Going too far forward or too far back at the top",
+      "why": "momentum direction off",
+      "fix": [
+       "shift your momentum the opposite way next attempt"
+      ]
+     }
+    ],
+    "muscles": [
+     "front deltoids",
+     "triceps",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "back roll",
+     "handstand balance for holding it"
+    ],
+    "safety": [
+     "start on a mattress"
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   }
+  ],
+  "macaco": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "VXmIyh1Rp3U",
+     "title": "How I Would Learn to do A Backflip Now",
+     "kind": "progression"
+    },
+    "notes": "Lucas describes how he would teach himself a backflip with no gym by replacing a spotter with a mattress, a hill and the trampoline edge. The common thread is getting used to going backward before adding full height.",
+    "skill": "Macaco",
+    "steps": [
+     {
+      "name": "Crab-position hip pop",
+      "how": "From a squat with one hand down behind you turned inward (not outward, which twists the wrist), pop the hips up and throw the free arm to swing over to the side.",
+      "target": null,
+      "t": "06:32"
+     },
+     {
+      "name": "Add a small hop and drop the hand",
+      "how": "Gain height with a small jump from the setup, then lighten and finally remove the hand.",
+      "target": null,
+      "t": "10:01"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "obliques",
+     "hip flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "use a soft or sloped surface first"
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "8MBjw1Qc6gY",
+     "title": "The EASIEST Way to Learn The BACKFLIP",
+     "kind": "progression"
+    },
+    "notes": "Momentum approach to backflip without a round-off; hack flip over the side gradually turned backward.",
+    "skill": "Macaco",
+    "steps": [
+     {
+      "name": "Scoot plus macaco combo",
+      "how": "Tie the scoot and the macaco so the first generates momentum and the second sends you over.",
+      "target": null,
+      "t": "03:27"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "obliques"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "IV1egQlYu0A",
+     "title": "25 Ways to Learn How to Backflip!",
+     "kind": "progression"
+    },
+    "notes": "A compilation of over 20 hacks from his other videos. Treat it as a menu of fear-reduction drills.",
+    "skill": "Macaco",
+    "steps": [
+     {
+      "name": "Crab-position hip thrust over the side",
+      "how": "Basically a one-handed cartwheel that looks almost like a back handspring.",
+      "target": null,
+      "t": "01:54"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "ltho8_PzC2U",
+     "title": "Learn How to Backflip in 5 Minutes | ASAP",
+     "kind": "progression"
+    },
+    "notes": "A timed five-minute drill sequence intended to get you toward a backflip, not a full safe-learning plan; it is aggressive for beginners and even he tells you to watch the full tutorial if too fast. Ends with an unrelated intro to a one-arm elbow lever.",
+    "skill": "Macaco",
+    "steps": [
+     {
+      "name": "Macaco",
+      "how": "One-hand over-the-shoulder inverted jump; used for both cheat gainer and backflip.",
+      "target": null,
+      "t": "02:40"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [
+     "bridge stretch"
+    ],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "wGOwD0qu7D0",
+     "title": "How to: Learn Backflip Inside Your House",
+     "kind": "progression"
+    },
+    "notes": "Indoor backflip route via shoulder roll, macaco and hack flip onto a mattress. The sales plug states that his workout program does not teach flips.",
+    "skill": "Macaco",
+    "steps": [
+     {
+      "name": "Mattress macaco",
+      "how": "Rotate the chosen hand inward, turn around it, and kick over with the opposite leg; gradually add jump.",
+      "target": null,
+      "t": "01:29"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "XqP8z_LgS20",
+     "title": "Learn How to Backflip On The Ground - Using a Pool",
+     "kind": "progression"
+    },
+    "notes": "Pool is used to break fear, not to learn technique. Hill substitute follows.",
+    "skill": "Macaco",
+    "steps": [
+     {
+      "name": "Macaco as bridge to backflip",
+      "how": "The ground version of the pool side-fall is the macaco with a hand down; hack flip is the same without hands.",
+      "target": null,
+      "t": "07:38"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "n5fsKpnECms",
+     "title": "How to: One Handed Back-Handspring",
+     "kind": "progression"
+    },
+    "notes": "He learns the one-handed back handspring live; the macaco is his go-to for anything backwards.",
+    "skill": "Macaco",
+    "steps": [
+     {
+      "name": "Crab-walk squat start",
+      "how": "Squat in crab-walk position, dominant hand placed inward, thrust the hips and throw the free arm over; if stuck, do a loose cartwheel and turn away from it.",
+      "target": null,
+      "t": "02:17"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "zjMaK7qwgW8",
+     "title": "Teach Your Friend to Teach YOU how to BACKFLIP! - 10 minutes or less!",
+     "kind": "tutorial"
+    },
+    "notes": "Spotter-based progression through the macaco. His paid 30-day program is mentioned but not detailed.",
+    "skill": "Macaco",
+    "steps": [
+     {
+      "name": "Macaco with hand behind",
+      "how": "Squat, place the hand behind you with fingers inward, thrust hips and kick over.",
+      "target": null,
+      "t": "01:49"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "0fcUI39gnKo",
+     "title": "10 Hacks to Learn The BACKFLIP INSIDE your HOUSE",
+     "kind": "progression"
+    },
+    "notes": "Auto-captions are rough in places; the first two chair hacks are summarized loosely.",
+    "skill": "Macaco",
+    "steps": [],
+    "cues": [
+     "Practicing macaco on a soft elevated mattress allows many more reps"
+    ],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "crash-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "NxJKM5a7mT0",
+     "title": "Get Over Backflip Fear In 5 Minutes | The Macaco",
+     "kind": "progression"
+    },
+    "notes": "Macaco used throughout his lessons as the backward-fear bridge for back handspring and backflip.",
+    "skill": "Macaco",
+    "steps": [
+     {
+      "name": "Hand position and squat",
+      "how": "Choose a side, squat, and place that hand with fingers facing back inward, not outward.",
+      "target": "about 1 minute",
+      "t": "00:23"
+     },
+     {
+      "name": "Jump around the planted hand to the side",
+      "how": "Hand down, jump into the arm and swing around to the side without going upside down yet.",
+      "target": "about 1 minute",
+      "t": "01:32"
+     },
+     {
+      "name": "Add curve and arch",
+      "how": "Throw yourself over to the side with a little more energy.",
+      "target": "about 1 minute",
+      "t": "01:54"
+     },
+     {
+      "name": "Kick the opposite leg over the opposite shoulder",
+      "how": "Kick the leg opposite the planted arm up and over.",
+      "target": "about 1 minute",
+      "t": "02:37"
+     },
+     {
+      "name": "Bring both legs over",
+      "how": "Kick the leg, then bring the second leg over, so the whole lower body passes over the upper body.",
+      "target": "about 1 minute",
+      "t": "03:21"
+     }
+    ],
+    "cues": [
+     "fingers inward"
+    ],
+    "faults": [
+     {
+      "fault": "wrist pain or snapped wrist risk",
+      "why": "hand turned outward so the wrist twists as you go over",
+      "fix": [
+       "point fingers back inward toward you"
+      ]
+     }
+    ],
+    "muscles": [
+     "obliques",
+     "glutes",
+     "front deltoids"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "not required for flips but helpful for backward fear"
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "-MxYY2lC3Q4",
+     "title": "How to: Learn Cheat Gainer Inside the House",
+     "kind": "progression"
+    },
+    "notes": "The cheat gainer is framed as a gateway flip to the backflip and to kicking tricks because it is less scary. Everything is done at home using cushions, with the aim of building comfort inverting before progressing.",
+    "skill": "Macaco",
+    "steps": [
+     {
+      "name": "Macaco shape on the mattress",
+      "how": "Sit into a squat or bridge-like shape, turn the supporting hand inward, kick one leg up and over so the body rotates around the hand and lands facing inward.",
+      "target": null,
+      "t": "02:40"
+     }
+    ],
+    "cues": [
+     "turn the hand inward"
+    ],
+    "faults": [],
+    "muscles": [
+     "obliques",
+     "hip flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "VIfRbg79Elk",
+     "title": "Teach Yourself The BACKFLIP With Snow!",
+     "kind": "progression"
+    },
+    "notes": "Winter-themed way to learn a backflip with piles of snow as a soft landing. The caption has some machine-translation oddities, but the sequence of five snow aids is clear.",
+    "skill": "Macaco",
+    "steps": [
+     {
+      "name": "Snow-assisted macaco",
+      "how": "Build a half-bell shaped pile you can sit on sideways, place one hand on cleared ground, build up momentum and roll over it, falling onto the elbow, to get used to turning fully backward.",
+      "target": null,
+      "t": "00:44"
+     }
+    ],
+    "cues": [
+     "trust the pile"
+    ],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   }
+  ]
+ }
+}

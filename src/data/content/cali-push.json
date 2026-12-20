@@ -1,0 +1,1131 @@
+{
+  "incline-pushup": {
+    "summary": "Push-ups with your hands raised on a wall, rail or bench, or with your knees on the floor, so you press only part of your body weight. This is where you build the chest, shoulder and triceps strength and the straight body line that a floor push-up needs.",
+    "aka": ["Hands-elevated push-up", "Kneeling push-up"],
+    "equipment": ["wall", "chair", "box", "floor-mat"],
+    "muscles": { "primary": ["pecs", "triceps", "front-delts"], "secondary": ["serratus", "abs", "glutes"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "incline-pushup/1",
+        "name": "Wall push-up",
+        "how": "Stand about an arm's length from a wall with your hands on it at shoulder height and shoulder width. Keep one line from heels to head, bend the elbows until your nose nearly touches the wall, then press back to straight arms. Use it to learn the movement and notice which muscles do the work.",
+        "benchmark": { "kind": "reps", "target": 12, "sets": 3, "from": "creator", "note": "clean reps in all three sets before you move on" }
+      },
+      {
+        "id": "incline-pushup/2",
+        "name": "Chest-height incline push-up",
+        "how": "Put your hands on a kitchen counter, high table or fixed rail at about chest height and walk your feet back until your body is a straight slanted line. Lower until your chest touches the edge, then press away.",
+        "benchmark": { "kind": "reps", "target": 12, "sets": 3, "from": "creator" },
+        "pose": "pushup"
+      },
+      {
+        "id": "incline-pushup/3",
+        "name": "Hip-height incline push-up",
+        "how": "Move to a desk, bench or sturdy table at about hip height. Tilt your pelvis back so the abs and glutes switch on, keep the legs straight and together, and touch your chest to the edge on every rep. Film one set from the side to check your line.",
+        "benchmark": { "kind": "reps", "target": 12, "sets": 3, "from": "creator" },
+        "pose": "pushup"
+      },
+      {
+        "id": "incline-pushup/4",
+        "name": "Low incline push-up",
+        "how": "Use a low bench, step or stair at about knee height; a staircase lets you walk down one step at a time. The lower your hands, the more of your weight you press, so only drop a level once the higher one is easy at full range.",
+        "benchmark": { "kind": "reps", "target": 12, "sets": 3, "from": "creator" },
+        "pose": "pushup"
+      },
+      {
+        "id": "incline-pushup/5",
+        "name": "Knee push-up",
+        "how": "Knees on a mat, hands shoulder width and directly below the shoulders, hands turned very slightly in or straight. Keep a straight line from knees to head with the pelvis tucked and abs tight, lower your chest to the floor and press back to straight arms.",
+        "benchmark": { "kind": "reps", "target": 12, "sets": 3, "from": "creator" },
+        "pose": "pushup"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "I've been stuck on knee push-ups for weeks",
+        "cause": "Kneeling drops the load to roughly 60 percent of your weight against about 75 percent in a full push-up, and it changes the body line, so the strength carries over poorly.",
+        "step": "incline-pushup/5",
+        "fixes": [
+          { "name": "Low incline push-up", "dose": "3 sets of 8-10, lower the surface after 3x12", "why": "Keeps the full-body line and lets you add load in small steps." },
+          { "name": "Alternating push-up", "dose": "3x6-8", "why": "You lower as a full push-up and press up from the knees, so the full position gets trained on the way down." }
+        ]
+      },
+      {
+        "problem": "My hips sag and my lower back aches",
+        "cause": "The abs and glutes switch off, so the trunk bends instead of staying rigid; often the core tires before the pushing muscles do.",
+        "step": "incline-pushup/5",
+        "fixes": [
+          { "name": "Pelvic tuck before each set", "dose": "Every rep", "why": "Tilting the pelvis back and squeezing the glutes locks the lower back in line." },
+          { "name": "Plank after your push-up sets", "dose": "2-3 x 20-30 s", "why": "Builds the trunk so it stops being the weak link." },
+          { "name": "Go one surface higher", "dose": "Until 3x12 is clean with no sag", "why": "Less load lets you hold the line and learn it." }
+        ]
+      },
+      {
+        "problem": "My wrists hurt before my chest gets tired",
+        "cause": "The wrists are bent back to their limit and become the bottleneck instead of the chest, shoulders and triceps.",
+        "fixes": [
+          { "name": "Turn the hands slightly out", "dose": "Every set", "why": "Eases the angle at the wrist and helps the elbows track well." },
+          { "name": "Push-ups on fists or handles", "dose": "As needed", "why": "Keeps the wrist straight under load." },
+          { "name": "Wrist circles and palm rocks", "dose": "1-2 min before training", "why": "Prepares the wrists to carry weight." }
+        ]
+      },
+      {
+        "problem": "I count reps that bounce or only go halfway",
+        "cause": "Chasing a number instead of the full range, so the bottom of the movement never gets stronger.",
+        "fixes": [
+          { "name": "Chest-to-edge rule", "dose": "Every rep", "why": "A rep counts only when your chest touches the surface and your arms lock at the top." },
+          { "name": "Slow lowering", "dose": "2-3 s down on every rep", "why": "Removes the bounce and makes each rep honest." }
+        ]
+      },
+      {
+        "problem": "My joints ache even though my muscles feel fine",
+        "cause": "Muscles adapt faster than tendons and joints, so dropping levels too quickly can overload them.",
+        "fixes": [
+          { "name": "Step back one level", "dose": "2-3 weeks", "why": "Gives the joints time to catch up before you lower the surface again." },
+          { "name": "Change one thing at a time", "dose": "Keep each change for 2-3 weeks", "why": "Avoids raising reps, angle and frequency in the same week." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Plank hold", "dose": "3 x 20-30 s", "muscles": ["abs", "deep-core", "glutes"], "why": "Teaches you to hold the straight line you press in." },
+      { "name": "Scapula push-up", "dose": "3x12", "muscles": ["serratus", "rhomboids"], "why": "Trains the shoulder blades to move and stay controlled under load." },
+      { "name": "Shoulder taps", "dose": "3 x 15 taps, on the knees if needed", "muscles": ["abs", "obliques", "deep-core", "front-delts"], "why": "Builds shoulder stability and a trunk that does not twist." },
+      { "name": "Wrist circles and palm rocks", "dose": "1-2 min before every session", "muscles": ["wrist-flexors", "forearms"], "why": "Gets the wrists ready for bearing weight." }
+    ],
+    "cues": [
+      "Hands under the shoulders, fingers spread.",
+      "Tuck the pelvis and squeeze the glutes: one straight plank.",
+      "Chest to the edge, then press to straight arms.",
+      "Elbows go back at about 45 degrees, not out to the sides.",
+      "Lower the surface only when the top of the rep range is easy."
+    ],
+    "safety": [
+      "Use a wall, a fixed rail or a heavy table that cannot slide or tip.",
+      "Warm up first, rest fully between sets and train 2-3 times a week with a rest day between sessions.",
+      "Joint pain, as opposed to muscle burn, means step back a level; get pain that does not settle checked."
+    ],
+    "sources": [
+      { "creator": "yellowdude", "platform": "yt", "id": "LYGQ1OVGAjI", "title": "Can't do push-ups? Start with this", "t": "01:09" },
+      { "creator": "yellowdude", "platform": "yt", "id": "MPqezviyQdo", "title": "You CAN do pushups, my dude (feat. Hybrid Calisthenics)", "t": "02:11" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DbDG7bBuXMw", "title": "Progression from incline push-ups to a first full push-up", "t": "00:00" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DYw-5HbsBCn", "title": "Ladder toward a clapping handstand push-up", "t": "00:03" },
+      { "creator": "yellowdude", "platform": "yt", "id": "iZNm0zr_gc8", "title": "Start with this calisthenics workout. Or don't.", "t": "03:38" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DgrbqEdI4WQ", "title": "One-arm push-up ladder from 20 s plank", "t": "00:00" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DfbyfA3OHmI", "title": "Full-body beginner calisthenics routine", "t": "00:17" },
+      { "creator": "yellowdude", "platform": "yt", "id": "rJ-40de0DyU", "title": "Being wrecked doesn't mean you're getting stronger", "t": "02:34" },
+      { "creator": "yellowdude", "platform": "yt", "id": "IwCyFcL6Tqg", "title": "What you REALLY need for home calisthenics (no bar needed)", "t": "04:00" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Dd4CE-ksmwF", "title": "Beginner foundation exercises for people who feel too weak", "t": "00:15" },
+      { "creator": "yellowdude", "platform": "yt", "id": "goPWjqhK7rk", "title": "I'm fat can I do calisthenics?", "t": "03:32" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "U17gzY7JgmI", "title": "Get Swole Anywhere - 25 Different Ways to Push-Up", "t": "00:45" }
+    ]
+  },
+
+  "pushup": {
+    "summary": "A strict push-up from the floor: one straight line from head to heels, chest to the floor and arms locked at the top. It builds the chest, front shoulders, triceps and a stiff trunk, and every other pushing skill on the tree starts here.",
+    "aka": ["Press-up"],
+    "equipment": ["none"],
+    "muscles": { "primary": ["pecs", "triceps", "front-delts"], "secondary": ["serratus", "abs", "deep-core", "glutes"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "pushup/1",
+        "name": "Alternating push-up",
+        "how": "Start in a full push-up and lower slowly to the floor as one plank. Drop your knees at the bottom, press up from the knees, then straighten the legs at the top for the next rep.",
+        "benchmark": { "kind": "reps", "target": 8, "sets": 3, "from": "calym" },
+        "pose": "pushup"
+      },
+      {
+        "id": "pushup/2",
+        "name": "Negative push-up",
+        "how": "From the top of a full push-up, lower yourself over 3-4 seconds with the elbows tucked until your chest touches the floor. Put your knees down to get back up and reset for the next rep.",
+        "benchmark": { "kind": "reps", "target": 8, "sets": 1, "from": "creator", "note": "3-4 s lowering" },
+        "pose": "pushup"
+      },
+      {
+        "id": "pushup/3",
+        "name": "First full push-ups",
+        "how": "Lower as in the negative, pause for a moment at the bottom with core and glutes squeezed, then push the floor away. Once 8 negatives are solid, test one full rep at the start of each session and build from there.",
+        "benchmark": { "kind": "reps", "target": 6, "sets": 1, "from": "creator" },
+        "pose": "pushup"
+      },
+      {
+        "id": "pushup/4",
+        "name": "Push-up standard",
+        "how": "Feet together, hands under the shoulders, elbows within 45 degrees of your body, chest to the floor and a full lockout on every rep. Ten clean reps is the minimum strength marker; past this point, harder variations such as slow-tempo, diamond, archer, pike or pseudo planche push-ups serve you better than ever-higher rep counts.",
+        "benchmark": { "kind": "reps", "target": 10, "sets": 1, "from": "creator" },
+        "pose": "pushup"
+      },
+      {
+        "id": "pushup/5",
+        "name": "Strict push-up sets",
+        "how": "Do three working sets with the same strict form, resting about 2 minutes between them. End a set as soon as a rep loses its line.",
+        "benchmark": { "kind": "reps", "target": 12, "sets": 3, "from": "creator" },
+        "pose": "pushup"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "I can lower myself but I can't push up from the bottom",
+        "cause": "You are weakest with your chest near the floor and have not built strength in that range yet.",
+        "step": "pushup/3",
+        "fixes": [
+          { "name": "Negative push-up", "dose": "3 x 5, 3-4 s down", "why": "Lowering builds strength in the range you cannot press through yet." },
+          { "name": "Bottom hold", "dose": "3 x 5-10 s, chest a fist off the floor", "why": "Squeezing core and glutes at the hardest point teaches you to stay tight where reps fail." },
+          { "name": "Alternating push-up", "dose": "3x6-8", "why": "Full-body lowering with an easier press keeps the volume up." }
+        ]
+      },
+      {
+        "problem": "My hips sag, or they pike up as I push",
+        "cause": "Core and glutes are not braced, so the body bends in the middle instead of moving as one piece, usually in the last reps.",
+        "step": "pushup/4",
+        "fixes": [
+          { "name": "Pre-tension before the first rep", "dose": "Every set", "why": "Tilt the pelvis back and squeeze glutes, abs, chest and triceps before you lower; it also protects the joints." },
+          { "name": "Plank after push-ups", "dose": "3 x 30-60 s", "why": "Strengthens the trunk so it holds the line to the last rep." },
+          { "name": "Hollow body hold", "dose": "3 x 20-30 s", "why": "Trains the tucked-pelvis brace the push-up needs." }
+        ]
+      },
+      {
+        "problem": "My elbows flare out and my shoulders ache at the bottom",
+        "cause": "Hands pointing inward or set too wide let the elbows drift toward 90 degrees, which jams the front of the shoulder.",
+        "step": "pushup/4",
+        "fixes": [
+          { "name": "Rotate the hands", "dose": "Every set", "why": "Turn the hands parallel or slightly out until the elbows track back at about 45 degrees." },
+          { "name": "Tucked-elbow push-up", "dose": "3 x 8", "why": "Pinning the elbows lets the shoulders travel ahead of the hands, the same pattern later used in handstand push-ups." },
+          { "name": "Hands under the shoulders", "dose": "Every rep", "why": "Too wide loads the shoulder joint; too narrow shifts work to the triceps." }
+        ]
+      },
+      {
+        "problem": "My shoulders shrug up, my neck burns, or my shoulder clicks at the bottom",
+        "cause": "The shoulder blades stay stuck while only the arms move. They should draw together as you lower and spread around the ribs as you press; when the serratus doesn't do that, the upper traps take over and the shoulder can get pinched.",
+        "fixes": [
+          { "name": "Scapular push-up", "dose": "10 slow reps", "why": "With arms locked, pinch the shoulder blades together, then spread them wide around the ribs." },
+          { "name": "Push-up plus", "dose": "2-3 x 10-15 before every pushing session for two weeks", "why": "At the top, push the floor further away with elbows locked; recheck after two weeks for the shrug and click." }
+        ]
+      },
+      {
+        "problem": "My reps stop halfway or don't lock out",
+        "cause": "Chasing a number instead of full range, so the hardest parts of the movement never get trained.",
+        "fixes": [
+          { "name": "Full-range rule", "dose": "Every rep", "why": "Only count reps with the chest on the floor and arms fully straight at the top." },
+          { "name": "Film one set a week", "dose": "Weekly", "why": "You will see sagging and short reps you cannot feel." },
+          { "name": "Six perfect over fifteen sloppy", "dose": "Stop or regress if form breaks before rep 5", "why": "Clean reps teach the right pattern; sloppy ones teach the wrong one." }
+        ]
+      },
+      {
+        "problem": "My push-up numbers stopped going up",
+        "cause": "Repeating the same sets, only adding reps, or going to failure every set, which limits how often you can train.",
+        "fixes": [
+          { "name": "Slow lowering", "dose": "3 x 8-10, 3 s down", "why": "The same reps become much harder without any new equipment." },
+          { "name": "Feet-elevated push-up", "dose": "3 x 8-12, 3 s down and 1 s up", "why": "Raising the feet shifts more weight onto the arms." },
+          { "name": "One change at a time", "dose": "Keep 1-2 reps in reserve; hold each change 2-3 weeks", "why": "Lets you train more often and see what actually works." },
+          { "name": "Add range or load", "dose": "3 x 6-10 deep push-ups with hands on parallettes or blocks, or a light weight vest added in small steps", "why": "Once plain reps stall, letting the chest sink below the hands or adding a little load gives the muscles a harder job without changing the movement." }
+        ]
+      },
+      {
+        "problem": "My shoulders have rounded forward since I started doing lots of push-ups",
+        "cause": "Lots of pushing with little pulling tightens the chest and stops the shoulder blades moving freely.",
+        "fixes": [
+          { "name": "Pull to match", "dose": "About 1 pull rep for every 3 push-up reps", "why": "Rows or pull-ups on push days balance the shoulder." },
+          { "name": "Doorway chest stretch", "dose": "30 s per side, forearm vertical on the frame", "why": "Opens up the tight muscles at the front of the shoulder." },
+          { "name": "Light band rows", "dose": "2 x 15", "why": "Gets the shoulder blades moving backward again." }
+        ]
+      },
+      {
+        "problem": "My wrists hurt on floor push-ups",
+        "cause": "The wrist is bent back hard against the floor.",
+        "fixes": [
+          { "name": "Parallettes or push-up handles", "dose": "Any set", "why": "Gripping a handle keeps the wrist straight and adds range." },
+          { "name": "Wrist warm-up", "dose": "1-2 min before training", "why": "Circles and palm rocks prepare the wrist for load." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Plank hold", "dose": "3 x 30-60 s", "muscles": ["abs", "deep-core", "glutes"], "why": "Holds the head-to-heel line the push-up depends on." },
+      { "name": "Scapular push-up", "dose": "3 x 10 slow", "muscles": ["serratus", "rhomboids"], "why": "Shoulder-blade control for healthy pressing." },
+      { "name": "Push-up plus", "dose": "2-3 x 10-15", "muscles": ["serratus", "pecs"], "why": "Strengthens the serratus so the shoulders stop shrugging." },
+      { "name": "Hollow body hold", "dose": "3 x 30 s", "muscles": ["abs", "deep-core", "hip-flexors"], "why": "Builds the braced, tucked trunk." },
+      { "name": "Body row", "dose": "3 x 7-14", "muscles": ["lats", "rhomboids", "rear-delts", "biceps"], "why": "Balances all the pushing with pulling." },
+      { "name": "Push-ups plus negatives", "dose": "3 rounds: 8 push-ups, then a few slow negatives straight away; about 2-3 min rest", "muscles": ["pecs", "triceps", "front-delts"], "why": "When full reps run out, slow lowering keeps working the range you are still strong in." }
+    ],
+    "cues": [
+      "Feet together, hands under the shoulders, fingers spread.",
+      "Squeeze glutes and abs before you lower: one line from head to heels.",
+      "Elbows back at 45 degrees or less.",
+      "Smooth down, chest to the floor, drive up fast to locked arms.",
+      "Eyes just ahead of the hands, neck long.",
+      "Breathe in on the way down, out as you press."
+    ],
+    "safety": [
+      "A click or pinch at the bottom of the rep means stop the set and work the shoulder-blade drills; get pain that persists checked.",
+      "Match your pushing with pulling, roughly one pull rep for every three push-up reps.",
+      "Change one thing at a time (reps, tempo, angle or load) and keep it for 2-3 weeks; joints adapt slower than muscles."
+    ],
+    "sources": [
+      { "creator": "gravitydefiancex", "platform": "yt", "id": "XyiF6Peg1aE", "title": "The Perfect Push-Up | Do it right!", "t": "00:24" },
+      { "creator": "yellowdude", "platform": "yt", "id": "MPqezviyQdo", "title": "You CAN do pushups, my dude (feat. Hybrid Calisthenics)", "t": "05:10" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Dg63TmKIA67", "title": "Learning the full push-up from a wall push-up", "t": "00:30" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Df6fWfUOFhi", "title": "One-arm push-up progression from knee push-ups (part 3)", "t": "00:13" },
+      { "creator": "yellowdude", "platform": "yt", "id": "yKdMPaTpK9k", "title": "How to unlock your one-arm push-up (Step-by-step guide)", "t": "01:58" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DYZMS8ms_BZ", "title": "Ten push-ups as a minimum strength standard", "t": "00:04" },
+      { "creator": "yellowdude", "platform": "yt", "id": "0tCJWswccwA", "title": "I dare you to hold this for thirty seconds", "t": "01:32" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DZMh7eWMLd0", "title": "Five-move beginner push workout with easier fallbacks", "t": "00:05" },
+      { "creator": "yellowdude", "platform": "yt", "id": "M3SITCZpsnM", "title": "Your push-ups are just ego reps (sorry)", "t": "03:53" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "-62Zz_z56VE", "title": "Get a Bigger Stronger Chest | Fix Your Pushup", "t": "02:55" },
+      { "creator": "yellowdude", "platform": "yt", "id": "po_w9Kvna04", "title": "How not to waste your push-up reps (feat. Red Delta Project)", "t": "01:14" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DaXwakvsccR", "title": "Push-up form check with right and wrong examples", "t": "00:03" },
+      { "creator": "yellowdude", "platform": "yt", "id": "0uiGPnSNXgQ", "title": "Give me 9min, and I'll improve your calisthenics skills by 134%", "t": "02:17" },
+      { "creator": "yellowdude", "platform": "yt", "id": "rJ-40de0DyU", "title": "Being wrecked doesn't mean you're getting stronger", "t": "02:56" },
+      { "creator": "yellowdude", "platform": "yt", "id": "SpcsDT9lwxo", "title": "A lot of push-ups can screw you up", "t": "03:06" },
+      { "creator": "gravitydefiancex", "platform": "yt", "id": "C0cZrMRjmgI", "title": "Why You’re Not Progressing in Calisthenics", "t": "03:21" },
+      { "creator": "gravitydefiancex", "platform": "yt", "id": "KsbF26jOkic", "title": "How To Learn A Handstand Push-Up", "t": "01:11" },
+      { "creator": "yellowdude", "platform": "yt", "id": "BDMvlFpAcmY", "title": "Ditch these 5 weights workout for chest (use bodyweight training instead)", "t": "01:55" },
+      { "creator": "yellowdude", "platform": "yt", "id": "tIcDLLBY160", "title": "Why every calisthenics athlete needs parallettes (and how to use them)", "t": "01:11" },
+      { "creator": "yellowdude", "platform": "yt", "id": "mECzqUIDWfU", "title": "How to do a proper push-up" },
+      { "creator": "yellowdude", "platform": "yt", "id": "Zvi5kkqbHyk", "title": "Calisthenics push-ups - Level 4 - Home workout no equipment", "t": "14:21" },
+      { "creator": "yellowdude", "platform": "yt", "id": "Mn2jfbtDPZk", "title": "Nothing in here will impress anyone but it works! (feat. Cali Move)", "t": "02:14" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DbbGWvvMzJT", "title": "Simple five-exercise bodyweight circuit for beginners", "t": "00:00" },
+      { "creator": "yellowdude", "platform": "yt", "id": "umuC-AVrea8", "title": "These 3 things decide if you stay a beginner forever", "t": "00:45" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "AFLo0Gf2S5w", "title": "5 Ways People Do Push Ups Wrong", "t": "02:01" },
+      { "creator": "yellowdude", "platform": "yt", "id": "Nr2STzh36Xs", "title": "Your muscles are just decorative (sorry)", "t": "06:39" },
+      { "creator": "yellowdude", "platform": "yt", "id": "2IAoy3oqd-s", "title": "How to progressively overload in calisthenics? (with weight vest)", "t": "03:06" },
+      { "creator": "yellowdude", "platform": "yt", "id": "rDXtJFCtrYE", "title": "Calisthenics push-ups - Level 3 - Home workout no equipment", "t": "19:26" },
+      { "creator": "gravitydefiancex", "platform": "yt", "id": "VZaIFhWdwfA", "title": "PUSH UPS From Level 1 To Level 100 (WHAT’S YOUR LEVEL?)", "t": "00:24" }
+    ]
+  },
+
+  "bench-dip": {
+    "summary": "A dip with your hands on a bench or chair behind you and your feet on the floor, so your legs take part of the load. It builds the triceps and front shoulders and teaches the elbows-back dip pattern before you take your feet off the ground on bars.",
+    "aka": ["Triceps dip"],
+    "equipment": ["chair", "box"],
+    "muscles": { "primary": ["triceps", "front-delts"], "secondary": ["pecs", "lower-traps"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "bench-dip/1",
+        "name": "Bent-knee bench dip",
+        "how": "Sit on the edge of a sturdy bench or chair, hands beside your hips with fingers pointing forward, and slide your hips off with knees bent and feet flat. Keep your back straight, lower straight down until your upper arms are about level with the floor, then press back to straight arms.",
+        "benchmark": { "kind": "reps", "target": 12, "sets": 3, "from": "creator", "note": "work in the 8-12 range; move on at 12" },
+        "pose": "dip"
+      },
+      {
+        "id": "bench-dip/2",
+        "name": "Straight-leg bench dip",
+        "how": "Same movement with your legs straight and only the heels on the floor, so your arms carry more of your weight. Keep your back close to the bench all the way down and bend the elbows to about 90 degrees.",
+        "benchmark": { "kind": "reps", "target": 12, "sets": 3, "from": "creator", "note": "work in the 8-12 range; move on at 12" },
+        "pose": "dip"
+      },
+      {
+        "id": "bench-dip/3",
+        "name": "Feet-elevated bench dip",
+        "how": "Rest your heels on a second chair or box at about bench height, the hardest version without added weight. Lower for 2 seconds, pause briefly at the bottom and press to a full lockout.",
+        "benchmark": { "kind": "reps", "target": 12, "sets": 3, "from": "creator", "note": "2 s down, short pause; 8-12 range" },
+        "pose": "dip"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "The front of my shoulder hurts at the bottom",
+        "cause": "You are dipping deeper than your shoulders can handle yet, or letting them roll forward at the bottom.",
+        "fixes": [
+          { "name": "Depth limit", "dose": "Every rep", "why": "Stop when your upper arms are level with the floor until that depth feels easy." },
+          { "name": "Chest up, shoulders back and down", "dose": "Every rep", "why": "Keeps the shoulder in a stable position instead of tipping forward." },
+          { "name": "Bench support shrug", "dose": "3x10", "why": "With straight arms, let your body sink by shrugging, then push the bench away to lift it; this trains the shoulder control dips need." }
+        ]
+      },
+      {
+        "problem": "My hips drift away from the bench",
+        "cause": "You are moving forward instead of straight down, which shifts the load onto the front of the shoulder.",
+        "fixes": [
+          { "name": "Back brushes the bench", "dose": "Every rep", "why": "Keeps the path vertical and the load on the triceps." },
+          { "name": "Hands closer behind the hips", "dose": "Every set", "why": "A narrower, closer setup makes drifting harder." }
+        ]
+      },
+      {
+        "problem": "My legs do most of the work",
+        "cause": "Your weight sits on your feet and you push with the legs to stand back up.",
+        "step": "bench-dip/1",
+        "fixes": [
+          { "name": "Heels only, legs relaxed", "dose": "Every rep", "why": "Leaves the arms to do the pressing." },
+          { "name": "Move to straight legs", "dose": "Once 3x10 bent-knee is easy", "why": "Less leg help means more work for the arms." }
+        ]
+      },
+      {
+        "problem": "My elbows flare out to the sides",
+        "cause": "Hands set too wide or fingers turned outward.",
+        "fixes": [
+          { "name": "Fingers forward, hands shoulder width", "dose": "Every set", "why": "Lets the elbows point straight back." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Bodyweight triceps extension on a table or low bar", "dose": "3 x 8-10", "muscles": ["triceps"], "why": "Isolates the triceps the dip relies on; keep the hips up and the elbows high." },
+      { "name": "Close-grip incline push-up", "dose": "3 x 10", "muscles": ["triceps", "pecs"], "why": "More triceps pressing in a shoulder-friendly position." },
+      { "name": "Straight-arm support hold between two chairs", "dose": "3 x 20 s", "muscles": ["triceps", "lower-traps", "serratus"], "why": "Prepares you for the top position of a bar dip." },
+      { "name": "Plank hold", "dose": "3 x 30 s", "muscles": ["abs", "deep-core"], "why": "Keeps the trunk strong for the harder pushing skills." },
+      { "name": "Weighted bench dip", "dose": "3 x 8-12 with a weight plate or loaded backpack on your lap", "muscles": ["triceps", "front-delts", "pecs"], "why": "Once feet-elevated dips are easy, a little load keeps the triceps progressing." }
+    ],
+    "cues": [
+      "Fingers forward, hands beside your hips.",
+      "Back close to the bench, lower straight down.",
+      "Elbows point straight back.",
+      "Stop when your upper arms are level with the floor, then lock out.",
+      "Breathe in on the way down, out as you press."
+    ],
+    "safety": [
+      "Warm up the shoulders first with arm circles that grow gradually wider.",
+      "Use a bench or chair that cannot slide; push it against a wall.",
+      "Do not dip below upper arms level with the floor until that depth is easy and pain-free.",
+      "Sharp pain at the front of the shoulder means stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "yellowdude", "platform": "yt", "id": "w50KUrESk58", "title": "The heaviest dumbbell you'll ever curl is you", "t": "03:32" },
+      { "creator": "yellowdude", "platform": "yt", "id": "BDMvlFpAcmY", "title": "Ditch these 5 weights workout for chest (use bodyweight training instead)", "t": "04:18" },
+      { "creator": "yellowdude", "platform": "yt", "id": "yKdMPaTpK9k", "title": "How to unlock your one-arm push-up (Step-by-step guide)", "t": "04:42" },
+      { "creator": "yellowdude", "platform": "yt", "id": "5o_JGukWhfM", "title": "Your arms need these 5 exercises" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "Ew6d8pA1IIU", "title": "How To Do Tricep Dips Tutorial - Arm Strength for Flares, Calisthenics, Mass", "t": "02:00" }
+    ]
+  },
+
+  "diamond-pushup": {
+    "summary": "A push-up with your hands together under your chest, thumbs and index fingers forming a diamond. It moves the load toward the triceps and inner chest and gets you used to pressing with the hand near the middle of the body, as in archer and one-arm push-ups.",
+    "aka": ["Triangle push-up"],
+    "equipment": ["none"],
+    "muscles": { "primary": ["triceps", "pecs"], "secondary": ["front-delts", "serratus", "abs"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "diamond-pushup/1",
+        "name": "Close-grip push-up",
+        "how": "Set your hands just inside shoulder width and keep your elbows brushing your ribs all the way down, so your shoulders move slightly ahead of your hands at the bottom.",
+        "benchmark": { "kind": "reps", "target": 10, "sets": 3, "from": "calym" },
+        "pose": "pushup"
+      },
+      {
+        "id": "diamond-pushup/2",
+        "name": "Incline diamond push-up",
+        "how": "Make a diamond with your hands on a bench or sturdy table edge and walk your feet back into a straight line. Lower until your chest touches your hands, elbows tight to your sides.",
+        "benchmark": { "kind": "reps", "target": 10, "sets": 3, "from": "calym" },
+        "pose": "pushup"
+      },
+      {
+        "id": "diamond-pushup/3",
+        "name": "Diamond push-up",
+        "how": "Move to the floor with your hands together under the lower chest and your body in one line. Lower until your chest touches the backs of your hands, then press to a full lockout.",
+        "benchmark": { "kind": "reps", "target": 5, "sets": 1, "from": "creator" },
+        "pose": "pushup"
+      },
+      {
+        "id": "diamond-pushup/4",
+        "name": "Tempo diamond push-up",
+        "how": "Build to ten clean reps, lowering for 2 seconds and pressing up in 1, with the elbows tight and a full lockout every time.",
+        "benchmark": { "kind": "reps", "target": 10, "sets": 1, "from": "creator", "note": "2 s down, 1 s up" },
+        "pose": "pushup"
+      },
+      {
+        "id": "diamond-pushup/5",
+        "name": "Diamond push-up sets",
+        "how": "Once ten tempo reps are clean, build volume: three sets of 15 with the chest touching your hands, elbows tight and a full lockout, resting about 2 minutes between sets.",
+        "benchmark": { "kind": "reps", "target": 15, "sets": 3, "from": "creator", "note": "about 2 min rest between sets" },
+        "pose": "pushup"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My elbows flare out as I go down",
+        "cause": "The hands are too far forward or the elbows are not kept pinned, which takes work off the triceps and strains the shoulders.",
+        "step": "diamond-pushup/3",
+        "fixes": [
+          { "name": "Hands under the lower chest", "dose": "Every rep", "why": "Puts the hands where the elbows can stay tight." },
+          { "name": "Close-grip push-up", "dose": "3x10", "why": "Rebuilds the tight-elbow pattern with a little more room for the hands." }
+        ]
+      },
+      {
+        "problem": "I can't get my chest down to my hands",
+        "cause": "The triceps are still weak in the deepest part of the rep.",
+        "step": "diamond-pushup/3",
+        "fixes": [
+          { "name": "Incline diamond push-up", "dose": "3 x 8-10, full range", "why": "Less load so you can train the bottom you are missing." },
+          { "name": "Pause at the bottom", "dose": "1-2 s on each rep of the incline version", "why": "Builds strength right where you stall." }
+        ]
+      },
+      {
+        "problem": "My wrists or the base of my thumbs hurt",
+        "cause": "Pressing with the hands turned sharply inward strains the wrists and thumbs.",
+        "fixes": [
+          { "name": "Widen the diamond", "dose": "Hands a few centimetres apart", "why": "Eases the twist at the wrist while keeping the triceps loaded." },
+          { "name": "Wrist warm-up", "dose": "1-2 min before training", "why": "Circles and palm rocks prepare the joint." }
+        ]
+      },
+      {
+        "problem": "My elbows ache after diamond sessions",
+        "cause": "Close-grip volume went up faster than the elbow tendons could adapt.",
+        "fixes": [
+          { "name": "Cap the volume", "dose": "2 sets, twice a week", "why": "Enough to progress without overloading the elbows." },
+          { "name": "Drop back one step", "dose": "1-2 weeks", "why": "Lets the tendons settle before you build up again." }
+        ]
+      },
+      {
+        "problem": "I only get half reps once I'm tired",
+        "cause": "Fatigue makes you cut the depth and skip the lockout, so the triceps lose the hardest part of the work.",
+        "fixes": [
+          { "name": "Full-range restart", "dose": "End the set at the first short rep", "why": "Only full reps with tight elbows build the strength you are after." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Diamond and wide push-up superset", "dose": "5 diamond + 5 wide, 3-4 rounds", "muscles": ["triceps", "pecs"], "why": "Builds volume across triceps and chest in one block." },
+      { "name": "Bodyweight triceps extension", "dose": "3 x 8-10", "muscles": ["triceps"], "why": "Isolates the triceps for lockout strength." },
+      { "name": "Bench dip", "dose": "3 x 12", "muscles": ["triceps", "front-delts"], "why": "More triceps pressing at a different angle." },
+      { "name": "Plank hold", "dose": "3 x 30-60 s", "muscles": ["abs", "deep-core"], "why": "Keeps the body line solid on narrow pressing." }
+    ],
+    "cues": [
+      "Thumbs and index fingers touch under the lower chest.",
+      "Elbows brush your ribs and point back.",
+      "Chest to your hands, then lock out fully.",
+      "Two seconds down, one second up.",
+      "One straight line, head neutral."
+    ],
+    "safety": [
+      "Warm up wrists and elbows before narrow pressing.",
+      "If your elbows ache, cut to 2 sets twice a week and widen the hands slightly; get pain that persists checked."
+    ],
+    "sources": [
+      { "creator": "yellowdude", "platform": "yt", "id": "Zvi5kkqbHyk", "title": "Calisthenics push-ups - Level 4 - Home workout no equipment", "t": "09:15" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Dc3VhgrMrso", "title": "Rep-gated progression to a clean one-arm push-up", "t": "00:14" },
+      { "creator": "yellowdude", "platform": "yt", "id": "5o_JGukWhfM", "title": "Your arms need these 5 exercises", "t": "03:21" },
+      { "creator": "yellowdude", "platform": "yt", "id": "MsprzaZZ0Tg", "title": "Calisthenics push-ups Level 5 home workout no equipment", "t": "17:56" },
+      { "creator": "yellowdude", "platform": "yt", "id": "w50KUrESk58", "title": "The heaviest dumbbell you'll ever curl is you", "t": "03:57" },
+      { "creator": "gravitydefiancex", "platform": "yt", "id": "KsbF26jOkic", "title": "How To Learn A Handstand Push-Up", "t": "01:11" },
+      { "creator": "yellowdude", "platform": "yt", "id": "yKdMPaTpK9k", "title": "How to unlock your one-arm push-up (Step-by-step guide)", "t": "03:56" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "5nS74CaNm8M", "title": "How to Get Your First One Handed Pushup | The Best Exercises", "t": "02:21" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DgrbqEdI4WQ", "title": "One-arm push-up ladder from 20 s plank", "t": "00:20" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "U17gzY7JgmI", "title": "Get Swole Anywhere - 25 Different Ways to Push-Up", "t": "01:08" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Dd1dAUrMiJG", "title": "Twelve push-up variations from normal to handstand", "t": "00:05" },
+      { "creator": "yellowdude", "platform": "yt", "id": "rDXtJFCtrYE", "title": "Calisthenics push-ups - Level 3 - Home workout no equipment", "t": "07:18" }
+    ]
+  },
+
+  "dip": {
+    "summary": "Lowering your whole body between parallel bars until your upper arms are at least level with the floor, then pressing back to locked arms. It is a key strength base: the muscle-up needs it, and with added weight it supports planche and handstand push-up work.",
+    "aka": ["Parallel bar dip"],
+    "equipment": ["dip-bars", "chair", "band"],
+    "muscles": { "primary": ["triceps", "pecs", "front-delts"], "secondary": ["lower-traps", "serratus", "abs"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "dip/1",
+        "name": "Support hold",
+        "how": "Jump or step up to straight arms on parallel bars or two sturdy chairs. Push the bars down so your shoulders sit far from your ears, keep the legs still and hold.",
+        "benchmark": { "kind": "hold", "target": 30, "sets": 3, "from": "calym" },
+        "pose": "dip"
+      },
+      {
+        "id": "dip/2",
+        "name": "Negative dip",
+        "how": "From the support, lower yourself over 3-5 seconds, chest leaning slightly forward and elbows travelling back, until your upper arms are about level with the floor. Step or jump back to the top and repeat.",
+        "benchmark": { "kind": "reps", "target": 5, "sets": 3, "from": "calym", "note": "3-5 s down" },
+        "pose": "dip"
+      },
+      {
+        "id": "dip/3",
+        "name": "Assisted dip",
+        "how": "Do full dips with a resistance band looped under your knees, or with your feet lightly on the floor, a box or a chair. Use only as much help as you need to keep each rep slow and full: first both feet, then one foot, then none.",
+        "benchmark": { "kind": "reps", "target": 8, "sets": 3, "from": "creator", "note": "working range is 3-5 sets of 8-12, close to failure" },
+        "pose": "dip"
+      },
+      {
+        "id": "dip/4",
+        "name": "Bodyweight dip",
+        "how": "Full dips with no help: a controlled descent to at least upper arms level with the floor, then a press to a full lockout without kicking. At home, two sturdy chairs side by side can stand in for bars.",
+        "benchmark": { "kind": "reps", "target": 5, "sets": 1, "from": "creator" },
+        "pose": "dip"
+      },
+      {
+        "id": "dip/5",
+        "name": "Dip standard",
+        "how": "Build to ten strict reps in one set. That is the minimum base before muscle-up work; after it, add weight in small steps or move to rings.",
+        "benchmark": { "kind": "reps", "target": 10, "sets": 1, "from": "creator" },
+        "pose": "dip"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "The front of my shoulder hurts at the bottom",
+        "cause": "You are going deeper than your shoulders can control yet, or letting them roll forward and collapse at the bottom.",
+        "step": "dip/2",
+        "fixes": [
+          { "name": "Depth limit", "dose": "Upper arms level with the floor for now", "why": "Lets the shoulder build strength before you add range." },
+          { "name": "Support shrug", "dose": "3x10", "why": "With straight arms, sink between the bars and push back up using only the shoulders; teaches you to keep them down and stable." },
+          { "name": "Negative dip", "dose": "3 x 5, 3-5 s down", "why": "Slow lowering builds control through the range that hurts." }
+        ]
+      },
+      {
+        "problem": "My shoulders shrug up toward my ears",
+        "cause": "The shoulder blades are not pressed down, so you hang on the joint instead of holding with the muscles.",
+        "step": "dip/1",
+        "fixes": [
+          { "name": "Active support hold", "dose": "3 x 20-30 s", "why": "Practise pushing the bars away until the position feels normal." },
+          { "name": "Support shrug", "dose": "3x10", "why": "Strengthens the shoulder pull-down you need at the top of every rep." }
+        ]
+      },
+      {
+        "problem": "I can't press out of the bottom",
+        "cause": "You lack strength in the deep part of the range.",
+        "step": "dip/4",
+        "fixes": [
+          { "name": "Negative dip", "dose": "3 x 5, 3-5 s down", "why": "Builds strength in the range you cannot press through yet." },
+          { "name": "Band-assisted dip", "dose": "3 x 8", "why": "Lets you practise full reps with a little help." }
+        ]
+      },
+      {
+        "problem": "I kick or swing my legs to finish reps",
+        "cause": "Momentum takes over once the arms tire.",
+        "fixes": [
+          { "name": "Cross the ankles, legs still", "dose": "Every rep", "why": "Takes the legs out of the movement." },
+          { "name": "Controlled descent", "dose": "2-3 s down on every rep", "why": "No momentum to bounce out of the bottom." },
+          { "name": "Last clean rep counts", "dose": "End the set at the first kick", "why": "Keeps every counted rep honest." }
+        ]
+      },
+      {
+        "problem": "I added weight and my reps got sloppy",
+        "cause": "The load went up faster than your strength, so partial range, kicking and shrugging crept in.",
+        "fixes": [
+          { "name": "Strict-rep rule", "dose": "Every rep", "why": "Count only full-depth, locked-out reps with still legs, as if a judge were watching." },
+          { "name": "Small load steps", "dose": "+2.5 kg only after 5-8 strict bodyweight reps", "why": "Protects joints and tendons while strength catches up." }
+        ]
+      },
+      {
+        "problem": "My elbows flare wide as I lower",
+        "cause": "The bars are too wide for you, or the elbows drift out to the sides instead of back.",
+        "fixes": [
+          { "name": "Narrower bars", "dose": "About shoulder width", "why": "Makes it easy for the elbows to travel back." },
+          { "name": "Elbows back cue", "dose": "Every rep", "why": "Keeps the load on the triceps and off the front of the shoulder." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Bench dip", "dose": "3 x 12-15", "muscles": ["triceps", "front-delts"], "why": "Builds the same elbow-back pattern with less load." },
+      { "name": "Support shrug", "dose": "3x10", "muscles": ["lower-traps", "serratus", "pecs"], "why": "Shoulder control at the top of the dip." },
+      { "name": "Diamond push-up", "dose": "3 x 8-10", "muscles": ["triceps", "pecs"], "why": "Extra triceps pressing on the floor." },
+      { "name": "Weighted dip (once 10 clean reps are easy)", "dose": "3 x 3-5, start with +2.5 kg", "muscles": ["triceps", "pecs", "front-delts"], "why": "Builds the base for muscle-ups, planche and handstand push-ups; a strong long-term marker is several strict reps with about half your bodyweight added." }
+    ],
+    "cues": [
+      "Push the bars away; shoulders far from your ears.",
+      "Chest slightly forward, elbows travel back.",
+      "Lower under control to upper arms level with the floor.",
+      "Lock the elbows at the top of every rep.",
+      "Legs still, ankles crossed.",
+      "Breathe in on the way down, out as you press."
+    ],
+    "safety": [
+      "Build depth gradually and stop before the front of the shoulder pinches.",
+      "If you use chairs, make sure they are sturdy and cannot tip; skip chair dips if they wobble.",
+      "Add weight in small steps of about 2.5 kg and only with strict form.",
+      "Sharp shoulder pain means stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "yellowdude", "platform": "yt", "id": "J2KfUlg1SJ0", "title": "9 minutes of workout is enough (if you do it right)", "t": "05:48" },
+      { "creator": "gravitydefiancex", "platform": "yt", "id": "tgGAhFAPKkU", "title": "Answering YOUR Questions (About ME and CALISTHENICS)", "t": "10:41" },
+      { "creator": "yellowdude", "platform": "yt", "id": "5o_JGukWhfM", "title": "Your arms need these 5 exercises", "t": "04:11" },
+      { "creator": "yellowdude", "platform": "yt", "id": "w50KUrESk58", "title": "The heaviest dumbbell you'll ever curl is you", "t": "03:32" },
+      { "creator": "yellowdude", "platform": "yt", "id": "IwCyFcL6Tqg", "title": "What you REALLY need for home calisthenics (no bar needed)", "t": "04:20" },
+      { "creator": "gravitydefiancex", "platform": "yt", "id": "GnIS8tnoytM", "title": "The 10 Calisthenics MISTAKES Destroying YOUR Progress", "t": "01:28" },
+      { "creator": "yellowdude", "platform": "yt", "id": "0r9uswEQwlY", "title": "If I wanted to unlock muscle-up in 30 days, I'd train like this" },
+      { "creator": "yellowdude", "platform": "yt", "id": "BDMvlFpAcmY", "title": "Ditch these 5 weights workout for chest (use bodyweight training instead)", "t": "04:18" },
+      { "creator": "yellowdude", "platform": "yt", "id": "Ij1GYWjvoQQ", "title": "Build strong functional arms", "t": "00:22" },
+      { "creator": "yellowdude", "platform": "yt", "id": "Mn2jfbtDPZk", "title": "Nothing in here will impress anyone but it works! (feat. Cali Move)", "t": "02:14" },
+      { "creator": "yellowdude", "platform": "yt", "id": "OHqrzrwO5rM", "title": "Push-ups vs Dips" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Df_kgoyo2F2", "title": "Two weighted exercises for strength: pull-ups and dips" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "Ew6d8pA1IIU", "title": "How To Do Tricep Dips Tutorial - Arm Strength for Flares, Calisthenics, Mass", "t": "05:54" }
+    ]
+  },
+
+  "archer-pushup": {
+    "summary": "A wide push-up where you lower toward one hand while the other arm stays straight out to the side. Most of your weight goes through the bent arm, which builds the single-arm pressing strength and shoulder control the one-arm push-up needs.",
+    "equipment": ["none"],
+    "muscles": { "primary": ["pecs", "triceps", "front-delts"], "secondary": ["obliques", "serratus", "abs"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "archer-pushup/1",
+        "name": "Wide push-up",
+        "how": "Hands well outside shoulder width with the fingers turned outward so the elbows stay in line, chest to the floor and a full lockout. Measure your hand position in palm widths so you set up the same way every time.",
+        "benchmark": { "kind": "reps", "target": 10, "sets": 1, "from": "creator" },
+        "pose": "pushup"
+      },
+      {
+        "id": "archer-pushup/2",
+        "name": "Staggered-hand push-up",
+        "how": "Place one hand forward near your head and the other back by your ribs, then do push-ups. The back hand takes more of the load; switch sides each set.",
+        "benchmark": { "kind": "reps", "target": 8, "sets": 1, "perSide": true, "from": "creator" },
+        "pose": "pushup"
+      },
+      {
+        "id": "archer-pushup/3",
+        "name": "Half archer push-up",
+        "how": "Set up wide and lower toward one hand while the other arm only partly straightens, or use a shorter range. If that is still too hard, do it from the knees.",
+        "benchmark": { "kind": "reps", "target": 4, "sets": 1, "perSide": true, "from": "creator" },
+        "pose": "pushup"
+      },
+      {
+        "id": "archer-pushup/4",
+        "name": "Archer push-up",
+        "how": "Hands wide with the palms turned about 45 degrees out. Bend one elbow and lower your chest toward that hand while the other arm stays fully straight and only steadies you, then press up with the bent arm, 2 seconds down and 1 second up.",
+        "benchmark": { "kind": "reps", "target": 6, "sets": 1, "perSide": true, "from": "creator", "note": "straight arm stays locked" },
+        "pose": "pushup"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My straight arm bends to help",
+        "cause": "Bending it shares the load between two arms again, so the working arm never gets the full training effect.",
+        "step": "archer-pushup/4",
+        "fixes": [
+          { "name": "Locked assisting arm", "dose": "Every rep", "why": "If it has to bend, the step is too hard; go back one step." },
+          { "name": "Half archer push-up", "dose": "4 per side", "why": "A shorter range lets you keep the assisting arm honest." }
+        ]
+      },
+      {
+        "problem": "I can't get my chest near the floor on the bent side",
+        "cause": "Single-arm strength at the bottom is not there yet.",
+        "step": "archer-pushup/3",
+        "fixes": [
+          { "name": "Smaller range or knee archers", "dose": "3 x 3-5 per side", "why": "Reduces the load until the full depth is possible." },
+          { "name": "Archer negative", "dose": "3 x 3 per side, 3 s down, press up on both arms", "why": "Builds strength in the deep position." }
+        ]
+      },
+      {
+        "problem": "My hips twist toward the working side",
+        "cause": "The trunk is not resisting rotation as the weight shifts.",
+        "fixes": [
+          { "name": "Wider feet, glutes squeezed", "dose": "Every rep", "why": "A wider base and a tight body keep the hips square." },
+          { "name": "Shoulder taps", "dose": "3 x 15 taps", "why": "Trains the trunk to stay still while one hand carries more load." },
+          { "name": "Side plank", "dose": "3 x 20-30 s per side", "why": "Strengthens the obliques that stop the twist." }
+        ]
+      },
+      {
+        "problem": "The elbow or wrist of my straight arm hurts",
+        "cause": "With the hand pointing forward, the locked elbow and the wrist are loaded at an awkward sideways angle.",
+        "fixes": [
+          { "name": "Turn the hands out", "dose": "Every set", "why": "Palms about 45 degrees out, or the straight-arm fingers pointing to the side, ease the elbow and wrist." },
+          { "name": "Wrist warm-up", "dose": "1-2 min before training", "why": "Prepares the wrist for the sideways load." }
+        ]
+      },
+      {
+        "problem": "One side is much weaker than the other",
+        "cause": "Most people have a stronger pressing side, and it grows if you always start with it.",
+        "fixes": [
+          { "name": "Weaker side first", "dose": "Every set", "why": "Do the weak side first and match that number on the strong side." },
+          { "name": "Both sides before moving on", "dose": "Each step", "why": "Only advance when both arms hit the target." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Archer and normal push-up superset", "dose": "4 archers per side, then 6 normal push-ups, 3-4 rounds", "muscles": ["pecs", "triceps", "front-delts"], "why": "Builds one-arm volume with a two-arm finisher." },
+      { "name": "Diamond push-up", "dose": "3 x 8", "muscles": ["triceps", "pecs"], "why": "Pressing strength with the hand near the midline." },
+      { "name": "Shoulder taps", "dose": "3 x 15 taps", "muscles": ["abs", "obliques", "deep-core", "front-delts"], "why": "Anti-rotation strength for the weight shift." },
+      { "name": "Side plank", "dose": "3 x 30 s per side", "muscles": ["obliques", "deep-core"], "why": "Keeps the hips level as you shift side to side." }
+    ],
+    "cues": [
+      "Hands wide, palms turned out about 45 degrees.",
+      "Shift your chest toward the bent arm; its elbow stays close to your side.",
+      "Straight arm locked; it only steadies you.",
+      "Hips square to the floor.",
+      "Two seconds down, one up."
+    ],
+    "safety": [
+      "Warm up wrists and elbows, and turn the straight-arm hand outward if it complains.",
+      "Train both sides to the same number before moving on."
+    ],
+    "sources": [
+      { "creator": "yellowdude", "platform": "yt", "id": "Zvi5kkqbHyk", "title": "Calisthenics push-ups - Level 4 - Home workout no equipment", "t": "00:00" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DgrbqEdI4WQ", "title": "One-arm push-up ladder from 20 s plank", "t": "00:23" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Dc3VhgrMrso", "title": "Rep-gated progression to a clean one-arm push-up", "t": "00:20" },
+      { "creator": "yellowdude", "platform": "yt", "id": "yKdMPaTpK9k", "title": "How to unlock your one-arm push-up (Step-by-step guide)", "t": "05:51" },
+      { "creator": "yellowdude", "platform": "yt", "id": "MsprzaZZ0Tg", "title": "Calisthenics push-ups Level 5 home workout no equipment", "t": "04:27" },
+      { "creator": "yellowdude", "platform": "yt", "id": "QTeHQFN1fiE", "title": "Try this at home and tell me you still need a gym", "t": "02:51" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DZCRbUrsPag", "title": "Ladder toward a strict one-arm push-up", "t": "00:19" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Df6fWfUOFhi", "title": "One-arm push-up progression from knee push-ups (part 3)", "t": "00:21" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "-62Zz_z56VE", "title": "Get a Bigger Stronger Chest | Fix Your Pushup", "t": "03:42" },
+      { "creator": "yellowdude", "platform": "yt", "id": "BDMvlFpAcmY", "title": "Ditch these 5 weights workout for chest (use bodyweight training instead)", "t": "03:49" },
+      { "creator": "yellowdude", "platform": "yt", "id": "-4_hLGqfgPs", "title": "5 levels of push-ups", "t": "01:08" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DfbyfA3OHmI", "title": "Full-body beginner calisthenics routine" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Dd1dAUrMiJG", "title": "Twelve push-up variations from normal to handstand", "t": "00:02" }
+    ]
+  },
+
+  "clap-pushup": {
+    "summary": "An explosive push-up that drives your hands off the floor long enough to clap before you land. It builds pressing power and quick, springy arms, and is the base for the behind-the-back clap, superman and 360 push-ups.",
+    "aka": ["Plyometric push-up"],
+    "equipment": ["floor-mat"],
+    "muscles": { "primary": ["pecs", "triceps", "front-delts"], "secondary": ["abs", "serratus", "wrist-flexors"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "clap-pushup/1",
+        "name": "Knee clap push-up",
+        "how": "From the knees, lower smoothly and push the floor away hard enough that your hands leave it. Make a small, quick clap close to your chest and land with soft elbows.",
+        "benchmark": { "kind": "reps", "target": 5, "sets": 3, "from": "calym" },
+        "pose": "pushup"
+      },
+      {
+        "id": "clap-pushup/2",
+        "name": "Explosive push-up",
+        "how": "From your toes, push so hard that your hands leave the floor, catch yourself with bent elbows and sink straight into the next rep. Start with small hops and keep the body in one line.",
+        "benchmark": { "kind": "reps", "target": 6, "sets": 2, "from": "creator", "note": "about 1 s lowering" },
+        "pose": "pushup"
+      },
+      {
+        "id": "clap-pushup/3",
+        "name": "Clap push-up",
+        "how": "Use the same launch and let your hips rise with your chest for more airtime. Clap fast and get the hands back under your shoulders before you land.",
+        "benchmark": { "kind": "reps", "target": 5, "sets": 1, "from": "creator" },
+        "pose": "pushup"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My hands barely leave the floor",
+        "cause": "You press at normal speed, or with the arms alone, so there is no height.",
+        "step": "clap-pushup/2",
+        "fixes": [
+          { "name": "Pre-tension and drive", "dose": "Every rep", "why": "Brace, lower smoothly, then push the floor away as fast as you can." },
+          { "name": "Hips rise with the chest", "dose": "Every rep", "why": "Lifting the hips gives the hands more time in the air." },
+          { "name": "Explosive incline push-up", "dose": "3 x 6 off a bench", "why": "Less load lets you practise speed and height." }
+        ]
+      },
+      {
+        "problem": "I land on straight arms and my wrists or elbows jar",
+        "cause": "You catch yourself with locked elbows, so the impact goes straight into the joints.",
+        "fixes": [
+          { "name": "Soft-elbow landing", "dose": "Every rep", "why": "Land with bent elbows and flow straight into the next rep." },
+          { "name": "Train on a mat", "dose": "Every session", "why": "Takes some sting out of each landing." }
+        ]
+      },
+      {
+        "problem": "I'm scared of landing on my face",
+        "cause": "Not enough airtime yet, and the clap takes too long.",
+        "step": "clap-pushup/3",
+        "fixes": [
+          { "name": "Knee clap push-up", "dose": "3x5", "why": "Lower height and load while you learn the timing." },
+          { "name": "Small clap close to the chest", "dose": "Every rep", "why": "A short hand path gets the hands back in time." }
+        ]
+      },
+      {
+        "problem": "My body folds or my hips sag when I land",
+        "cause": "The trunk relaxes in the air.",
+        "fixes": [
+          { "name": "Brace before every rep", "dose": "Every rep", "why": "A stiff plank lands as one piece." },
+          { "name": "Hollow body hold", "dose": "3 x 20-30 s", "why": "Builds the brace you keep through the flight." }
+        ]
+      },
+      {
+        "problem": "My reps slow down after the first few",
+        "cause": "Power work fades with fatigue, and slow reps stop training power.",
+        "fixes": [
+          { "name": "Low reps, full rest", "dose": "Sets of 3-6 with 1-2 min rest, early in the session", "why": "Keeps every rep fast." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Explosive incline push-up", "dose": "3 x 6", "muscles": ["pecs", "triceps", "front-delts"], "why": "Speed practice with less load." },
+      { "name": "Strict push-up sets", "dose": "3 x 12", "muscles": ["pecs", "triceps", "front-delts"], "why": "Power is built on a solid strength base." },
+      { "name": "Hollow body hold", "dose": "3 x 20-30 s", "muscles": ["abs", "deep-core"], "why": "Keeps the body rigid in the air and on landing." },
+      { "name": "Wrist circles and palm rocks", "dose": "1-2 min before each session", "muscles": ["wrist-flexors", "forearms"], "why": "Prepares the wrists for repeated landings." }
+    ],
+    "cues": [
+      "Brace first, lower smoothly, then push the floor away hard.",
+      "Let your hips rise with your chest.",
+      "Clap fast and close to the chest.",
+      "Hands back under the shoulders, elbows soft on landing.",
+      "Body stays one straight line in the air."
+    ],
+    "safety": [
+      "Practise on a mat or grass, and stay with small hops until your landings are soft.",
+      "Do explosive sets early in the session while you are fresh, and stop when reps slow down.",
+      "Stop if your wrists or elbows hurt on landing."
+    ],
+    "sources": [
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DhABtFEI0hi", "title": "Push-up ladder from wall push-up to triple-clap push-up", "t": "00:13" },
+      { "creator": "yellowdude", "platform": "yt", "id": "Zvi5kkqbHyk", "title": "Calisthenics push-ups - Level 4 - Home workout no equipment", "t": "04:45" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DfEdvDSOlyD", "title": "Triple clap push-up in 15 steps (part 4)", "t": "00:09" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DeoRfqqubaG", "title": "Handstand, elbow lever and behind-the-back clap push-up (part 1)", "t": "00:37" },
+      { "creator": "yellowdude", "platform": "yt", "id": "po_w9Kvna04", "title": "How not to waste your push-up reps (feat. Red Delta Project)", "t": "02:01" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "U17gzY7JgmI", "title": "Get Swole Anywhere - 25 Different Ways to Push-Up", "t": "01:32" },
+      { "creator": "yellowdude", "platform": "yt", "id": "yKdMPaTpK9k", "title": "How to unlock your one-arm push-up (Step-by-step guide)", "t": "05:05" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Dd1dAUrMiJG", "title": "Twelve push-up variations from normal to handstand", "t": "00:08" }
+    ]
+  },
+
+  "one-arm-pushup": {
+    "summary": "A full push-up on one hand: feet wide, chest to the floor and back up to a locked arm. It takes single-arm pressing strength and a trunk that does not twist, and is a common marker of intermediate pushing strength.",
+    "aka": ["One-hand push-up", "Single-arm push-up"],
+    "equipment": ["none", "chair", "wall"],
+    "muscles": { "primary": ["pecs", "triceps", "front-delts"], "secondary": ["obliques", "abs", "deep-core", "serratus", "glutes"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "one-arm-pushup/1",
+        "name": "Incline one-arm push-up",
+        "how": "Put one hand on a stable surface at about chest height, such as a chair back pushed against a wall or a counter, and spread your legs wide. With the hand under your chest and the elbow tucked, lower until your chest nears the hand and press back up.",
+        "benchmark": { "kind": "reps", "target": 10, "sets": 3, "perSide": true, "from": "creator" },
+        "pose": "pushup"
+      },
+      {
+        "id": "one-arm-pushup/2",
+        "name": "Assisted one-arm push-up",
+        "how": "On the floor with your feet wide, put almost all your weight on the working hand and let the other hand rest lightly on its fingertips out to the side, only for balance. Lower with the elbow tucked and press up.",
+        "benchmark": { "kind": "reps", "target": 4, "sets": 1, "perSide": true, "from": "creator" },
+        "pose": "pushup"
+      },
+      {
+        "id": "one-arm-pushup/3",
+        "name": "Wide-stance one-arm push-up",
+        "how": "Take the free hand off the floor and rest it on your lower back. Use a very wide stance and accept a little twist at first, but take the chest close to the floor on every rep.",
+        "benchmark": { "kind": "reps", "target": 4, "sets": 1, "perSide": true, "from": "creator", "note": "a slight tilt is allowed" },
+        "pose": "pushup"
+      },
+      {
+        "id": "one-arm-pushup/4",
+        "name": "Strict one-arm push-up",
+        "how": "Feet only as wide as you need, legs, glutes and core squeezed, working hand under the chest with fingers spread and gripping the floor. Shift your chest over the hand, lower until it nearly touches the floor with the elbow tucked and press back to a locked arm; a slight shoulder tilt is fine but the hips stay level.",
+        "benchmark": { "kind": "reps", "target": 1, "sets": 1, "perSide": true, "from": "creator", "note": "free hand off the floor, both arms" },
+        "pose": "pushup"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "I can only get up with a body wave or a push from my legs",
+        "cause": "One arm is not strong enough yet, so momentum does the work; it looks like a one-arm push-up but it is not one.",
+        "step": "one-arm-pushup/3",
+        "fixes": [
+          { "name": "Eccentric one-arm push-up", "dose": "3 x 10 per side: lower slowly on one arm, push up on two", "why": "Builds one-arm strength through the whole range." },
+          { "name": "Assisted one-arm push-up", "dose": "4 per side, fingertip support only", "why": "Keeps the reps strict while the free hand takes a little load." },
+          { "name": "Shrink the wave", "dose": "A little smaller each session", "why": "Shift more of the push onto the arm until no wave is left." }
+        ]
+      },
+      {
+        "problem": "My hips drop and my lower back arches",
+        "cause": "When the hips sag, the load slides off the arm and you are effectively doing an easier movement.",
+        "fixes": [
+          { "name": "Squeeze legs and glutes", "dose": "Every rep", "why": "A solid body passes force from the floor through to the arm." },
+          { "name": "Go back one rung", "dose": "Until the hips stay in line", "why": "An arching back means the current rung is too hard." },
+          { "name": "Plank hold", "dose": "3 x 60 s", "why": "Builds the whole-body tension this skill needs." }
+        ]
+      },
+      {
+        "problem": "I twist and tip over toward my free side",
+        "cause": "The feet are too narrow and the trunk is not resisting rotation.",
+        "step": "one-arm-pushup/2",
+        "fixes": [
+          { "name": "Wider stance", "dose": "Start very wide and narrow it over weeks", "why": "A wide base keeps you balanced while the strength builds." },
+          { "name": "Grip the floor", "dose": "Every rep", "why": "Spread fingers wide and press them down for a bigger, steadier base." },
+          { "name": "Side plank", "dose": "3 x 30 s per side", "why": "Strengthens the obliques that stop the twist." }
+        ]
+      },
+      {
+        "problem": "My elbow flares and I collapse at the bottom",
+        "cause": "The hand is too far forward or out to the side, and the shoulder is loose.",
+        "step": "one-arm-pushup/4",
+        "fixes": [
+          { "name": "Hand under the chest, elbow to the side", "dose": "Every rep", "why": "Puts the arm where it is strongest." },
+          { "name": "Squeeze the armpit", "dose": "Every rep", "why": "Pulling the arm into the body stabilises the shoulder." },
+          { "name": "Deep push-up on parallettes", "dose": "3 x 6-8", "why": "Builds strength below the usual bottom position." },
+          { "name": "Pillow-stack range build", "dose": "3 x 3-5 per side; take one pillow away when every rep is clean", "why": "A stack under your chest limits the one-arm rep to a quarter of the range; removing pillows one at a time grows it to half, three-quarter and full." }
+        ]
+      },
+      {
+        "problem": "I jumped straight to one-arm training and it stalls",
+        "cause": "Skipping the middle rungs leaves strength and control gaps that show up at the one-arm stage.",
+        "fixes": [
+          { "name": "Hit each rung's number cleanly", "dose": "Before moving on", "why": "Every step builds something the next one needs." },
+          { "name": "Keep the earlier variations", "dose": "1-2 sets of archers or diamonds each session", "why": "Keeps the base strong as you move up." }
+        ]
+      },
+      {
+        "problem": "I can do one side but not the other",
+        "cause": "Your stronger side got more practice or started with more strength.",
+        "fixes": [
+          { "name": "Both sides before moving on", "dose": "Each rung", "why": "Advance only when both arms hit the target." },
+          { "name": "Weaker side first", "dose": "Every session", "why": "Train the weak side while you are fresh." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Slide push-up", "dose": "3 x 10, 90 s rest, every other day", "muscles": ["pecs", "triceps", "front-delts"], "why": "Slide one hand out and back, shifting load onto the other arm; knees down or a slider are fine." },
+      { "name": "Diamond push-up", "dose": "3 x 10", "muscles": ["triceps", "pecs"], "why": "Hands near the centre, like the one-arm hand position." },
+      { "name": "Deep push-up on parallettes", "dose": "3 x 6-8", "muscles": ["pecs", "front-delts", "triceps"], "why": "Strength at the very bottom of the rep." },
+      { "name": "Staggered-hand push-up", "dose": "8 per side", "muscles": ["pecs", "triceps"], "why": "Uneven loading that bridges two arms and one." },
+      { "name": "Side plank", "dose": "3 x 30 s per side", "muscles": ["obliques", "deep-core"], "why": "Anti-rotation strength for staying square." }
+    ],
+    "cues": [
+      "Feet wide, legs and glutes squeezed.",
+      "Working hand under the chest, fingers spread, grip the floor.",
+      "Elbow tucked to your side, armpit squeezed.",
+      "Shift your chest over the hand before you lower.",
+      "A slight shoulder tilt is fine; hips stay level.",
+      "Chest to the floor, press to a locked arm."
+    ],
+    "safety": [
+      "Warm up wrists and shoulders before one-arm work.",
+      "Train both arms equally and keep a rep in reserve on hard singles.",
+      "Sharp shoulder or elbow pain means stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Dc3VhgrMrso", "title": "Rep-gated progression to a clean one-arm push-up", "t": "00:31" },
+      { "creator": "yellowdude", "platform": "yt", "id": "yKdMPaTpK9k", "title": "How to unlock your one-arm push-up (Step-by-step guide)", "t": "07:00" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "5nS74CaNm8M", "title": "How to Get Your First One Handed Pushup | The Best Exercises", "t": "01:11" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DgrbqEdI4WQ", "title": "One-arm push-up ladder from 20 s plank", "t": "00:28" },
+      { "creator": "yellowdude", "platform": "yt", "id": "QTeHQFN1fiE", "title": "Try this at home and tell me you still need a gym", "t": "03:07" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DZCRbUrsPag", "title": "Ladder toward a strict one-arm push-up", "t": "00:41" },
+      { "creator": "yellowdude", "platform": "yt", "id": "MsprzaZZ0Tg", "title": "Calisthenics push-ups Level 5 home workout no equipment", "t": "00:02" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DeOxGsyOthe", "title": "Eight-step visual build toward a clean one-arm push-up", "t": "00:14" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Df6fWfUOFhi", "title": "One-arm push-up progression from knee push-ups (part 3)", "t": "00:34" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DbBBx46Mwcf", "title": "One rep of a one-arm push-up shown from the front", "t": "00:03" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "KYpjEiWRj1s", "title": "Learn to Achieve a One Arm Pushup", "t": "05:37" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "d58wAmEQiwQ", "title": "How to CHEAT at the One Arm Push-up | and Do It Immediately", "t": "00:47" },
+      { "creator": "yellowdude", "platform": "yt", "id": "-4_hLGqfgPs", "title": "5 levels of push-ups", "t": "01:31" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "U17gzY7JgmI", "title": "Get Swole Anywhere - 25 Different Ways to Push-Up", "t": "03:31" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DfOwRsBuAIi", "title": "One-arm push-up from wall push-ups (day 3)", "t": "00:31" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "MG1LMEx2oQg", "title": "Learn 5 Crazy Skills Fast Using Pillow Hacks - Gymnastics & Calisthenics In Home", "t": "04:27" }
+    ]
+  },
+
+  "superman-pushup": {
+    "summary": "Two advanced explosive push-ups: in the superman you launch hands and feet off the floor together and reach your arms forward in the air, and in the 360 you turn your body a full circle between push-ups until it becomes one continuous spin. They build peak pushing power, airtime and body control.",
+    "equipment": ["floor-mat"],
+    "muscles": { "primary": ["pecs", "triceps", "front-delts"], "secondary": ["abs", "deep-core", "obliques", "glutes", "lower-back"] },
+    "risk": "medium",
+    "steps": [
+      {
+        "id": "superman-pushup/1",
+        "name": "360 turn-through",
+        "how": "At the top of a push-up, lift one hand and the same-side leg, swing that leg over your body and place the turning hand down, then bring the other hand over to finish a full turn back to the push-up position. Go slowly and learn the path in both directions.",
+        "benchmark": { "kind": "clean", "target": 3, "sets": 1, "perSide": true, "from": "calym", "note": "each direction" },
+        "pose": "pushup"
+      },
+      {
+        "id": "superman-pushup/2",
+        "name": "Chest-tap push-up",
+        "how": "Explode up from a push-up and tap your chest with both hands before they come back down under your shoulders.",
+        "benchmark": { "kind": "reps", "target": 6, "sets": 1, "from": "creator" },
+        "pose": "pushup"
+      },
+      {
+        "id": "superman-pushup/3",
+        "name": "Hands-to-hips push-up",
+        "how": "Drive higher, letting your hips rise with your chest, and touch your hips with both hands before landing.",
+        "benchmark": { "kind": "reps", "target": 8, "sets": 1, "from": "creator" },
+        "pose": "pushup"
+      },
+      {
+        "id": "superman-pushup/4",
+        "name": "Behind-the-back clap push-up",
+        "how": "Launch high enough to clap behind your back, then get the hands back under the shoulders with soft elbows.",
+        "benchmark": { "kind": "reps", "target": 8, "sets": 1, "from": "creator" },
+        "pose": "pushup"
+      },
+      {
+        "id": "superman-pushup/5",
+        "name": "Full-body explosive push-up",
+        "how": "Push from your arms and toes at the same moment so hands and feet leave the floor together, then land hands first with soft elbows.",
+        "benchmark": { "kind": "reps", "target": 5, "sets": 3, "from": "calym" },
+        "pose": "pushup"
+      },
+      {
+        "id": "superman-pushup/6",
+        "name": "Superman push-up",
+        "how": "From a full-body launch, shoot both arms forward past your head for an instant, then pull them back under your shoulders before you land. Start with a short reach and lengthen it only as your height allows.",
+        "benchmark": { "kind": "clean", "target": 3, "sets": 1, "from": "calym", "note": "on a thick mat" },
+        "pose": "pushup"
+      },
+      {
+        "id": "superman-pushup/7",
+        "name": "360 push-up",
+        "how": "Push off explosively at the top of a push-up and run the turn as one quick, continuous spin back to the push-up position.",
+        "benchmark": { "kind": "clean", "target": 3, "sets": 1, "perSide": true, "from": "calym", "note": "on a mat with clear space around you" },
+        "pose": "pushup"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My feet never leave the floor",
+        "cause": "You push with the arms only; the hips and legs do not take part.",
+        "step": "superman-pushup/5",
+        "fixes": [
+          { "name": "Leg kick drill", "dose": "3 x 5", "why": "From a push-up, kick both feet off the floor while the hands stay down, to learn the leg drive." },
+          { "name": "Hands-to-hips push-up", "dose": "3 x 5", "why": "Teaches you to send the hips up, which brings the feet with them." }
+        ]
+      },
+      {
+        "problem": "I can't get my hands back in time",
+        "cause": "There is not enough height yet, or your hands are slow.",
+        "step": "superman-pushup/6",
+        "fixes": [
+          { "name": "Behind-the-back clap push-up", "dose": "3 x 5", "why": "Trains hand speed and more airtime." },
+          { "name": "Short reach first", "dose": "Every rep", "why": "Only reach as far as you can return from." }
+        ]
+      },
+      {
+        "problem": "I land on my chest or chin",
+        "cause": "The hands return late or you reach too far for the height you have.",
+        "step": "superman-pushup/6",
+        "fixes": [
+          { "name": "Thick mat and a shorter reach", "dose": "Every session", "why": "Lowers the cost of a mistimed rep while you learn." },
+          { "name": "Back to behind-the-back claps", "dose": "Until 8 in a row are clean", "why": "Build the airtime before asking for more." }
+        ]
+      },
+      {
+        "problem": "My lower back aches after superman practice",
+        "cause": "You arch hard in the air or land with the hips sagging.",
+        "fixes": [
+          { "name": "Hollow brace before the launch", "dose": "Every rep", "why": "Keeps the body as one rigid piece through the flight." },
+          { "name": "Hollow body hold", "dose": "3 x 30 s", "why": "Builds the brace you need to land safely." }
+        ]
+      },
+      {
+        "problem": "I lose my position in the 360 and land off to the side",
+        "cause": "The shoulders turn before the hips and legs, so the body twists unevenly.",
+        "step": "superman-pushup/7",
+        "fixes": [
+          { "name": "Slow turn-through", "dose": "3 per side each session", "why": "Rehearses the path until it is automatic." },
+          { "name": "Lead with the hip and leg", "dose": "Every rep", "why": "The hands follow the hips into place, then speed up gradually." }
+        ]
+      },
+      {
+        "problem": "My wrists hurt after explosive sessions",
+        "cause": "Repeated hard landings add up quickly.",
+        "fixes": [
+          { "name": "Cap the volume", "dose": "3-5 low-rep sets, twice a week", "why": "Enough practice without overloading the wrists." },
+          { "name": "Wrist warm-up", "dose": "1-2 min before training", "why": "Prepares the joint for impact." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Clap push-up", "dose": "3 x 5", "muscles": ["pecs", "triceps", "front-delts"], "why": "Keeps the basic power pattern sharp." },
+      { "name": "Hollow body hold", "dose": "3 x 30 s", "muscles": ["abs", "deep-core", "hip-flexors"], "why": "A rigid body in the air and on landing." },
+      { "name": "Side plank", "dose": "3 x 30 s per side", "muscles": ["obliques", "deep-core"], "why": "Control for the side-on part of the 360 turn." },
+      { "name": "Wrist circles and palm rocks", "dose": "1-2 min before each session", "muscles": ["wrist-flexors", "forearms"], "why": "Prepares the wrists for repeated landings." }
+    ],
+    "cues": [
+      "Brace hollow before every launch.",
+      "Hands and toes leave the floor at the same moment.",
+      "Reach only as far as you can get back.",
+      "Hands land first, under the shoulders, elbows soft.",
+      "In the 360, lead with the hip and leg; the hands follow."
+    ],
+    "safety": [
+      "Practise on a thick mat or grass, never on a hard floor.",
+      "Do not skip rungs: own 8 clean behind-the-back clap push-ups before trying the superman.",
+      "Keep clear space around you for the 360.",
+      "Stop if your wrists, elbows or lower back hurt."
+    ],
+    "sources": [
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DevxQKUObIa", "title": "Superman push-up, pistol squat and crow pose (part 3)", "t": "00:13" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DfodN4NOUMl", "title": "360 push-up progression (day 4)", "t": "00:25" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DhABtFEI0hi", "title": "Push-up ladder from wall push-up to triple-clap push-up", "t": "00:18" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DfEdvDSOlyD", "title": "Triple clap push-up in 15 steps (part 4)", "t": "00:29" }
+    ]
+  }
+}

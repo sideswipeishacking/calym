@@ -1,0 +1,1723 @@
+{
+ "path": "cali",
+ "branch": "push",
+ "evidence": {
+  "pushup": [
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "yt",
+     "id": "VZaIFhWdwfA",
+     "title": "PUSH UPS From Level 1 To Level 100 (WHAT’S YOUR LEVEL?)",
+     "kind": "progression"
+    },
+    "notes": "Ladder of 100 levels shown only as on-screen labels; no form coaching. Level 28 label is unreadable. The two level-84 variants share the level number. The ladder's own numbers are the creator's, not standard norms.",
+    "skill": "Push-up",
+    "steps": [
+     {
+      "name": "Level 1: Incline push-ups",
+      "how": "Hands elevated, body in a straight line.",
+      "target": "Level 1",
+      "t": "00:10"
+     },
+     {
+      "name": "Level 6: Knee push-ups",
+      "how": "Push-up from the knees.",
+      "target": "Level 6",
+      "t": "00:14"
+     },
+     {
+      "name": "Level 10: Negative push-ups",
+      "how": "Lower slowly, reset up.",
+      "target": "Level 10",
+      "t": "00:18"
+     },
+     {
+      "name": "Level 14: Normal push-ups",
+      "how": "Standard push-up.",
+      "target": "Level 14",
+      "t": "00:24"
+     },
+     {
+      "name": "Level 17: Diamond push-ups",
+      "how": "Hands close together under the chest.",
+      "target": "Level 17",
+      "t": "00:28"
+     },
+     {
+      "name": "Level 22: Slow push-ups",
+      "how": "Slow tempo reps.",
+      "target": "Level 22",
+      "t": "00:34"
+     },
+     {
+      "name": "Level 25: Russian push-ups",
+      "how": "Name given on screen (end of the beginner tier).",
+      "target": "Level 25",
+      "t": "00:42"
+     },
+     {
+      "name": "Level 32: Tricep push-ups",
+      "how": "Triceps-focused push-up.",
+      "target": "Level 32",
+      "t": "00:54"
+     },
+     {
+      "name": "Level 35: Fingertip push-ups",
+      "how": "Push-up on the fingertips.",
+      "target": "Level 35",
+      "t": "01:00"
+     },
+     {
+      "name": "Level 41: Pike push-ups",
+      "how": "Hips high, head moves between hands.",
+      "target": "Level 41",
+      "t": "01:04"
+     },
+     {
+      "name": "Level 43: Clapping push-ups",
+      "how": "Explosive push-up with a clap.",
+      "target": "Level 43",
+      "t": "01:08"
+     },
+     {
+      "name": "Level 46: Archer push-ups",
+      "how": "One arm extends to the side while the other bends.",
+      "target": "Level 46",
+      "t": "01:12"
+     },
+     {
+      "name": "Level 50: Elevated pike push-ups",
+      "how": "Pike push-up with feet elevated.",
+      "target": "Level 50",
+      "t": "01:16"
+     },
+     {
+      "name": "Level 54: Pseudo planche push-ups",
+      "how": "Hands by the hips, lean forward.",
+      "target": "Level 54",
+      "t": "01:22"
+     },
+     {
+      "name": "Level 59: Behind-the-back clap push-ups",
+      "how": "Clap behind the back in the air.",
+      "target": "Level 59",
+      "t": "01:28"
+     },
+     {
+      "name": "Level 63: One-arm assisted push-ups",
+      "how": "One-arm push-up with assistance.",
+      "target": "Level 63",
+      "t": "01:32"
+     },
+     {
+      "name": "Level 66: Superman push-ups",
+      "how": "Push explosively with the body extended.",
+      "target": "Level 66",
+      "t": "01:38"
+     },
+     {
+      "name": "Level 68: Wall handstand push-ups",
+      "how": "Push-up inverted against a wall.",
+      "target": "Level 68",
+      "t": "01:44"
+     },
+     {
+      "name": "Level 72: Three-finger push-ups",
+      "how": "Weight on three fingers per hand.",
+      "target": "Level 72",
+      "t": "01:52"
+     },
+     {
+      "name": "Level 75: Pike lift-offs",
+      "how": "Push explosively into a pike so the hands leave the floor.",
+      "target": "Level 75",
+      "t": "01:58"
+     },
+     {
+      "name": "Level 79: Tuck planche push-ups",
+      "how": "Push-up from a tuck planche.",
+      "target": "Level 79",
+      "t": "02:04"
+     },
+     {
+      "name": "Level 84: Triple clap push-ups",
+      "how": "Three claps in the air.",
+      "target": "Level 84",
+      "t": "02:10"
+     },
+     {
+      "name": "Level 84: One-handed push-ups",
+      "how": "Push-up on a single arm.",
+      "target": "Level 84",
+      "t": "02:18"
+     },
+     {
+      "name": "Level 88: Handstand push-ups",
+      "how": "Freestanding or full handstand push-up.",
+      "target": "Level 88",
+      "t": "02:24"
+     },
+     {
+      "name": "Level 91: One-arm assisted handstand push-ups",
+      "how": "Handstand push-up with one arm assisting.",
+      "target": "Level 91",
+      "t": "02:32"
+     },
+     {
+      "name": "Level 96: Straddle 90-degree handstand push-ups",
+      "how": "Straddle-leg 90-degree handstand push-up.",
+      "target": "Level 96",
+      "t": "02:38"
+     },
+     {
+      "name": "Level 100: Clapping handstand push-up",
+      "how": "Handstand push-up with a clap.",
+      "target": "Level 100",
+      "t": "02:46"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "pecs",
+     "triceps",
+     "front deltoids",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "rDXtJFCtrYE",
+     "title": "Calisthenics push-ups - Level 3 - Home workout no equipment",
+     "kind": "follow-along"
+    },
+    "notes": "Animated timer workout with no speech. Order: triceps extensions 3x8, diamond push-ups 3x15, wide push-ups 3x6, then standard push-ups 8 plus negatives 3 rounds. Rest is about 2 minutes early and nearly 3 minutes late (counter shows 168 s). Negative-rep count uncertain.",
+    "skill": "Wide Push-up",
+    "steps": [
+     {
+      "name": "Wide push-ups",
+      "how": "Wide-hand push-ups, 3 sets of 6 reps.",
+      "target": "3x6",
+      "t": "15:30"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "pecs",
+     "front deltoids",
+     "triceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "rDXtJFCtrYE",
+     "title": "Calisthenics push-ups - Level 3 - Home workout no equipment",
+     "kind": "follow-along"
+    },
+    "notes": "Animated timer workout with no speech. Order: triceps extensions 3x8, diamond push-ups 3x15, wide push-ups 3x6, then standard push-ups 8 plus negatives 3 rounds. Rest is about 2 minutes early and nearly 3 minutes late (counter shows 168 s). Negative-rep count uncertain.",
+    "skill": "Push-up",
+    "steps": [
+     {
+      "name": "Standard push-ups plus negatives",
+      "how": "Standard push-ups for 8 reps, immediately followed by slow-lowering negative push-ups (the rep count on screen is garbled, reads as 8 or 4), repeated for 3 rounds.",
+      "target": "3 rounds of 8 standard + negatives",
+      "t": "19:26"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "pecs",
+     "triceps",
+     "front deltoids"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "U17gzY7JgmI",
+     "title": "Get Swole Anywhere - 25 Different Ways to Push-Up",
+     "kind": "tips"
+    },
+    "notes": "A quick montage of about 25 push-up variations (mountain climber, Spiderman, b-boy, crawling, fingertip, fist, reverse grip, ball, cheating push-up, etc.) with small notes on what each hits. Tip: do not let the elbows hit the floor repeatedly (elbow bursitis warning on plank-ups).",
+    "skill": "Push-up",
+    "steps": [
+     {
+      "name": "Standard push-up",
+      "how": "Hands about shoulder width, core tight, body straight, full range, squeeze chest and triceps.",
+      "target": null,
+      "t": "00:23"
+     }
+    ],
+    "cues": [
+     "keep the core tight and body straight"
+    ],
+    "faults": [],
+    "muscles": [
+     "pecs",
+     "triceps",
+     "front deltoids"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "U17gzY7JgmI",
+     "title": "Get Swole Anywhere - 25 Different Ways to Push-Up",
+     "kind": "tips"
+    },
+    "notes": "A quick montage of about 25 push-up variations (mountain climber, Spiderman, b-boy, crawling, fingertip, fist, reverse grip, ball, cheating push-up, etc.) with small notes on what each hits. Tip: do not let the elbows hit the floor repeatedly (elbow bursitis warning on plank-ups).",
+    "skill": "Wide Push-up",
+    "steps": [
+     {
+      "name": "Wide grip",
+      "how": "Keep elbows tucked to avoid shoulder impingement.",
+      "target": null,
+      "t": "01:08"
+     }
+    ],
+    "cues": [
+     "watch the elbows"
+    ],
+    "faults": [
+     {
+      "fault": "shoulder impingement",
+      "why": "elbows flaring",
+      "fix": [
+       "keep elbows tucked in"
+      ]
+     }
+    ],
+    "muscles": [
+     "front deltoids",
+     "pecs"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "AFLo0Gf2S5w",
+     "title": "5 Ways People Do Push Ups Wrong",
+     "kind": "tips"
+    },
+    "notes": "Comedy sketch format, five push-up errors. The 'too shallow' one is joked about but not clearly explained in the captions.",
+    "skill": "Push-up",
+    "steps": [
+     {
+      "name": "Good push-up",
+      "how": "Tuck the elbows in, keep the back neutral, go all the way down and all the way up, and let the shoulder blades move in and out during the rep.",
+      "target": null,
+      "t": "02:01"
+     }
+    ],
+    "cues": [
+     "elbows tucked in",
+     "full range of motion",
+     "straight body",
+     "scapula retracts down and protracts at the top"
+    ],
+    "faults": [
+     {
+      "fault": "flared elbows",
+      "why": "puts extra pressure on the rotator cuff and shoulder tissues",
+      "fix": [
+       "tuck the elbows toward the sides"
+      ]
+     },
+     {
+      "fault": "half reps",
+      "why": "not going the full range",
+      "fix": [
+       "go all the way down and fully back up"
+      ]
+     },
+     {
+      "fault": "body not straight",
+      "why": "sagging or piking so the rep is not a true push-up",
+      "fix": [
+       "keep the body in a straight line"
+      ]
+     },
+     {
+      "fault": "no scapular movement",
+      "why": "only the arms move",
+      "fix": [
+       "let the shoulder girdle move: shoulder blades pull back at the bottom and push out at the top"
+      ]
+     }
+    ],
+    "muscles": [
+     "pecs",
+     "triceps",
+     "front deltoids",
+     "serratus anterior",
+     "rotator cuff"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "flared elbows load the rotator cuff"
+    ],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DeY4DXSuu9W",
+     "title": "Max push-up test after about 1.5 years of training",
+     "kind": "test-standards"
+    },
+    "notes": "Shows a count only; no technique teaching.",
+    "skill": "Push-up",
+    "steps": [
+     {
+      "name": "Max set to near failure",
+      "how": "Continuous strict set with quality kept as long as possible.",
+      "target": "about 72 reps",
+      "t": "00:11"
+     }
+    ],
+    "faults": [
+     {
+      "fault": "form breaks down in the final third of a max set",
+      "why": "fatigue after reps in the 50s",
+      "fix": []
+     }
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dd1dAUrMiJG",
+     "title": "Twelve push-up variations from normal to handstand",
+     "kind": "progression"
+    },
+    "notes": "Also lists fingertip, Russian and superman push-ups with no description. No sets or reps given.",
+    "skill": "Push-up",
+    "steps": [
+     {
+      "name": "Normal push-up",
+      "how": "Standard push-up.",
+      "target": null,
+      "t": "00:00"
+     }
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Ddbj14OMN8S",
+     "title": "Four-exercise beginner starter routine",
+     "kind": "follow-along"
+    },
+    "notes": "Exercise doses are quoted from on-screen text.",
+    "skill": "Push-up",
+    "steps": [
+     {
+      "name": "Push-ups",
+      "how": "Do them from the toes; if too hard, from the knees.",
+      "target": "3x15",
+      "t": "00:04"
+     }
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Ddbj14OMN8S",
+     "title": "Four-exercise beginner starter routine",
+     "kind": "follow-along"
+    },
+    "notes": "Exercise doses are quoted from on-screen text.",
+    "skill": "Push-up",
+    "steps": [],
+    "exercises": [
+     {
+      "name": "Seated leg raises (one leg at a time if too hard)",
+      "dose": "3x10",
+      "purpose": "core"
+     },
+     {
+      "name": "Scapula push-ups",
+      "dose": "3x12",
+      "purpose": "shoulder blade control"
+     }
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DcJthQ4u9ng",
+     "title": "Push-up variations ranked by percentage difficulty",
+     "kind": "progression"
+    },
+    "notes": "Opinion ranking, not a prescribed progression order.",
+    "skill": "Push-up",
+    "steps": [
+     {
+      "name": "Knee push-up (10%)",
+      "how": "Easiest rung in his ranking.",
+      "target": null,
+      "t": "00:00"
+     },
+     {
+      "name": "Normal push-up (20%)",
+      "how": "Standard push-up.",
+      "target": null,
+      "t": "00:03"
+     },
+     {
+      "name": "Clapping push-up (30%)",
+      "how": "Explosive push-up with a clap.",
+      "target": null,
+      "t": "00:07"
+     },
+     {
+      "name": "Pike push-up (40%)",
+      "how": "Hips high, head toward the floor.",
+      "target": null,
+      "t": "00:10"
+     },
+     {
+      "name": "One-hand push-up (50%)",
+      "how": "Single-arm push-up.",
+      "target": null,
+      "t": "00:14"
+     },
+     {
+      "name": "Behind-back clap push-up (60%)",
+      "how": "Explosive push-up clapping behind the back.",
+      "target": null,
+      "t": "00:17"
+     },
+     {
+      "name": "One-hand fingertip push-up (70%)",
+      "how": "Single-arm push-up on the fingertips.",
+      "target": null,
+      "t": "00:21"
+     },
+     {
+      "name": "Handstand push-up (80%)",
+      "how": "Freestanding handstand push-up.",
+      "target": null,
+      "t": "00:24"
+     },
+     {
+      "name": "Deep handstand push-up (90%)",
+      "how": "Handstand push-up on parallettes for extra depth.",
+      "target": null,
+      "t": "00:28"
+     },
+     {
+      "name": "90-degree push-up (100%)",
+      "how": "Handstand-to-horizontal push-up on parallettes.",
+      "target": null,
+      "t": "00:32"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "pecs",
+     "triceps",
+     "front deltoids"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "parallettes"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dbv1GtTs8O5",
+     "title": "Push-up variations rated from 1 to 10 in difficulty",
+     "kind": "progression"
+    },
+    "notes": "Opinion ranking; the scale differs from his other percentage ranking.",
+    "skill": "Push-up",
+    "steps": [
+     {
+      "name": "Normal push-up (1/10)",
+      "how": "Standard push-up.",
+      "target": null,
+      "t": "00:00"
+     },
+     {
+      "name": "Behind-back clap push-up (1.5/10)",
+      "how": "Explosive push-up clapping behind the back.",
+      "target": null,
+      "t": "00:01"
+     },
+     {
+      "name": "One-handed push-up (2/10)",
+      "how": "Single-arm push-up.",
+      "target": null,
+      "t": "00:04"
+     },
+     {
+      "name": "Triple clap push-up (3/10)",
+      "how": "Explosive push-up with three claps in the air.",
+      "target": null,
+      "t": "00:06"
+     },
+     {
+      "name": "One-hand fingertip push-up (3.5/10)",
+      "how": "Single-arm push-up on the fingers.",
+      "target": null,
+      "t": "00:09"
+     },
+     {
+      "name": "Handstand push-up (4/10)",
+      "how": "Freestanding handstand push-up.",
+      "target": null,
+      "t": "00:13"
+     },
+     {
+      "name": "Tuck planche push-up (5/10)",
+      "how": "Push-up in tuck planche.",
+      "target": null,
+      "t": "00:16"
+     },
+     {
+      "name": "Diamond handstand push-up (5.5/10)",
+      "how": "Handstand push-up with hands close together.",
+      "target": null,
+      "t": "00:21"
+     },
+     {
+      "name": "Deep handstand push-up (6.5/10)",
+      "how": "Handstand push-up on parallettes for extra depth.",
+      "target": null,
+      "t": "00:23"
+     },
+     {
+      "name": "Chair handstand push-up (7/10)",
+      "how": "Handstand push-up with hands on the floor and a chair for the feet.",
+      "target": null,
+      "t": "00:28"
+     },
+     {
+      "name": "Super deep handstand push-up (7.5/10)",
+      "how": "Even deeper version on parallettes.",
+      "target": null,
+      "t": "00:32"
+     },
+     {
+      "name": "Archer handstand push-up (8.5/10)",
+      "how": "Handstand push-up shifting weight to one arm.",
+      "target": null,
+      "t": "00:37"
+     },
+     {
+      "name": "Clapping handstand push-up (9/10)",
+      "how": "Explosive handstand push-up with a clap.",
+      "target": null,
+      "t": "00:42"
+     },
+     {
+      "name": "90-degree handstand push-up (9.5/10)",
+      "how": "Handstand push-up rotating toward horizontal.",
+      "target": null,
+      "t": "00:48"
+     },
+     {
+      "name": "Handstand shoulder tap (10/10)",
+      "how": "Handstand with alternating shoulder taps.",
+      "target": null,
+      "t": "00:54"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "pecs",
+     "triceps",
+     "front deltoids"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "parallettes",
+     "chair"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DbDG7bBuXMw",
+     "title": "Progression from incline push-ups to a first full push-up",
+     "kind": "progression"
+    },
+    "notes": "Rule of the reel: hit the rep target on the easier version, then try one rep of the next. Steps between knee push-up and full push-up are not clearly identifiable.",
+    "skill": "Push-up",
+    "steps": [
+     {
+      "name": "Incline push-up on a high rail",
+      "how": "Hands on a steep rail, body straight, press away. This is the entry point.",
+      "target": "8 reps",
+      "t": "00:00"
+     },
+     {
+      "name": "Lower incline on a bench",
+      "how": "Hands on a bench so the body is closer to horizontal.",
+      "target": "6 reps",
+      "t": "00:03"
+     },
+     {
+      "name": "Knee push-up on the ground",
+      "how": "Knees down, legs bent up behind, chest lowered toward the floor.",
+      "target": "5 reps",
+      "t": "00:08"
+     },
+     {
+      "name": "Next step toward the floor",
+      "how": "A lower, ground-level variation; the exact variation is hard to read from the frames.",
+      "target": "4 reps",
+      "t": "00:16"
+     },
+     {
+      "name": "Next step, lowering with control",
+      "how": "Another ground-level step shown lowering close to the floor; exact variation unclear.",
+      "target": "3 reps",
+      "t": "00:21"
+     },
+     {
+      "name": "Final step before the full push-up",
+      "how": "Last easier variation before attempting the full push-up.",
+      "target": "2 reps",
+      "t": "00:26"
+     },
+     {
+      "name": "First full push-up",
+      "how": "Full push-up from the floor, body straight.",
+      "target": "1 rep",
+      "t": "00:29"
+     }
+    ],
+    "cues": [
+     "each step is gated by a rep target on the previous one, falling from 8 to 2"
+    ],
+    "faults": [],
+    "muscles": [
+     "pecs",
+     "triceps",
+     "front deltoids",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none",
+     "chair"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DZrSaaVMmGL",
+     "title": "Zero-to-handstand-press ladder from push-ups to a high press",
+     "kind": "progression"
+    },
+    "notes": "No speech. The opening seconds are a motivation skit (low mood, first attempt), then the ladder: incline, knee, normal push-up, pike, elevated pike, wall handstand push-up, pike lift-off, pike press, handstand push-up, high press. No reps or sets stated.",
+    "skill": "Push-up",
+    "steps": [
+     {
+      "name": "Incline push-up",
+      "how": "Hands on a raised surface; first rung of the ladder (labelled 19.3%).",
+      "target": null,
+      "t": "00:10"
+     },
+     {
+      "name": "Knee push-up",
+      "how": "Push-up from the knees (27.6%).",
+      "target": null,
+      "t": "00:13"
+     },
+     {
+      "name": "Normal push-up",
+      "how": "Full-body push-up from the floor (38.9%).",
+      "target": null,
+      "t": "00:16"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "pecs",
+     "triceps",
+     "front deltoids"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DZez8oQsaeu",
+     "title": "Push-up ladder from easy variation up to explosive push-ups",
+     "kind": "progression"
+    },
+    "notes": "No usable speech (song lyrics). The rep targets come from the on-screen text; the exact names of the middle variations are my best reading of the contact sheet and could be wrong.",
+    "skill": "Push-up",
+    "steps": [
+     {
+      "name": "Entry variation (appears to be knee or easy-incline push-ups)",
+      "how": "Start the ladder here and build reps before moving on.",
+      "target": "15 reps",
+      "t": "00:00"
+     },
+     {
+      "name": "Next push-up variation",
+      "how": "Step up once 15 are clean.",
+      "target": "10 reps",
+      "t": "00:04"
+     },
+     {
+      "name": "Standard push-up from the floor",
+      "how": "Full push-ups once the easier rung is done.",
+      "target": "6 reps",
+      "t": "00:08"
+     },
+     {
+      "name": "Harder push-up variation",
+      "how": "Slightly more demanding version of the push-up.",
+      "target": "4 reps",
+      "t": "00:15"
+     },
+     {
+      "name": "Deep push-up with chest to the floor",
+      "how": "Lower all the way to the ground.",
+      "target": "2 reps",
+      "t": "00:23"
+     },
+     {
+      "name": "Explosive push-up where the body leaves the ground",
+      "how": "Push hard enough that the hands come off the floor (likely clap-style); the last rung shown.",
+      "target": null,
+      "t": "00:31"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "pecs",
+     "triceps",
+     "front deltoids",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DZPbv2sseUP",
+     "title": "Handstand learning ladder from push-ups to freestanding holds",
+     "kind": "progression"
+    },
+    "notes": "No speech. The count thresholds are on-screen; the exact exercise identity for the 12 and 6 rungs is partly guessed from the frames.",
+    "skill": "Push-up",
+    "steps": [
+     {
+      "name": "Push-ups as the base",
+      "how": "Build upper-body pressing strength first.",
+      "target": "20 reps",
+      "t": "00:00"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "pecs",
+     "triceps",
+     "front deltoids"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DZHQ9t-MSrn",
+     "title": "Fingertip L-sit ladder from floor holds to fingertip push-ups",
+     "kind": "progression"
+    },
+    "notes": "Text-only reel. Final goal is an L-sit on the fingertips. Mapping exact exercises to the counts is partly uncertain, so rung names are only approximate.",
+    "skill": "Push-up",
+    "steps": [
+     {
+      "name": "Fingertip push-ups",
+      "how": "Push-ups with the hands curled up on the fingertips to build finger strength.",
+      "target": "4 reps",
+      "t": "00:43"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "forearms",
+     "wrist flexors",
+     "pecs"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DW6wC9xjH9Y",
+     "title": "Thirteen-level calisthenics push and handstand progression",
+     "kind": "progression"
+    },
+    "notes": "Text-only with level labels, no reps. I could not read levels 3, 7 from the frames, and the move names for 6, 8 and 9 are best guesses.",
+    "skill": "Push-up",
+    "steps": [
+     {
+      "name": "Level 0-1 starting push-up variations",
+      "how": "Beginner floor pressing, from chest-on-floor to basic push-ups.",
+      "target": null,
+      "t": "00:00"
+     },
+     {
+      "name": "Level 2 push-up",
+      "how": "Standard push-up.",
+      "target": null,
+      "t": "00:07"
+     },
+     {
+      "name": "Level 4 feet-elevated push-up",
+      "how": "Feet raised to load the shoulders more.",
+      "target": null,
+      "t": "00:10"
+     },
+     {
+      "name": "Level 6 low push-up variation",
+      "how": "Deep chest-to-floor push-up variation.",
+      "target": null,
+      "t": "00:17"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "pecs",
+     "triceps",
+     "front deltoids"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "Uc9hQGqV-DU",
+     "title": "How to start calisthenics when you're miserable",
+     "kind": "tips"
+    },
+    "notes": "Beginner structure: full body 3 days a week as push/pull/legs/core, building to 4-6. Weekly sets: big groups 6-8 rising to 14-18, small groups 4-6 rising to 8-12. Needs only a chair, a bar and the floor. The rest of the video covers calories, protein and 7-9 hours sleep.",
+    "skill": "Push-up",
+    "steps": [
+     {
+      "name": "Knee push-up as entry",
+      "how": "If a standard push-up is not possible start with knee push-ups, then standard, diamond, decline as each becomes easy.",
+      "target": "around 15 reps max before making it harder",
+      "t": "04:19"
+     }
+    ],
+    "cues": [
+     "Progress by adding reps or choosing a harder variation"
+    ],
+    "faults": [
+     {
+      "fault": "Cannot do a standard push-up or pull-up yet",
+      "why": "Strength not there yet",
+      "fix": [
+       "Knee push-ups",
+       "Table or band-assisted rows for pulling"
+      ]
+     }
+    ],
+    "muscles": [
+     "pecs",
+     "front deltoids",
+     "triceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none",
+     "chair"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "MgLzbVU2V18",
+     "title": "Calisthenics push-ups - Level 2 - Home workout no equipment",
+     "kind": "follow-along"
+    },
+    "notes": "About 30 minute timed follow-along with sparse text; set and rep counts are not stated in the transcript.",
+    "skill": "Push-up",
+    "steps": [
+     {
+      "name": "Standard push-up block",
+      "how": "Hands slightly wider than shoulders, lower until chest nearly touches floor, full arm extension.",
+      "target": null,
+      "t": "02:32"
+     },
+     {
+      "name": "Negative push-up block",
+      "how": "Lower over about 3 seconds and push up in about 1.",
+      "target": null,
+      "t": "07:52"
+     },
+     {
+      "name": "Scapula push-up block",
+      "how": "Push shoulder blades apart over about 2 s, then squeeze together hard.",
+      "target": null,
+      "t": "08:24"
+     },
+     {
+      "name": "Plank hold block",
+      "how": "Fingers spread, straight line head to heels, glutes and thighs tight, neutral neck.",
+      "target": null,
+      "t": "17:45"
+     }
+    ],
+    "cues": [
+     "Head to heels in a straight line",
+     "Core engaged so hips neither sag nor lift",
+     "Breathe steadily"
+    ],
+    "faults": [
+     {
+      "fault": "Hips sagging or lifting",
+      "why": "Core not engaged",
+      "fix": [
+       "Squeeze core and glutes"
+      ]
+     }
+    ],
+    "muscles": [
+     "pecs",
+     "triceps",
+     "serratus anterior",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "Ij1GYWjvoQQ",
+     "title": "Build strong functional arms",
+     "kind": "tips"
+    },
+    "notes": "Brief overview only. Protein guidance 1.6 g per kg bodyweight with food examples.",
+    "skill": "Push-up",
+    "steps": [
+     {
+      "name": "Push-up",
+      "how": "Plank position, hands shoulder-width, lower chest near the ground and push back up with control.",
+      "target": null,
+      "t": "00:22"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "triceps",
+     "pecs"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "0RvZaZlpQGc",
+     "title": "Calisthenics push-ups - Level 1 - Home workout no equipment (Beginner friendly)",
+     "kind": "follow-along"
+    },
+    "notes": "Transcript is sparse narration with no sets or reps stated; treat as low-detail follow-along.",
+    "skill": "Push-up",
+    "steps": [
+     {
+      "name": "Slow push-up descent",
+      "how": "Lower slowly with elbows tucked near the body, core engaged, body straight with no sagging hips or piking; hands slightly wider than shoulder width, drive up through chest and triceps.",
+      "target": null,
+      "t": "00:03"
+     }
+    ],
+    "cues": [
+     "elbows close to body",
+     "shoulders away from ears",
+     "legs straight, feet together"
+    ],
+    "faults": [
+     {
+      "fault": "hips sag or stick out",
+      "why": "core not engaged",
+      "fix": [
+       "tighten core and keep body in a line"
+      ]
+     }
+    ],
+    "muscles": [
+     "pecs",
+     "triceps",
+     "rectus abdominis"
+    ],
+    "exercises": [
+     {
+      "name": "Scapular push-ups from high plank",
+      "dose": null,
+      "purpose": "squeeze blades together then push apart without bending the elbows"
+     },
+     {
+      "name": "Plank hold",
+      "dose": null,
+      "purpose": "head-to-heel line, neck neutral, feet close, steady breathing"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "foEauCJoJbg",
+     "title": "How weak are you for your age?",
+     "kind": "test-standards"
+    },
+    "notes": "Four-test self-check (push-ups, pull-ups, hang, floor rise) with a 20-minute, 3x/week plan using easier/harder versions of each; floor rise practice: 5 sit-downs and stand-ups per session, going from two hands to one to none, then weighted backpack.",
+    "skill": "Push-up",
+    "steps": [
+     {
+      "name": "1-minute push-up test",
+      "how": "Chest to about a fist off the floor, arms locked at top, stop when hips sag.",
+      "target": "see benchmarks",
+      "t": "01:12"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "pecs",
+     "triceps"
+    ],
+    "exercises": [
+     {
+      "name": "Incline push-ups with hands on a table",
+      "dose": "3 sets, stop 2 reps before form breaks",
+      "purpose": "if under 10 clean reps"
+     },
+     {
+      "name": "Feet-elevated push-ups on a chair",
+      "dose": "3 sets",
+      "purpose": "if past 30 reps"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "Nr2STzh36Xs",
+     "title": "Your muscles are just decorative (sorry)",
+     "kind": "tips"
+    },
+    "notes": "Sets of 15-25 bodyweight reps tend to build size more than strength; progress by range and instability (rings after bar pulls stop being hard), not just volume.",
+    "skill": "Push-up",
+    "steps": [
+     {
+      "name": "Increase range of motion with elevated hands",
+      "how": "Put hands on parallettes or blocks so the chest drops below hand level for full range and a new stimulus.",
+      "target": null,
+      "t": "06:39"
+     }
+    ],
+    "cues": [
+     "add range before adding reps"
+    ],
+    "faults": [
+     {
+      "fault": "strength plateau despite growing muscle",
+      "why": "high-rep bodyweight sets build size, not contractile strength, and the floor caps push-up range",
+      "fix": [
+       "use parallettes for deeper push-ups",
+       "move pulling to rings",
+       "pick a version that is genuinely hard"
+      ]
+     }
+    ],
+    "muscles": [
+     "pecs",
+     "front deltoids",
+     "triceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "parallettes",
+     "rings"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "euMOF0Vwliw",
+     "title": "Everything you need to know before training calisthenics (at home no weights)",
+     "kind": "tips"
+    },
+    "notes": "Generic beginner overview with terminology, goal setting and a cool-down of 20-30 s static stretches. Promotes the creator's book.",
+    "skill": "Push-up",
+    "steps": [
+     {
+      "name": "Beginner base routine",
+      "how": "Push, pull and squat basics form the starting template: push-ups, pull-ups, dips and squats, progressing knee push-up to regular to diamond.",
+      "target": "3x8-12 push-ups, 3x5-8 pull-ups, 3x10-15 squats",
+      "t": "06:41"
+     }
+    ],
+    "cues": [
+     "keep the core braced so the body stays in one line",
+     "slow controlled reps, exhale on the effort",
+     "add reps first, then harder variations"
+    ],
+    "faults": [
+     {
+      "fault": "adding reps while form degrades",
+      "why": "chasing numbers over quality",
+      "fix": [
+       "only progress once form stays clean",
+       "move to a harder variation instead of grinding sloppy reps"
+      ]
+     }
+    ],
+    "muscles": [
+     "pecs",
+     "front deltoids",
+     "triceps"
+    ],
+    "exercises": [
+     {
+      "name": "Knee push-up to push-up to diamond push-up",
+      "dose": null,
+      "purpose": "push progression ladder"
+     },
+     {
+      "name": "Assisted pull-up to pull-up to wide-grip pull-up",
+      "dose": null,
+      "purpose": "pull progression ladder"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [
+     "stop or adjust if you feel pain or heavy fatigue"
+    ],
+    "equipment": [
+     "none",
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "LYGQ1OVGAjI",
+     "title": "Can't do push-ups? Start with this",
+     "kind": "progression"
+    },
+    "notes": "Order described: alternating, knee, hip-height incline, chest-height incline, wall. Train 2-3 times per week with rest days.",
+    "skill": "Push-up",
+    "steps": [
+     {
+      "name": "Full push-up",
+      "how": "Head-to-feet line, full range of motion.",
+      "target": "2-3 times per week",
+      "t": "02:17"
+     }
+    ],
+    "cues": [
+     "full range, controlled"
+    ],
+    "faults": [],
+    "muscles": [
+     "pecs",
+     "triceps",
+     "front deltoids"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "Knee Push-up"
+    ],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "2IAoy3oqd-s",
+     "title": "How to progressively overload in calisthenics? (with weight vest)",
+     "kind": "tips"
+    },
+    "notes": "Overload levers: load, reps, speed, range, sets, rest, frequency. Cited study: decline loads most; 45 degree incline best for chest, 60 for biceps, 30 for traps, 0 for delts.",
+    "skill": "Push-up",
+    "steps": [
+     {
+      "name": "Weighted-vest push-up",
+      "how": "Use a vest to overload without changing joint angles; start light and increase gradually.",
+      "target": null,
+      "t": "03:06"
+     }
+    ],
+    "cues": [
+     "incline angle changes muscle emphasis"
+    ],
+    "faults": [],
+    "muscles": [
+     "pecs",
+     "front deltoids",
+     "triceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "weights"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "-4_hLGqfgPs",
+     "title": "5 levels of push-ups",
+     "kind": "progression"
+    },
+    "notes": "Short ladder with no numeric standards.",
+    "skill": "Push-up",
+    "steps": [
+     {
+      "name": "Level 1 normal",
+      "how": "Hands slightly wider than shoulders, chest nearly to floor, elbows close, tight core, head-to-heel line.",
+      "target": null,
+      "t": "00:00"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "pecs",
+     "triceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "-4_hLGqfgPs",
+     "title": "5 levels of push-ups",
+     "kind": "progression"
+    },
+    "notes": "Short ladder with no numeric standards.",
+    "skill": "Wide Push-up",
+    "steps": [
+     {
+      "name": "Level 2 wide",
+      "how": "Hands well outside shoulder width, straight body, elbows may flare a bit more.",
+      "target": null,
+      "t": "00:22"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "pecs"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "Push-up"
+    ],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   }
+  ],
+  "bench-dip": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "Ew6d8pA1IIU",
+     "title": "How To Do Tricep Dips Tutorial - Arm Strength for Flares, Calisthenics, Mass",
+     "kind": "progression"
+    },
+    "notes": "Presented as cross-training for flares and general calisthenics. The full-lockout cue is specific to flare training; keep the elbows slightly soft instead if the goal is more triceps tension.",
+    "skill": "Bench Dip",
+    "steps": [
+     {
+      "name": "Bench dip with bent knees",
+      "how": "Hands shoulder-width at the edge of a bench, legs bent, back straight, lower and push back up. Inhale on the way down and exhale on the way up.",
+      "target": "8-12 reps",
+      "t": "02:00"
+     },
+     {
+      "name": "Bench dip with straight legs",
+      "how": "Straighten and lift the legs, keep the back straight, and bend the arms to about 90 degrees (or a bit lower).",
+      "target": "8-12 reps",
+      "t": "04:06"
+     },
+     {
+      "name": "Bench dip with feet on a second bench",
+      "how": "Put the feet up on another bench so more weight goes onto the arms. This is the hardest version without added load.",
+      "target": "8-12 reps",
+      "t": "04:48"
+     },
+     {
+      "name": "Add weight",
+      "how": "If it is too easy, rest a weight on the lap or attach weight.",
+      "target": null,
+      "t": "05:33"
+     }
+    ],
+    "cues": [
+     "inhale down, exhale up",
+     "keep the back straight",
+     "if training for flares, finish with a full lockout at the top"
+    ],
+    "faults": [
+     {
+      "fault": "too hard too soon",
+      "why": "triceps and shoulders not conditioned",
+      "fix": [
+       "start with bent knees",
+       "move up one stage at a time"
+      ]
+     }
+    ],
+    "muscles": [
+     "triceps",
+     "pecs",
+     "front deltoids"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "warm up shoulders with progressively wider arm rotations",
+     "test that the benches or supports hold your weight before use"
+    ],
+    "equipment": [
+     "box",
+     "chair"
+    ]
+   }
+  ],
+  "diamond-pushup": [
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "rDXtJFCtrYE",
+     "title": "Calisthenics push-ups - Level 3 - Home workout no equipment",
+     "kind": "follow-along"
+    },
+    "notes": "Animated timer workout with no speech. Order: triceps extensions 3x8, diamond push-ups 3x15, wide push-ups 3x6, then standard push-ups 8 plus negatives 3 rounds. Rest is about 2 minutes early and nearly 3 minutes late (counter shows 168 s). Negative-rep count uncertain.",
+    "skill": "Diamond Push-up",
+    "steps": [
+     {
+      "name": "Diamond push-ups",
+      "how": "Narrow-hand push-ups done on a timer, 3 sets of 15 reps.",
+      "target": "3x15",
+      "t": "07:18"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "triceps",
+     "pecs",
+     "front deltoids"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   }
+  ],
+  "dip": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "Ew6d8pA1IIU",
+     "title": "How To Do Tricep Dips Tutorial - Arm Strength for Flares, Calisthenics, Mass",
+     "kind": "progression"
+    },
+    "notes": "Presented as cross-training for flares and general calisthenics. The full-lockout cue is specific to flare training; keep the elbows slightly soft instead if the goal is more triceps tension.",
+    "skill": "Dip",
+    "steps": [
+     {
+      "name": "Dip between two benches or bars",
+      "how": "Place two supports at about shoulder width or slightly wider, hang with the legs off the floor, bend the knees and lower yourself with a straight back. Narrower width isolates the triceps; the lean also works the lower chest a little. Go to full lockout at the top.",
+      "target": "3-5 sets of 8-12 reps, near failure",
+      "t": "05:54"
+     },
+     {
+      "name": "Progress off the feet",
+      "how": "If you cannot do it freely, keep one foot on the ground and gradually move to using just one leg for assistance, then none.",
+      "target": null,
+      "t": "06:37"
+     },
+     {
+      "name": "Add load",
+      "how": "Hold or hang a weight between the legs when bodyweight becomes easy.",
+      "target": null,
+      "t": "08:02"
+     }
+    ],
+    "cues": [
+     "inhale on the way down, exhale on the way up",
+     "keep the back straight"
+    ],
+    "faults": [],
+    "muscles": [
+     "triceps",
+     "pecs",
+     "front deltoids"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "bench dips for 8-12 reps"
+    ],
+    "safety": [
+     "test the supports first",
+     "do not push beyond what your body has adapted to"
+    ],
+    "equipment": [
+     "dip-bars",
+     "box",
+     "chair",
+     "weights"
+    ]
+   }
+  ],
+  "one-arm-pushup": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "MG1LMEx2oQg",
+     "title": "Learn 5 Crazy Skills Fast Using Pillow Hacks - Gymnastics & Calisthenics In Home",
+     "kind": "tips"
+    },
+    "notes": "The shared idea is regressing range with a stack that you thin out; the video is quick and shows few specifics, so treat doses as unspecified.",
+    "skill": "One-arm Push-up",
+    "steps": [
+     {
+      "name": "Pillow stack so you do a quarter rep",
+      "how": "Remove one pillow at a time so the range grows to half, three-quarter and finally full, building strength and coordination.",
+      "target": null,
+      "t": "04:27"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "pecs",
+     "triceps",
+     "front deltoids",
+     "obliques"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dd9MDKgsQHx",
+     "title": "Ranking of 22 calisthenics skills from beginner to elite",
+     "kind": "progression"
+    },
+    "notes": "List-only reel. Also lists a frog-to-handstand press, handstand push-up walk-off, high handstand press and shoulder-tap handstand push-up as hard skills. The audio line is unrelated.",
+    "skill": "One-arm Push-up",
+    "steps": [
+     {
+      "name": "One-arm push-up",
+      "how": "Level: intermediate.",
+      "target": null,
+      "t": "00:13"
+     }
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dd1dAUrMiJG",
+     "title": "Twelve push-up variations from normal to handstand",
+     "kind": "progression"
+    },
+    "notes": "Also lists fingertip, Russian and superman push-ups with no description. No sets or reps given.",
+    "skill": "One-arm Push-up",
+    "steps": [
+     {
+      "name": "One-arm push-up",
+      "how": "Single-arm push-up.",
+      "target": null,
+      "t": "00:13"
+     }
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DcTVn2gMpaQ",
+     "title": "Suggested order of the first ten calisthenics skills for beginners",
+     "kind": "progression"
+    },
+    "notes": "Ordering list only, no coaching detail; his opinion on beginner sequencing.",
+    "skill": "One-arm Push-up",
+    "steps": [
+     {
+      "name": "Skill 8 in the order",
+      "how": "Eighth skill; he specifies a strict, perfect-form version.",
+      "target": null,
+      "t": "00:23"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   }
+  ]
+ }
+}

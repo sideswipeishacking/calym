@@ -1,0 +1,853 @@
+{
+ "path": "gym",
+ "branch": "flex",
+ "nodes": [
+  {
+   "id": "pike-stretch",
+   "name": "Pike stretch",
+   "tier": 0,
+   "prereqs": [],
+   "pose": "pike-fold",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "front-split",
+   "name": "Front split",
+   "tier": 2,
+   "prereqs": [
+    "pike-stretch"
+   ],
+   "pose": "split",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "middle-split",
+   "name": "Middle split",
+   "tier": 3,
+   "prereqs": [
+    "pike-stretch"
+   ],
+   "pose": "split",
+   "risk": null,
+   "aka": null
+  }
+ ],
+ "evidence": {
+  "pike-stretch": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "8Qt9XY2K_yY",
+     "title": "How To Develop Flexibility - FULL BODY STRETCH - Tutorial",
+     "kind": "follow-along"
+    },
+    "notes": "General full-body stretch routine written for breakdancing but usable for tumbling prep: upper body, wrists, hips, quads, glutes, calves, core, then bridge last. Most holds 10-20 s, wide-leg and child pose 20-30 s. Deep kneeling quad lean-back is called not for beginners; the standing quad pull may bother some knees.",
+    "skill": "Pike Flexibility",
+    "steps": [
+     {
+      "name": "Seated toe reach",
+      "how": "Sit with straight legs in front and reach for the toes; touching them is not required, only a light stretch in the lower back and hamstrings.",
+      "target": "10-20 s",
+      "t": "06:51"
+     },
+     {
+      "name": "Wall calf and Achilles stretch",
+      "how": "Put the ball of the foot against a wall or table edge and lean forward slowly for the lower leg.",
+      "target": "about 20 s per leg",
+      "t": "11:28"
+     }
+    ],
+    "cues": [
+     "no painful stretching"
+    ],
+    "faults": [],
+    "muscles": [
+     "hamstrings",
+     "lower back",
+     "calves"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "warm the Achilles tendon well before the calf stretch"
+    ],
+    "equipment": [
+     "wall"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "9X-4dGjcIcQ",
+     "title": "Full Body Flexibility / 25 of the Best Stretches",
+     "kind": "tips"
+    },
+    "notes": "Also covers pigeon, cross-shin sit, saddle, calf variations, lunge, lizard, lying quad, glute, child's pose, supine twist, neck, bicep and tricep stretches and a back-pull stretch. Holds vary from seconds to minutes depending on goals.",
+    "skill": "Pike Flexibility",
+    "steps": [
+     {
+      "name": "Seated forward fold (and single-leg version)",
+      "how": "Sit and reach for the back and hamstrings; bend one leg in for a different feel.",
+      "target": null,
+      "t": "01:09"
+     },
+     {
+      "name": "Downward dog",
+      "how": "Heels toward the floor, legs, back and arms straight; hits the hamstrings and lower back.",
+      "target": null,
+      "t": "02:18"
+     }
+    ],
+    "cues": [
+     "relax and breathe even though it is uncomfortable"
+    ],
+    "faults": [],
+    "muscles": [
+     "hamstrings",
+     "lower back",
+     "calves"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "lTgiXnf9x-c",
+     "title": "More Flexible In 5 Minutes",
+     "kind": "tips"
+    },
+    "notes": "Five tips: stretch after a workout (stretching before strength work can reduce strength), compound stretches, PNF, nerve stretching (for example turning the head while the arm is on a ledge), and balanced full-body flexibility. Aimed at tricking/parkour fall resilience.",
+    "skill": "Pike Flexibility",
+    "steps": [
+     {
+      "name": "PNF hamstring stretch",
+      "how": "Stretch the hamstring to the toe and hold until it relaxes (about 20 s). Then isometrically contract the muscle without moving for 5-10 s, relax and stretch again. You should gain roughly 2-3 inches.",
+      "target": "20 s stretch, 5-10 s contract, repeat",
+      "t": "01:51"
+     }
+    ],
+    "cues": [
+     "use PNF in small doses",
+     "compound stretches, such as turning or leaning in a glute stretch to also reach the core, back or shoulder"
+    ],
+    "faults": [
+     {
+      "fault": "overusing PNF stretching",
+      "why": "pushing too far, too often creates imbalances, pulled muscles or joint injury",
+      "fix": [
+       "use it only a little at a time and with caution"
+      ]
+     },
+     {
+      "fault": "stretching only one direction (for example hamstrings and splits only)",
+      "why": "tight quads and midsection, hunched posture, imbalance",
+      "fix": [
+       "also stretch the core and the front of the body so flexibility stays even"
+      ]
+     }
+    ],
+    "muscles": [
+     "hamstrings",
+     "glutes"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "warm up before stretching",
+     "stretch gradually over time rather than forcing it",
+     "nerve stretches are for injury prevention only, never to be forced"
+    ],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "oFFtocdGCLo",
+     "title": "FASTER Flexibility - PNF Stretching",
+     "kind": "tips"
+    },
+    "notes": "PNF (hold, contract, relax, stretch deeper) is described as used since the 1940s by gymnasts and physical therapists. The same cycle applies to wide-leg (straddle) stretches and to the arms.",
+    "skill": "Pike Flexibility",
+    "steps": [
+     {
+      "name": "Seated stretch to mild discomfort",
+      "how": "Reach forward in a seated stretch until it is uncomfortable but not painful and hold it.",
+      "target": "20-40 s",
+      "t": "00:23"
+     },
+     {
+      "name": "Isometric contraction",
+      "how": "Contract the muscles being stretched (the hamstrings here) without moving, pushing against the floor. It does not need to be maximal.",
+      "target": "6-10 s (also described as about 5 s)",
+      "t": "00:47"
+     },
+     {
+      "name": "Relax and stretch deeper",
+      "how": "Release the contraction and stretch a little further, then repeat the hold and contract cycle.",
+      "target": "hold 15-40 s, repeat",
+      "t": "01:11"
+     }
+    ],
+    "cues": [
+     "stop at discomfort, never sharp pain",
+     "you should reach slightly further each round"
+    ],
+    "faults": [
+     {
+      "fault": "stretching into sharp pain",
+      "why": "forcing the muscle past discomfort",
+      "fix": [
+       "stay at discomfort",
+       "warm up first"
+      ]
+     }
+    ],
+    "muscles": [
+     "hamstrings"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "warm up before PNF stretching",
+     "do it at the end of the workout"
+    ],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DeEsEP0O_FO",
+     "title": "Forward bend flexibility drill for touching the toes",
+     "kind": "tutorial"
+    },
+    "notes": "Caption-only theme is 'unlock forward bend'; the music has no teaching and no doses are given. Steps are approximate from the frames.",
+    "skill": "Pike Flexibility",
+    "steps": [
+     {
+      "name": "Fold forward with relaxed arms",
+      "how": "Stand with feet together and hinge forward.",
+      "target": null,
+      "t": "00:00"
+     },
+     {
+      "name": "Bend knees slightly and move hands down the legs",
+      "how": "Bend the knees and slide the hands down toward the floor.",
+      "target": null,
+      "t": "00:06"
+     },
+     {
+      "name": "Straighten the legs with the chest on the thighs",
+      "how": "Press the chest toward the thighs and straighten the legs.",
+      "target": null,
+      "t": "00:12"
+     },
+     {
+      "name": "Hands reach the floor",
+      "how": "Walk hands down until they touch the floor.",
+      "target": null,
+      "t": "00:18"
+     }
+    ]
+   }
+  ],
+  "front-split": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "pTPKYNII6WE",
+     "title": "The Secrets To Getting Really Flexible Fast",
+     "kind": "tips"
+    },
+    "notes": "Opinion/tips video, not a drill progression. His own claim is that around 80% of his flexibility came from simply training the moves.",
+    "skill": "Front Split",
+    "steps": [
+     {
+      "name": "Dynamic range-of-motion work",
+      "how": "Make dynamic stretching (moving through the full range of the exercises and the tricks themselves) the bulk of your flexibility work; arm circles and easy windmill-style range drills warm joints and tissue on every plane.",
+      "target": "about 80% of flexibility work",
+      "t": "01:36"
+     },
+     {
+      "name": "Static stretching after training",
+      "how": "Once warm, add static holds at the end of the session to speed gains; he suggests a longer block only if you want to go faster.",
+      "target": "about 20% of the work; roughly 15 min if pushing for speed",
+      "t": "05:24"
+     },
+     {
+      "name": "Skip risky shortcuts",
+      "how": "PNF contract-relax stretching and stretching over a foam roller got him to the splits in a day, but he rates them as highest injury risk and does not recommend them.",
+      "target": null,
+      "t": "06:56"
+     }
+    ],
+    "cues": [
+     "Warm up first, then stretch",
+     "Patience beats forcing: flexibility from dynamic work takes weeks to months but lasts"
+    ],
+    "faults": [
+     {
+      "fault": "Static stretching for minutes right before training",
+      "why": "leaves you relaxed and tired, training quality drops",
+      "fix": [
+       "keep pre-training static holds to about 20 s at most, only for a tight spot",
+       "do deeper static work after the session instead"
+      ]
+     },
+     {
+      "fault": "Gaining flexibility too fast (one-day splits)",
+      "why": "muscles and connective tissue get weak and can be damaged without you noticing; he also lost the range afterwards",
+      "fix": [
+       "use mostly dynamic range-of-motion work",
+       "do not use PNF or foam-roller deep stretches without professional supervision"
+      ]
+     }
+    ],
+    "muscles": [
+     "hamstrings",
+     "hip flexors",
+     "adductors"
+    ],
+    "exercises": [
+     {
+      "name": "Dynamic range-of-motion drills (arm circles, windmill-style movements)",
+      "dose": null,
+      "purpose": "build flexibility safely on all planes"
+     },
+     {
+      "name": "Static stretch at end of session",
+      "dose": "about 15 minutes for faster progress",
+      "purpose": "extra push on range after warm-up"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [
+     "PNF stretching is the highest injury risk, ideally only with a therapist or doctor",
+     "do not push deep stretches cold"
+    ],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "Uall-ZtRr7w",
+     "title": "Learn 5 Hard Flexible Stretches Easy - by Combining Simple Stretches",
+     "kind": "progression"
+    },
+    "notes": "Stretch compilation: shoulders, deep squat, bridge, lateral twist (revolved side angle) and splits, each built from easier stretches. Repeated rule: mild stretch only, never sharp pain.",
+    "skill": "Front Split",
+    "steps": [
+     {
+      "name": "Seated straddle forward fold",
+      "how": "Sit with legs wide and lean forward to stretch hamstrings and groin.",
+      "target": null,
+      "t": "10:06"
+     },
+     {
+      "name": "Kneeling lunge hip flexor stretch",
+      "how": "Warrior-style lunge to open the front hip and stretch the hamstring of the other leg.",
+      "target": null,
+      "t": "10:27"
+     },
+     {
+      "name": "Pigeon stretch",
+      "how": "Opens the hip flexor of the back leg and works the opposing muscles of the front leg.",
+      "target": null,
+      "t": "10:27"
+     },
+     {
+      "name": "Butterfly then wall straddle and wall butterfly",
+      "how": "Stretch the groin on the floor, then let gravity do the work with the legs up a wall, going in slowly.",
+      "target": null,
+      "t": "10:50"
+     },
+     {
+      "name": "Slow entry into the splits",
+      "how": "When the prerequisites feel easy, lower into the split slowly, testing range before committing.",
+      "target": null,
+      "t": "11:15"
+     }
+    ],
+    "cues": [
+     "train opposing muscle groups too, it speeds up gains"
+    ],
+    "faults": [],
+    "muscles": [
+     "hamstrings",
+     "hip flexors",
+     "adductors",
+     "glutes"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "never force the stretch; no sharp pain"
+    ],
+    "equipment": [
+     "wall"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "SleLfZbdUyw",
+     "title": "How I Achieved Full Splits In Only 1 Week - Fast Flexibility ASAP (Full Routine)",
+     "kind": "progression"
+    },
+    "notes": "Morning session done daily for 7 days; the afternoon block only on days 1, 3, 5 and 6. Treat the seven-day claim as the creator's own result, not a promise.",
+    "skill": "Front Split",
+    "steps": [
+     {
+      "name": "Side-leg split attempts",
+      "how": "During days 5 to 7 he attempted the split on each leg, holding each try about 30 seconds; by day 7 he reached both sides.",
+      "target": "30s per attempt",
+      "t": "04:19"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "hamstrings",
+     "hip flexors",
+     "quads"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "722ZLi8uumY",
+     "title": "Achieving The Full Splits in One Day",
+     "kind": "progression"
+    },
+    "notes": "He says explicitly that he would not recommend pushing flexibility this fast. Techniques covered: cold long holds, stretching while warm, PNF, foam roller, and repeated attempts.",
+    "skill": "Front Split",
+    "steps": [
+     {
+      "name": "Lunge-way split",
+      "how": "The one he found easier at first but neglected; after the day of straddle work it felt about the same, which shows opposing muscles need stretching too.",
+      "target": null,
+      "t": "17:13"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "hip flexors",
+     "hamstrings",
+     "quads"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   }
+  ],
+  "middle-split": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "8Qt9XY2K_yY",
+     "title": "How To Develop Flexibility - FULL BODY STRETCH - Tutorial",
+     "kind": "follow-along"
+    },
+    "notes": "General full-body stretch routine written for breakdancing but usable for tumbling prep: upper body, wrists, hips, quads, glutes, calves, core, then bridge last. Most holds 10-20 s, wide-leg and child pose 20-30 s. Deep kneeling quad lean-back is called not for beginners; the standing quad pull may bother some knees.",
+    "skill": "Middle Split",
+    "steps": [
+     {
+      "name": "Seated wide-leg reach",
+      "how": "Sit with the legs spread as wide as is pain free, reach one arm to the toes of one leg while the other arm goes over the head, then reach to the middle, then to the other side.",
+      "target": "20-30 s per side and middle",
+      "t": "07:36"
+     },
+     {
+      "name": "Butterfly stretch",
+      "how": "Sit with the soles of the feet together, grab the feet and lean forward slightly to open the inner groin and lower back.",
+      "target": "about 20 s",
+      "t": "10:20"
+     }
+    ],
+    "cues": [
+     "reaching over with the opposite arm also stretches the side of the core"
+    ],
+    "faults": [],
+    "muscles": [
+     "adductors",
+     "hamstrings",
+     "obliques"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "go easy at first, do not force the spread"
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "SleLfZbdUyw",
+     "title": "How I Achieved Full Splits In Only 1 Week - Fast Flexibility ASAP (Full Routine)",
+     "kind": "progression"
+    },
+    "notes": "Morning session done daily for 7 days; the afternoon block only on days 1, 3, 5 and 6. Treat the seven-day claim as the creator's own result, not a promise.",
+    "skill": "Middle Split",
+    "steps": [
+     {
+      "name": "Five deep breaths",
+      "how": "Four-count in, four-count out before any stretching to settle into a relaxed state.",
+      "target": "5 breaths",
+      "t": "01:07"
+     },
+     {
+      "name": "Quad stretch first",
+      "how": "Stretch the muscles opposite to the split muscles before the split work, to protect against imbalance and help flexibility.",
+      "target": "30s",
+      "t": "01:31"
+     },
+     {
+      "name": "Seated straddle, toes pulled outward",
+      "how": "Keep the toes turned out rather than pointing inward so the hamstrings take more of the stretch; stay at comfortable tension, no sharp pain.",
+      "target": "1 min",
+      "t": "02:20"
+     },
+     {
+      "name": "Pigeon, then adductor rotation",
+      "how": "Pigeon each side, then rotate the knee and foot to isolate the groin along the long side.",
+      "target": "30s per side each",
+      "t": "02:43"
+     },
+     {
+      "name": "Wall straddle stretch",
+      "how": "Lie with legs on a wall and let gravity pull them apart without forcing, then bend the knees into a wall butterfly, optionally pressing lightly on the thighs.",
+      "target": "1 min",
+      "t": "03:07"
+     },
+     {
+      "name": "Lizard (days 1-4)",
+      "how": "Hits similar areas to pigeon from a different angle.",
+      "target": "30s per side",
+      "t": "03:54"
+     },
+     {
+      "name": "Side-leg split attempts (days 5-7)",
+      "how": "Replace the lizard with attempts at the split on each leg, going as deep as possible without pain.",
+      "target": "30s per attempt",
+      "t": "04:19"
+     },
+     {
+      "name": "Final long straddle, then middle-split attempts (days 5-7)",
+      "how": "Straddle with toes relaxed for a minute, then attempt the straight middle split only to a comfortable depth.",
+      "target": "1 min straddle",
+      "t": "04:42"
+     },
+     {
+      "name": "Afternoon after-workout block (days 1, 3, 5, 6)",
+      "how": "Done only once warm: a minute of moving around in a deep squat, a light PNF straddle, glute stretch, quad stretch, IT-band foam rolling, about 2 minutes of freestyle stretching, a long straddle, then 1 to 5 minutes lying relaxed on the back.",
+      "target": null,
+      "t": "05:52"
+     }
+    ],
+    "cues": [
+     "stretch to a comfortable discomfort",
+     "relax into the position, do not force it"
+    ],
+    "faults": [
+     {
+      "fault": "Expecting to drop into the splits cold on the last day",
+      "why": "flexibility peaks during the session and falls back overnight; day 7 still needed the whole morning routine first",
+      "fix": [
+       "do the full routine before each attempt",
+       "expect more than 7 days if you start less flexible"
+      ]
+     },
+     {
+      "fault": "Pushing into sharp pain",
+      "why": "forcing the stretch risks injury",
+      "fix": [
+       "stay at mild discomfort",
+       "go at your own pace"
+      ]
+     }
+    ],
+    "muscles": [
+     "hamstrings",
+     "adductors",
+     "glutes",
+     "quads"
+    ],
+    "exercises": [
+     {
+      "name": "PNF straddle",
+      "dose": "hold about 10s, very light flex about 7s, relax and sink deeper, 3 rounds",
+      "purpose": "gain a bit more depth in the straddle; he calls it effective but to be done cautiously"
+     },
+     {
+      "name": "Quad stretch",
+      "dose": "30s",
+      "purpose": "opposing muscle group"
+     },
+     {
+      "name": "IT band foam roll",
+      "dose": "30-60s per side",
+      "purpose": "release lateral hip"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [
+     "only use the PNF trick on the straddle, with very light muscle tension",
+     "never push to sharp pain"
+    ],
+    "equipment": [
+     "wall",
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "722ZLi8uumY",
+     "title": "Achieving The Full Splits in One Day",
+     "kind": "progression"
+    },
+    "notes": "He says explicitly that he would not recommend pushing flexibility this fast. Techniques covered: cold long holds, stretching while warm, PNF, foam roller, and repeated attempts.",
+    "skill": "Middle Split",
+    "steps": [
+     {
+      "name": "Light long holds when cold",
+      "how": "Hold basic positions about 100 seconds each, relaxed, with no hard pushing; this works tendons and joint capsules gently.",
+      "target": "100s per position",
+      "t": "02:23"
+     },
+     {
+      "name": "Stretch repeatedly through the day",
+      "how": "Between training sets, target the groin and hamstrings with seated straddle, butterfly, frog and split attempts.",
+      "target": null,
+      "t": "00:44"
+     },
+     {
+      "name": "PNF in a straddle",
+      "how": "Sit comfortably in the stretch, flex the muscles being stretched for 10 to 20 seconds, relax, then go a bit deeper; also useful with a partner you trust.",
+      "target": "hold ~30s, flex 10-20s",
+      "t": "07:26"
+     },
+     {
+      "name": "Foam roller on the stretched muscle",
+      "how": "Place the roller on the muscle being stretched and hold; it helped get the last centimetre.",
+      "target": null,
+      "t": "13:56"
+     },
+     {
+      "name": "Attempt a few times with breaks",
+      "how": "Rest about a minute between tries, treating it like an exercise because the muscle is strained.",
+      "target": "1 min breaks",
+      "t": "19:35"
+     }
+    ],
+    "cues": [
+     "relax into the stretch",
+     "stay hydrated",
+     "stay careful with PNF"
+    ],
+    "faults": [
+     {
+      "fault": "Stretching too fast raises injury risk",
+      "why": "tendons and ligaments are loaded with muscles; he warns against rushing",
+      "fix": [
+       "go slower than he did",
+       "relax rather than force"
+      ]
+     },
+     {
+      "fault": "Constant stretching between sets leaves you too relaxed",
+      "why": "stretching mid-workout lowers drive for the next set",
+      "fix": [
+       "only do this if very inflexible"
+      ]
+     }
+    ],
+    "muscles": [
+     "hamstrings",
+     "adductors",
+     "hip flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "PNF is dangerous if rushed",
+     "control the flex so you do not cramp"
+    ],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "9X-4dGjcIcQ",
+     "title": "Full Body Flexibility / 25 of the Best Stretches",
+     "kind": "tips"
+    },
+    "notes": "Also covers pigeon, cross-shin sit, saddle, calf variations, lunge, lizard, lying quad, glute, child's pose, supine twist, neck, bicep and tricep stretches and a back-pull stretch. Holds vary from seconds to minutes depending on goals.",
+    "skill": "Middle Split",
+    "steps": [
+     {
+      "name": "Bound angle (butterfly)",
+      "how": "Feet together, lean forward; hits the groin and lower back.",
+      "target": null,
+      "t": "00:00"
+     },
+     {
+      "name": "Seated straddle",
+      "how": "His favourite; go straight down the middle, arch from side to side, or lean to each leg; stretches hamstrings, groin and lower back.",
+      "target": null,
+      "t": "00:23"
+     },
+     {
+      "name": "Frog",
+      "how": "Hip and groin flexibility, also decompresses the lower back.",
+      "target": null,
+      "t": "03:27"
+     },
+     {
+      "name": "Deep sumo squat",
+      "how": "Sit in the squat, keep the joints stacked and breathe.",
+      "target": null,
+      "t": "03:49"
+     }
+    ],
+    "cues": [
+     "relax and breathe into the stretch"
+    ],
+    "faults": [],
+    "muscles": [
+     "adductors",
+     "hamstrings",
+     "lower back"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DfjUiNwuS5p",
+     "title": "Straddle pancake hold with hands-on-fingers leg lifts (day 2)",
+     "kind": "progression"
+    },
+    "notes": "Creator calls this the pancake hold; it looks like a seated straddle with lifted legs, partly a strength skill.",
+    "skill": "Pancake",
+    "steps": [
+     {
+      "name": "Hands together, kneeling",
+      "how": "Start kneeling with hands on the floor.",
+      "target": null,
+      "t": "00:08"
+     },
+     {
+      "name": "Legs apart",
+      "how": "Sit and open the legs to a straddle.",
+      "target": null,
+      "t": "00:11"
+     },
+     {
+      "name": "Lift one leg",
+      "how": "Take one straight leg off the floor.",
+      "target": null,
+      "t": "00:14"
+     },
+     {
+      "name": "Hands on fingers",
+      "how": "Place the hands in front on the fingertips.",
+      "target": null,
+      "t": "00:18"
+     },
+     {
+      "name": "Raise both legs together",
+      "how": "Lift both legs together off the floor.",
+      "target": null,
+      "t": "00:21"
+     },
+     {
+      "name": "Push into the ground, lift one leg then the other",
+      "how": "Support through the arms while taking turns lifting legs.",
+      "target": null,
+      "t": "00:26"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "adductors",
+     "hip flexors",
+     "hamstrings",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dd9MDKgsQHx",
+     "title": "Ranking of 22 calisthenics skills from beginner to elite",
+     "kind": "progression"
+    },
+    "notes": "List-only reel. Also lists a frog-to-handstand press, handstand push-up walk-off, high handstand press and shoulder-tap handstand push-up as hard skills. The audio line is unrelated.",
+    "skill": "Pancake",
+    "steps": [
+     {
+      "name": "Pancake hold",
+      "how": "Level: intermediate.",
+      "target": null,
+      "t": "00:18"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,792 @@
+{
+ "path": "gym",
+ "branch": "wheel",
+ "nodes": [
+  {
+   "id": "cartwheel",
+   "name": "Cartwheel",
+   "tier": 1,
+   "prereqs": [
+    "forward-roll"
+   ],
+   "pose": "cartwheel",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "round-off",
+   "name": "Round-off",
+   "tier": 2,
+   "prereqs": [
+    "cartwheel"
+   ],
+   "pose": "round-off",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "one-handed-cartwheel",
+   "name": "One-handed cartwheel",
+   "tier": 2,
+   "prereqs": [
+    "cartwheel"
+   ],
+   "pose": "cartwheel",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "aerial",
+   "name": "Aerial",
+   "tier": 4,
+   "prereqs": [
+    "one-handed-cartwheel",
+    "round-off"
+   ],
+   "pose": "aerial",
+   "risk": "high",
+   "aka": null
+  }
+ ],
+ "evidence": {
+  "cartwheel": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "wDCVnVpcWAs",
+     "title": "Learn How to Cartwheel in Only 5 Minutes",
+     "kind": "progression"
+    },
+    "notes": "Transcript ends with the start of an unrelated back handspring intro; nothing else used.",
+    "skill": "Cartwheel",
+    "steps": [
+     {
+      "name": "Pick a side and the concept",
+      "how": "Start facing one way, finish facing back where you came from; choose the first hand and the matching jump foot.",
+      "target": null,
+      "t": "00:22"
+     },
+     {
+      "name": "Kick over to the side",
+      "how": "Practice placing the first hand and kicking around sideways, wrist turned outward.",
+      "target": null,
+      "t": "01:04"
+     },
+     {
+      "name": "Kick up and over with second hand",
+      "how": "Kick up, put the second hand down and come up over.",
+      "target": null,
+      "t": "01:26"
+     },
+     {
+      "name": "Step out and kick more",
+      "how": "Step out with the jump foot, hands down, kick bigger.",
+      "target": null,
+      "t": "01:49"
+     },
+     {
+      "name": "Slow-motion practice",
+      "how": "Practise slowly with proper hand placement.",
+      "target": null,
+      "t": "02:12"
+     }
+    ],
+    "cues": [
+     "jump off the foot on the same side as the first hand"
+    ],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "obliques",
+     "quads"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "DysmUVckuz4",
+     "title": "Teaching My Wife How to Backflip",
+     "kind": "progression"
+    },
+    "notes": "He feels the cartwheel route works better than the macaco route on a trampoline for people with flip experience.",
+    "skill": "Cartwheel",
+    "steps": [
+     {
+      "name": "Cartwheel as base",
+      "how": "Easy cartwheel on the side that feels comfortable.",
+      "target": null,
+      "t": "01:07"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "trampoline"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "esOE9ADWh6U",
+     "title": "Learn Backflip Fast by Turning a Cartwheel into A Back Tuck",
+     "kind": "progression"
+    },
+    "notes": "He admits the form is not technical.",
+    "skill": "Cartwheel",
+    "steps": [
+     {
+      "name": "Cartwheel",
+      "how": "Start with the chosen hand down first, opposite leg kicking.",
+      "target": null,
+      "t": "00:43"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "8yt0EDoK7nA",
+     "title": "How to do A Cartwheel - Tutorial",
+     "kind": "tutorial"
+    },
+    "notes": "Sideways variation is fine for beginners as long as the motion stays the same.",
+    "skill": "Cartwheel",
+    "steps": [
+     {
+      "name": "Pick the lead side",
+      "how": "If you plan to link into tricks, spin toward the arm that goes down first; lead foot and lead hand go together.",
+      "target": null,
+      "t": "00:23"
+     },
+     {
+      "name": "Set stance",
+      "how": "Face the direction of travel with the front foot straight at the target and the back foot angled, e.g. 45 degrees.",
+      "target": null,
+      "t": "00:47"
+     },
+     {
+      "name": "Reach, plant lead hand, kick the back leg up",
+      "how": "Arms overhead, lower the torso, plant the lead hand over the lead foot, and kick the trailing leg.",
+      "target": null,
+      "t": "01:09"
+     },
+     {
+      "name": "Transfer weight to the second hand and come down one foot at a time",
+      "how": "Shift weight onto the second hand, plant the trailing foot as the first hand lifts, then the other foot as the second hand lifts.",
+      "target": null,
+      "t": "02:19"
+     },
+     {
+      "name": "Add a small jump and straight line",
+      "how": "Do a small push off the lead leg and keep everything in a straight line like a wheel.",
+      "target": null,
+      "t": "04:19"
+     }
+    ],
+    "cues": [
+     "Act like a wheel with spokes",
+     "Arms stay mostly straight with a push from the shoulders",
+     "Aim for smooth, impact-free motion"
+    ],
+    "faults": [
+     {
+      "fault": "Afraid to go over the hands",
+      "why": "New to being inverted",
+      "fix": [
+       "Start low with a janky version, just put hands down and shift weight",
+       "Slowly kick up higher each time"
+      ]
+     },
+     {
+      "fault": "Going over the back instead of staying in front",
+      "why": "Some people panic and fold",
+      "fix": [
+       "Stay forward and gradually progress from forward to higher forward"
+      ]
+     }
+    ],
+    "muscles": [
+     "front deltoids",
+     "triceps",
+     "obliques"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "Progress gradually and warm up"
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "fqf2obtYQa0",
+     "title": "Fall Without Faceplant  - 3 Moves Everybody Should Know",
+     "kind": "tips"
+    },
+    "notes": "Framed around surviving trips and shoves in daily life; the three picks are rolls both ways, a deep squat and a cartwheel-style weight shift.",
+    "skill": "Cartwheel",
+    "steps": [
+     {
+      "name": "Shift weight from hands to feet in any direction",
+      "how": "It does not need to be pretty; the point is being able to pass the body over the hands when rolling would be unsafe, e.g. glass or debris on the ground.",
+      "target": null,
+      "t": "03:30"
+     }
+    ],
+    "cues": [
+     "start slow and low, do not add full momentum at first"
+    ],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "obliques"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "start low and slow"
+    ],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DeyY5_FOOgL",
+     "title": "Bent-arm handstand, cartwheel and tuck planche (part 4)",
+     "kind": "progression"
+    },
+    "notes": "",
+    "skill": "Cartwheel",
+    "steps": [
+     {
+      "name": "Reach to floor",
+      "how": "Stand and reach.",
+      "target": null,
+      "t": "00:25"
+     },
+     {
+      "name": "Small side kicks",
+      "how": "Kick side to side.",
+      "target": null,
+      "t": "00:26"
+     },
+     {
+      "name": "Hips higher",
+      "how": "Raise hips.",
+      "target": null,
+      "t": "00:29"
+     },
+     {
+      "name": "Start standing",
+      "how": "Standing start.",
+      "target": null,
+      "t": "00:31"
+     },
+     {
+      "name": "Full overhead",
+      "how": "Go overhead.",
+      "target": null,
+      "t": "00:38"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "u-k3gj6Rlhw",
+     "title": "Most people learn handstands wrong",
+     "kind": "progression"
+    },
+    "notes": "Split-leg handstands are easier because the center of mass is lower. Includes a parallettes sponsor.",
+    "skill": "Cartwheel",
+    "steps": [
+     {
+      "name": "Cartwheel bail-out from handstand",
+      "how": "One hand stays down, legs go over sideways and you step down hand, foot, foot.",
+      "target": null,
+      "t": "04:12"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   }
+  ],
+  "round-off": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "QxGOc0Iq3UE",
+     "title": "Learn Round Off Backflip Easy - Turning a 360 into A Punch Backtuck",
+     "kind": "progression"
+    },
+    "notes": "No speech; steps from on-screen captions.",
+    "skill": "Round-off",
+    "steps": [
+     {
+      "name": "Bring feet together mid cartwheel",
+      "how": "Turn the cartwheel into a round-off by joining the feet in the middle and punching the floor with them.",
+      "target": null,
+      "t": "00:54"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [
+     "Cartwheel"
+    ],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "s-2ukr2hPfw",
+     "title": "How to RoundOff Tutorial",
+     "kind": "tips"
+    },
+    "notes": "Refers viewers to his cartwheel tutorial. Round-off is positioned as a power source for flips in tricking, gymnastics, parkour and b-boying.",
+    "skill": "Round-off",
+    "steps": [
+     {
+      "name": "Choose your turning side",
+      "how": "Put the leg on your turn side down first in the lunge; if you turn right, put the right foot first (his example), then the matching hand goes down first.",
+      "target": null,
+      "t": "00:00"
+     },
+     {
+      "name": "Hand placement",
+      "how": "First hand down on a slight inward turn, second hand turned inward even more so it forces the body to come around; add a little body twist.",
+      "target": null,
+      "t": "01:07"
+     },
+     {
+      "name": "Land with long arms and open shoulders",
+      "how": "Push off the shoulders and do not bend the arms; keep a slight flex rather than locked elbows, controlled and tight.",
+      "target": null,
+      "t": "02:26"
+     },
+     {
+      "name": "Block at the take-off",
+      "how": "Go slightly angled into the ground so the feet hit at an angle, turning horizontal speed into vertical, otherwise you shoot out and flip with low height.",
+      "target": null,
+      "t": "03:09"
+     },
+     {
+      "name": "Practise round-off to jump",
+      "how": "Do just round-off to a jump many times with a calm mindset before adding a flip.",
+      "target": null,
+      "t": "04:18"
+     }
+    ],
+    "cues": [
+     "keep arms pushed and shoulders open",
+     "slight body angle at take-off"
+    ],
+    "faults": [
+     {
+      "fault": "landing squished into a ball",
+      "why": "shoulders closed and arms bent",
+      "fix": [
+       "push off the shoulders more, keep arms straight but not locked"
+      ]
+     },
+     {
+      "fault": "low flip after round-off",
+      "why": "going straight up instead of angled, losing blocking",
+      "fix": [
+       "angle into the ground and block"
+      ]
+     },
+     {
+      "fault": "freaking yourself out about the flip",
+      "why": "mindset of 'I am going to do it' with a flip every time",
+      "fix": [
+       "practice round-off to jump only with that mindset each time"
+      ]
+     }
+    ],
+    "muscles": [
+     "triceps",
+     "front deltoids",
+     "obliques"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "cartwheel"
+    ],
+    "safety": [
+     "do not just go for the flip without a solid round-off first"
+    ],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "jeB-zGSyXHU",
+     "title": "Roundoff Backflip In Only 5 Minutes",
+     "kind": "progression"
+    },
+    "notes": "Five-minute timed structure where each drill is about 30 to 60 seconds. It reuses the macaco and scoot drills from his continuous back handspring video.",
+    "skill": "Round-off",
+    "steps": [
+     {
+      "name": "Round-off basics",
+      "how": "Cartwheel entry into a punch off the lead foot, landing on two feet facing back.",
+      "target": null,
+      "t": "00:21"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [
+     "cartwheel"
+    ],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   }
+  ],
+  "one-handed-cartwheel": [],
+  "aerial": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "nEU85MiT2dk",
+     "title": "How to Aerial Fast by turning A 360 into a No Handed Cartwheel",
+     "kind": "progression"
+    },
+    "notes": "No speech; steps from on-screen captions.",
+    "skill": "Aerial",
+    "steps": [
+     {
+      "name": "Match your cartwheel and spin sides",
+      "how": "The way you cartwheel is the way you spin; identify the leading leg and leading arm.",
+      "target": null,
+      "t": "00:14"
+     },
+     {
+      "name": "Walk up, 360 with leading leg and arm",
+      "how": "Walk up and 360 with the leading leg, leading arm up, then down and back.",
+      "target": null,
+      "t": "00:58"
+     },
+     {
+      "name": "Lean toward the leading leg, kick the back leg",
+      "how": "Lean down toward the leading leg's toes and kick the back leg up.",
+      "target": null,
+      "t": "01:34"
+     },
+     {
+      "name": "180 jump with arm swing",
+      "how": "Swing the arms down and back hard, kick the back leg and jump off the leading leg; pivot before the jump for more power.",
+      "target": null,
+      "t": "01:52"
+     },
+     {
+      "name": "Lean more and combine",
+      "how": "Lean more toward the leading leg and use everything together for the most power.",
+      "target": null,
+      "t": "02:34"
+     },
+     {
+      "name": "Hands down if needed, then lighten",
+      "how": "Optionally put hands down at first, then lighten them more and more; keep leaning and kicking, straightening the legs for a tricker-style aerial.",
+      "target": null,
+      "t": "03:24"
+     }
+    ],
+    "cues": [
+     "lean toward the leading leg",
+     "swing arms and kick together"
+    ],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [
+     "Cartwheel"
+    ],
+    "safety": [
+     "practice safely"
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "V69jZQn5bYo",
+     "title": "Learn 5 Easy Flips ASAP - How to Do Without Just Sending!",
+     "kind": "progression"
+    },
+    "notes": "Core idea: each flip is learned by starting as a flat spin or low-rotation version and slowly adding inversion, so you never just send it.",
+    "skill": "Aerial",
+    "steps": [
+     {
+      "name": "Step-over twirl",
+      "how": "Practise a flat forward twirl as if stepping over a fence: feet face the direction of travel going in and face back the way you came on the exit.",
+      "target": null,
+      "t": "03:05"
+     },
+     {
+      "name": "Dip the head progressively",
+      "how": "Dip the head more each rep while swinging the arms down then up for lift; the back leg kicks up as you get more inverted.",
+      "target": null,
+      "t": "03:28"
+     },
+     {
+      "name": "Near-horizontal to aerial",
+      "how": "At about horizontal, jump off the front leg, kick the back leg, drive the arms up and dip the head so the legs pass over it; keep increasing inversion until it is a full aerial.",
+      "target": null,
+      "t": "03:52"
+     }
+    ],
+    "cues": [
+     "Jump with the front leg, kick with the back leg",
+     "Use the arms to lift"
+    ],
+    "faults": [],
+    "muscles": [
+     "quads",
+     "glutes",
+     "obliques"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "decent cartwheel is a good place to start"
+    ],
+    "safety": [
+     "alternative route: start from cartwheel and lighten the hands gradually until they come off"
+    ],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "Es_0t6Mc7PQ",
+     "title": "3 Easy Flips Anyone Can Hack and Learn Fast",
+     "kind": "tips"
+    },
+    "notes": "Overview of three easier flips, one each for backward, forward and twisting.",
+    "skill": "Aerial",
+    "steps": [
+     {
+      "name": "Dip lower gradually",
+      "how": "Trick-style aerial: slowly dip more and kick the back leg up and around, at your own pace.",
+      "target": null,
+      "t": "03:33"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": []
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "Iq_EIj8x5ko",
+     "title": "8 Flips Anyone Can Learn At Home - By Turning A CartWheel into The Flip",
+     "kind": "progression"
+    },
+    "notes": "Eight flips morphed from a loose, sideways beginner cartwheel (his crap wheel). Each is only sketched; follow his longer tutorials for each skill.",
+    "skill": "Aerial",
+    "steps": [
+     {
+      "name": "One-handed cartwheel inside hand then outside hand",
+      "how": "Launch foot points in the flip direction; do the inside hand only, then the outside hand, then slowly remove the outside hand.",
+      "target": null,
+      "t": "02:28"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [
+     "sideways cartwheel"
+    ],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "R_7Bh1iwWXE",
+     "title": "Learning Parkour - Teaching Myself How to: Wall Spin",
+     "kind": "progression"
+    },
+    "notes": "Vlog format; he also splits training into push, pull and legs days. Limited technique detail.",
+    "skill": "Aerial",
+    "steps": [
+     {
+      "name": "Approach it from the side-flip leg arrangement",
+      "how": "He switched legs: kick the left leg up hard and jump off the right, like a cartwheel; extra speed and focusing on the stretch helped him get around and clean it up.",
+      "target": null,
+      "t": "06:08"
+     }
+    ],
+    "cues": [
+     "kick the front leg up hard",
+     "carry more speed"
+    ],
+    "faults": [
+     {
+      "fault": "Sloppy legs",
+      "why": "approaching from the B-kick leg setup",
+      "fix": [
+       "switch legs and use the side-flip approach"
+      ]
+     }
+    ],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "YFLTLb-coC8",
+     "title": "This Flip Supposed to be Easy! Why I so Bad!?",
+     "kind": "other"
+    },
+    "notes": "A learning-attempt vlog rather than a clean tutorial: about 30 minutes of attempts took him from poor to noticeably better. Useful as an honest picture of how an unfamiliar flip is picked apart from a cartwheel and a butterfly kick.",
+    "skill": "Aerial",
+    "steps": [
+     {
+      "name": "Start from a stretched-out cartwheel",
+      "how": "Use your cleanest cartwheel side as the base and try to turn it into a no-hands motion by gradually leaning in, kicking out and putting the hands down less and less.",
+      "target": null,
+      "t": "00:46"
+     },
+     {
+      "name": "Butterfly-kick style entry",
+      "how": "Treat the aerial like a butterfly kick (the B-twist prerequisite): lean in, kick out, then slowly lower the body until you throw yourself fully over.",
+      "target": null,
+      "t": "01:43"
+     },
+     {
+      "name": "Repeat on a trampoline",
+      "how": "Moving to a trampoline made the rotation easier to find, which unlocked the idea of driving the lower body harder.",
+      "target": null,
+      "t": "04:37"
+     }
+    ],
+    "cues": [
+     "be aggressive with the legs when they travel above the upper body",
+     "scoop the arms up and keep the upper body normal on the way down"
+    ],
+    "faults": [
+     {
+      "fault": "weak butterfly kick makes the entry sloppy",
+      "why": "he had never trained a butterfly kick, so the leg swing and lean were not coordinated",
+      "fix": [
+       "learn the butterfly kick as the entry drill",
+       "film attempts and review the form after one or two tries"
+      ]
+     },
+     {
+      "fault": "legs lag behind the upper body",
+      "why": "not enough aggressive lower-body drive",
+      "fix": [
+       "practise driving the lower body harder over the top on a trampoline"
+      ]
+     }
+    ],
+    "muscles": [
+     "hip flexors",
+     "adductors",
+     "obliques"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "clean cartwheel",
+     "B-twist or butterfly kick"
+    ],
+    "safety": [
+     "he had a groin injury from a very stretched cartwheel a year and a half earlier, so he waited to feel fully recovered before trying it"
+    ],
+    "equipment": [
+     "floor-mat",
+     "trampoline"
+    ]
+   }
+  ]
+ }
+}

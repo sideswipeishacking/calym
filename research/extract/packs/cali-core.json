@@ -1,0 +1,1869 @@
+{
+ "path": "cali",
+ "branch": "core",
+ "nodes": [
+  {
+   "id": "plank",
+   "name": "Plank & side plank",
+   "tier": 0,
+   "prereqs": [],
+   "pose": "plank",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "hollow-body",
+   "name": "Hollow & arch hold",
+   "tier": 0,
+   "prereqs": [],
+   "pose": "hollow",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "tuck-lsit",
+   "name": "Tuck L-sit",
+   "tier": 1,
+   "prereqs": [
+    "hollow-body"
+   ],
+   "pose": "l-sit",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "lsit",
+   "name": "L-sit",
+   "tier": 2,
+   "prereqs": [
+    "tuck-lsit"
+   ],
+   "pose": "l-sit",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "dragon-flag",
+   "name": "Dragon flag",
+   "tier": 3,
+   "prereqs": [
+    "hollow-body",
+    "lsit"
+   ],
+   "pose": "hollow",
+   "risk": "medium",
+   "aka": null
+  },
+  {
+   "id": "vsit",
+   "name": "V-sit",
+   "tier": 4,
+   "prereqs": [
+    "lsit",
+    "pike-compression"
+   ],
+   "pose": "v-sit",
+   "risk": null,
+   "aka": null
+  }
+ ],
+ "evidence": {
+  "plank": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "dnwAj_qh2bg",
+     "title": "Better at Everything / 5 Epic Bodyweight Only Exercises to Become a Weapon",
+     "kind": "tips"
+    },
+    "notes": "Suggested dosing: 3 sets of 10 reps, or 3 sets of 10 with a 10 to 20 second hold for the isometric ones. The other two picks are jump switch lunges (explode up, arms swing up, switch legs, absorb slowly) and sprints, ideally barefoot on safe ground.",
+    "skill": "Plank",
+    "steps": [
+     {
+      "name": "Reach plank",
+      "how": "From a forearm plank lift one arm and the opposite leg at the same time and hold steady with the core; he rates it above a normal plank for teaching force transfer from legs to arms.",
+      "target": null,
+      "t": "00:23"
+     },
+     {
+      "name": "Switch plank variation",
+      "how": "Add movement by bringing the lifted arm's elbow to the lifted knee, then back out, keeping the core stable; do both sides.",
+      "target": null,
+      "t": "01:08"
+     }
+    ],
+    "cues": [
+     "stay steady through the core",
+     "do both sides"
+    ],
+    "faults": [],
+    "muscles": [
+     "rectus abdominis",
+     "obliques",
+     "transverse abdominis",
+     "glutes"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "bfkVsYSgTtE",
+     "title": "5 Ab Exercises Everybody Does Wrong",
+     "kind": "tips"
+    },
+    "notes": "Very short, mostly comedy. Points: do not let the butt lift off the floor in sit-ups; do not go to decline sit-ups before mastering a normal one; crunches are called a poor choice; all ab work depends on keeping the core tight. Transcript is thin.",
+    "skill": "Plank",
+    "steps": [],
+    "cues": [
+     "keep the whole body in a straight line",
+     "keep the core tight"
+    ],
+    "faults": [
+     {
+      "fault": "body not straight in the plank",
+      "why": "core not braced so the hips sag or pike",
+      "fix": [
+       "brace the core and hold a straight line"
+      ]
+     }
+    ],
+    "muscles": [
+     "rectus abdominis",
+     "transverse abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "9CIUTScFSZ0",
+     "title": "Killer Core Workout / In Home Four Minute Abs",
+     "kind": "follow-along"
+    },
+    "notes": "Four-minute follow-along presented by Lucas's fiancee. The captions are mostly song lyrics, so only the structure is clear: several 15 to 30 second intervals with 15 s rests, ending with elbow-to-knee and mountain climbers. The first exercises are not named in the transcript (weak transcript).",
+    "skill": "Plank",
+    "steps": [],
+    "cues": [
+     "go slowly and contract the abs",
+     "keep the back straight and the whole body tight"
+    ],
+    "faults": [],
+    "muscles": [
+     "rectus abdominis",
+     "obliques",
+     "transverse abdominis"
+    ],
+    "exercises": [
+     {
+      "name": "Elbow-to-knee",
+      "dose": "30 s",
+      "purpose": "oblique and core work"
+     },
+     {
+      "name": "Mountain climbers",
+      "dose": "30 s",
+      "purpose": "core and conditioning"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "YojVLZ-_AcQ",
+     "title": "Abs Workout In Only 5 Minutes / Follow Along In Home ASAP",
+     "kind": "follow-along"
+    },
+    "notes": "Five-minute follow-along taken from the Bodyweight Beast programme. Sequence: mountain climbers 30 s, flutter kicks 30 s, side plank 30 s per side, L-sit 20 s, mountain climbers, short rest, tuck planche 20 s, mountain climbers, switch crunches 30 s, plank to the end. He says abs also need a structured diet to show.",
+    "skill": "Plank",
+    "steps": [
+     {
+      "name": "Side plank",
+      "how": "Hold a side plank on each side for core stability.",
+      "target": "30 s each side",
+      "t": "01:21"
+     },
+     {
+      "name": "Final plank",
+      "how": "Plank for the remaining time with the lower back and core tight.",
+      "target": "rest of the 5 minutes",
+      "t": "04:55"
+     }
+    ],
+    "cues": [
+     "tighten the core",
+     "tighten the lower back"
+    ],
+    "faults": [],
+    "muscles": [
+     "rectus abdominis",
+     "obliques",
+     "transverse abdominis"
+    ],
+    "exercises": [
+     {
+      "name": "Mountain climbers",
+      "dose": "30 s, moderate pace, repeated between holds",
+      "purpose": "keeps the core active"
+     },
+     {
+      "name": "Flutter kicks",
+      "dose": "30 s",
+      "purpose": "lower ab work"
+     },
+     {
+      "name": "Switch crunches",
+      "dose": "30 s",
+      "purpose": "ab work"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "0giOagHj2WM",
+     "title": "I trained abs for 90 days using only calisthenics, here's what worked",
+     "kind": "tips"
+    },
+    "notes": "Creator tier list. S: dragon flag, ab-wheel rollout. A: hollow body hold, plank, hanging leg raise (control pelvis, avoid lower back arching). B: crucifix crunch, side plank, superman hold. C: sit-ups (hip flexors take over, spine compressed). D: bicycle crunch. Includes a creatine gummy sponsor.",
+    "skill": "Plank",
+    "steps": [],
+    "cues": [
+     "Glutes tight, ribs down, body straight"
+    ],
+    "faults": [],
+    "muscles": [
+     "rectus abdominis",
+     "glutes"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "ygHqLVPANns",
+     "title": "I dare you to do these 3 boring exercises for 30 days",
+     "kind": "tips"
+    },
+    "notes": "Daily maintenance trio under 5 minutes: dead hang 3x30-60 s, hollow plank 3x30 s, wall sit 2x60 s (single leg or plate when easy). Positioned as maintenance, not training.",
+    "skill": "Plank",
+    "steps": [
+     {
+      "name": "Hollow plank",
+      "how": "Posterior pelvic tilt, lower back flat, ribs pulled down, glutes on.",
+      "target": "3 sets of 30 s",
+      "t": "00:47"
+     }
+    ],
+    "cues": [
+     "Two fingers at the lower back test: should not sink in",
+     "Make it harder with one foot lifted or a plate on the back instead of longer time"
+    ],
+    "faults": [
+     {
+      "fault": "Sagging hips and arched lower back",
+      "why": "Core not resisting extension",
+      "fix": [
+       "Hollow positioning"
+      ]
+     }
+    ],
+    "muscles": [
+     "rectus abdominis",
+     "transverse abdominis",
+     "glutes"
+    ],
+    "exercises": [
+     {
+      "name": "Wall sit",
+      "dose": "2x60 s",
+      "purpose": "isometric quad loading at 90 degrees, protects knees for pistol progressions"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "wall"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "rCaaWX-V62E",
+     "title": "Your core needs these exercises",
+     "kind": "tips"
+    },
+    "notes": "Key cue: brace as if about to take a punch to the stomach in every lift. Pull-ups also work the abs and obliques. Also mentions ab wheel rollouts and sprints.",
+    "skill": "Plank",
+    "steps": [
+     {
+      "name": "Plank",
+      "how": "Straight line from head to heels.",
+      "target": null,
+      "t": "00:00"
+     }
+    ],
+    "cues": [
+     "head-to-heel line"
+    ],
+    "faults": [],
+    "muscles": [
+     "rectus abdominis",
+     "transverse abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "4r5jO5pohbs",
+     "title": "Get 6-pack abs faster with this simple morning routine",
+     "kind": "follow-along"
+    },
+    "notes": "About 10-minute routine: crucifix crunches, then a hold series (lying leg hold, hollow hold, flutter), then side plank raises; suggests 7 days in a row.",
+    "skill": "Side Plank",
+    "steps": [
+     {
+      "name": "Side plank hip raises",
+      "how": "Elbow under shoulder, feet stacked, drop the hip and lift it back up under control without twitching.",
+      "target": "30-45 s each side",
+      "t": "03:39"
+     }
+    ],
+    "cues": [
+     "body in one line"
+    ],
+    "faults": [
+     {
+      "fault": "sagging or wobbling",
+      "why": "obliques not holding the trunk",
+      "fix": [
+       "slow controlled reps, keep one line"
+      ]
+     }
+    ],
+    "muscles": [
+     "obliques",
+     "transverse abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "lg6sbVg159k",
+     "title": "I did plank for 30 days... here's what happened",
+     "kind": "transformation"
+    },
+    "notes": "Self-experiment; plank improvements early were mostly neural, no visible abs change. Planks kept at 3-4 days per week afterwards.",
+    "skill": "Plank",
+    "steps": [
+     {
+      "name": "Forearm plank daily",
+      "how": "Forearms down, body straight, press the floor away, neutral spine, elbows under shoulders; hold daily and add time slowly.",
+      "target": "23 s start, 247 s after 30 days",
+      "t": "00:23"
+     }
+    ],
+    "cues": [
+     "press forearms down and slightly forward",
+     "engage serratus, long neck, ribs down",
+     "use a side camera or mirror to catch sagging hips"
+    ],
+    "faults": [
+     {
+      "fault": "hips sag before you feel it",
+      "why": "form breaks before fatigue is felt (his hips dropped at 18 s)",
+      "fix": [
+       "film from the side",
+       "10-second check beeps"
+      ]
+     },
+     {
+      "fault": "shoulders creep toward the ears",
+      "why": "undertrained stabilizers from desk work",
+      "fix": [
+       "serratus engagement and long neck cues"
+      ]
+     },
+     {
+      "fault": "tight hip flexors after long holds",
+      "why": "sitting plus isometric hold",
+      "fix": [
+       "30 s hip flexor stretch after each set"
+      ]
+     },
+     {
+      "fault": "boredom wall around day 14 and day 26",
+      "why": "static holds feel long",
+      "fix": [
+       "alternate with jump rope sessions",
+       "accept the discomfort"
+      ]
+     }
+    ],
+    "muscles": [
+     "rectus abdominis",
+     "transverse abdominis",
+     "serratus anterior"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   }
+  ],
+  "hollow-body": [
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "yt",
+     "id": "VzKqegEnGIg",
+     "title": "ABS From Level 1 To Level 100 (WHAT’S YOUR LEVEL?)",
+     "kind": "progression"
+    },
+    "notes": "Ab ladder shown only as on-screen labels with music; no coaching. Parent skill is set to Hollow Body Hold as a convenience; the ladder also covers L-sit and V-sit (Level 89 floor L-sit, 100 V-sit). Level numbers are the creator's own.",
+    "skill": "Hollow Body Hold",
+    "steps": [
+     {
+      "name": "Level 1: Side crunches",
+      "how": "Crunch to each side.",
+      "target": "Level 1",
+      "t": "00:00"
+     },
+     {
+      "name": "Level 5: Crunches",
+      "how": "Standard crunch.",
+      "target": "Level 5",
+      "t": "00:06"
+     },
+     {
+      "name": "Level 11: Scissor leg raises",
+      "how": "Alternating leg raises.",
+      "target": "Level 11",
+      "t": "00:14"
+     },
+     {
+      "name": "Level 16: Toe crunches",
+      "how": "Reach toward the toes in a crunch.",
+      "target": "Level 16",
+      "t": "00:20"
+     },
+     {
+      "name": "Level 20: Plank hold",
+      "how": "Static plank.",
+      "target": "Level 20",
+      "t": "00:26"
+     },
+     {
+      "name": "Level 25: Leg raises",
+      "how": "Raise the legs from lying.",
+      "target": "Level 25",
+      "t": "00:32"
+     },
+     {
+      "name": "Level 29: Side plank hold",
+      "how": "Static side plank.",
+      "target": "Level 29",
+      "t": "00:38"
+     },
+     {
+      "name": "Level 32: Hip raises",
+      "how": "Raise the hips from lying.",
+      "target": "Level 32",
+      "t": "00:44"
+     },
+     {
+      "name": "Level 37: Side plank raises",
+      "how": "Raise the hips in a side plank.",
+      "target": "Level 37",
+      "t": "00:52"
+     },
+     {
+      "name": "Level 40: Russian twists",
+      "how": "Seated rotations.",
+      "target": "Level 40",
+      "t": "00:58"
+     },
+     {
+      "name": "Level 43: Grinder",
+      "how": "Name given on screen.",
+      "target": "Level 43",
+      "t": "01:06"
+     },
+     {
+      "name": "Level 46: Hollow body hold",
+      "how": "Static hollow body.",
+      "target": "Level 46",
+      "t": "01:12"
+     },
+     {
+      "name": "Level 50: Plank walk",
+      "how": "Walk the plank.",
+      "target": "Level 50",
+      "t": "01:18"
+     },
+     {
+      "name": "Level 53: High crunches",
+      "how": "Crunch with extended range.",
+      "target": "Level 53",
+      "t": "01:26"
+     },
+     {
+      "name": "Level 57: Butterfly",
+      "how": "Butterfly sit-up variation.",
+      "target": "Level 57",
+      "t": "01:34"
+     },
+     {
+      "name": "Level 61: Bicycle",
+      "how": "Bicycle crunches.",
+      "target": "Level 61",
+      "t": "01:42"
+     },
+     {
+      "name": "Level 66: V-hold",
+      "how": "Hold a V position.",
+      "target": "Level 66",
+      "t": "01:48"
+     },
+     {
+      "name": "Level 69: Seated leg raises",
+      "how": "Seated raises.",
+      "target": "Level 69",
+      "t": "01:56"
+     },
+     {
+      "name": "Level 73: Full Russian twists",
+      "how": "Fuller-range Russian twists.",
+      "target": "Level 73",
+      "t": "02:02"
+     },
+     {
+      "name": "Level 75: One-arm plank",
+      "how": "Plank on one arm.",
+      "target": "Level 75",
+      "t": "02:08"
+     },
+     {
+      "name": "Level 78: Seated leg raise hold",
+      "how": "Hold the legs raised from sitting.",
+      "target": "Level 78",
+      "t": "02:16"
+     },
+     {
+      "name": "Level 82: L-sit hold on parallettes",
+      "how": "L-sit on parallettes.",
+      "target": "Level 82",
+      "t": "02:24"
+     },
+     {
+      "name": "Level 86: Seated leg raise hold (deep)",
+      "how": "A deeper hold.",
+      "target": "Level 86",
+      "t": "02:32"
+     },
+     {
+      "name": "Level 89: Floor L-sit",
+      "how": "L-sit with the hands on the floor.",
+      "target": "Level 89",
+      "t": "02:38"
+     },
+     {
+      "name": "Level 91: Extended plank",
+      "how": "Plank with hands forward.",
+      "target": "Level 91",
+      "t": "02:46"
+     },
+     {
+      "name": "Level 94: L-sit grinder",
+      "how": "Name given on screen.",
+      "target": "Level 94",
+      "t": "02:52"
+     },
+     {
+      "name": "Level 98: One-arm extended plank",
+      "how": "Extended plank on one arm.",
+      "target": "Level 98",
+      "t": "03:00"
+     },
+     {
+      "name": "Level 100: V-sit hold",
+      "how": "Hold a V-sit.",
+      "target": "Level 100",
+      "t": "03:08"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "rectus abdominis",
+     "obliques",
+     "transverse abdominis",
+     "hip flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none",
+     "parallettes"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DbbGWvvMzJT",
+     "title": "Simple five-exercise bodyweight circuit for beginners",
+     "kind": "follow-along"
+    },
+    "notes": "Circuit: 10 push-ups, 15 bodyweight squats, 10 leg raises, 30 shoulder taps, 30 s hollow hold, repeated for 3 rounds.",
+    "skill": "Hollow Body Hold",
+    "steps": [
+     {
+      "name": "Hollow hold to finish each round",
+      "how": "Hold the hollow position at the end.",
+      "target": "30 s",
+      "t": "00:09"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "rectus abdominis",
+     "hip flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "0giOagHj2WM",
+     "title": "I trained abs for 90 days using only calisthenics, here's what worked",
+     "kind": "tips"
+    },
+    "notes": "Creator tier list. S: dragon flag, ab-wheel rollout. A: hollow body hold, plank, hanging leg raise (control pelvis, avoid lower back arching). B: crucifix crunch, side plank, superman hold. C: sit-ups (hip flexors take over, spine compressed). D: bicycle crunch. Includes a creatine gummy sponsor.",
+    "skill": "Hollow Body Hold",
+    "steps": [],
+    "cues": [
+     "Rated top tier: builds midline control that carries to handstands, front levers and squats"
+    ],
+    "faults": [],
+    "muscles": [
+     "rectus abdominis",
+     "transverse abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "QRZ0QOAahHQ",
+     "title": "I tried replacing these 5 gym machines with just calisthenics, here's what happened",
+     "kind": "tips"
+    },
+    "notes": "Machine swaps: chest press -> push-ups (decline, diamond, archer), lat pulldown -> pull-ups or inverted rows, leg press -> split squats and pistols, shoulder press -> pike and handstand push-ups, ab crunch -> hollow holds. Door pull-up bar sponsor.",
+    "skill": "Hollow Body Hold",
+    "steps": [
+     {
+      "name": "Hollow hold",
+      "how": "Lower back pressed down, shoulders and legs lifted; crucifix crunches, side planks as variations.",
+      "target": null,
+      "t": "04:36"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "rectus abdominis",
+     "obliques"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "rCaaWX-V62E",
+     "title": "Your core needs these exercises",
+     "kind": "tips"
+    },
+    "notes": "Key cue: brace as if about to take a punch to the stomach in every lift. Pull-ups also work the abs and obliques. Also mentions ab wheel rollouts and sprints.",
+    "skill": "Hollow Body Hold",
+    "steps": [
+     {
+      "name": "Hollow body hold",
+      "how": "Isometric hold pressing the lower back into the ground; spine stays neutral, whole midsection tense.",
+      "target": null,
+      "t": "02:37"
+     }
+    ],
+    "cues": [
+     "lower back pressed down"
+    ],
+    "faults": [
+     {
+      "fault": "relying on sit-ups for abs",
+      "why": "sit-ups mainly work hip flexors and stress the lower back",
+      "fix": [
+       "swap sit-ups for hollow body holds"
+      ]
+     }
+    ],
+    "muscles": [
+     "rectus abdominis",
+     "transverse abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "4r5jO5pohbs",
+     "title": "Get 6-pack abs faster with this simple morning routine",
+     "kind": "follow-along"
+    },
+    "notes": "About 10-minute routine: crucifix crunches, then a hold series (lying leg hold, hollow hold, flutter), then side plank raises; suggests 7 days in a row.",
+    "skill": "Hollow Body Hold",
+    "steps": [
+     {
+      "name": "Lying leg hold",
+      "how": "Hands under hips, legs straight, toes pointed, heels off the floor.",
+      "target": "30 s",
+      "t": "02:48"
+     },
+     {
+      "name": "Hollow hold with arms overhead",
+      "how": "Same position with arms overhead, harder.",
+      "target": "30 s",
+      "t": "03:13"
+     },
+     {
+      "name": "Leg flutters",
+      "how": "Small fast kicks with everything tight.",
+      "target": "30 s, no rest between",
+      "t": "03:13"
+     }
+    ],
+    "cues": [
+     "do not let heels touch the floor"
+    ],
+    "faults": [],
+    "muscles": [
+     "rectus abdominis",
+     "hip flexors",
+     "obliques"
+    ],
+    "exercises": [
+     {
+      "name": "Crucifix crunch",
+      "dose": "3x10-15",
+      "purpose": "upper and lower abs; star position, crunch to touch heels, head off the floor"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "uieNOyIyYXo",
+     "title": "The problem with sit-ups",
+     "kind": "tips"
+    },
+    "notes": "Argues hollow hold replaces sit-ups: works upper and lower abs together and scales by lever length.",
+    "skill": "Hollow Body Hold",
+    "steps": [
+     {
+      "name": "Bent-knee hollow",
+      "how": "On back, press lower back flat, tilt pelvis, lift shoulder blades a few inches, knees bent with feet off ground.",
+      "target": "10-20 s",
+      "t": "03:02"
+     },
+     {
+      "name": "Straight-leg hollow",
+      "how": "Extend legs at about 45 degrees; lower them closer to the floor as you get stronger.",
+      "target": "20-30+ s",
+      "t": "03:26"
+     },
+     {
+      "name": "Dynamic hollow",
+      "how": "Log rolls (roll sideways in hollow) and hollow rocks once 30+ s is easy.",
+      "target": null,
+      "t": "05:24"
+     }
+    ],
+    "cues": [
+     "no gap between lower back and floor",
+     "shoulder blades off the ground",
+     "neutral neck"
+    ],
+    "faults": [
+     {
+      "fault": "gap under the lower back",
+      "why": "hip flexors doing the work instead of abs",
+      "fix": [
+       "bend knees or raise legs higher until the back stays flat"
+      ]
+     }
+    ],
+    "muscles": [
+     "rectus abdominis",
+     "transverse abdominis",
+     "hip flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "sit-ups repeatedly compress the spine"
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "Gm8zi8iz2EM",
+     "title": "5 underrated workouts for a strong back",
+     "kind": "tips"
+    },
+    "notes": "Beginners: superman holds and rows. Advanced: front lever. Posture is attributed to weak back and not stretching.",
+    "skill": "Arch Hold",
+    "steps": [
+     {
+      "name": "Superman hold",
+      "how": "Face down, arms and legs straight, lift chest, arms and thighs, neck neutral, eyes down.",
+      "target": "20-30 s, longer if easy",
+      "t": "01:11"
+     }
+    ],
+    "cues": [
+     "neutral neck, do not crane up"
+    ],
+    "faults": [],
+    "muscles": [
+     "lower back",
+     "glutes"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "OiG62Hb9kF4",
+     "title": "How this technique changes calisthenics",
+     "kind": "tips"
+    },
+    "notes": "General core engagement concept applicable to all moves.",
+    "skill": "Hollow Body Hold",
+    "steps": [
+     {
+      "name": "Core bracing",
+      "how": "Draw navel toward spine, squeeze glutes to stabilise pelvis, avoid overarching or rounding the back.",
+      "target": null,
+      "t": "01:51"
+     }
+    ],
+    "cues": [
+     "pull belly button to spine",
+     "squeeze glutes",
+     "carry over to push-ups, pull-ups, planks"
+    ],
+    "faults": [
+     {
+      "fault": "hips sag in push-ups or body swings in pull-ups",
+      "why": "core not engaged",
+      "fix": [
+       "brace before each rep"
+      ]
+     }
+    ],
+    "muscles": [
+     "transverse abdominis",
+     "glutes",
+     "obliques",
+     "lower back"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   }
+  ],
+  "tuck-lsit": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "g5MCo2Pzcqk",
+     "title": "Don't Have a Pull-Up Bar? | Can't do Pull-Ups? | Instant Solution",
+     "kind": "tips"
+    },
+    "notes": "Pull-up substitute exercises; promotes his bodyweight program.",
+    "skill": "Tuck L-sit",
+    "steps": [
+     {
+      "name": "Tuck L-sit",
+      "how": "Press down through the arms and hold the knees tucked off the floor.",
+      "target": null,
+      "t": "03:26"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "lats",
+     "triceps",
+     "hip flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "dnwAj_qh2bg",
+     "title": "Better at Everything / 5 Epic Bodyweight Only Exercises to Become a Weapon",
+     "kind": "tips"
+    },
+    "notes": "Suggested dosing: 3 sets of 10 reps, or 3 sets of 10 with a 10 to 20 second hold for the isometric ones. The other two picks are jump switch lunges (explode up, arms swing up, switch legs, absorb slowly) and sprints, ideally barefoot on safe ground.",
+    "skill": "Tuck L-sit",
+    "steps": [
+     {
+      "name": "Hands beside the hips, push off the floor",
+      "how": "Sit, place palms at the sides and push up with shoulders tucked in; legs can be straight (L-sit) or tucked so the butt is off the ground.",
+      "target": null,
+      "t": "02:41"
+     },
+     {
+      "name": "Hold without sagging",
+      "how": "Squeeze with the abs, press down through the arms and think about squeezing the armpits in; he credits this with better shoulder stability.",
+      "target": null,
+      "t": "03:03"
+     }
+    ],
+    "cues": [
+     "do not sag",
+     "squeeze the armpits in"
+    ],
+    "faults": [
+     {
+      "fault": "Sagging between the shoulders",
+      "why": "shoulders not pressing down and tucked",
+      "fix": [
+       "push the floor away and keep shoulders tucked in"
+      ]
+     }
+    ],
+    "muscles": [
+     "rectus abdominis",
+     "hip flexors",
+     "triceps",
+     "serratus anterior"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   }
+  ],
+  "lsit": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "Q8ojpfD5oOM",
+     "title": "Low Body Fat But Still No Abs? | Best Exercises For 6-Pack Bulge",
+     "kind": "tips"
+    },
+    "notes": "Sample superset: L-sit hold to failure, then 30 s mountain climbers, then plank 30-60 s, rest 60-90 s and repeat. Do not compensate with other muscles.",
+    "skill": "L-sit",
+    "steps": [
+     {
+      "name": "Tuck sit on the floor",
+      "how": "Tighten the core, hands beside hips, push down with triceps and lats to lift, knees tucked.",
+      "target": "hold as long as possible",
+      "t": "01:34"
+     },
+     {
+      "name": "Full L-sit",
+      "how": "Extend the legs once strength and flexibility allow.",
+      "target": null,
+      "t": "01:58"
+     }
+    ],
+    "cues": [
+     "press down with triceps and lats",
+     "brace the core before lifting"
+    ],
+    "faults": [
+     {
+      "fault": "cannot do L-sit yet",
+      "why": "not enough hamstring flexibility or strength",
+      "fix": [
+       "tuck sit",
+       "sit-and-reach stretching"
+      ]
+     }
+    ],
+    "muscles": [
+     "rectus abdominis",
+     "triceps",
+     "lats",
+     "hip flexors"
+    ],
+    "exercises": [
+     {
+      "name": "Mountain climbers",
+      "dose": "30 s fast",
+      "purpose": "quick, explosive core work"
+     },
+     {
+      "name": "Elbow plank",
+      "dose": "30-60 s",
+      "purpose": "spinal stability"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "YojVLZ-_AcQ",
+     "title": "Abs Workout In Only 5 Minutes / Follow Along In Home ASAP",
+     "kind": "follow-along"
+    },
+    "notes": "Five-minute follow-along taken from the Bodyweight Beast programme. Sequence: mountain climbers 30 s, flutter kicks 30 s, side plank 30 s per side, L-sit 20 s, mountain climbers, short rest, tuck planche 20 s, mountain climbers, switch crunches 30 s, plank to the end. He says abs also need a structured diet to show.",
+    "skill": "L-sit",
+    "steps": [
+     {
+      "name": "L-sit hold (tuck if needed)",
+      "how": "Try to hold the L-sit. If you cannot do the full version, tuck the legs.",
+      "target": "20 s",
+      "t": "02:04"
+     }
+    ],
+    "cues": [
+     "tighten the core"
+    ],
+    "faults": [
+     {
+      "fault": "cannot hold a full L-sit",
+      "why": "not enough core or hip flexor strength",
+      "fix": [
+       "hold a tucked L-sit instead"
+      ]
+     }
+    ],
+    "muscles": [
+     "rectus abdominis",
+     "hip flexors",
+     "triceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DguAWBYolhN",
+     "title": "L-sit tutorial using stacked books",
+     "kind": "progression"
+    },
+    "notes": null,
+    "skill": "L-sit",
+    "steps": [
+     {
+      "name": "Hands on a few books",
+      "how": "Put hands shoulder-width on stacked books.",
+      "target": null,
+      "t": "00:07"
+     },
+     {
+      "name": "Sit, arms straight, tuck both legs",
+      "how": "Sit with straight arms and tuck both legs.",
+      "target": null,
+      "t": "00:14"
+     },
+     {
+      "name": "Push into ground, lift one leg",
+      "how": "Press down strongly and lift one leg alone.",
+      "target": null,
+      "t": "00:22"
+     },
+     {
+      "name": "Straighten the leg",
+      "how": "Straighten the lifted leg, then lift and straighten the other.",
+      "target": null,
+      "t": "00:31"
+     },
+     {
+      "name": "Remove 2 books, hold 5 s again",
+      "how": "Take two books away and rebuild a 5 s hold.",
+      "target": "5 s",
+      "t": "00:39"
+     },
+     {
+      "name": "Remove all assistance",
+      "how": "Take away every book, press harder into the floor.",
+      "target": null,
+      "t": "00:46"
+     }
+    ],
+    "cues": [
+     "push into the ground",
+     "straight arms"
+    ],
+    "faults": [],
+    "muscles": [
+     "hip flexors",
+     "rectus abdominis",
+     "triceps",
+     "quads"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DgUg16fotA5",
+     "title": "Five skills ranked by looks versus actual difficulty",
+     "kind": "tips"
+    },
+    "notes": "Creator's personal ratings out of 10.",
+    "skill": "L-sit",
+    "steps": [],
+    "cues": [
+     "rated looks 6/10, actual difficulty 3/10"
+    ],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dfyyxy-Ik-w",
+     "title": "Floor L-sit progression with leg raises and toe leans (day 8)",
+     "kind": "progression"
+    },
+    "notes": "Ends with a floor hold on the hands; the final legs look slightly apart, so it may be a straddled version. Treated as L-sit.",
+    "skill": "L-sit",
+    "steps": [
+     {
+      "name": "Single leg raises",
+      "how": "Sit with legs straight and together, lift one leg at a time.",
+      "target": null,
+      "t": "00:12"
+     },
+     {
+      "name": "Normal leg raises",
+      "how": "Raise both straight legs together off the floor.",
+      "target": null,
+      "t": "00:14"
+     },
+     {
+      "name": "Toe leans",
+      "how": "Sit tall, reach toward the toes to train the compressed pike reach.",
+      "target": null,
+      "t": "00:18"
+     },
+     {
+      "name": "Push into the ground",
+      "how": "Straighten the arms and press the hands down to lift the hips.",
+      "target": null,
+      "t": "00:22"
+     },
+     {
+      "name": "Lift one leg, then the other",
+      "how": "Take one foot off the floor, then the other, while supported.",
+      "target": null,
+      "t": "00:26"
+     }
+    ],
+    "cues": [
+     "arms straight",
+     "push the floor away"
+    ],
+    "faults": [],
+    "muscles": [
+     "rectus abdominis",
+     "hip flexors",
+     "triceps",
+     "lower traps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DetLGDeOEji",
+     "title": "L-sit, one-arm elbow lever and press to handstand (part 2)",
+     "kind": "progression"
+    },
+    "notes": "",
+    "skill": "L-sit",
+    "steps": [
+     {
+      "name": "Elevation object",
+      "how": "Use any object.",
+      "target": null,
+      "t": "00:08"
+     },
+     {
+      "name": "Arms straight",
+      "how": "Straight.",
+      "target": null,
+      "t": "00:10"
+     },
+     {
+      "name": "Bend legs, walk up",
+      "how": "Walk up.",
+      "target": null,
+      "t": "00:12"
+     },
+     {
+      "name": "Push into the ground",
+      "how": "Push.",
+      "target": null,
+      "t": "00:14"
+     },
+     {
+      "name": "Feet off, straighten, hold",
+      "how": "Lift and hold.",
+      "target": null,
+      "t": "00:16"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "parallettes"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dd9MDKgsQHx",
+     "title": "Ranking of 22 calisthenics skills from beginner to elite",
+     "kind": "progression"
+    },
+    "notes": "List-only reel. Also lists a frog-to-handstand press, handstand push-up walk-off, high handstand press and shoulder-tap handstand push-up as hard skills. The audio line is unrelated.",
+    "skill": "L-sit",
+    "steps": [
+     {
+      "name": "L-sit",
+      "how": "Level: beginner.",
+      "target": null,
+      "t": "00:08"
+     }
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dcd8RctMBxG",
+     "title": "Rep-target ladder to the floor L-sit",
+     "kind": "progression"
+    },
+    "notes": "No speech; stage descriptions are based on frames only, exact exercise names uncertain.",
+    "skill": "L-sit",
+    "steps": [
+     {
+      "name": "Stage 1: seated leg lift off the floor",
+      "how": "Seated with hands pressed into the floor, lift the legs and hold position; build to 10.",
+      "target": "10 reps",
+      "t": "00:00"
+     },
+     {
+      "name": "Stage 2: harder lift with straighter legs",
+      "how": "Same position with the legs straighter and higher; 8 reps to move on.",
+      "target": "8 reps",
+      "t": "00:06"
+     },
+     {
+      "name": "Stage 3: lift with bottom off the floor",
+      "how": "Press up so the hips lift as well; 6 reps to move on.",
+      "target": "6 reps",
+      "t": "00:11"
+     },
+     {
+      "name": "Stage 4: near-full L-sit",
+      "how": "Legs forward with the body supported on the hands; 5 reps to move on.",
+      "target": "5 reps",
+      "t": "00:16"
+     },
+     {
+      "name": "Stage 5: full-length hold",
+      "how": "Held with straight legs; 4 reps to unlock the floor L-sit.",
+      "target": "4 reps",
+      "t": "00:20"
+     },
+     {
+      "name": "Floor L-sit",
+      "how": "Straight legs held parallel above the floor, body supported on the palms.",
+      "target": null,
+      "t": "00:27"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "hip flexors",
+     "rectus abdominis",
+     "triceps",
+     "front deltoids",
+     "quads"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DcTVn2gMpaQ",
+     "title": "Suggested order of the first ten calisthenics skills for beginners",
+     "kind": "progression"
+    },
+    "notes": "Ordering list only, no coaching detail; his opinion on beginner sequencing.",
+    "skill": "L-sit",
+    "steps": [
+     {
+      "name": "Skill 3 in the order",
+      "how": "Third skill.",
+      "target": null,
+      "t": "00:09"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DZHQ9t-MSrn",
+     "title": "Fingertip L-sit ladder from floor holds to fingertip push-ups",
+     "kind": "progression"
+    },
+    "notes": "Text-only reel. Final goal is an L-sit on the fingertips. Mapping exact exercises to the counts is partly uncertain, so rung names are only approximate.",
+    "skill": "L-sit",
+    "steps": [
+     {
+      "name": "Floor core hold lying down",
+      "how": "Lie on the back with the legs raised, a core-hold start.",
+      "target": "30 s",
+      "t": "00:00"
+     },
+     {
+      "name": "Seated hold with hands supporting",
+      "how": "Seated hold with straight legs lifted a little.",
+      "target": "25 s",
+      "t": "00:03"
+     },
+     {
+      "name": "Seated compression hold",
+      "how": "Sit and lift the legs while reaching forward.",
+      "target": "20 s",
+      "t": "00:07"
+     },
+     {
+      "name": "Harder seated lift",
+      "how": "Lift the legs higher with arms forward.",
+      "target": "15 s",
+      "t": "00:11"
+     },
+     {
+      "name": "Hanging leg lifts on a bar",
+      "how": "Raise the legs while hanging.",
+      "target": "8 reps",
+      "t": "00:16"
+     },
+     {
+      "name": "One-leg floor L-sit",
+      "how": "Hands on the floor, one leg off the ground.",
+      "target": "6 reps",
+      "t": "00:21"
+     },
+     {
+      "name": "Hanging leg raises",
+      "how": "Higher hanging raises.",
+      "target": "5 reps",
+      "t": "00:27"
+     },
+     {
+      "name": "Seated hand-supported lifts",
+      "how": "Lift the seat off the floor with straight arms.",
+      "target": "10 reps",
+      "t": "00:34"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "hip flexors",
+     "rectus abdominis",
+     "triceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "bar"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "tIcDLLBY160",
+     "title": "Why every calisthenics athlete needs parallettes (and how to use them)",
+     "kind": "tips"
+    },
+    "notes": "Mostly product promotion for a parallette brand (three models by size and use).",
+    "skill": "L-sit",
+    "steps": [
+     {
+      "name": "L-sit on parallettes",
+      "how": "Extra height makes lifting the legs easier and takes load off the wrists; build hold time slowly.",
+      "target": null,
+      "t": "01:33"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "hip flexors",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "parallettes"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "rCaaWX-V62E",
+     "title": "Your core needs these exercises",
+     "kind": "tips"
+    },
+    "notes": "Key cue: brace as if about to take a punch to the stomach in every lift. Pull-ups also work the abs and obliques. Also mentions ab wheel rollouts and sprints.",
+    "skill": "L-sit",
+    "steps": [
+     {
+      "name": "L-sit",
+      "how": "Sit and lift the legs off the floor.",
+      "target": null,
+      "t": "00:23"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "rectus abdominis",
+     "hip flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "pMwUNj_l2wg",
+     "title": "I thought it's a simplest calisthenics move (it's not)",
+     "kind": "transformation"
+    },
+    "notes": "30-day daily L-sit log. Carryover noticed to handstand stability and hollow body tension.",
+    "skill": "L-sit",
+    "steps": [
+     {
+      "name": "Bent-knee hold on parallettes",
+      "how": "Hands slightly wider than shoulders, fingers forward, push down hard.",
+      "target": "5 sets of max holds daily, 2-3 min total",
+      "t": "01:32"
+     },
+     {
+      "name": "Straight-leg parallette hold",
+      "how": "Straighten legs after reaching about 15 s bent-knee; the lever doubles in length.",
+      "target": "started at 6 s, reached 30 s",
+      "t": "04:21"
+     },
+     {
+      "name": "Floor L-sit",
+      "how": "Hands on floor, ugly at first.",
+      "target": "10 s after 30 days",
+      "t": "07:28"
+     }
+    ],
+    "cues": [
+     "push down like trying to break the parallettes so shoulders lock and lats engage"
+    ],
+    "faults": [
+     {
+      "fault": "hip flexor cramps",
+      "why": "weak compression and tight hip flexors",
+      "fix": [
+       "knees-to-chest compression stretch between sets"
+      ]
+     },
+     {
+      "fault": "shoulders burn more than core",
+      "why": "shoulder depression strength not warmed up",
+      "fix": [
+       "scapula push-ups as warm-up (5 min)"
+      ]
+     },
+     {
+      "fault": "lower back complains",
+      "why": "compensating when form breaks",
+      "fix": [
+       "30 s dead hang after sessions"
+      ]
+     },
+     {
+      "fault": "stuck at 8-10 s straight leg",
+      "why": "compression strength",
+      "fix": [
+       "seated pike lifts 3x10"
+      ]
+     }
+    ],
+    "muscles": [
+     "hip flexors",
+     "rectus abdominis",
+     "triceps",
+     "lower traps",
+     "lats"
+    ],
+    "exercises": [
+     {
+      "name": "Seated pike lift",
+      "dose": "3x10",
+      "purpose": "compression strength"
+     },
+     {
+      "name": "Scapula push-up",
+      "dose": null,
+      "purpose": "warm-up"
+     },
+     {
+      "name": "Dead hang",
+      "dose": "30 s",
+      "purpose": "decompress spine"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [
+     "daily max holds with no rest days stressed hip flexors; boredom and bad days happen, regress and keep form clean"
+    ],
+    "equipment": [
+     "parallettes",
+     "floor-mat"
+    ]
+   }
+  ],
+  "dragon-flag": [
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "0giOagHj2WM",
+     "title": "I trained abs for 90 days using only calisthenics, here's what worked",
+     "kind": "tips"
+    },
+    "notes": "Creator tier list. S: dragon flag, ab-wheel rollout. A: hollow body hold, plank, hanging leg raise (control pelvis, avoid lower back arching). B: crucifix crunch, side plank, superman hold. C: sit-ups (hip flexors take over, spine compressed). D: bicycle crunch. Includes a creatine gummy sponsor.",
+    "skill": "Dragon Flag",
+    "steps": [],
+    "cues": [
+     "Builds anti-extension; needs lats, glutes and legs tight together"
+    ],
+    "faults": [],
+    "muscles": [
+     "rectus abdominis",
+     "lats",
+     "glutes"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "yellowdude",
+     "platform": "yt",
+     "id": "rCaaWX-V62E",
+     "title": "Your core needs these exercises",
+     "kind": "tips"
+    },
+    "notes": "Key cue: brace as if about to take a punch to the stomach in every lift. Pull-ups also work the abs and obliques. Also mentions ab wheel rollouts and sprints.",
+    "skill": "Dragon Flag",
+    "steps": [
+     {
+      "name": "Dragon flag",
+      "how": "Hold a sturdy object, lift the body off the ground straight, lower slowly.",
+      "target": null,
+      "t": "00:23"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "rectus abdominis",
+     "lats"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   }
+  ],
+  "vsit": [
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "DfB4XZKucO9",
+     "title": "V-sit from books (part 3)",
+     "kind": "progression"
+    },
+    "notes": "",
+    "skill": "V-sit",
+    "steps": [
+     {
+      "name": "Books under the hands",
+      "how": "Use a few books as blocks.",
+      "target": null,
+      "t": "00:06"
+     },
+     {
+      "name": "Hands shoulder width, arms straight",
+      "how": "Spread the fingers.",
+      "target": null,
+      "t": "00:08"
+     },
+     {
+      "name": "Push into the ground",
+      "how": "Practise pushing down.",
+      "target": null,
+      "t": "00:16"
+     },
+     {
+      "name": "Single leg raises",
+      "how": "Lift one leg.",
+      "target": null,
+      "t": "00:19"
+     },
+     {
+      "name": "Both together, tuck knees",
+      "how": "Lift both legs tucked.",
+      "target": "5s",
+      "t": "00:24"
+     },
+     {
+      "name": "Extend one leg, then both",
+      "how": "Straighten legs.",
+      "target": null,
+      "t": "00:30"
+     },
+     {
+      "name": "Feet on elevated surface",
+      "how": "Rest feet on a stool.",
+      "target": null,
+      "t": "00:35"
+     },
+     {
+      "name": "Lift one foot at a time, then both",
+      "how": "Lift the feet off.",
+      "target": null,
+      "t": "00:40"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "hip flexors",
+     "rectus abdominis",
+     "triceps",
+     "quads"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat",
+     "chair"
+    ]
+   },
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "ig",
+     "id": "Dd9MDKgsQHx",
+     "title": "Ranking of 22 calisthenics skills from beginner to elite",
+     "kind": "progression"
+    },
+    "notes": "List-only reel. Also lists a frog-to-handstand press, handstand push-up walk-off, high handstand press and shoulder-tap handstand push-up as hard skills. The audio line is unrelated.",
+    "skill": "V-sit",
+    "steps": [
+     {
+      "name": "V-sit hold",
+      "how": "Level: master.",
+      "target": null,
+      "t": "00:39"
+     }
+    ]
+   }
+  ]
+ }
+}

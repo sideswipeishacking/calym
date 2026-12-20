@@ -1,0 +1,115 @@
+{
+ "path": "cali",
+ "branch": "lever",
+ "evidence": {
+  "tuck-front-lever": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "yR8ZH50DTv8",
+     "title": "Stronger Abs - Fix Your Tucked Lever",
+     "kind": "tips"
+    },
+    "notes": "Creator calls it the tucked lever but the movement shown is a hanging tuck front lever on a barbell rack bar. He names the lats, core, arms and forearms (for grip). Second half is a promo for his own programme, ignored. Wall walk is described in speech; contact sheet shows only a talking head and a single hang frame, so the stretch visuals were not verified.",
+    "skill": "Tuck Front Lever",
+    "steps": [
+     {
+      "name": "Set the shoulder girdle before hanging",
+      "how": "At the bar, press the shoulders down, tense the lats, tense the chest and bring the arms forward (which also fires the serratus anterior), then grab the bar and keep that tension instead of relaxing into a loose dead hang.",
+      "target": null,
+      "t": "00:47"
+     },
+     {
+      "name": "Overhand grip, shoulder width or a bit wider",
+      "how": "Take an overhand grip about shoulder width or slightly wider.",
+      "target": null,
+      "t": "03:47"
+     },
+     {
+      "name": "Start from the tucked L hang",
+      "how": "Hang with the knees pulled up to roughly 45 degrees, which is the base for the tuck lever.",
+      "target": null,
+      "t": "02:30"
+     },
+     {
+      "name": "Pull with lats and chest to lift the body",
+      "how": "From the tucked L hang, pull the lats and slightly the chest, lifting the body while keeping the abs very tight, until the knees sit at about elbow height.",
+      "target": null,
+      "t": "04:08"
+     }
+    ],
+    "cues": [
+     "Shoulders down, lats on, chest on before grabbing the bar",
+     "Do not hang relaxed",
+     "Keep the abs very tight",
+     "Knees about level with the elbows at the top"
+    ],
+    "faults": [
+     {
+      "fault": "Cannot get into the tuck lever",
+      "why": "Hanging relaxed with loose shoulders, so the body is not activated",
+      "fix": [
+       "Pre-tense shoulders down, lats, chest and serratus before gripping",
+       "Start from a tucked L hang"
+      ]
+     },
+     {
+      "fault": "Cannot hold the position",
+      "why": "Weak core",
+      "fix": [
+       "Tucked L hang with knees to about 45 degrees",
+       "Walk the feet up a wall into the tuck lever using a portable bar placed close to the wall"
+      ]
+     },
+     {
+      "fault": "Tight, cramped feeling when tucking",
+      "why": "Limited hip extensor flexibility",
+      "fix": [
+       "Stretch the hamstrings",
+       "Stretch the glutes"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "pecs",
+     "serratus anterior",
+     "rectus abdominis",
+     "forearms",
+     "rear deltoids"
+    ],
+    "exercises": [
+     {
+      "name": "Tucked L hang",
+      "dose": null,
+      "purpose": "core strength prerequisite for the tuck lever"
+     },
+     {
+      "name": "Wall walk into tuck lever",
+      "dose": null,
+      "purpose": "get into the position with foot assistance from the wall"
+     },
+     {
+      "name": "Hamstring stretch",
+      "dose": null,
+      "purpose": "allow the legs to tuck closer to the abs"
+     },
+     {
+      "name": "Glute stretch",
+      "dose": null,
+      "purpose": "allow the legs to tuck closer to the abs"
+     }
+    ],
+    "prerequisites": [
+     "Tucked L hang"
+    ],
+    "safety": [],
+    "equipment": [
+     "bar",
+     "wall"
+    ]
+   }
+  ]
+ }
+}

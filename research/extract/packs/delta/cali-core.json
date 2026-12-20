@@ -1,0 +1,475 @@
+{
+ "path": "cali",
+ "branch": "core",
+ "evidence": {
+  "plank": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "dnwAj_qh2bg",
+     "title": "Better at Everything / 5 Epic Bodyweight Only Exercises to Become a Weapon",
+     "kind": "tips"
+    },
+    "notes": "Suggested dosing: 3 sets of 10 reps, or 3 sets of 10 with a 10 to 20 second hold for the isometric ones. The other two picks are jump switch lunges (explode up, arms swing up, switch legs, absorb slowly) and sprints, ideally barefoot on safe ground.",
+    "skill": "Plank",
+    "steps": [
+     {
+      "name": "Reach plank",
+      "how": "From a forearm plank lift one arm and the opposite leg at the same time and hold steady with the core; he rates it above a normal plank for teaching force transfer from legs to arms.",
+      "target": null,
+      "t": "00:23"
+     },
+     {
+      "name": "Switch plank variation",
+      "how": "Add movement by bringing the lifted arm's elbow to the lifted knee, then back out, keeping the core stable; do both sides.",
+      "target": null,
+      "t": "01:08"
+     }
+    ],
+    "cues": [
+     "stay steady through the core",
+     "do both sides"
+    ],
+    "faults": [],
+    "muscles": [
+     "rectus abdominis",
+     "obliques",
+     "transverse abdominis",
+     "glutes"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "bfkVsYSgTtE",
+     "title": "5 Ab Exercises Everybody Does Wrong",
+     "kind": "tips"
+    },
+    "notes": "Very short, mostly comedy. Points: do not let the butt lift off the floor in sit-ups; do not go to decline sit-ups before mastering a normal one; crunches are called a poor choice; all ab work depends on keeping the core tight. Transcript is thin.",
+    "skill": "Plank",
+    "steps": [],
+    "cues": [
+     "keep the whole body in a straight line",
+     "keep the core tight"
+    ],
+    "faults": [
+     {
+      "fault": "body not straight in the plank",
+      "why": "core not braced so the hips sag or pike",
+      "fix": [
+       "brace the core and hold a straight line"
+      ]
+     }
+    ],
+    "muscles": [
+     "rectus abdominis",
+     "transverse abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "9CIUTScFSZ0",
+     "title": "Killer Core Workout / In Home Four Minute Abs",
+     "kind": "follow-along"
+    },
+    "notes": "Four-minute follow-along presented by Lucas's fiancee. The captions are mostly song lyrics, so only the structure is clear: several 15 to 30 second intervals with 15 s rests, ending with elbow-to-knee and mountain climbers. The first exercises are not named in the transcript (weak transcript).",
+    "skill": "Plank",
+    "steps": [],
+    "cues": [
+     "go slowly and contract the abs",
+     "keep the back straight and the whole body tight"
+    ],
+    "faults": [],
+    "muscles": [
+     "rectus abdominis",
+     "obliques",
+     "transverse abdominis"
+    ],
+    "exercises": [
+     {
+      "name": "Elbow-to-knee",
+      "dose": "30 s",
+      "purpose": "oblique and core work"
+     },
+     {
+      "name": "Mountain climbers",
+      "dose": "30 s",
+      "purpose": "core and conditioning"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "YojVLZ-_AcQ",
+     "title": "Abs Workout In Only 5 Minutes / Follow Along In Home ASAP",
+     "kind": "follow-along"
+    },
+    "notes": "Five-minute follow-along taken from the Bodyweight Beast programme. Sequence: mountain climbers 30 s, flutter kicks 30 s, side plank 30 s per side, L-sit 20 s, mountain climbers, short rest, tuck planche 20 s, mountain climbers, switch crunches 30 s, plank to the end. He says abs also need a structured diet to show.",
+    "skill": "Plank",
+    "steps": [
+     {
+      "name": "Side plank",
+      "how": "Hold a side plank on each side for core stability.",
+      "target": "30 s each side",
+      "t": "01:21"
+     },
+     {
+      "name": "Final plank",
+      "how": "Plank for the remaining time with the lower back and core tight.",
+      "target": "rest of the 5 minutes",
+      "t": "04:55"
+     }
+    ],
+    "cues": [
+     "tighten the core",
+     "tighten the lower back"
+    ],
+    "faults": [],
+    "muscles": [
+     "rectus abdominis",
+     "obliques",
+     "transverse abdominis"
+    ],
+    "exercises": [
+     {
+      "name": "Mountain climbers",
+      "dose": "30 s, moderate pace, repeated between holds",
+      "purpose": "keeps the core active"
+     },
+     {
+      "name": "Flutter kicks",
+      "dose": "30 s",
+      "purpose": "lower ab work"
+     },
+     {
+      "name": "Switch crunches",
+      "dose": "30 s",
+      "purpose": "ab work"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   }
+  ],
+  "hollow-body": [
+   {
+    "src": {
+     "creator": "gravitydefiancex",
+     "platform": "yt",
+     "id": "VzKqegEnGIg",
+     "title": "ABS From Level 1 To Level 100 (WHAT’S YOUR LEVEL?)",
+     "kind": "progression"
+    },
+    "notes": "Ab ladder shown only as on-screen labels with music; no coaching. Parent skill is set to Hollow Body Hold as a convenience; the ladder also covers L-sit and V-sit (Level 89 floor L-sit, 100 V-sit). Level numbers are the creator's own.",
+    "skill": "Hollow Body Hold",
+    "steps": [
+     {
+      "name": "Level 1: Side crunches",
+      "how": "Crunch to each side.",
+      "target": "Level 1",
+      "t": "00:00"
+     },
+     {
+      "name": "Level 5: Crunches",
+      "how": "Standard crunch.",
+      "target": "Level 5",
+      "t": "00:06"
+     },
+     {
+      "name": "Level 11: Scissor leg raises",
+      "how": "Alternating leg raises.",
+      "target": "Level 11",
+      "t": "00:14"
+     },
+     {
+      "name": "Level 16: Toe crunches",
+      "how": "Reach toward the toes in a crunch.",
+      "target": "Level 16",
+      "t": "00:20"
+     },
+     {
+      "name": "Level 20: Plank hold",
+      "how": "Static plank.",
+      "target": "Level 20",
+      "t": "00:26"
+     },
+     {
+      "name": "Level 25: Leg raises",
+      "how": "Raise the legs from lying.",
+      "target": "Level 25",
+      "t": "00:32"
+     },
+     {
+      "name": "Level 29: Side plank hold",
+      "how": "Static side plank.",
+      "target": "Level 29",
+      "t": "00:38"
+     },
+     {
+      "name": "Level 32: Hip raises",
+      "how": "Raise the hips from lying.",
+      "target": "Level 32",
+      "t": "00:44"
+     },
+     {
+      "name": "Level 37: Side plank raises",
+      "how": "Raise the hips in a side plank.",
+      "target": "Level 37",
+      "t": "00:52"
+     },
+     {
+      "name": "Level 40: Russian twists",
+      "how": "Seated rotations.",
+      "target": "Level 40",
+      "t": "00:58"
+     },
+     {
+      "name": "Level 43: Grinder",
+      "how": "Name given on screen.",
+      "target": "Level 43",
+      "t": "01:06"
+     },
+     {
+      "name": "Level 46: Hollow body hold",
+      "how": "Static hollow body.",
+      "target": "Level 46",
+      "t": "01:12"
+     },
+     {
+      "name": "Level 50: Plank walk",
+      "how": "Walk the plank.",
+      "target": "Level 50",
+      "t": "01:18"
+     },
+     {
+      "name": "Level 53: High crunches",
+      "how": "Crunch with extended range.",
+      "target": "Level 53",
+      "t": "01:26"
+     },
+     {
+      "name": "Level 57: Butterfly",
+      "how": "Butterfly sit-up variation.",
+      "target": "Level 57",
+      "t": "01:34"
+     },
+     {
+      "name": "Level 61: Bicycle",
+      "how": "Bicycle crunches.",
+      "target": "Level 61",
+      "t": "01:42"
+     },
+     {
+      "name": "Level 66: V-hold",
+      "how": "Hold a V position.",
+      "target": "Level 66",
+      "t": "01:48"
+     },
+     {
+      "name": "Level 69: Seated leg raises",
+      "how": "Seated raises.",
+      "target": "Level 69",
+      "t": "01:56"
+     },
+     {
+      "name": "Level 73: Full Russian twists",
+      "how": "Fuller-range Russian twists.",
+      "target": "Level 73",
+      "t": "02:02"
+     },
+     {
+      "name": "Level 75: One-arm plank",
+      "how": "Plank on one arm.",
+      "target": "Level 75",
+      "t": "02:08"
+     },
+     {
+      "name": "Level 78: Seated leg raise hold",
+      "how": "Hold the legs raised from sitting.",
+      "target": "Level 78",
+      "t": "02:16"
+     },
+     {
+      "name": "Level 82: L-sit hold on parallettes",
+      "how": "L-sit on parallettes.",
+      "target": "Level 82",
+      "t": "02:24"
+     },
+     {
+      "name": "Level 86: Seated leg raise hold (deep)",
+      "how": "A deeper hold.",
+      "target": "Level 86",
+      "t": "02:32"
+     },
+     {
+      "name": "Level 89: Floor L-sit",
+      "how": "L-sit with the hands on the floor.",
+      "target": "Level 89",
+      "t": "02:38"
+     },
+     {
+      "name": "Level 91: Extended plank",
+      "how": "Plank with hands forward.",
+      "target": "Level 91",
+      "t": "02:46"
+     },
+     {
+      "name": "Level 94: L-sit grinder",
+      "how": "Name given on screen.",
+      "target": "Level 94",
+      "t": "02:52"
+     },
+     {
+      "name": "Level 98: One-arm extended plank",
+      "how": "Extended plank on one arm.",
+      "target": "Level 98",
+      "t": "03:00"
+     },
+     {
+      "name": "Level 100: V-sit hold",
+      "how": "Hold a V-sit.",
+      "target": "Level 100",
+      "t": "03:08"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "rectus abdominis",
+     "obliques",
+     "transverse abdominis",
+     "hip flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none",
+     "parallettes"
+    ]
+   }
+  ],
+  "tuck-lsit": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "dnwAj_qh2bg",
+     "title": "Better at Everything / 5 Epic Bodyweight Only Exercises to Become a Weapon",
+     "kind": "tips"
+    },
+    "notes": "Suggested dosing: 3 sets of 10 reps, or 3 sets of 10 with a 10 to 20 second hold for the isometric ones. The other two picks are jump switch lunges (explode up, arms swing up, switch legs, absorb slowly) and sprints, ideally barefoot on safe ground.",
+    "skill": "Tuck L-sit",
+    "steps": [
+     {
+      "name": "Hands beside the hips, push off the floor",
+      "how": "Sit, place palms at the sides and push up with shoulders tucked in; legs can be straight (L-sit) or tucked so the butt is off the ground.",
+      "target": null,
+      "t": "02:41"
+     },
+     {
+      "name": "Hold without sagging",
+      "how": "Squeeze with the abs, press down through the arms and think about squeezing the armpits in; he credits this with better shoulder stability.",
+      "target": null,
+      "t": "03:03"
+     }
+    ],
+    "cues": [
+     "do not sag",
+     "squeeze the armpits in"
+    ],
+    "faults": [
+     {
+      "fault": "Sagging between the shoulders",
+      "why": "shoulders not pressing down and tucked",
+      "fix": [
+       "push the floor away and keep shoulders tucked in"
+      ]
+     }
+    ],
+    "muscles": [
+     "rectus abdominis",
+     "hip flexors",
+     "triceps",
+     "serratus anterior"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   }
+  ],
+  "lsit": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "YojVLZ-_AcQ",
+     "title": "Abs Workout In Only 5 Minutes / Follow Along In Home ASAP",
+     "kind": "follow-along"
+    },
+    "notes": "Five-minute follow-along taken from the Bodyweight Beast programme. Sequence: mountain climbers 30 s, flutter kicks 30 s, side plank 30 s per side, L-sit 20 s, mountain climbers, short rest, tuck planche 20 s, mountain climbers, switch crunches 30 s, plank to the end. He says abs also need a structured diet to show.",
+    "skill": "L-sit",
+    "steps": [
+     {
+      "name": "L-sit hold (tuck if needed)",
+      "how": "Try to hold the L-sit. If you cannot do the full version, tuck the legs.",
+      "target": "20 s",
+      "t": "02:04"
+     }
+    ],
+    "cues": [
+     "tighten the core"
+    ],
+    "faults": [
+     {
+      "fault": "cannot hold a full L-sit",
+      "why": "not enough core or hip flexor strength",
+      "fix": [
+       "hold a tucked L-sit instead"
+      ]
+     }
+    ],
+    "muscles": [
+     "rectus abdominis",
+     "hip flexors",
+     "triceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   }
+  ]
+ }
+}

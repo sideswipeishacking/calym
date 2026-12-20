@@ -1,0 +1,65 @@
+.mannequin {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.mannequin line {
+  stroke-linecap: round;
+}
+
+.mannequin .live line {
+  stroke: var(--path);
+  stroke-width: 4.2;
+}
+.mannequin .live .torso {
+  stroke-width: 6;
+}
+.mannequin .live .far line {
+  stroke: var(--path-deep);
+  stroke-width: 3.6;
+}
+.mannequin--front .live .far line {
+  stroke: var(--path);
+}
+.mannequin .live .head {
+  fill: var(--space-0);
+  stroke: var(--path);
+  stroke-width: 3;
+}
+.mannequin .live .joint {
+  fill: var(--space-0);
+  stroke: var(--ink);
+  stroke-width: 1.2;
+}
+
+.mannequin .ghost line {
+  stroke: var(--path);
+  stroke-width: 1.4;
+  opacity: 0.16;
+}
+.mannequin .ghost .head {
+  fill: none;
+  stroke: var(--path);
+  stroke-width: 1;
+  opacity: 0.16;
+}
+.mannequin .ghost .joint {
+  display: none;
+}
+
+.mannequin .floor line {
+  stroke: var(--ink-4);
+  stroke-width: 1;
+}
+
+.mannequin .prop,
+.mannequin .prop line,
+.mannequin .prop circle,
+.mannequin .prop path {
+  stroke: var(--ink-2);
+  stroke-width: 3;
+  fill: none;
+  stroke-linecap: round;
+}

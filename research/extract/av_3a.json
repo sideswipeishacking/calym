@@ -1,0 +1,442 @@
+[
+  {
+    "source": "focusedlucas",
+    "id": "-a5A2o7ZO7c",
+    "url": "https://www.youtube.com/watch?v=-a5A2o7ZO7c",
+    "title": "Learn Parkour Easy - by Turning a 360 into a Wall Spin",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Wall Spin",
+        "path": "gymnastics",
+        "steps": [
+          {"name": "Low 360 spin on the ground", "how": "Start from the plain 360 turn, then drop it low into a squat so the hands can reach the ground.", "target": null, "t": "00:10"},
+          {"name": "Hands in front, 180 jump around them, pivot out", "how": "Squat, plant both hands in front of you, jump your body 180 degrees around the hands, then pivot another 180 to come out facing the start.", "target": null, "t": "00:28"},
+          {"name": "Same drill with a walk-in", "how": "Walk into the squat-and-hop-around instead of starting from standing still.", "target": null, "t": "00:44"},
+          {"name": "One hand on the wall, other on the ground", "how": "Put one hand on the wall and keep the other on the floor, jump 180 through the hands, then pivot 180 out.", "target": null, "t": "01:00"},
+          {"name": "Go over both hands like a cartwheel", "how": "Lift the hips above the hands in a cartwheel-style path, then take the upper hand off the wall as the legs cross over while the lower hand stays down.", "target": null, "t": "01:32"},
+          {"name": "Walk into it, then add speed and jump", "how": "Repeat with a walk-in, then speed up and jump more into the hands.", "target": null, "t": "02:14"},
+          {"name": "Jump-push 180 off the wall", "how": "Practise pushing a 180 off the wall with the lower hand placed ahead of the upper hand, then return to the ground.", "target": null, "t": "02:36"},
+          {"name": "Quicker and lighter, pull then push", "how": "Speed it up and lighten the hands: a slight pull of the body up toward the wall followed by a push away from it.", "target": null, "t": "02:56"},
+          {"name": "Same motion jumping up the wall", "how": "When ready, jump up the wall with the same pull-then-push pattern; the first attempts look sloppy.", "target": null, "t": "03:18"},
+          {"name": "Full spin on the wall", "how": "Lower hand in front, jump up and pull yourself over your hands exactly like the earlier steps but faster.", "target": null, "t": "03:30"}
+        ],
+        "cues": [
+          "keep the lower hand on the ground while the upper hand leaves the wall",
+          "lower hand goes ahead of the upper hand",
+          "light hands: pull up slightly, then push off"
+        ],
+        "faults": [],
+        "muscles": ["triceps", "front deltoids", "obliques", "hip flexors"],
+        "exercises": [],
+        "prerequisites": ["cartwheel-style hand placement", "comfortable 360 turn"],
+        "safety": [],
+        "equipment": ["wall", "none"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "The OCR calls the end skill a palm spin; the title says wall spin. Only on-screen text and frames were available (no speech). Surface is grass against a brick wall."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "15ogxEnx_4M",
+    "url": "https://www.youtube.com/watch?v=15ogxEnx_4M",
+    "title": "Learn How to B-Twist Easily - Turn a Roll on Ground Into a Roll in Air",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "B-Twist",
+        "path": "gymnastics",
+        "steps": [
+          {"name": "Side roll on the ground", "how": "Lie down and roll sideways from back to back, around once and then onto the stomach.", "target": null, "t": "00:14"},
+          {"name": "Roll from a squat", "how": "Do the same sideways roll starting from a squatting position.", "target": null, "t": "00:42"},
+          {"name": "Roll from kneeling", "how": "Start on the knees and dip the upper body around into the roll.", "target": null, "t": "01:00"},
+          {"name": "Roll from standing, work the pivot", "how": "From standing, point the foot toward the roll direction, pivot, dip, and roll; repeat and add speed.", "target": null, "t": "01:32"},
+          {"name": "Vertical roll on the feet", "how": "Perform the same roll upright on the feet, bringing the arms in to help the spin; jump more off the front foot and stay light.", "target": null, "t": "02:40"},
+          {"name": "Roll in the air", "how": "Do the whole roll vertically before any hand or body touches the ground.", "target": null, "t": "03:00"},
+          {"name": "Back-leg kick up and lean horizontal", "how": "Focus on the rear leg kicking up while leaning the body toward horizontal, using the arms; dip and roll horizontally in the air.", "target": null, "t": "03:22"},
+          {"name": "Full B-twist", "how": "Link jump, kick, lean and arm tuck together.", "target": null, "t": "04:22"}
+        ],
+        "cues": ["jump, kick, lean, tuck the arms", "stay light-weight off the front foot"],
+        "faults": [],
+        "muscles": ["obliques", "hip flexors"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "No speech; steps taken from on-screen text and frames. Filmed outdoors on grass."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "39psPLyjPKU",
+    "url": "https://www.youtube.com/watch?v=39psPLyjPKU",
+    "title": "How To Cheat Gainer By Turning A 360 into A Flip",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Cheat Gainer",
+        "path": "gymnastics",
+        "steps": [
+          {"name": "Basic 360 with arm swing", "how": "Pick a jumping leg and a kicking leg. Step out with the kicking leg and arms out, then the jumping leg goes out with the arms cocked back; swing the arms up as you jump and kick.", "target": null, "t": "00:10"},
+          {"name": "J-step into the 360", "how": "Add a J-shaped step that plants the jump foot and turns horizontal speed into height, then combine it with the 360.", "target": null, "t": "00:42"},
+          {"name": "Option 1: 360 around a hand", "how": "Place the hand on the same side as the jumping leg behind you with fingers facing in and spin around it; jump higher each rep and lighten the hand until it comes off completely.", "target": null, "t": "01:14"},
+          {"name": "Option 2: standing spin", "how": "Spin like a ballerina on the jumping leg, then lean back more each rep while shooting the kicking leg toward the opposite shoulder.", "target": null, "t": "01:56"},
+          {"name": "Lean back more until it turns horizontal", "how": "Go slowly, jump off the jumping foot, and keep leaning back until the spin becomes a near-horizontal cheat gainer.", "target": null, "t": "02:42"},
+          {"name": "Cheat gainer", "how": "Land on the kicking foot, both feet, or the jumping foot; they feel about the same once learned.", "target": null, "t": "03:12"},
+          {"name": "Optional: bring the jump leg round (full gainer / gainer switch)", "how": "When comfortable, swing the jumping foot around too with the kicking leg.", "target": null, "t": "05:39"}
+        ],
+        "cues": ["kick toward the opposite shoulder", "J-step blocks the foot to convert momentum upward", "progress slowly rep by rep"],
+        "faults": [
+          {"fault": "kick leg reaches its limit before the takeoff, causing a panicked jump", "why": "limited hip flexibility", "fix": ["improve hip and leg flexibility so the kicking leg travels further over the shoulder"]}
+        ],
+        "muscles": ["hip flexors", "obliques", "quads"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "He mentions flexibility makes the early stages less scary. Outdoors on grass, no mat shown."
+  },
+  {
+    "source": "gravitydefiancex-yt",
+    "id": "CNUgJf0tN1Y",
+    "url": "https://www.youtube.com/watch?v=CNUgJf0tN1Y",
+    "title": "HANDSTANDS From Level 1 To Level 100 (WHAT’S YOUR LEVEL?)",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Freestanding Handstand",
+        "path": "calisthenics",
+        "steps": [
+          {"name": "Level 1: back to wall", "how": "Handstand with the back facing the wall.", "target": null, "t": "00:06"},
+          {"name": "Level 2: chest to wall", "how": "Handstand facing the wall, chest toward it.", "target": null, "t": "00:12"},
+          {"name": "Level 8: bent-arm handstand", "how": "Hold the handstand with elbows bent.", "target": null, "t": "00:18"},
+          {"name": "Level 12: normal handstand", "how": "Standard straight handstand.", "target": null, "t": "00:24"},
+          {"name": "Level 17: one arm on the wall", "how": "Handstand against the wall using one arm.", "target": null, "t": "00:32"},
+          {"name": "Level 21: straddle handstand", "how": "Legs open in a straddle.", "target": null, "t": "00:38"},
+          {"name": "Level 25: prayer pose", "how": "Handstand with the feet and legs pulled in a prayer-hands shape.", "target": null, "t": "00:46"},
+          {"name": "Level 28: splits handstand", "how": "Legs split front and back.", "target": null, "t": "00:52"},
+          {"name": "Level 32: handstand walk", "how": "Walk on the hands.", "target": null, "t": "00:58"},
+          {"name": "Level 35: tucked handstand", "how": "Knees tucked in the handstand.", "target": null, "t": "01:04"},
+          {"name": "Level 38: diamond handstand", "how": "Hands form a diamond shape.", "target": null, "t": "01:10"},
+          {"name": "Level 41: headstand", "how": "Head-supported inversion.", "target": null, "t": "01:16"},
+          {"name": "Level 45: high parallettes", "how": "Handstand on tall parallettes.", "target": null, "t": "01:22"},
+          {"name": "Level 50: the windmill", "how": "Windmill-style handstand.", "target": null, "t": "01:28"},
+          {"name": "Level 54: elbow stand", "how": "Inverted balance on the elbows.", "target": null, "t": "01:34"},
+          {"name": "Level 57: L-handstand", "how": "Handstand with an L shape.", "target": null, "t": "01:40"},
+          {"name": "Level 60: arched handstand", "how": "Deliberate back arch in the handstand.", "target": null, "t": "01:48"},
+          {"name": "Level 64: press to handstand", "how": "Press up into the handstand.", "target": null, "t": "01:54"},
+          {"name": "Level 69: wide handstand", "how": "Hands placed wide.", "target": null, "t": "02:00"},
+          {"name": "Level 75: one arm assisted", "how": "One-arm handstand with some assistance.", "target": null, "t": "02:06"},
+          {"name": "Level 82: no-look handstand", "how": "Hold the handstand without looking at the floor.", "target": null, "t": "02:14"},
+          {"name": "Level 87: on a bosu ball", "how": "Handstand on a bosu ball.", "target": null, "t": "02:22"},
+          {"name": "Level 94: one arm handstand", "how": "Full one-arm handstand.", "target": null, "t": "02:28"},
+          {"name": "Level 97: high press and hold", "how": "High press into a held handstand.", "target": null, "t": "02:34"},
+          {"name": "Level 100: one arm on a bosu ball", "how": "One-arm handstand on a bosu ball.", "target": null, "t": "02:46"}
+        ],
+        "cues": [],
+        "faults": [],
+        "muscles": ["front deltoids", "triceps", "forearms", "core"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["wall", "parallettes", "box"]
+      },
+      {
+        "skill": "Press to Handstand",
+        "path": "calisthenics",
+        "steps": [{"name": "Level 64 press, level 97 high press and hold", "how": "Press appears at level 64; a high press with a hold sits near the top of the ladder at 97.", "target": null, "t": "01:54"}],
+        "cues": [],
+        "faults": [],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      },
+      {
+        "skill": "One-arm Handstand",
+        "path": "calisthenics",
+        "steps": [
+          {"name": "Level 17 one arm on wall", "how": "Wall-supported one-arm handstand.", "target": null, "t": "00:32"},
+          {"name": "Level 75 one arm assisted", "how": "Assisted one-arm balance.", "target": null, "t": "02:06"},
+          {"name": "Level 94 one arm handstand", "how": "Unassisted one-arm handstand.", "target": null, "t": "02:28"},
+          {"name": "Level 100 one arm on bosu ball", "how": "Top of the ladder.", "target": null, "t": "02:46"}
+        ],
+        "cues": [],
+        "faults": [],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [
+      "Levels 1-25 = intermediate, 26-50 = advanced, 51-75 = expert, 76-100 = elite (creator's own bands)"
+    ],
+    "notes": "Ranking is the creator's personal difficulty order, not a standard; he invites viewers to suggest a different order. Contact sheet is sparse for some levels, so only the OCR text is recorded."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "ENauRP_u7kw",
+    "url": "https://www.youtube.com/watch?v=ENauRP_u7kw",
+    "title": "Learn Back Handspring Fast by Turning a 360 into a Backwards Flip with Hands",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Back Handspring",
+        "path": "gymnastics",
+        "steps": [
+          {"name": "Standing 360 with arm swing", "how": "Find your dominant side as the side you naturally spin toward, then swing the arms up and jump through a full turn.", "target": null, "t": "00:20"},
+          {"name": "Reach up, around and down with the dominant hand", "how": "Reach the dominant arm up, around and down toward the floor.", "target": null, "t": "00:54"},
+          {"name": "360 around one hand", "how": "Squat and place the dominant hand with fingers facing inward, then spin the body around that hand.", "target": null, "t": "01:08"},
+          {"name": "Optional fear-reducer: one foot and one hand down", "how": "Keep the dominant foot and hand on the ground, kick the other leg up and around, and arch the back while the hand stays planted.", "target": null, "t": "01:46"},
+          {"name": "Spin around the hand leaning back more", "how": "Lean further back, jump and thrust harder each rep.", "target": null, "t": "02:14"},
+          {"name": "Start with hands in front", "how": "Begin the spin with the hands out in front and fingers arched back facing inward, becoming progressively more aggressive.", "target": null, "t": "02:32"},
+          {"name": "Slowly bring in the second hand", "how": "Gradually get both hands onto the floor.", "target": null, "t": "03:18"},
+          {"name": "Back handspring", "how": "Squat, swing the arms, jump backward, put both hands down, and follow through.", "target": null, "t": "03:28"}
+        ],
+        "cues": ["keep the fingers arched back facing inward - he calls it very important", "be more aggressive with the jump and thrust"],
+        "faults": [
+          {"fault": "fear of going backward", "why": "unfamiliar blind movement", "fix": ["use the one-hand, one-foot arch variation as a lower-fear step"]}
+        ],
+        "muscles": ["quads", "glutes", "front deltoids", "obliques"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": ["practice safely"],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "No usable speech; steps from on-screen text and frames. Outdoors on grass, no mat shown."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "ExD1V81nLv0",
+    "url": "https://www.youtube.com/watch?v=ExD1V81nLv0",
+    "title": "Corkscrew Flip - Progression 7 months (high definition)",
+    "kind": "transformation",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Corkscrew",
+        "path": "gymnastics",
+        "steps": [
+          {"name": "Nov-Dec 2011: early attempts on mats", "how": "Began practising the corkscrew flip on stacked and folded mats, with attempts feeling out of control and no sense of the flip.", "target": null, "t": "00:28"},
+          {"name": "Jan 2012: continued mat work", "how": "Kept attempting from a raised mat setup indoors.", "target": null, "t": "00:38"},
+          {"name": "Feb 2012: focus on keeping the chest out in the landing", "how": "Concentrated on keeping the chest out on landing, which led to the first landing on 28 February 2012.", "target": null, "t": "00:58"},
+          {"name": "Mar 2012: frustration, then a developing feel", "how": "Landing once did not mean landing it every time; by late March a feel for the flip started to arrive.", "target": null, "t": "01:50"},
+          {"name": "Apr 2012: more power and more landings", "how": "More power and more landings came, with some downtime in between, and by the end the skill was nearly locked in.", "target": null, "t": "02:36"}
+        ],
+        "cues": ["keep the chest out on the landing"],
+        "faults": [
+          {"fault": "attempts feel out of control and no feel for the flip", "why": "early stage, not enough repetitions", "fix": ["keep practising consistently", "land chest out"]},
+          {"fault": "one landing does not mean consistency", "why": "skill not locked in yet", "fix": ["keep repeating and do not give up"]}
+        ],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["crash-mat", "floor-mat"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Timelapse of a 7-month learning journey (Nov 2011 to Apr 2012) with no spoken teaching; the only actionable cue is the chest-out landing focus."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "PEBUyKD8yAE",
+    "url": "https://www.youtube.com/watch?v=PEBUyKD8yAE",
+    "title": "10 Easy Progressions to Achieve your First Pull-Up",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Band-assisted Pull-up",
+        "path": "calisthenics",
+        "steps": [
+          {"name": "Double-loop band under the feet", "how": "Loop a resistance band over the bar through both ends and put it under the feet for counterweight; the doubled version gives the most help.", "target": null, "t": "00:20"},
+          {"name": "Single-loop band", "how": "Move to a single loop through itself with one foot in, which gives much less assistance; use progressively lighter bands.", "target": null, "t": "01:04"}
+        ],
+        "cues": [],
+        "faults": [],
+        "muscles": ["lats", "biceps"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["bar", "band"]
+      },
+      {
+        "skill": "Pull-up",
+        "path": "calisthenics",
+        "steps": [
+          {"name": "Pistol-squat pull-up", "how": "Use a low bar where the feet reach the floor, lift one leg and squat down on the other leg while pulling, so the leg takes part of the load.", "target": null, "t": "01:25"},
+          {"name": "Pull-up assistance machine", "how": "Choose a counterweight that takes off part of body weight; he suggests starting around half body weight, then lowering the assist until it reaches zero.", "target": null, "t": "05:19"},
+          {"name": "Lat pulldown", "how": "Start at around half body weight and increase toward full body weight before trying a first pull-up; it targets the same muscles but feels different from a real pull-up.", "target": null, "t": "05:55"}
+        ],
+        "cues": [],
+        "faults": [
+          {"fault": "cannot pull up despite training back", "why": "weak brachioradialis in the forearm with an overhand grip", "fix": ["reverse bicep curl with elbows tucked to the sides"]}
+        ],
+        "muscles": ["lats", "biceps", "forearms"],
+        "exercises": [
+          {"name": "Single-arm dumbbell row", "dose": null, "purpose": "builds the pulling muscles; keep the back neutral (he used a 15 lb dumbbell)"},
+          {"name": "Bent-over barbell row", "dose": null, "purpose": "pull-up strength; back neutral, chest down"},
+          {"name": "Reverse bicep curl", "dose": null, "purpose": "strengthens the brachioradialis"}
+        ],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["bar", "band", "weights"]
+      },
+      {
+        "skill": "Negative Pull-up",
+        "path": "calisthenics",
+        "steps": [
+          {"name": "Eccentric lowering", "how": "Jump to the top, squeeze, then lower yourself slowly and under control; training this until fatigue builds strength. He says you are about 30 percent stronger lowering than lifting.", "target": "to failure", "t": "01:58"}
+        ],
+        "cues": ["lower slowly and under control"],
+        "faults": [],
+        "muscles": ["lats", "biceps"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["bar"]
+      },
+      {
+        "skill": "Australian Row",
+        "path": "calisthenics",
+        "steps": [
+          {"name": "Knees tucked", "how": "Lean back with heels on the floor and pull the chest to the bar with knees tucked; do full reps.", "target": null, "t": "02:37"},
+          {"name": "Heels further out", "how": "Once about 10 reps are easy, move the heels farther away.", "target": "10 reps", "t": "03:01"},
+          {"name": "Heels fully extended, body straight", "how": "Legs straight with a straight back; 10 reps here suggests you can probably pull up.", "target": "10 reps", "t": "03:08"}
+        ],
+        "cues": ["pull to the chest", "back straight"],
+        "faults": [],
+        "muscles": ["lats", "rhomboids", "biceps"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["low-bar"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": ["10 Australian rows with heels fully out = likely ready for a first pull-up (creator's rule of thumb)"],
+    "notes": "The tenth item is nutrition: eat whole foods and cook at home most days. Mentions a paid bodyweight program; skipped."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "W6SsNs5IyZc",
+    "url": "https://www.youtube.com/watch?v=W6SsNs5IyZc",
+    "title": "How to Turn a Backroll into a Cheat Gainer Easy",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Cheat Gainer",
+        "path": "gymnastics",
+        "steps": [
+          {"name": "Backroll to the side", "how": "Walk in, squat down and roll backward over one shoulder side; the side you do not roll over is your kicking leg.", "target": null, "t": "00:12"},
+          {"name": "Squat with the kicking leg out", "how": "Squat down with the kicking leg out in front; if that is too hard, put it out after you squat.", "target": null, "t": "01:00"},
+          {"name": "Step out at 45 degrees and swing the kicking leg through", "how": "Step out on a 45-degree angle, then swing the kicking leg through while squatting and rolling.", "target": null, "t": "01:18"},
+          {"name": "Add the arms", "how": "Arms go out when stepping out with the kicking leg, then back when stepping onto the angled leg, following the kicking leg through; this gives height and guides the flip.", "target": null, "t": "02:16"},
+          {"name": "Jump around instead of rolling", "how": "Swap the roll for a jump around toward the roll side, leaning the upper body back as the kicking leg comes through; keep the leg and arms in sync and lean over the side your roll used.", "target": null, "t": "02:54"},
+          {"name": "Do the full step sequence", "how": "Run the steps together, trying to jump more and lean more, following the kicking leg around.", "target": null, "t": "03:48"},
+          {"name": "Lean backward over the roll side as you feel comfortable", "how": "Go gradually more backward while still leaning over the roll side, spot the landing, and finish in a cheat gainer.", "target": null, "t": "04:44"}
+        ],
+        "cues": ["keep kicking leg and arms in sync", "lean over the side your roll was on", "spot your landing"],
+        "faults": [],
+        "muscles": ["hip flexors", "obliques", "quads"],
+        "exercises": [],
+        "prerequisites": ["backward roll"],
+        "safety": ["practice safely"],
+        "equipment": ["none"]
+      },
+      {
+        "skill": "Backward Roll",
+        "path": "gymnastics",
+        "steps": [{"name": "Backroll over the side", "how": "Squat and roll back over one side as the starting drill for the cheat gainer.", "target": null, "t": "00:34"}],
+        "cues": [],
+        "faults": [],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "No speech; all steps from on-screen text and frames. Filmed outdoors on snowy ground."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "Z_NDmxNjfV4",
+    "url": "https://www.youtube.com/watch?v=Z_NDmxNjfV4",
+    "title": "15 Different Pull-Ups for More Muscle",
+    "kind": "tips",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Pull-up",
+        "path": "calisthenics",
+        "steps": [
+          {"name": "1 Overhand pull-up", "how": "Standard shoulder-width overhand pull-up.", "target": null, "t": "00:06"},
+          {"name": "2 Underhand (chin-up)", "how": "Palms facing you.", "target": null, "t": "00:18"},
+          {"name": "3 Close grip", "how": "Hands set narrow.", "target": null, "t": "00:28"},
+          {"name": "4 Wide grip", "how": "Hands wider than the shoulders.", "target": null, "t": "00:44"},
+          {"name": "5 Side shoulder tap", "how": "Pull toward one side so the shoulder reaches the bar's side.", "target": null, "t": "00:54"},
+          {"name": "6 Tucked L-hang pull-up", "how": "Pull up with the knees tucked.", "target": null, "t": "01:08"},
+          {"name": "7 L-hang pull-up", "how": "Pull up with the legs held straight forward.", "target": null, "t": "01:20"},
+          {"name": "8 Chest pull-up", "how": "Pull high enough that the chest comes toward the bar.", "target": null, "t": "01:28"},
+          {"name": "9 Clap pull-up", "how": "Explosive pull with a clap at the top.", "target": null, "t": "01:34"},
+          {"name": "10 Assisted one-hand pull-up", "how": "One arm does most of the work with a little help from the other hand.", "target": null, "t": "01:42"},
+          {"name": "10 Typewriter pull-up", "how": "At the top, slide the chest from side to side along the bar.", "target": null, "t": "01:52"},
+          {"name": "11 Side to side pull-up", "how": "Alternate pulling toward each hand.", "target": null, "t": "02:04"},
+          {"name": "12 Finger pull-up", "how": "Hang from the fingertips.", "target": null, "t": "02:14"},
+          {"name": "13 Tucked lever row", "how": "Row the body up from a tucked lever position (OCR number reads 12 twice; most likely the 13th item).", "target": null, "t": "02:22"},
+          {"name": "14 Towel pull-up", "how": "Grip a towel draped over the bar.", "target": null, "t": "02:38"},
+          {"name": "15 Grip switch pull-up", "how": "Change grip type during the set.", "target": null, "t": "02:50"}
+        ],
+        "cues": [],
+        "faults": [],
+        "muscles": ["lats", "biceps", "forearms", "rhomboids"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["bar"]
+      },
+      {
+        "skill": "Typewriter Pull-up",
+        "path": "calisthenics",
+        "steps": [{"name": "Typewriter pull-up", "how": "Variation listed as number 10; slide side to side at the top.", "target": null, "t": "01:52"}],
+        "cues": [],
+        "faults": [],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["bar"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Mostly a demonstration with on-screen labels; almost no speech instruction, so there are no doses. Ends with a plug for his 12-week program, skipped."
+  }
+]

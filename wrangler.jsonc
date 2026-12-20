@@ -1,0 +1,12 @@
+// Cloudflare Workers static-assets deploy for Calym (not deployed yet: needs the owner's OK and `npx wrangler login`).
+// Build first with `npm run build`, then `npx wrangler deploy`.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "calym",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    // client-side routes like /cali/pullup are served index.html
+    "not_found_handling": "single-page-application"
+  }
+}

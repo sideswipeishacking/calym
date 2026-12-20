@@ -1,0 +1,219 @@
+[
+  {
+    "source": "focusedlucas",
+    "id": "CACi20cQMfI",
+    "url": "https://www.youtube.com/watch?v=CACi20cQMfI",
+    "title": "Learn to Webster Flip Fast by Turning a 360 Into A One Foot Frontflip",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Webster",
+        "path": "gymnastics",
+        "steps": [
+          {"name": "Standing 360 turn", "how": "Practise a plain 360 spin on the spot, using the arms to drive the rotation. Pick the spin direction you will use for the flip (the on-screen text assumes a left spin; mirror everything for a right spin).", "target": null, "t": "00:10"},
+          {"name": "Add the hand down", "how": "Squat and lean into the spin, planting the hand on the side you are turning towards with the fingers pointing inward, and walk the feet around that hand in a 360.", "target": null, "t": "00:30"},
+          {"name": "Kick the leg up and spin around the hand", "how": "Keep the hand down and now kick one leg up while the body circles around the planted hand.", "target": null, "t": "00:58"},
+          {"name": "Do it from standing", "how": "Start from a standing position instead of a low squat and still circle around the hand with the kick.", "target": null, "t": "01:24"},
+          {"name": "Kick the back leg higher, swing the arm down and back", "how": "Throw the free leg up higher and swing the arm down and back to build rotation and height.", "target": null, "t": "01:40"},
+          {"name": "Push off the jumping leg and travel over the centre", "how": "Drive harder off the takeoff leg and let the body travel over the middle so the rotation becomes a flip rather than a spin.", "target": null, "t": "02:08"},
+          {"name": "Lighten the hand and jump more", "how": "Put less weight on the hand each rep and add more jump until the hand barely touches or is not needed.", "target": null, "t": "02:28"},
+          {"name": "Tuck and tighten the core after leaving the ground", "how": "Once airborne, tuck and brace the midsection, using both arms to swing under and up, then land.", "target": null, "t": "03:06"}
+        ],
+        "cues": ["Mirror every hand and leg instruction if you spin to the right", "Jump off the leg more and travel over the centre", "Lighten the hand a little at a time", "Tuck only after you have left the ground"],
+        "faults": [
+          {"fault": "Rotation stays flat like a turn instead of becoming a flip", "why": "Not enough jump off the takeoff leg and not enough travel over the centre", "fix": ["Push harder off the jumping leg", "Kick the free leg higher", "Swing the arm down and back"]},
+          {"fault": "Too much reliance on the hand", "why": "Hand still carrying weight from the early stages", "fix": ["Lighten the hand each rep", "Add more jump until the hand is optional"]}
+        ],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": ["Comfortable with a standing 360 turn"],
+        "safety": ["Practise on safe ground and take it gradually"],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Voiceless video, all instruction is on-screen text read from OCR and checked against the contact sheet (grass field, no mat). No sets or reps given. Creator closes with a safety reminder."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "Dx75Q0A3V5A",
+    "url": "https://www.youtube.com/watch?v=Dx75Q0A3V5A",
+    "title": "Learn Front Handspring Easy by Turning a 360 into a Front Flip with Hands",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Front Handspring",
+        "path": "gymnastics",
+        "steps": [
+          {"name": "Choose the takeoff leg", "how": "Decide which leg you will jump off for the handspring; the hand on the same side as that leg is the one that goes down first.", "target": null, "t": "00:18"},
+          {"name": "Standing 360 turn", "how": "Practise the plain 360 spin first.", "target": null, "t": "00:34"},
+          {"name": "Squat, lean and plant the first hand", "how": "Squat down, lean forward and put the same-side hand on the ground with the fingers turned inward, then walk around that hand in a 360.", "target": null, "t": "00:44"},
+          {"name": "Jump around the hand", "how": "Instead of walking, hop the feet around the planted hand, with the jumping leg stepped out in front.", "target": null, "t": "01:12"},
+          {"name": "Speed it up and kick the other leg higher", "how": "Spin faster and throw the opposite leg up higher.", "target": null, "t": "01:38"},
+          {"name": "Lean forward and down more", "how": "Lean further forward and down so the body moves toward vertical with each attempt.", "target": null, "t": "02:04"},
+          {"name": "Bring the second hand in", "how": "Bring the other hand to the ground too and push through the shoulders, getting more and more vertical with each rep until it turns into a handspring.", "target": null, "t": "02:42"}
+        ],
+        "cues": ["Fingers turned in on the first hand", "Push from the shoulders", "Get more vertical each rep", "Bring the second hand in more over time"],
+        "faults": [
+          {"fault": "Body stays low and spins rather than flipping over the hands", "why": "Not enough forward lean and not enough vertical travel", "fix": ["Lean forward and down more", "Kick the opposite leg up higher", "Speed up the movement"]}
+        ],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": ["Comfortable with a standing 360 turn"],
+        "safety": ["Practise safely, grass field in this video"],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "No speech; steps come from on-screen text, timestamps approximate to the OCR frame. Creator moves from one-hand spin to a two-hand handspring over a series of stages with no numbers given."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "hHhdLcWiVzc",
+    "url": "https://www.youtube.com/watch?v=hHhdLcWiVzc",
+    "title": "Learn Backflip Fast by Turning a 360 Upside Down",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Backflip",
+        "path": "gymnastics",
+        "steps": [
+          {"name": "Standing 360 turn with arm swing", "how": "Start with a plain spin, first swinging the arms side to side, then switching to a down-and-up arm swing, then jumping with that arm swing.", "target": null, "t": "00:14"},
+          {"name": "Hand on the ground, circle around it", "how": "Put one hand on the ground and spin the feet around it in a 360 on the side you are turning towards.", "target": null, "t": "00:54"},
+          {"name": "Jump around the hand", "how": "Hop around the planted hand, going higher and faster, and put less weight on the hand each time. This stage is the Macaco.", "target": null, "t": "01:14"},
+          {"name": "Over the shoulder with no hands", "how": "Remove the hand and use the same down-and-up arm swing as before. This stage becomes a Hack Flip.", "target": null, "t": "02:00"},
+          {"name": "Face straighter, then tuck", "how": "Turn the face and body more straight back, tuck, jump and land. At this point the Hack Flip has turned into a rough backflip.", "target": null, "t": "02:18"},
+          {"name": "Clean up the backflip", "how": "Keep repeating and tidy the shape until it is a proper backflip.", "target": null, "t": "03:32"}
+        ],
+        "cues": ["Lean over towards the side you spin", "Lighten the hand a little each rep", "Use the same down-and-up arm swing at every stage", "Face more straight as you go"],
+        "faults": [
+          {"fault": "Spin stays sideways rather than going backward", "why": "Still turning towards the shoulder instead of readjusting straight back", "fix": ["Face more straight", "Use the down-and-up arm swing", "Go higher and lighter on the hand first"]}
+        ],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Slow-motion progression filmed outdoors; the spoken recap (3:35 onward) confirms the order 360, Macaco, Hack Flip, sloppy backflip, clean backflip. Creator says it is part of a series (B-Twist, Cork done, back full planned). Final seconds mention an affiliate link, ignored."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "ktVK_NjGvQU",
+    "url": "https://www.youtube.com/watch?v=ktVK_NjGvQU",
+    "title": "Learning Palm Flip in Only 1 Hour - Scariest Parkour for me Yet",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Palm Flip",
+        "path": "gymnastics",
+        "steps": [
+          {"name": "Try it on the ground first", "how": "Initial attempts on flat ground to feel the move, including a one-arm cheat variation; this was too frightening to commit to.", "target": null, "t": "01:10"},
+          {"name": "Wall-assisted attempts", "how": "Use a wall to get over the fear, trying the movement close to the wall. He compares it to a Cody off the wall.", "target": null, "t": "01:45"},
+          {"name": "Side 180 first", "how": "Learn the side 180 entry before the full rotation.", "target": null, "t": "02:13"},
+          {"name": "Elevated soft pad", "how": "Stack a crash pad with another mat on top so there is a higher soft surface to land on, which gives some jump and reduces fear, then practise onto it.", "target": null, "t": "03:00"},
+          {"name": "Lower the surface to the ground", "how": "Slowly take pillows and layers out to lower the landing surface gradually back to ground level.", "target": null, "t": "05:55"},
+          {"name": "Trampoline practice", "how": "Practise on a trampoline with some bounce to get used to the movement and lose the fear quickly.", "target": null, "t": "08:23"}
+        ],
+        "cues": ["Be aggressive with the movement", "More flow, less hesitation", "Do not overthink it"],
+        "faults": [
+          {"fault": "Fear stops the commitment, hesitating or bailing", "why": "Heavy fear of landing on the head or hands on a hard surface", "fix": ["Practise first on a trampoline", "Use a raised soft pad with an extra mat", "Lower the surface slowly to the ground", "Take layers away one by one"]},
+          {"fault": "Slippery trampoline net surface makes landing awkward", "why": "Net on the trampoline surface is slick", "fix": ["Remove the net if possible", "Move to the elevated pad stage"]}
+        ],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": ["Soft landing surfaces while fear is high", "Take pads away gradually"],
+        "equipment": ["trampoline", "crash-mat", "wall", "floor-mat"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Mostly a vlog-style learning attempt; creator reports 22:22 of actual practice time and about 1:15 total. Progression order is inferred from the contact sheet (trampoline, pad stacked against a wall, sloped blue mat toward a wall) and the closing summary; timestamps approximate. Palm Flip is partly a parkour move, here kept as a flip-with-hands skill."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "tBDVM7ttyaQ",
+    "url": "https://www.youtube.com/watch?v=tBDVM7ttyaQ",
+    "title": "Learn How to Cheat 720 - Easiest Progression - Turn a 360 into this Kick Fast",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Cheat 720",
+        "path": "gymnastics",
+        "steps": [
+          {"name": "360 spin using the arms", "how": "Practise a standing 360 and use the arms to help drive the spin.", "target": null, "t": "00:08"},
+          {"name": "180 pivot into the 360", "how": "Begin with a 180 pivot and carry it into a full 360.", "target": null, "t": "00:20"},
+          {"name": "Pivot then drive the back knee up", "how": "After the 180 pivot, bring the back knee up hard and land back on the same leg that jumped.", "target": null, "t": "00:38"},
+          {"name": "Add a 180 pivot back out", "how": "After landing, add a further 180 pivot to turn back out of the move.", "target": null, "t": "00:58"},
+          {"name": "Bring the jumping leg up during the spin (optional)", "how": "Lift the takeoff leg during the spin so the trick looks higher.", "target": null, "t": "01:18"},
+          {"name": "Work the hook kick from the back", "how": "Practise the hook kick separately, with a stretch to open the hips for it.", "target": null, "t": "01:44"},
+          {"name": "Add the hook kick after landing", "how": "At first, throw the hook kick in only once you have landed, and clean it up.", "target": null, "t": "02:16"},
+          {"name": "Kick before touching the ground", "how": "When it feels good enough, start the hook kick while still in the air, before landing.", "target": null, "t": "02:56"},
+          {"name": "Tighten it up", "how": "It will look sloppy at first; aim for a whip-like feel coming out of the spin into the kick. The angle can be more or less tilted as you prefer.", "target": null, "t": "03:16"}
+        ],
+        "cues": ["Use the arms to help the spin", "Land back on the jumping leg", "Feel a whip coming out of the spin into the kick"],
+        "faults": [
+          {"fault": "Kick looks sloppy at first", "why": "Hook kick added before the spin is controlled", "fix": ["Add the kick after landing first", "Clean it up before moving it into the air", "Practise the hook kick from the back separately"]}
+        ],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Tricking kick with no flip or twist content useful for gymnastics, kept relevant but named Cheat 720 so it can be filtered. Whisper transcript empty; steps from on-screen text (OCR slightly garbled, only readable items recorded)."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "yR8ZH50DTv8",
+    "url": "https://www.youtube.com/watch?v=yR8ZH50DTv8",
+    "title": "Stronger Abs - Fix Your Tucked Lever",
+    "kind": "tips",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Tuck Front Lever",
+        "path": "calisthenics",
+        "steps": [
+          {"name": "Set the shoulder girdle before hanging", "how": "At the bar, press the shoulders down, tense the lats, tense the chest and bring the arms forward (which also fires the serratus anterior), then grab the bar and keep that tension instead of relaxing into a loose dead hang.", "target": null, "t": "00:47"},
+          {"name": "Overhand grip, shoulder width or a bit wider", "how": "Take an overhand grip about shoulder width or slightly wider.", "target": null, "t": "03:47"},
+          {"name": "Start from the tucked L hang", "how": "Hang with the knees pulled up to roughly 45 degrees, which is the base for the tuck lever.", "target": null, "t": "02:30"},
+          {"name": "Pull with lats and chest to lift the body", "how": "From the tucked L hang, pull the lats and slightly the chest, lifting the body while keeping the abs very tight, until the knees sit at about elbow height.", "target": null, "t": "04:08"}
+        ],
+        "cues": ["Shoulders down, lats on, chest on before grabbing the bar", "Do not hang relaxed", "Keep the abs very tight", "Knees about level with the elbows at the top"],
+        "faults": [
+          {"fault": "Cannot get into the tuck lever", "why": "Hanging relaxed with loose shoulders, so the body is not activated", "fix": ["Pre-tense shoulders down, lats, chest and serratus before gripping", "Start from a tucked L hang"]},
+          {"fault": "Cannot hold the position", "why": "Weak core", "fix": ["Tucked L hang with knees to about 45 degrees", "Walk the feet up a wall into the tuck lever using a portable bar placed close to the wall"]},
+          {"fault": "Tight, cramped feeling when tucking", "why": "Limited hip extensor flexibility", "fix": ["Stretch the hamstrings", "Stretch the glutes"]}
+        ],
+        "muscles": ["lats", "pecs", "serratus anterior", "rectus abdominis", "forearms", "rear deltoids"],
+        "exercises": [
+          {"name": "Tucked L hang", "dose": null, "purpose": "core strength prerequisite for the tuck lever"},
+          {"name": "Wall walk into tuck lever", "dose": null, "purpose": "get into the position with foot assistance from the wall"},
+          {"name": "Hamstring stretch", "dose": null, "purpose": "allow the legs to tuck closer to the abs"},
+          {"name": "Glute stretch", "dose": null, "purpose": "allow the legs to tuck closer to the abs"}
+        ],
+        "prerequisites": ["Tucked L hang"],
+        "safety": [],
+        "equipment": ["bar", "wall"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Creator calls it the tucked lever but the movement shown is a hanging tuck front lever on a barbell rack bar. He names the lats, core, arms and forearms (for grip). Second half is a promo for his own programme, ignored. Wall walk is described in speech; contact sheet shows only a talking head and a single hang frame, so the stretch visuals were not verified."
+  }
+]

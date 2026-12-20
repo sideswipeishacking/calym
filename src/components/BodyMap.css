@@ -1,0 +1,44 @@
+.bodymap {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 420px;
+}
+.bodymap--compact {
+  max-height: 200px;
+}
+
+.bodymap__outline {
+  fill: rgb(132 168 230 / 0.03);
+  stroke: var(--line-2);
+  stroke-width: 1;
+}
+
+.bodymap__m {
+  fill: rgb(132 168 230 / 0.05);
+  stroke: rgb(132 168 230 / 0.22);
+  stroke-width: 0.8;
+  stroke-linejoin: round;
+  transition:
+    fill var(--dur) var(--ease-out),
+    stroke var(--dur) var(--ease-out);
+}
+.bodymap__m.is-secondary {
+  fill: color-mix(in srgb, var(--path) 26%, transparent);
+  stroke: color-mix(in srgb, var(--path) 60%, transparent);
+}
+.bodymap__m.is-primary {
+  fill: color-mix(in srgb, var(--path) 78%, transparent);
+  stroke: var(--path);
+}
+.bodymap__m.is-focus {
+  fill: var(--ready);
+  stroke: var(--ready);
+}
+
+.bodymap__labels text {
+  fill: var(--ink-3);
+  font-family: var(--font-body);
+  font-size: 11px;
+  text-anchor: middle;
+}

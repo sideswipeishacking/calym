@@ -1,0 +1,808 @@
+[
+  {
+    "source": "focusedlucas",
+    "id": "YFLTLb-coC8",
+    "url": "https://www.youtube.com/watch?v=YFLTLb-coC8",
+    "title": "This Flip Supposed to be Easy! Why I so Bad!?",
+    "kind": "other",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Aerial",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Start from a stretched-out cartwheel", "how": "Use your cleanest cartwheel side as the base and try to turn it into a no-hands motion by gradually leaning in, kicking out and putting the hands down less and less.", "target": null, "t": "00:46" },
+          { "name": "Butterfly-kick style entry", "how": "Treat the aerial like a butterfly kick (the B-twist prerequisite): lean in, kick out, then slowly lower the body until you throw yourself fully over.", "target": null, "t": "01:43" },
+          { "name": "Repeat on a trampoline", "how": "Moving to a trampoline made the rotation easier to find, which unlocked the idea of driving the lower body harder.", "target": null, "t": "04:37" }
+        ],
+        "cues": ["be aggressive with the legs when they travel above the upper body", "scoop the arms up and keep the upper body normal on the way down"],
+        "faults": [
+          { "fault": "weak butterfly kick makes the entry sloppy", "why": "he had never trained a butterfly kick, so the leg swing and lean were not coordinated", "fix": ["learn the butterfly kick as the entry drill", "film attempts and review the form after one or two tries"] },
+          { "fault": "legs lag behind the upper body", "why": "not enough aggressive lower-body drive", "fix": ["practise driving the lower body harder over the top on a trampoline"] }
+        ],
+        "muscles": ["hip flexors", "adductors", "obliques"],
+        "exercises": [],
+        "prerequisites": ["clean cartwheel", "B-twist or butterfly kick"],
+        "safety": ["he had a groin injury from a very stretched cartwheel a year and a half earlier, so he waited to feel fully recovered before trying it"],
+        "equipment": ["floor-mat", "trampoline"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "A learning-attempt vlog rather than a clean tutorial: about 30 minutes of attempts took him from poor to noticeably better. Useful as an honest picture of how an unfamiliar flip is picked apart from a cartwheel and a butterfly kick."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "-MxYY2lC3Q4",
+    "url": "https://www.youtube.com/watch?v=-MxYY2lC3Q4",
+    "title": "How to: Learn Cheat Gainer Inside the House",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Cheat Gainer",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Build a soft landing zone and pick feet", "how": "Put a mattress or stacked cushions on the floor. Choose a take-off foot and a kicking foot, and stand with your back to the mattress, kicking side toward the middle.", "target": null, "t": "00:22" },
+          { "name": "Roll back over a low obstacle", "how": "Stack cushions at about the height of the bottom of the buttocks. Kick up and roll backwards onto it, the arm on the take-off side bent over the head with the elbow landing first. This builds trust in going upside down.", "target": null, "t": "01:31" },
+          { "name": "Lower the obstacle and add speed", "how": "Make the obstacle lower and the kick more aggressive. Sit into a bridge-like shape and turn the hand inward, like a macaco, then land facing inward on the mattress.", "target": null, "t": "02:40" },
+          { "name": "Add the J-step", "how": "Step out first with the kicking foot, then the jumping foot, and kick through, ending in the same macaco shape. Do it on the mattress and lighten the hand contact each time.", "target": null, "t": "03:04" },
+          { "name": "Lean back more each rep", "how": "Gradually evolve a twist-like kick into a gainer by leaning further back as the kicking leg drives over the opposite shoulder, arms thrown back and over.", "target": null, "t": "03:52" },
+          { "name": "Land on the kicking foot", "how": "Once it is solid, go for it on the side, landing on the kicking foot and then the other foot. A full gainer instead lands on the take-off foot.", "target": null, "t": "05:31" }
+        ],
+        "cues": ["lean back as you swing the kicking leg", "swing the arms back on the step and up with the kick for extra lift", "build the progression so you do not have to go fully upside down at first"],
+        "faults": [
+          { "fault": "fear of going backwards", "why": "no feel yet for inverting or rotating back", "fix": ["roll over a waist-low pile of cushions", "macaco-style drills onto a mattress", "lean back a little more every rep instead of committing at once"] },
+          { "fault": "ceiling or fan in the way indoors", "why": "the jump goes higher than the room allows", "fix": ["check the ceiling height by reaching up first", "stay with the lower learning steps until you have space"] }
+        ],
+        "muscles": ["quads", "hip flexors", "rectus abdominis", "glutes"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": ["only practise where the ceiling is high enough", "soft surface under you for every early stage"],
+        "equipment": ["floor-mat", "chair"]
+      },
+      {
+        "skill": "Macaco",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Macaco shape on the mattress", "how": "Sit into a squat or bridge-like shape, turn the supporting hand inward, kick one leg up and over so the body rotates around the hand and lands facing inward.", "target": null, "t": "02:40" }
+        ],
+        "cues": ["turn the hand inward"],
+        "faults": [],
+        "muscles": ["obliques", "hip flexors"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["floor-mat"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "The cheat gainer is framed as a gateway flip to the backflip and to kicking tricks because it is less scary. Everything is done at home using cushions, with the aim of building comfort inverting before progressing."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "V11Y8wMy4F0",
+    "url": "https://www.youtube.com/watch?v=V11Y8wMy4F0",
+    "title": "5 Easy Backflip Variations that are still Cool",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Backflip",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Back layout", "how": "Follow the normal backflip path, but lead with the head and arch the back, with the legs following last, instead of tucking.", "target": null, "t": "00:00" },
+          { "name": "X-out (starfish)", "how": "Build on the layout. As soon as you spot the ground, spread arms and legs, then bring them back in to turn and land. First attempts should use only a small spread until you are sure you will commit.", "target": null, "t": "00:23" },
+          { "name": "Stall backflip", "how": "Practise tucked backflips with good form and laying out and landing on your back separately. Then lay out, and at the top of the jump tuck, flip and land.", "target": null, "t": "01:09" },
+          { "name": "Rodeo", "how": "First jump straight up and grab your ankles. Then jump, grab the ankles and pop the chest out, and combine that feeling with a backflip so the chest pop speeds up the rotation.", "target": null, "t": "01:30" }
+        ],
+        "cues": ["spot the ground before spreading out", "pop the chest to get around faster in the rodeo"],
+        "faults": [
+          { "fault": "spreading too wide too early in the x-out", "why": "not committed to the landing yet", "fix": ["limit the spread on the first few tries"] }
+        ],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": ["consistent standard backflip"],
+        "safety": ["keep the extended-shape variations small until you are sure you can commit"],
+        "equipment": ["floor-mat"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Only works once a clean backflip exists. The fifth variation (Spider-Man) is not explained in the caption text, so it is not recorded."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "VIfRbg79Elk",
+    "url": "https://www.youtube.com/watch?v=VIfRbg79Elk",
+    "title": "Teach Yourself The BACKFLIP With Snow!",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Backflip",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Double hump bridge roll", "how": "Make two flattened snow mounds. Get into a bridge with the hands on the mounds, push the hips and throw the legs over, one leg at a time at first. You turn fully but stay supported on the hands, which builds comfort rolling backward.", "target": null, "t": "00:00" },
+          { "name": "Waist-high pile half-turns", "how": "Find a soft waist-high snow pile and jump sideways onto it for a half turn, landing head or knees first. This trains the first rotation, the hardest part. Stand close so you land near where you started.", "target": null, "t": "02:09" },
+          { "name": "Slope drop-off", "how": "From the top of a not-too-steep pile, step a little over the top, make a half turn, pull the legs up and rotate, landing on the slope. Pack the take-off spot so you do not lose the push.", "target": null, "t": "03:14" },
+          { "name": "Fall back into snow from a higher surface", "how": "Stand on a higher surface than a big snow pile and jump backwards (not straight up) into it to learn to lean back without fear.", "target": null, "t": "03:56" },
+          { "name": "Move to firm, dry ground", "how": "Combine the feel from the snow stages: jump up, turn, tuck, spot, land. Begin with a few hack flips on dry ground.", "target": null, "t": "04:46" }
+        ],
+        "cues": ["jump back, not up, so you do not hit your face", "keep eyes in control through the rotation", "jump, turn, tuck, spot, land"],
+        "faults": [
+          { "fault": "fear of the first rotation", "why": "head-over-feet rotation feels unsafe", "fix": ["half-turns onto a soft pile", "bridge-supported rolls on snow mounds", "back falls into snow from a height"] },
+          { "fault": "jumping up instead of back for the backward-fall drill", "why": "misjudged direction", "fix": ["jump backwards; jumping up risks hitting the face on the pile"] }
+        ],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": ["check the snow pile is soft and free of hidden objects", "make sure the final practice surface is dry and not slippery"],
+        "equipment": ["none"]
+      },
+      {
+        "skill": "Macaco",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Snow-assisted macaco", "how": "Build a half-bell shaped pile you can sit on sideways, place one hand on cleared ground, build up momentum and roll over it, falling onto the elbow, to get used to turning fully backward.", "target": null, "t": "00:44" }
+        ],
+        "cues": ["trust the pile"],
+        "faults": [],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      },
+      {
+        "skill": "Hack Flip",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Practise hack flips before the full flip", "how": "On dry ground, do a few hack flips first to get comfortable with the jump-turn-tuck pattern.", "target": null, "t": "04:46" }
+        ],
+        "cues": [],
+        "faults": [],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Winter-themed way to learn a backflip with piles of snow as a soft landing. The caption has some machine-translation oddities, but the sequence of five snow aids is clear."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "gS6zPunGKZk",
+    "url": "https://www.youtube.com/watch?v=gS6zPunGKZk",
+    "title": "How to Flash Kick Flip / In Only 5 Minutes ASAP",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Flash Kick",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Learn which leg opens and which stays back", "how": "Work from a cheat gainer or, without one, a macaco-style hand-down version. Leave the ground so you land on the kicking foot first, like a cartwheel-style macaco.", "target": "about 1 minute", "t": "00:44" },
+          { "name": "Two-foot macaco", "how": "From the macaco position throw both feet up and land on both feet, like the macaco before a backflip.", "target": "about 1 minute", "t": "01:31" },
+          { "name": "Open the legs in the macaco", "how": "Land on the kicking foot first while the other leg hangs behind, so you feel the legs spread in the air with the hand still touching.", "target": "about 1 minute", "t": "01:52" },
+          { "name": "Lighten the hand", "how": "Make the macaco higher and touch the hand down more lightly each rep.", "target": "about 1 minute", "t": "02:41" },
+          { "name": "Open up in the backflip", "how": "Do backflips, keeping the upper body tight and loosening only the legs and lower body. Think about landing on the kicking foot with the other foot trailing behind, and bring the forward leg a bit further forward each time.", "target": "last minute", "t": "03:48" }
+        ],
+        "cues": ["spread the legs only once you are already coming back down", "keep the upper body tight; loosen only the legs", "think of the landing foot rather than kicking something in the air"],
+        "faults": [
+          { "fault": "spreading too early or relaxing the whole body", "why": "loose upper body loses control of rotation", "fix": ["keep the upper body tight and spread only on the way down", "use macaco drills to learn where the spread happens"] }
+        ],
+        "muscles": ["hip flexors", "quads", "obliques"],
+        "exercises": [],
+        "prerequisites": ["standard backflip", "cheat gainer (helpful)"],
+        "safety": ["keep control of everything except the opening of the legs"],
+        "equipment": ["floor-mat"]
+      },
+      {
+        "skill": "Backflip",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Backflip setup", "how": "Bend down with arms back, jump and bring the arms up together at the same time so the arms add lift, then throw yourself back.", "target": null, "t": "03:04" }
+        ],
+        "cues": ["arms help with lift"],
+        "faults": [],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["floor-mat"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "'Flash kick' is a backflip variation with open legs, named here as a new skill because it is not in the vocabulary. The five-minute format means each stage is timed to about one minute."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "bfkVsYSgTtE",
+    "url": "https://www.youtube.com/watch?v=bfkVsYSgTtE",
+    "title": "5 Ab Exercises Everybody Does Wrong",
+    "kind": "tips",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Plank",
+        "path": "calisthenics",
+        "steps": [],
+        "cues": ["keep the whole body in a straight line", "keep the core tight"],
+        "faults": [
+          { "fault": "body not straight in the plank", "why": "core not braced so the hips sag or pike", "fix": ["brace the core and hold a straight line"] }
+        ],
+        "muscles": ["rectus abdominis", "transverse abdominis"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Very short, mostly comedy. Points: do not let the butt lift off the floor in sit-ups; do not go to decline sit-ups before mastering a normal one; crunches are called a poor choice; all ab work depends on keeping the core tight. Transcript is thin."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "lTgiXnf9x-c",
+    "url": "https://www.youtube.com/watch?v=lTgiXnf9x-c",
+    "title": "More Flexible In 5 Minutes",
+    "kind": "tips",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Pike Flexibility",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "PNF hamstring stretch", "how": "Stretch the hamstring to the toe and hold until it relaxes (about 20 s). Then isometrically contract the muscle without moving for 5-10 s, relax and stretch again. You should gain roughly 2-3 inches.", "target": "20 s stretch, 5-10 s contract, repeat", "t": "01:51" }
+        ],
+        "cues": ["use PNF in small doses", "compound stretches, such as turning or leaning in a glute stretch to also reach the core, back or shoulder"],
+        "faults": [
+          { "fault": "overusing PNF stretching", "why": "pushing too far, too often creates imbalances, pulled muscles or joint injury", "fix": ["use it only a little at a time and with caution"] },
+          { "fault": "stretching only one direction (for example hamstrings and splits only)", "why": "tight quads and midsection, hunched posture, imbalance", "fix": ["also stretch the core and the front of the body so flexibility stays even"] }
+        ],
+        "muscles": ["hamstrings", "glutes"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": ["warm up before stretching", "stretch gradually over time rather than forcing it", "nerve stretches are for injury prevention only, never to be forced"],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": ["warm up the muscles before any stretching"],
+    "level_benchmarks": [],
+    "notes": "Five tips: stretch after a workout (stretching before strength work can reduce strength), compound stretches, PNF, nerve stretching (for example turning the head while the arm is on a ledge), and balanced full-body flexibility. Aimed at tricking/parkour fall resilience."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "AFLo0Gf2S5w",
+    "url": "https://www.youtube.com/watch?v=AFLo0Gf2S5w",
+    "title": "5 Ways People Do Push Ups Wrong",
+    "kind": "tips",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Push-up",
+        "path": "calisthenics",
+        "steps": [
+          { "name": "Good push-up", "how": "Tuck the elbows in, keep the back neutral, go all the way down and all the way up, and let the shoulder blades move in and out during the rep.", "target": null, "t": "02:01" }
+        ],
+        "cues": ["elbows tucked in", "full range of motion", "straight body", "scapula retracts down and protracts at the top"],
+        "faults": [
+          { "fault": "flared elbows", "why": "puts extra pressure on the rotator cuff and shoulder tissues", "fix": ["tuck the elbows toward the sides"] },
+          { "fault": "half reps", "why": "not going the full range", "fix": ["go all the way down and fully back up"] },
+          { "fault": "body not straight", "why": "sagging or piking so the rep is not a true push-up", "fix": ["keep the body in a straight line"] },
+          { "fault": "no scapular movement", "why": "only the arms move", "fix": ["let the shoulder girdle move: shoulder blades pull back at the bottom and push out at the top"] }
+        ],
+        "muscles": ["pecs", "triceps", "front deltoids", "serratus anterior", "rotator cuff"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": ["flared elbows load the rotator cuff"],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Comedy sketch format, five push-up errors. The 'too shallow' one is joked about but not clearly explained in the captions."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "Ee1wfBAh_WM",
+    "url": "https://www.youtube.com/watch?v=Ee1wfBAh_WM",
+    "title": "Horrible Injuries / 2 Ways To Never Get Them",
+    "kind": "tips",
+    "relevant": true,
+    "skills": [],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Injuries come two ways. Acute injuries are sudden snaps or tears (for example spine, pec) from forcing a rep past a pinch or tension: stop when you feel a pinch, keep good posture and form, and skip the extra rep, since one skipped pull-up costs far less than 3 to 6 months of recovery. Chronic injuries (such as tendonitis in wrists, shoulders, elbows) come from overuse without enough recovery: give tendons rest days, and good sleep and diet make overtraining harder. Much of the caption is parody sponsor content and was ignored."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "V2SHp6A2Ink",
+    "url": "https://www.youtube.com/watch?v=V2SHp6A2Ink",
+    "title": "How to Cheat Gainer / First Person POV Tricking Tutorial",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Cheat Gainer",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Pick the kicking foot", "how": "The other foot is your take-off foot. Practise chaining arms, kick and jump off the take-off leg as one motion.", "target": null, "t": "00:22" },
+          { "name": "J-step on a slight angle", "how": "Step out with the kicking foot, then step over on a slight 45 degree angle so you are turned a bit. Rotate at the hip, never at the knee, then jump and kick. Swing the arms back as the jumping foot lands and up with the kick.", "target": null, "t": "01:06" },
+          { "name": "Optional macaco", "how": "From all fours with the hand turned inward, pop the hips and throw the arm over, so going backwards is less scary.", "target": null, "t": "02:17" },
+          { "name": "Send arms and kick over the shoulder", "how": "Take off from the toes and shoot arms and kicking leg over the shoulder of the jumping leg, with a small turn.", "target": null, "t": "03:05" },
+          { "name": "Lean back more and more", "how": "Lean back with the pelvis while popping the chest up for more height. At first you can simply throw the whole body backwards to get over the fear, then fix the height.", "target": null, "t": "03:31" },
+          { "name": "Commit and land on the kicking foot", "how": "Kick over the shoulder, bring the hips in and feel the momentum shift, keep the abs tight through the air and land on the kicking foot.", "target": null, "t": "04:41" }
+        ],
+        "cues": ["look where you are going", "chest up, pelvis back", "keep the abs tight in the air", "the gainer leg stays out in front of the other"],
+        "faults": [
+          { "fault": "twisting the knee in the J-step", "why": "rotating at the knee instead of the hip", "fix": ["rotate the hip instead"] },
+          { "fault": "afraid of going backward", "why": "unknown feeling of inverting", "fix": ["macaco on all fours", "lean back a little more each rep"] }
+        ],
+        "muscles": ["quads", "hip flexors", "rectus abdominis"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["floor-mat"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Described as one of the easiest flips next to the side flip and far less scary than a backflip, so a good option if backflip fear is the issue."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "9CIUTScFSZ0",
+    "url": "https://www.youtube.com/watch?v=9CIUTScFSZ0",
+    "title": "Killer Core Workout / In Home Four Minute Abs",
+    "kind": "follow-along",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Plank",
+        "path": "calisthenics",
+        "steps": [],
+        "cues": ["go slowly and contract the abs", "keep the back straight and the whole body tight"],
+        "faults": [],
+        "muscles": ["rectus abdominis", "obliques", "transverse abdominis"],
+        "exercises": [
+          { "name": "Elbow-to-knee", "dose": "30 s", "purpose": "oblique and core work" },
+          { "name": "Mountain climbers", "dose": "30 s", "purpose": "core and conditioning" }
+        ],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Four-minute follow-along presented by Lucas's fiancee. The captions are mostly song lyrics, so only the structure is clear: several 15 to 30 second intervals with 15 s rests, ending with elbow-to-knee and mountain climbers. The first exercises are not named in the transcript (weak transcript)."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "E3cWeeRW-tw",
+    "url": "https://www.youtube.com/watch?v=E3cWeeRW-tw",
+    "title": "Better Flips in 5 Minutes / In Home Workout",
+    "kind": "follow-along",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Flip Conditioning",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Controlled high knees on the toes", "how": "Bounce on the toes at a controlled pace, mainly to bring blood into the legs.", "target": "30 s", "t": "00:21" },
+          { "name": "Side-to-side and front-back footwork", "how": "Quick top-rock style steps side to side and front to back for coordination and joint stability.", "target": "30 s", "t": "00:49" },
+          { "name": "Squat hold", "how": "Hold the squat position for joint stability.", "target": "15 s", "t": "01:16" },
+          { "name": "Max tuck jumps", "how": "Jump as high as possible and tuck into a tight ball.", "target": "30 s", "t": "01:45" },
+          { "name": "Power skips", "how": "Drive up as hard as you can in each skip.", "target": "30 s", "t": "02:30" },
+          { "name": "One-foot tree pose", "how": "Balance on one foot, then switch legs.", "target": "15 s", "t": "03:20" },
+          { "name": "Jumping switch lunges", "how": "Jump and switch legs in a lunge, landing on the toes and powering up.", "target": "30 s", "t": "03:45" },
+          { "name": "One-foot kicks then squat", "how": "Kick with one leg, then the other, and finish by holding a squat with glutes, abs and everything tight.", "target": "10 s per side, then squat hold", "t": "04:38" }
+        ],
+        "cues": ["tuck as hard as you can", "drive up on the skips"],
+        "faults": [],
+        "muscles": ["quads", "calves", "hip flexors", "glutes", "rectus abdominis"],
+        "exercises": [
+          { "name": "Tuck jumps", "dose": "30 s", "purpose": "tuck speed and explosive height" },
+          { "name": "Power skips", "dose": "30 s", "purpose": "leg drive" },
+          { "name": "Jumping switch lunges", "dose": "30 s", "purpose": "leg power and landing control" },
+          { "name": "One-foot tree pose", "dose": "15 s per leg", "purpose": "ankle and joint stability" }
+        ],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": ["controlled high knees on the toes, 30 s"],
+    "level_benchmarks": [],
+    "notes": "Five-minute home leg and stability circuit meant to improve flips and tricking, using 15 s rests between work intervals. No equipment."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "dX9NWO4UUAU",
+    "url": "https://www.youtube.com/watch?v=dX9NWO4UUAU",
+    "title": "How I learned Flips & Breakdance / Top 3 Secrets",
+    "kind": "tips",
+    "relevant": true,
+    "skills": [],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Three self-teaching habits for learning any flip or move: (1) watch many examples of people doing it and mentally put yourself in their body before each session; (2) film yourself after one or two attempts and compare against the examples, effectively coaching yourself; (3) approach every session as if you already own the skill instead of doubting it. Mostly motivational; examples come from breakdance but the method applies to flips."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "YojVLZ-_AcQ",
+    "url": "https://www.youtube.com/watch?v=YojVLZ-_AcQ",
+    "title": "Abs Workout In Only 5 Minutes / Follow Along In Home ASAP",
+    "kind": "follow-along",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "L-sit",
+        "path": "calisthenics",
+        "steps": [
+          { "name": "L-sit hold (tuck if needed)", "how": "Try to hold the L-sit. If you cannot do the full version, tuck the legs.", "target": "20 s", "t": "02:04" }
+        ],
+        "cues": ["tighten the core"],
+        "faults": [
+          { "fault": "cannot hold a full L-sit", "why": "not enough core or hip flexor strength", "fix": ["hold a tucked L-sit instead"] }
+        ],
+        "muscles": ["rectus abdominis", "hip flexors", "triceps"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      },
+      {
+        "skill": "Tuck Planche",
+        "path": "calisthenics",
+        "steps": [
+          { "name": "Tuck planche hold", "how": "Try holding a tuck planche and squeeze the abs; he calls this the advanced part and says to try it even if you cannot hold it.", "target": "20 s", "t": "03:12" }
+        ],
+        "cues": ["squeeze the abs"],
+        "faults": [],
+        "muscles": ["front deltoids", "rectus abdominis", "serratus anterior"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      },
+      {
+        "skill": "Plank",
+        "path": "calisthenics",
+        "steps": [
+          { "name": "Side plank", "how": "Hold a side plank on each side for core stability.", "target": "30 s each side", "t": "01:21" },
+          { "name": "Final plank", "how": "Plank for the remaining time with the lower back and core tight.", "target": "rest of the 5 minutes", "t": "04:55" }
+        ],
+        "cues": ["tighten the core", "tighten the lower back"],
+        "faults": [],
+        "muscles": ["rectus abdominis", "obliques", "transverse abdominis"],
+        "exercises": [
+          { "name": "Mountain climbers", "dose": "30 s, moderate pace, repeated between holds", "purpose": "keeps the core active" },
+          { "name": "Flutter kicks", "dose": "30 s", "purpose": "lower ab work" },
+          { "name": "Switch crunches", "dose": "30 s", "purpose": "ab work" }
+        ],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Five-minute follow-along taken from the Bodyweight Beast programme. Sequence: mountain climbers 30 s, flutter kicks 30 s, side plank 30 s per side, L-sit 20 s, mountain climbers, short rest, tuck planche 20 s, mountain climbers, switch crunches 30 s, plank to the end. He says abs also need a structured diet to show."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "jeB-zGSyXHU",
+    "url": "https://www.youtube.com/watch?v=jeB-zGSyXHU",
+    "title": "Roundoff Backflip In Only 5 Minutes",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Round-off Backflip",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Basic round-off technique", "how": "Pick a lead foot and step out with it, with the matching hand down first. Kick up with the back leg and punch off the lead foot, then turn to face the way you came.", "target": "about 1 minute", "t": "00:21" },
+          { "name": "Bring both feet together after the cartwheel", "how": "Walk and cartwheel, but land with both feet together, which turns it into a round-off-like motion.", "target": "30 s", "t": "01:07" },
+          { "name": "Scoot (scoop)", "how": "Put one hand down turned sideways and hop over it so you end up facing the same way.", "target": "30 s", "t": "01:31" },
+          { "name": "Macaco", "how": "Throw the hand to the side and bring the lower body over the upper body.", "target": "30 s", "t": "01:57" },
+          { "name": "Scoot into macaco", "how": "Link the scoot and the macaco, going backwards.", "target": "30 s", "t": "02:20" },
+          { "name": "Cartwheel to two feet into macaco", "how": "Cartwheel, land on two feet, go into a macaco.", "target": "30 s", "t": "02:42" },
+          { "name": "Add hop to the round-off", "how": "Run in and hit the same-foot round-off with more hop and speed.", "target": "30 s", "t": "03:04" },
+          { "name": "Practise a basic backflip", "how": "Work on a standalone backflip; he says to learn that first from his backflip video if you do not have one.", "target": "30 s", "t": "03:04" },
+          { "name": "Round-off punch timing", "how": "Do a few round-off rebounds to get used to the timing.", "target": "30 s", "t": "03:26" },
+          { "name": "Commit", "how": "Chain the round-off momentum into the upper body, then tuck the lower body and bring it over the head like a normal backflip, now with more power.", "target": null, "t": "03:52" }
+        ],
+        "cues": ["chain the round-off momentum through the upper body", "tuck and bring the lower body over the head"],
+        "faults": [
+          { "fault": "trying the round-off backflip without a backflip", "why": "you might go over but not land the right way up", "fix": ["learn a standalone backflip first"] }
+        ],
+        "muscles": ["quads", "glutes", "hip flexors", "rectus abdominis"],
+        "exercises": [],
+        "prerequisites": ["standalone backflip", "round-off"],
+        "safety": [],
+        "equipment": ["floor-mat"]
+      },
+      {
+        "skill": "Round-off",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Round-off basics", "how": "Cartwheel entry into a punch off the lead foot, landing on two feet facing back.", "target": null, "t": "00:21" }
+        ],
+        "cues": [],
+        "faults": [],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": ["cartwheel"],
+        "safety": [],
+        "equipment": ["floor-mat"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Five-minute timed structure where each drill is about 30 to 60 seconds. It reuses the macaco and scoot drills from his continuous back handspring video."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "o70u-0og-A0",
+    "url": "https://www.youtube.com/watch?v=o70u-0og-A0",
+    "title": "How to 540 Kick In Only 5 Minutes / Learn Fast",
+    "kind": "progression",
+    "relevant": false,
+    "notes": "Tricking kick (540 kick) with no calisthenics or gymnastics skill from the vocabulary, so out of scope. Only transferable idea: kick with the hips turned in to avoid pulling an adductor."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "NpKYvL5hjF0",
+    "url": "https://www.youtube.com/watch?v=NpKYvL5hjF0",
+    "title": "Learn How to Cheat Gainer in 5 Minutes / ASAP",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Cheat Gainer",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Synchronise jump, kick and arms", "how": "Pick a take-off leg and a kicking leg. Jump and kick at the same time off the toes, with the arms added in so everything lifts together.", "target": "about 1 minute", "t": "00:00" },
+          { "name": "Step out on an angle and rotate", "how": "Step out with the kicking leg first, then the jumping leg on a slight angle, then kick and swing through while rotating about 270 degrees.", "target": "about 1 minute", "t": "00:43" },
+          { "name": "Kick and arms over the opposite shoulder", "how": "Aim the kicking leg and arms over the opposite shoulder and lean back with the hips and leg as you jump. Look back, since the body follows the eyes.", "target": null, "t": "01:05" },
+          { "name": "Macaco trick for going backwards", "how": "Squat on all fours, turn the hand on the take-off side out with fingers facing in, and jump off both legs bringing the body around so the lower body goes above the upper body. Start low.", "target": "about 1 minute", "t": "01:56" },
+          { "name": "Gainer", "how": "Jump off the take-off foot and land on the kicking foot.", "target": null, "t": "02:43" }
+        ],
+        "cues": ["jump and kick together", "look back because the body goes where the eyes go", "lean back with hips and leg"],
+        "faults": [
+          { "fault": "getting stuck at the backward lean", "why": "fear of going backwards", "fix": ["low macaco drill with the hand turned out", "short rest, then back to the kick drill"] }
+        ],
+        "muscles": ["quads", "hip flexors"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["floor-mat"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Compact five-minute version of the cheat gainer path, with a pointer to his longer tutorial. A side-flip clip is tacked onto the end of the captions but is not covered here."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "VohMh9T_HFs",
+    "url": "https://www.youtube.com/watch?v=VohMh9T_HFs",
+    "title": "PLANCHE GAINS",
+    "kind": "other",
+    "relevant": false,
+    "notes": "Vlog of a first training session ten days after a groin strain. No planche instruction in the captions. Only general lesson: with a mild strain, light tightness without sharp pain is acceptable, keep working the muscle so it does not weaken, and train at about 60 percent effort."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "yU1nY1SiikA",
+    "url": "https://www.youtube.com/watch?v=yU1nY1SiikA",
+    "title": "Bboy Trick Hack / Elbow to One Arm Easy",
+    "kind": "tips",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "One-arm Elbow Lever",
+        "path": "calisthenics",
+        "steps": [
+          { "name": "Raise the elbow with folded T-shirts", "how": "Fold one or two T-shirts to make roughly 1 to 2 inches of clearance and rest the elbow on them. The elbow is already partly extended, so the lockout is closer.", "target": "1 to 2 inches of shirts", "t": "01:09" },
+          { "name": "Drop the helper hand", "how": "Once the shirts stop slipping, do the transition from one elbow to one locked-out hand without the other hand. Later practise with the helper hand, then with neither.", "target": null, "t": "02:20" }
+        ],
+        "cues": ["feel the one-arm lockout", "line the lower body up over the arm"],
+        "faults": [
+          { "fault": "relying on the free hand to start the jump", "why": "the one-arm version felt wrong because he could never lock it out", "fix": ["raise the elbow on folded shirts so the lockout feels reachable", "then remove the shirts"] },
+          { "fault": "unstable on the shirts at first", "why": "shirts shift when pressed", "fix": ["fold them and get them stable before attempting reps"] }
+        ],
+        "muscles": ["triceps", "front deltoids", "forearms", "obliques"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "A bboy power-move transition from one elbow to a locked-out one-arm support, filed under the nearest calisthenics skill. Quick hack for anyone stuck on the last lockout phase."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "oFFtocdGCLo",
+    "url": "https://www.youtube.com/watch?v=oFFtocdGCLo",
+    "title": "FASTER Flexibility - PNF Stretching",
+    "kind": "tips",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Pike Flexibility",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Seated stretch to mild discomfort", "how": "Reach forward in a seated stretch until it is uncomfortable but not painful and hold it.", "target": "20-40 s", "t": "00:23" },
+          { "name": "Isometric contraction", "how": "Contract the muscles being stretched (the hamstrings here) without moving, pushing against the floor. It does not need to be maximal.", "target": "6-10 s (also described as about 5 s)", "t": "00:47" },
+          { "name": "Relax and stretch deeper", "how": "Release the contraction and stretch a little further, then repeat the hold and contract cycle.", "target": "hold 15-40 s, repeat", "t": "01:11" }
+        ],
+        "cues": ["stop at discomfort, never sharp pain", "you should reach slightly further each round"],
+        "faults": [
+          { "fault": "stretching into sharp pain", "why": "forcing the muscle past discomfort", "fix": ["stay at discomfort", "warm up first"] }
+        ],
+        "muscles": ["hamstrings"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": ["warm up before PNF stretching", "do it at the end of the workout"],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": ["warm up thoroughly before PNF stretching"],
+    "level_benchmarks": [],
+    "notes": "PNF (hold, contract, relax, stretch deeper) is described as used since the 1940s by gymnasts and physical therapists. The same cycle applies to wide-leg (straddle) stretches and to the arms."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "FGsox-84uUg",
+    "url": "https://www.youtube.com/watch?v=FGsox-84uUg",
+    "title": "Cheat Gainer Help - Height/ Timing",
+    "kind": "tips",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Cheat Gainer",
+        "path": "gymnastics",
+        "steps": [],
+        "cues": ["jump, kick and arm swing happen together", "everything goes up at the same moment"],
+        "faults": [
+          { "fault": "low height, landing on the face", "why": "jump, leg kick and arms are staggered, so the force is already in the ground when the leg swings", "fix": ["sync the take-off, kick and arm swing into one motion so the inertia lifts the rest of the body"] }
+        ],
+        "muscles": [],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": [],
+        "equipment": ["none"]
+      }
+    ],
+    "warmup": [],
+    "level_benchmarks": [],
+    "notes": "Quick timing correction for viewers who get little height. He says it comes from physics and experience, not formal tricking coaching."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "Ew6d8pA1IIU",
+    "url": "https://www.youtube.com/watch?v=Ew6d8pA1IIU",
+    "title": "How To Do Tricep Dips Tutorial - Arm Strength for Flares, Calisthenics, Mass",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Bench Dip",
+        "path": "calisthenics",
+        "steps": [
+          { "name": "Bench dip with bent knees", "how": "Hands shoulder-width at the edge of a bench, legs bent, back straight, lower and push back up. Inhale on the way down and exhale on the way up.", "target": "8-12 reps", "t": "02:00" },
+          { "name": "Bench dip with straight legs", "how": "Straighten and lift the legs, keep the back straight, and bend the arms to about 90 degrees (or a bit lower).", "target": "8-12 reps", "t": "04:06" },
+          { "name": "Bench dip with feet on a second bench", "how": "Put the feet up on another bench so more weight goes onto the arms. This is the hardest version without added load.", "target": "8-12 reps", "t": "04:48" },
+          { "name": "Add weight", "how": "If it is too easy, rest a weight on the lap or attach weight.", "target": null, "t": "05:33" }
+        ],
+        "cues": ["inhale down, exhale up", "keep the back straight", "if training for flares, finish with a full lockout at the top"],
+        "faults": [
+          { "fault": "too hard too soon", "why": "triceps and shoulders not conditioned", "fix": ["start with bent knees", "move up one stage at a time"] }
+        ],
+        "muscles": ["triceps", "pecs", "front deltoids"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": ["warm up shoulders with progressively wider arm rotations", "test that the benches or supports hold your weight before use"],
+        "equipment": ["box", "chair"]
+      },
+      {
+        "skill": "Dip",
+        "path": "calisthenics",
+        "steps": [
+          { "name": "Dip between two benches or bars", "how": "Place two supports at about shoulder width or slightly wider, hang with the legs off the floor, bend the knees and lower yourself with a straight back. Narrower width isolates the triceps; the lean also works the lower chest a little. Go to full lockout at the top.", "target": "3-5 sets of 8-12 reps, near failure", "t": "05:54" },
+          { "name": "Progress off the feet", "how": "If you cannot do it freely, keep one foot on the ground and gradually move to using just one leg for assistance, then none.", "target": null, "t": "06:37" },
+          { "name": "Add load", "how": "Hold or hang a weight between the legs when bodyweight becomes easy.", "target": null, "t": "08:02" }
+        ],
+        "cues": ["inhale on the way down, exhale on the way up", "keep the back straight"],
+        "faults": [],
+        "muscles": ["triceps", "pecs", "front deltoids"],
+        "exercises": [],
+        "prerequisites": ["bench dips for 8-12 reps"],
+        "safety": ["test the supports first", "do not push beyond what your body has adapted to"],
+        "equipment": ["dip-bars", "box", "chair", "weights"]
+      }
+    ],
+    "warmup": ["arm rotations, gradually increasing the range, before any dips"],
+    "level_benchmarks": [],
+    "notes": "Presented as cross-training for flares and general calisthenics. The full-lockout cue is specific to flare training; keep the elbows slightly soft instead if the goal is more triceps tension."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "KZEtHFkXGl0",
+    "url": "https://www.youtube.com/watch?v=KZEtHFkXGl0",
+    "title": "Bridge Stretch Help and Bboy Hollowback Exercises - Flexibility Help",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Bridge",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Prone abdominal stretch", "how": "Lie face down and press up, stretching abs and arms. You may go onto the toes. Also stretch the opposite direction to avoid imbalance. Hold each about 20 s.", "target": "about 20 s", "t": "00:23" },
+          { "name": "Shoulder and arm opening", "how": "Do simple arm flies after warming up, or hold a wall stretch with the palms on the wall behind you and lean back, stepping a leg back if you feel you will fall.", "target": null, "t": "01:36" },
+          { "name": "Bridge stretch from the floor", "how": "Feet on the floor, fingers pointing toward the feet and palms by the head. Push the pelvis up and roll back onto the head first rather than throwing yourself up, putting pressure through the palms. Push up when ready and hold.", "target": "about 20 s", "t": "02:23" }
+        ],
+        "cues": ["roll back onto the head slowly", "tuck the chin if you are afraid of the neck", "do not need to fully extend the first time"],
+        "faults": [
+          { "fault": "neck strain or fear of collapsing on the way up", "why": "arms give out or the entry is jerky", "fix": ["tuck the chin so a collapse lands on the upper back", "roll up slowly and go step by step"] },
+          { "fault": "stiff shoulders or abs limiting the bridge", "why": "tight front of the body and shoulders", "fix": ["prone abdominal stretch and the wall stretch", "warm up 5 to 10 minutes before stretching"] }
+        ],
+        "muscles": ["rectus abdominis", "front deltoids", "hip flexors", "lower back"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": ["warm up at least 5 to 10 minutes before stretching", "do not stretch cold muscles", "go slowly and take neck precautions"],
+        "equipment": ["none", "wall", "chair"]
+      }
+    ],
+    "warmup": ["5-10 minutes of general warm-up before stretching"],
+    "level_benchmarks": [],
+    "notes": "Aimed at breakdance hollowbacks. He also shows hollowback drills (put the weight on the hands, feet on a chair, hops, one leg at a time) and advises mastering the bridge before them; those are bboy-specific and not recorded as a skill."
+  },
+  {
+    "source": "focusedlucas",
+    "id": "5lVUKmaiN58",
+    "url": "https://www.youtube.com/watch?v=5lVUKmaiN58",
+    "title": "How to Breakdance - Kip up (kick up) Rubberbands Tutorial",
+    "kind": "progression",
+    "relevant": true,
+    "skills": [
+      {
+        "skill": "Kip-up",
+        "path": "gymnastics",
+        "steps": [
+          { "name": "Stretch and bridge", "how": "Stretch the whole body first, including wrists, neck and back. A bridge is a helpful warm-up but not required.", "target": null, "t": "00:00" },
+          { "name": "Roll back with palms flipped", "how": "Sit, roll back onto the upper shoulders with palms facing away from the body touching the floor. Repeat until comfortable, then push up a little.", "target": null, "t": "00:46" },
+          { "name": "Use a pad", "how": "Sit on the edge of a couch cushion or soft surface and roll back as on the floor. With legs contracted then released, push with the arms, kick the legs out, push the chest out and follow with the upper body, trying to land on the feet.", "target": null, "t": "01:08" },
+          { "name": "Move to a normal surface", "how": "A beginner kip-up lands low, which is fine. Think of going under a limbo bar then straight back up to get higher.", "target": null, "t": "02:13" },
+          { "name": "Continuous kip-ups", "how": "Do a low kip-up without standing fully, jump back and catch yourself with palms backward, absorbing the shock with the legs and hips, then go straight into the next one. Finish with a full pull-up on the last.", "target": null, "t": "03:01" }
+        ],
+        "cues": ["push with arms, arch the back, pull up with the abs", "look straight forward, keep the head parallel to the floor", "limbo-style arch for height"],
+        "faults": [
+          { "fault": "fear of falling on the back", "why": "landing on the floor feels risky", "fix": ["practise on a couch cushion or soft grass", "do super low versions first"] },
+          { "fault": "looking back during the throw-back", "why": "head position change can be dangerous", "fix": ["always look straight forward"] },
+          { "fault": "landing hard on the palms when jumping back", "why": "not absorbing the shock", "fix": ["absorb with legs and hips, and at first with the whole forearm"] }
+        ],
+        "muscles": ["rectus abdominis", "hip flexors", "triceps", "lower back"],
+        "exercises": [],
+        "prerequisites": [],
+        "safety": ["stretch before practising", "use a soft surface at first"],
+        "equipment": ["floor-mat", "chair"]
+      }
+    ],
+    "warmup": ["stretch legs, arms, wrists, neck, abs and back; bridge optional"],
+    "level_benchmarks": [],
+    "notes": "Breakdance-style kip-up tutorial (kick-up) with a classic pad-based progression and continuous kip-up practice."
+  }
+]

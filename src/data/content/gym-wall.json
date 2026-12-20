@@ -1,0 +1,448 @@
+{
+  "wall-spin": {
+    "summary": "Moving toward a wall, you place both hands on it one above the other and swing your body sideways around them in a full turn, landing on your feet facing the wall. It joins the 360 turn with cartwheel hand placement and is the gentlest of the wall tricks.",
+    "aka": ["Palm spin"],
+    "equipment": ["wall", "floor-mat", "crash-mat"],
+    "muscles": { "primary": ["triceps", "front-delts", "obliques"], "secondary": ["hip-flexors", "quads", "calves", "serratus", "forearms"] },
+    "risk": "medium",
+    "steps": [
+      {
+        "id": "wall-spin/1",
+        "name": "Low 360 around your hands",
+        "how": "Squat, plant both hands on the floor in front of you, hop your feet half way round the hands, then pivot through the rest of the turn so you finish facing where you started. Once it flows, start it from a walk-in.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on flat ground, then from a walk-in" },
+        "pose": "squat"
+      },
+      {
+        "id": "wall-spin/2",
+        "name": "One hand on the wall, one on the floor",
+        "how": "Squat beside a wall with a mat at its base. Keep the lower hand flat and firmly planted on the floor and put the upper hand on the wall to guide you, then jump half way round through your hands and pivot out.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "mat at the base of the wall" },
+        "pose": "cartwheel"
+      },
+      {
+        "id": "wall-spin/3",
+        "name": "Cartwheel path over both hands",
+        "how": "Same setup, but lift your hips above your hands as in a cartwheel. Lift the upper hand away from the wall at the moment your legs pass over, keeping the lower hand pressed down.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "low and slow first" },
+        "pose": "cartwheel"
+      },
+      {
+        "id": "wall-spin/4",
+        "name": "Half-turn push off the wall",
+        "how": "Now put both hands on the wall, the lower one placed ahead of the upper one. Jump in, push off through a half turn and come back down to the ground. Then go faster with lighter hands: draw your body in toward the wall for an instant, then shove away from it.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "both hands on a solid, dry wall" },
+        "pose": "cartwheel"
+      },
+      {
+        "id": "wall-spin/5",
+        "name": "Full spin onto a slanted mattress",
+        "how": "Lean a mattress at an angle against the base of the wall so the landing slopes away under you and you never drop straight down. Jump high into your hands, pull yourself over them and spin round onto the slope, moving it closer to the wall as you improve.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "slanted mattress at the wall" },
+        "pose": "cartwheel"
+      },
+      {
+        "id": "wall-spin/6",
+        "name": "Wall spin",
+        "how": "From a walk-in or a short run, place the lower hand then the upper hand on the wall, jump high, pull over your hands and spin round to land on your feet facing the wall.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "solid, dry, non-slip wall; shoes with grip" },
+        "pose": "cartwheel"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "I'm too low and land in a heap",
+        "cause": "Not enough jump height for the legs to come round.",
+        "step": "wall-spin/5",
+        "fixes": [
+          { "name": "Jump higher", "dose": "every rep", "why": "Height buys the legs time to finish the turn; film a few tries to check." },
+          { "name": "Slanted mattress", "dose": "until it lands every time", "why": "Lets you sit into the landing while the height develops." }
+        ]
+      },
+      {
+        "problem": "My lower hand slips or my wrist twists",
+        "cause": "The hand sits loosely or at an awkward angle, or the wall is smooth or damp.",
+        "step": "wall-spin/2",
+        "fixes": [
+          { "name": "Firm lower hand", "dose": "every rep", "why": "Press the lower hand flat and keep it planted; the upper hand only guides." },
+          { "name": "Check the wall", "dose": "before every session", "why": "Use a solid, dry, rough-faced wall." },
+          { "name": "Wrist warm-up", "dose": "2x10 palm rocks", "why": "The lower hand takes a twisting load." }
+        ]
+      },
+      {
+        "problem": "I'm scared to throw myself sideways at the wall",
+        "cause": "Spinning close to a hard surface feels risky.",
+        "step": "wall-spin/2",
+        "fixes": [
+          { "name": "Mattress and barrier drill", "dose": "2x5", "why": "With a mattress against the wall and a soft barrier touching it, rotate over your planted lower hand where a miss is soft." },
+          { "name": "Sideways cushion on the wall", "dose": "2x5", "why": "Propping a cushion on its side against the wall gets you near the real hand position with some padding." },
+          { "name": "Low and slow", "dose": "first sessions", "why": "Speed comes after the hand pattern is automatic." }
+        ]
+      },
+      {
+        "problem": "My spin stalls halfway and I drop off the wall",
+        "cause": "Heavy hands and a late push, so the turn loses its speed.",
+        "step": "wall-spin/4",
+        "fixes": [
+          { "name": "Pull, then push", "dose": "every rep", "why": "Drawing in toward the wall for an instant and then shoving off keeps the turn moving." },
+          { "name": "Lighter, quicker hands", "dose": "3x5 half turns", "why": "The hands steer the turn; they should not hold you up for long." }
+        ]
+      },
+      {
+        "problem": "My legs knock into the wall",
+        "cause": "The legs swing long and close to the wall.",
+        "step": "wall-spin/6",
+        "fixes": [
+          { "name": "Tuck the knees", "dose": "every rep", "why": "Bent knees pass the wall more easily than straight legs." }
+        ]
+      },
+      {
+        "problem": "I land facing sideways instead of the wall",
+        "cause": "The turn is not finished before the feet come down.",
+        "step": "wall-spin/6",
+        "fixes": [
+          { "name": "Pivot-out drill", "dose": "2x5", "why": "Finishing the turn on the ground teaches you to complete the rotation." },
+          { "name": "Look for the wall", "dose": "every rep", "why": "Turning the head back toward the wall at the end brings the body round." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Pike push-up", "dose": "3x8", "muscles": ["front-delts", "triceps"], "why": "Pushing strength for the hands on the wall." },
+      { "name": "Side plank", "dose": "3x20 s per side", "muscles": ["obliques", "deep-core"], "why": "Holds the trunk tight through the sideways turn." },
+      { "name": "Tuck jumps", "dose": "3x8", "muscles": ["quads", "calves", "hip-flexors"], "why": "Height and fast knees for the spin." },
+      { "name": "360 jump turns", "dose": "2x5 each way", "muscles": ["obliques", "quads", "calves"], "why": "The turn the wall spin is built on." },
+      { "name": "Kneeling palm rocks", "dose": "2x10", "muscles": ["forearms", "wrist-flexors"], "why": "Prepares the wrists for the twisting load." }
+    ],
+    "cues": [
+      "Lower hand leads, upper hand guides",
+      "Hips up over your hands",
+      "Pull toward the wall, then push away",
+      "Jump higher than you think",
+      "Knees tucked as you come round",
+      "Start low and slow"
+    ],
+    "safety": [
+      "Use a solid, dry, non-slip wall and pad its base with a mattress while you learn.",
+      "Warm up wrists and shoulders; the lower hand takes a twisting load.",
+      "After a bad landing, stop for the day and go back a step next time.",
+      "Wrist or shoulder pain that stays: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "-a5A2o7ZO7c", "title": "Learn Parkour Easy - by Turning a 360 into a Wall Spin", "t": "01:00" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "zvGMibwh9R0", "title": "Learn 5 Easy Parkour Tricks - Inside The House ASAP", "t": "05:23" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "R_7Bh1iwWXE", "title": "Learning Parkour - Teaching Myself How to: Wall Spin", "t": "03:19" }
+    ]
+  },
+
+  "wall-flip": {
+    "summary": "Running at a wall, you step one foot onto it, swing the other leg and your arms up and lean back so you flip backward off the wall and land on your feet. The wall starts the rotation for you, and the skill leads on to the palm flip and other wall tricks.",
+    "aka": ["Wall backflip", "One-step wall flip"],
+    "equipment": ["wall", "floor-mat", "crash-mat", "trampoline"],
+    "muscles": { "primary": ["quads", "glutes", "hip-flexors"], "secondary": ["obliques", "calves", "abs", "hamstrings", "triceps", "forearms"] },
+    "risk": "high",
+    "steps": [
+      {
+        "id": "wall-flip/1",
+        "name": "Wall-foot back roll",
+        "how": "Squat facing a wall about an arm's length away and choose the side you roll toward. Put that side's foot on the wall, kick off and roll back over that shoulder while the other leg swings through, pushing up with the hand on the rolling side.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat at the wall, your chosen side" },
+        "pose": "backward-roll"
+      },
+      {
+        "id": "wall-flip/2",
+        "name": "Wall macaco to the side",
+        "how": "Start roughly a foot away from the wall. Rest your jump foot lightly against it, set the same-side hand on the floor behind you with the fingers turned in, and hold that position tight until it feels steady. Then kick the free leg through and turn around the planted hand, going to the side.",
+        "benchmark": { "kind": "clean", "target": 8, "sets": 1, "from": "calym", "note": "on a mat, hand down" },
+        "pose": "back-walkover"
+      },
+      {
+        "id": "wall-flip/3",
+        "name": "Wall macaco over the top",
+        "how": "Same drill, kicking higher each rep. Swing the free arm along with the kicking leg and push your hips up into a bridge so you pass more over the hand and less around it.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat, hand down" },
+        "pose": "back-walkover"
+      },
+      {
+        "id": "wall-flip/4",
+        "name": "Step-in wall macaco",
+        "how": "Add a walk-in: the last foot on the floor is your kicking leg, then the jump foot goes on the wall. Use the hand-down drill to work out the spacing that suits you, and mark where your last step lands.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "walk-in, hand down, marked spacing" },
+        "pose": "back-walkover"
+      },
+      {
+        "id": "wall-flip/5",
+        "name": "Over the shoulder without the hand",
+        "how": "From the walk-in, kick and turn over your shoulder without putting the hand down, still going partly to the side and watching the floor as you come round. Go further over and more backward each time, with the hand ready to touch down if needed.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "onto a mat; the hand may still touch" },
+        "pose": "wall-flip"
+      },
+      {
+        "id": "wall-flip/6",
+        "name": "Wall flip onto a soft landing",
+        "how": "Do the full flip where a miss is soft: on a trampoline pushed against a solid wall, or with a thick crash mat at the base of the wall. Light foot on the wall, arms and kicking leg swing up together, lean back and push up and slightly away.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline against a solid wall or a thick crash mat" },
+        "pose": "wall-flip"
+      },
+      {
+        "id": "wall-flip/7",
+        "name": "Wall flip on the ground",
+        "how": "Move to firm, dry ground only once the soft version lands every time. Take the last step on the kicking leg a couple of feet from the wall, jump foot on the wall, swing, lean back, tuck and land on your feet.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "solid, dry, non-slip wall and dry ground" },
+        "pose": "wall-flip"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "I'm scared of the wall because there's nowhere to fall forward",
+        "cause": "The wall blocks the escape you are used to.",
+        "step": "wall-flip/6",
+        "fixes": [
+          { "name": "Wall macaco", "dose": "2x5 each session", "why": "The hand on the floor gives you a safe base while the motion becomes familiar." },
+          { "name": "Corner or slanted surface", "dose": "a session or two", "why": "A building corner gives the kicking leg room; a slanted wall or a ledge feels less intimidating." },
+          { "name": "Cheat gainers first", "dose": "if you can already do them", "why": "The wall flip then feels like a shorter version of a kick you know." }
+        ]
+      },
+      {
+        "problem": "I fly out low, away from the wall",
+        "cause": "Too much forward drive off the wall foot.",
+        "step": "wall-flip/6",
+        "fixes": [
+          { "name": "Up more than out", "dose": "every rep", "why": "Drive the hips and arms upward; the wall foot only redirects you." }
+        ]
+      },
+      {
+        "problem": "I come down right against the wall",
+        "cause": "You stay on the wall instead of leaving it, so there is no room to land.",
+        "step": "wall-flip/6",
+        "fixes": [
+          { "name": "Leave the wall", "dose": "every rep", "why": "Push up and slightly away; never hang on the wall foot." },
+          { "name": "Soft landing stage", "dose": "until it is automatic", "why": "Learn the push-away where a short landing is harmless." }
+        ]
+      },
+      {
+        "problem": "I stamp on the wall and my foot slips or sinks",
+        "cause": "Punching hard off the wall foot, or a smooth, uneven or damp surface.",
+        "step": "wall-flip/2",
+        "fixes": [
+          { "name": "Light wall foot", "dose": "every rep", "why": "Barely press the wall; the kick and the arm swing do the work." },
+          { "name": "Choose the wall", "dose": "before every session", "why": "Solid, grippy and even; skip drywall, wet walls and uneven tree trunks." }
+        ]
+      },
+      {
+        "problem": "My flip stays sideways",
+        "cause": "You turn around instead of leaning back over the shoulder, and the free leg does not drive.",
+        "step": "wall-flip/5",
+        "fixes": [
+          { "name": "Lean back over the shoulder", "dose": "every rep", "why": "Go further back, not just around." },
+          { "name": "Drive the free leg higher", "dose": "every rep", "why": "The kick carries the hips over." },
+          { "name": "360 off the wall", "dose": "3x5", "why": "Turn a 360 off the wall and lean further back over the turning shoulder each rep until it becomes a flip; start from an angled approach and straighten it over time." }
+        ]
+      },
+      {
+        "problem": "My kick around the hand has no height",
+        "cause": "The hips stay low and the free arm does not help.",
+        "step": "wall-flip/3",
+        "fixes": [
+          { "name": "Bridge the hips up", "dose": "every rep", "why": "Pushing the hips up lifts you over the hand." },
+          { "name": "Swing the free arm with the leg", "dose": "every rep", "why": "The arm adds momentum to the kick." }
+        ]
+      },
+      {
+        "problem": "I'm at the wrong distance from the wall",
+        "cause": "There is no fixed reference for the walk-in.",
+        "step": "wall-flip/4",
+        "fixes": [
+          { "name": "Planted-hand spacing", "dose": "at the start of each session", "why": "Find your spot with the hand-down drill, about a foot from the wall, and mark where your last step goes." }
+        ]
+      },
+      {
+        "problem": "My kicking leg hits the wall",
+        "cause": "The swing leg is straight and passes too close to the wall.",
+        "step": "wall-flip/7",
+        "fixes": [
+          { "name": "Slightly bent swing leg", "dose": "every rep", "why": "A little bend in the knee clears the wall." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Tuck jumps", "dose": "3x8", "muscles": ["quads", "calves", "hip-flexors", "abs"], "why": "Height and a quick tuck for the flip." },
+      { "name": "Jump kicks", "dose": "3x5 per side", "muscles": ["hip-flexors", "glutes", "quads"], "why": "Times the kicking leg and the arm swing together, as the take-off needs." },
+      { "name": "Single-leg bounds", "dose": "3x6 per leg", "muscles": ["quads", "glutes", "calves"], "why": "Explosive drive off one leg." },
+      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A tight body rotates faster." },
+      { "name": "Kneeling palm rocks", "dose": "2x10", "muscles": ["forearms", "wrist-flexors"], "why": "The hand-down drills load the wrist behind you." }
+    ],
+    "cues": [
+      "Kicking leg takes the last step",
+      "Light foot on the wall",
+      "Arms and kicking leg swing up together",
+      "Lean back over the shoulder",
+      "Up more than out, then leave the wall",
+      "Swing leg slightly bent"
+    ],
+    "safety": [
+      "High-risk skill: learn each new step with a mat at the base of the wall or on a trampoline pushed against a solid wall, and do not skip steps.",
+      "Use only a solid, dry, even, non-slip wall such as brick, stone or concrete, never drywall or a wet surface; test it with a firm press first and wear shoes with grip.",
+      "Warm up wrists, shoulders, back and ankles before you start.",
+      "After a bad landing, stop for the day and go back a step; neck, knee or ankle pain that stays needs checking."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "gGe6HOQIS-Y", "title": "How to Wall Flip Parkour - At Home Easy - Turning a Backroll into a Backflip off Wall", "t": "02:02" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "KMqBnVoYZWg", "title": "Learn to Wall Flip In 5 Minutes | ASAP", "t": "01:31" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "vcHh5u7qJo0", "title": "Learn How to: Wall Flip - Inside the House", "t": "05:43" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "7N1st_zvVTI", "title": "Learn how to Wall Flip FAST - 10 Wall Flip HACKS!", "t": "00:24" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "G18MSEyqvNk", "title": "Learn Awesome Parkour 2-Step Flip Easy - Turn Back Roll into Air Roll off Wall", "t": "01:42" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "RBEdgfhjrCI", "title": "Learning the Wall Flip in Under 5 Minutes!", "t": "01:42" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "_Em2H62HjJU", "title": "Learn to Wall Flip Fast by Turning a 360 into a Flip Off a Wall", "t": "02:10" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "PNL7EyBXOGI", "title": "Learn Superhero Parkour Wall Backflip - Turn a 360 into a Double Punch Wall Flip", "t": "02:58" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "2KlwOdvtKh4", "title": "Learn Parkour Wallflip Easy - By Turning a 360 Into A 2-Step Wall Flip", "t": "01:38" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "gYJ3WXZ-T9I", "title": "Teaching Myself Parkour - 2-Step Wall Flip - in Backyard", "t": "00:22" }
+    ]
+  },
+
+  "palm-flip": {
+    "summary": "A backflip started by pushing off a wall with both hands: you jump at the wall, catch it on your palms with your body leaning in, then shove away and rotate backward to land on your feet facing the wall. It builds on the wall flip and is one of the hardest wall tricks to commit to, so it is learned on soft, raised landings first.",
+    "aka": ["Wall palm flip"],
+    "equipment": ["wall", "trampoline", "crash-mat", "floor-mat"],
+    "muscles": { "primary": ["triceps", "front-delts", "hip-flexors", "abs"], "secondary": ["pecs", "quads", "glutes", "calves", "serratus", "forearms"] },
+    "risk": "high",
+    "steps": [
+      {
+        "id": "palm-flip/1",
+        "name": "Wall push-offs",
+        "how": "Stand a little more than an arm's length from a solid wall, fall forward onto both palms with your body straight, and shove yourself back to standing as fast as you can. Once that is easy, start each rep from a small hop toward the wall.",
+        "benchmark": { "kind": "reps", "target": 8, "sets": 3, "from": "calym", "note": "body straight, elbows soft on contact" },
+        "pose": "stand"
+      },
+      {
+        "id": "palm-flip/2",
+        "name": "Push-off with a tuck",
+        "how": "Hop at the wall, catch it on your palms, shove away and pull your knees up into a quick tuck before landing on your feet a step back. This links the arm push to the knee drive of the flip.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat" },
+        "pose": "tuck-jump"
+      },
+      {
+        "id": "palm-flip/3",
+        "name": "Side half-turn off the palms",
+        "how": "Push off the wall and send your hips up and over one shoulder in a half turn, landing side-on on your feet on a crash mat. Each rep, go a little more upside down and a little more backward.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "onto a crash mat" },
+        "pose": "side-flip"
+      },
+      {
+        "id": "palm-flip/4",
+        "name": "Palm flip on a trampoline",
+        "how": "With a trampoline pushed against a solid wall, use the bounce to jump at the wall, push off with both palms and flip backward onto the trampoline. The bounce gives you height and a forgiving landing while the fear wears off.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline against a solid wall; watch for a slippery net or surface" },
+        "pose": "backflip"
+      },
+      {
+        "id": "palm-flip/5",
+        "name": "Palm flip onto a raised crash pad",
+        "how": "Build a landing at the foot of the wall from a crash pad with a second mat laid over it, so you come down higher than the floor. Jump from the floor, catch the wall, push off and land on the stack.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "raised crash pad stack" },
+        "pose": "backflip"
+      },
+      {
+        "id": "palm-flip/6",
+        "name": "Lower the landing",
+        "how": "Take one layer away at a time, and only after five good landings at each height, until you are landing at floor level on a single mat.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "remove one layer after 5 good landings" },
+        "pose": "backflip"
+      },
+      {
+        "id": "palm-flip/7",
+        "name": "Palm flip on the ground",
+        "how": "On firm, dry ground beside a solid wall, jump in, catch the wall on both palms, shove away, tuck and land on your feet facing the wall. Stay aggressive and flowing; a hesitant push is what causes short landings.",
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "solid, dry wall and dry ground, once the single-mat version is consistent" },
+        "pose": "backflip"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "Fear makes me hesitate or bail halfway",
+        "cause": "Part of you expects to crash onto your head or hands on hard ground, so you hold back.",
+        "step": "palm-flip/7",
+        "fixes": [
+          { "name": "Trampoline first", "dose": "a few sessions", "why": "The bounce gets you used to the movement and takes the edge off the fear fastest." },
+          { "name": "Raised crash pad", "dose": "until it lands every time", "why": "A higher, softer landing shortens the flip and makes a miss harmless." },
+          { "name": "Lower one layer at a time", "dose": "after 5 good landings", "why": "Small drops in height keep your confidence intact." }
+        ]
+      },
+      {
+        "problem": "I don't get enough push and drop straight down",
+        "cause": "A weak or late arm shove, or the body is not leaning into the wall when the hands land.",
+        "step": "palm-flip/2",
+        "fixes": [
+          { "name": "Wall push-offs", "dose": "3x8", "why": "Trains the fast shove from the palms." },
+          { "name": "Explosive push-ups", "dose": "3x5", "why": "Builds fast pushing strength." },
+          { "name": "Lean in first", "dose": "every rep", "why": "Let your body lean into your hands before you push away." }
+        ]
+      },
+      {
+        "problem": "I under-rotate and land on my knees or hands",
+        "cause": "The knees come up late and the hips do not drive back over.",
+        "step": "palm-flip/5",
+        "fixes": [
+          { "name": "Early, tight tuck", "dose": "every rep", "why": "Pull the knees in the moment you leave the wall." },
+          { "name": "Raised landing", "dose": "until rotation is consistent", "why": "A higher landing gives you more time to finish the flip." },
+          { "name": "Tuck jumps", "dose": "3x8", "why": "Fast knees for a quick rotation." }
+        ]
+      },
+      {
+        "problem": "I come down right against the wall",
+        "cause": "You push only upward, so there is no room to land.",
+        "step": "palm-flip/4",
+        "fixes": [
+          { "name": "Push away, not just up", "dose": "every rep", "why": "Shove the wall away so the rotation happens in open space." }
+        ]
+      },
+      {
+        "problem": "My feet slide when I land on the trampoline",
+        "cause": "A net or a slick jumping surface underfoot.",
+        "step": "palm-flip/4",
+        "fixes": [
+          { "name": "Clear the landing area", "dose": "before you start", "why": "Move or remove the net on that side if you can." },
+          { "name": "Move to the raised pad", "dose": "if footing stays slippery", "why": "The pad stage gives the same soft landing with better grip." }
+        ]
+      },
+      {
+        "problem": "My wrists hurt on contact with the wall",
+        "cause": "Stiff, locked arms take the impact straight into the wrists.",
+        "step": "palm-flip/1",
+        "fixes": [
+          { "name": "Soft elbows on contact", "dose": "every rep", "why": "Let the arms give a little, then push." },
+          { "name": "Wrist warm-up", "dose": "2x10 palm rocks and a few easy wall push-offs", "why": "Prepares the wrists for the impact." }
+        ]
+      },
+      {
+        "problem": "I overthink it and the move gets stiff",
+        "cause": "Thinking through every part instead of moving.",
+        "fixes": [
+          { "name": "Commit on soft surfaces", "dose": "every rep on the trampoline and pad stages", "why": "Be aggressive and flowing where a miss is harmless, so commitment is a habit before the ground." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Explosive push-ups", "dose": "3x5", "muscles": ["pecs", "triceps", "front-delts"], "why": "Fast pushing strength for the shove off the wall." },
+      { "name": "Wall push-offs", "dose": "3x8", "muscles": ["triceps", "front-delts", "pecs"], "why": "The exact push of the palm flip, at low risk." },
+      { "name": "Tuck jumps", "dose": "3x8", "muscles": ["quads", "calves", "hip-flexors", "abs"], "why": "Height and a fast tuck." },
+      { "name": "Hollow body rocks", "dose": "3x15", "muscles": ["abs", "deep-core"], "why": "A tight body rotates faster." },
+      { "name": "Kneeling palm rocks", "dose": "2x10", "muscles": ["forearms", "wrist-flexors"], "why": "Wrists ready for the impact on the wall." }
+    ],
+    "cues": [
+      "Lean into the wall, then shove it away",
+      "Push away, not just up",
+      "Knees up fast",
+      "Aggressive and flowing, no half attempts",
+      "Soft landings until it lands every time"
+    ],
+    "safety": [
+      "High-risk skill: only start once your wall flip is consistent, and learn it on a trampoline or a raised crash pad before lowering the landing step by step.",
+      "Use a solid, dry, non-slip wall and test it first; never drywall or a wet surface.",
+      "Warm up wrists, shoulders, back and neck; after a bad landing, stop for the day and go back a step.",
+      "Neck, wrist or back pain that stays: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "ktVK_NjGvQU", "title": "Learning Palm Flip in Only 1 Hour - Scariest Parkour for me Yet", "t": "03:00" }
+    ]
+  }
+}

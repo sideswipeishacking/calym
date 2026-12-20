@@ -1,0 +1,1478 @@
+{
+  "planche-lean": {
+    "summary": "You hold a straight-arm plank and shift your shoulders forward past your wrists while your feet stay on the floor. It is the base of every planche stage and builds the front shoulders, serratus and wrists for straight-arm pushing.",
+    "equipment": ["floor-mat", "parallettes", "band"],
+    "muscles": { "primary": ["front-delts", "serratus", "wrist-flexors"], "secondary": ["forearms", "abs", "pecs", "biceps", "glutes"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "planche-lean/1",
+        "name": "Protracted plank",
+        "how": "Hold a straight-arm plank with your hands under your shoulders and push the floor away so your shoulder blades spread and your upper back rounds slightly. Squeeze your glutes and keep one line from shoulders to heels.",
+        "benchmark": { "kind": "hold", "target": 30, "sets": 3, "from": "calym" },
+        "pose": "plank"
+      },
+      {
+        "id": "planche-lean/2",
+        "name": "Short lean",
+        "how": "From the protracted plank, rock your shoulders a little in front of your wrists and hold. If you cannot keep the shoulders pushed out, lean less rather than letting them sink.",
+        "benchmark": { "kind": "hold", "target": 10, "sets": 3, "from": "creator" },
+        "pose": "planche-lean"
+      },
+      {
+        "id": "planche-lean/3",
+        "name": "Marked lean",
+        "how": "Film yourself from the side and note where your shoulders sit over your hands. Each week move that mark a little further forward and hold there with locked elbows.",
+        "benchmark": { "kind": "hold", "target": 15, "sets": 3, "from": "calym", "note": "at your current mark, elbows locked" },
+        "pose": "planche-lean"
+      },
+      {
+        "id": "planche-lean/4",
+        "name": "Planche lean gate",
+        "how": "Lean until your shoulders are clearly past your wrists, with elbows locked, shoulder blades pushed apart and body straight. Hold without wobbling or letting the shoulders sink.",
+        "benchmark": { "kind": "hold", "target": 20, "sets": 1, "from": "creator", "note": "elbows locked, full lean, no wobble; this is the gate to tuck work" },
+        "pose": "planche-lean"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "I can't hold the lean at all",
+        "cause": "You do not have the strength to find the position yet, so the shoulders collapse as soon as you move forward.",
+        "step": "planche-lean/2",
+        "fixes": [
+          { "name": "Banded lean", "dose": "3x10 s", "why": "A band looped from a bar or sturdy anchor around your chest takes part of your weight, so you can practise the real shape." },
+          { "name": "Smaller lean", "dose": "3x10 s", "why": "Shoulders just over the wrists, held with good shoulders, trains you more than a deep lean held badly." }
+        ]
+      },
+      {
+        "problem": "My shoulders sink and my upper back caves in between the blades",
+        "cause": "The shoulder blades are not pushed apart, so the load drops into the joint instead of the muscles and tendons around it.",
+        "fixes": [
+          { "name": "Scapula push-ups", "dose": "3x10", "why": "Teaches you to push the floor away and spread the blades with straight arms." },
+          { "name": "Protracted plank", "dose": "3x30 s", "why": "Builds endurance in the pushed-out position before you add lean." }
+        ]
+      },
+      {
+        "problem": "My lean looks the same for weeks while my hold time keeps growing",
+        "cause": "Strength carries over mostly to the angle you train, so longer holds at the same lean do not prepare you for the tuck.",
+        "step": "planche-lean/3",
+        "fixes": [
+          { "name": "Move the mark forward", "dose": "one hand width further, rebuild from about 8 s back to 20 s", "why": "Progress the position first; the seconds drop, then come back at the harder angle." },
+          { "name": "Side-view video", "dose": "one clip every session", "why": "You cannot feel a few centimetres of extra lean, but you can see it." }
+        ]
+      },
+      {
+        "problem": "My wrists pinch at the heel of the hand when I lean deep",
+        "cause": "Your wrist range is the limit, not your shoulders. A burn in the shoulders or chest is normal; a pinch at the base of the palm is the wrist.",
+        "step": "planche-lean/4",
+        "fixes": [
+          { "name": "Loaded wrist rocks", "dose": "2x15", "why": "On hands and knees, rock forward over your palms a little further each set so the wrist adapts under load." },
+          { "name": "Parallettes", "dose": "for all lean work while the wrist catches up", "why": "A neutral grip keeps the wrist straighter, so you can lean further without the pinch." },
+          { "name": "Turn the hands out", "dose": "30 to 45 degrees", "why": "Reduces how far the wrist has to bend at the same lean." }
+        ]
+      },
+      {
+        "problem": "My elbows bend as I lean further",
+        "cause": "Your straight-arm strength is not there yet at that angle, so the arms bend to shorten the lever.",
+        "fixes": [
+          { "name": "Lean less, elbows locked", "dose": "3x15 s", "why": "Only straight-arm seconds build planche strength; reduce the lean until the arms stay locked." },
+          { "name": "Elbow creases forward", "dose": "cue on every set", "why": "Rotating the arms so the elbow creases face forward makes it easier to lock the elbow." }
+        ]
+      },
+      {
+        "problem": "My inner elbow aches the next morning",
+        "cause": "Tendons adapt more slowly than muscles, and adding lean too fast or skipping stages loads them before they are ready.",
+        "fixes": [
+          { "name": "Freeze the load", "dose": "same angle and same seconds for 2 to 3 weeks", "why": "Gives the tendon time to catch up instead of piling more on." },
+          { "name": "Respect the gates", "dose": "a clean 20 s lean before any tuck work", "why": "Each hold-time gate protects the elbow at the next stage." }
+        ]
+      },
+      {
+        "problem": "My hips sag or pike up while I lean",
+        "cause": "The core and glutes switch off, so the body line breaks instead of moving forward as one piece.",
+        "fixes": [
+          { "name": "Hollow body hold", "dose": "3x20 s", "why": "Builds the tucked-pelvis line the lean needs." },
+          { "name": "Squeeze glutes, tuck the tailbone", "dose": "cue on every set", "why": "A slight backward tilt of the pelvis keeps the body straight from shoulders to heels." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Pseudo planche push-up", "dose": "3x8", "muscles": ["front-delts", "pecs", "triceps"], "why": "Loads the lean position through a full push-up; technique before reps." },
+      { "name": "Scapula push-ups", "dose": "3x10", "muscles": ["serratus"], "why": "Strengthens the push-apart action that holds the shoulders in place." },
+      { "name": "Loaded wrist rocks", "dose": "2x15", "muscles": ["wrist-flexors", "forearms"], "why": "Prepares the wrist to carry weight at a deep bend." },
+      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "Keeps the body rigid while the shoulders travel forward." }
+    ],
+    "cues": [
+      "Push the floor away",
+      "Elbows locked",
+      "Shoulders past the wrists",
+      "Squeeze glutes, tuck the pelvis",
+      "Progress the position, not the seconds"
+    ],
+    "safety": [
+      "Warm up the wrists properly before any lean: full rotations, then gentle body-weight rocking. A quick shake is not enough.",
+      "If a dull ache sits inside the elbow the next day, keep the same angle and time for a few weeks instead of pushing on.",
+      "Pain that does not settle: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "yellowdude", "platform": "yt", "id": "CHuKBugD8Zk", "title": "You're not too weak for the planche", "t": "02:14" },
+      { "creator": "yellowdude", "platform": "yt", "id": "ZmG6jt432Y8", "title": "You're already strong enough for a planche", "t": "01:11" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DfbyfA3OHmI", "title": "Full-body beginner calisthenics routine", "t": "00:40" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Dd4CE-ksmwF", "title": "Beginner foundation exercises for people who feel too weak", "t": "00:23" }
+    ]
+  },
+
+  "frog-stand": {
+    "summary": "You balance on your hands with your knees resting on the backs of your bent elbows and your feet off the floor. It is usually the first arm balance to learn and teaches the forward weight shift and finger control that the planche and presses build on.",
+    "aka": ["Crow pose"],
+    "equipment": ["floor-mat"],
+    "muscles": { "primary": ["wrist-flexors", "forearms", "front-delts"], "secondary": ["triceps", "abs", "serratus", "hip-flexors"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "frog-stand/1",
+        "name": "Forward-lean rocks",
+        "how": "In a high plank with your fingers spread and clawed into the floor, rock your shoulders forward past your hands and back again. One rock forward and back is one rep.",
+        "benchmark": { "kind": "reps", "target": 8, "sets": 1, "from": "creator" },
+        "pose": "planche-lean"
+      },
+      {
+        "id": "frog-stand/2",
+        "name": "Hips-high lean",
+        "how": "Walk your feet in until your hips are high, bend your arms slightly and lean forward until your feet start to lift, then come back.",
+        "benchmark": { "kind": "reps", "target": 6, "sets": 1, "from": "creator" },
+        "pose": "crow"
+      },
+      {
+        "id": "frog-stand/3",
+        "name": "Knees on elbows, feet touching",
+        "how": "Squat deep with hands shoulder-width and press your inner knees against the backs of your bent elbows. Lean until your feet only lightly touch the floor, then sit back.",
+        "benchmark": { "kind": "reps", "target": 4, "sets": 1, "from": "creator" },
+        "pose": "crow"
+      },
+      {
+        "id": "frog-stand/4",
+        "name": "Feet barely down",
+        "how": "From the same setup, lean further so almost all of your weight is in your hands and your toes only graze the floor, then come back.",
+        "benchmark": { "kind": "reps", "target": 3, "sets": 1, "from": "creator" },
+        "pose": "crow"
+      },
+      {
+        "id": "frog-stand/5",
+        "name": "Frog stand over a pillow",
+        "how": "Put a pillow where your head would land. Lean until both feet leave the floor, letting your head touch the pillow if you need it, then lift your head and look slightly ahead.",
+        "benchmark": { "kind": "hold", "target": 10, "sets": 1, "from": "creator", "note": "feet up, head lifted off the pillow" },
+        "pose": "crow"
+      },
+      {
+        "id": "frog-stand/6",
+        "name": "Frog stand",
+        "how": "Take the pillow away and hold the balance with knees on elbows and head up, using your fingertips to correct small tips.",
+        "benchmark": { "kind": "hold", "target": 20, "sets": 2, "from": "creator" },
+        "pose": "crow"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "I tip forward onto my face",
+        "cause": "Your weight drifts past your fingers and nothing is braking it.",
+        "step": "frog-stand/5",
+        "fixes": [
+          { "name": "Pillow in front", "dose": "every session until 10 s holds feel steady", "why": "Takes the fear out, so you dare to lean far enough." },
+          { "name": "Claw the fingers", "dose": "cue on every attempt", "why": "Pressing the fingertips into the floor stops a forward tip before it starts." }
+        ]
+      },
+      {
+        "problem": "My feet won't leave the floor",
+        "cause": "You are not leaning far enough forward, usually because you are worried about falling.",
+        "step": "frog-stand/4",
+        "fixes": [
+          { "name": "Toe taps", "dose": "2x15", "why": "Lifting and tapping one foot at a time teaches the weight shift in small steps." },
+          { "name": "One foot at a time", "dose": "3x3 s per foot", "why": "Holding one foot up gets you used to almost all your weight in your hands." }
+        ]
+      },
+      {
+        "problem": "My knees slide off my arms",
+        "cause": "The knees sit too low on the forearms, or your arms are too straight to make a shelf.",
+        "step": "frog-stand/3",
+        "fixes": [
+          { "name": "Higher knee placement", "dose": "set up fresh each attempt", "why": "Inner knees or thighs against the backs of the upper arms, just above the elbows, give a stable shelf." },
+          { "name": "Slight elbow bend", "dose": "cue on every attempt", "why": "Bent arms create a ledge for the knees to rest on." }
+        ]
+      },
+      {
+        "problem": "My wrists hurt",
+        "cause": "Cold wrists, and the weight sits in the heel of the palm instead of being shared with the fingers.",
+        "fixes": [
+          { "name": "Wrist prep", "dose": "10 wrist circles each way, then 2x15 loaded rocks", "why": "Warms the joint and gets it used to load before you balance on it." },
+          { "name": "Spread and claw the fingers", "dose": "every attempt", "why": "A bigger base moves load forward into the fingers." }
+        ]
+      },
+      {
+        "problem": "I keep falling back onto my feet",
+        "cause": "You are looking down and staying too far back, so the balance point is behind your hands.",
+        "fixes": [
+          { "name": "Head up, eyes ahead", "dose": "cue on every attempt", "why": "Lifting the head lets the shoulders travel forward." },
+          { "name": "Lean to the pillow", "dose": "5 leans", "why": "Touching the pillow shows you how far forward the balance really is." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Clawed-finger plank", "dose": "3x20 s", "muscles": ["forearms", "wrist-flexors"], "why": "Builds the finger strength you use to brake a forward tip." },
+      { "name": "Knee push-ups", "dose": "3x10", "muscles": ["triceps", "pecs", "front-delts"], "why": "Basic pressing strength for holding the bent-arm shelf." },
+      { "name": "Scapula push-ups", "dose": "3x10", "muscles": ["serratus"], "why": "Keeps the shoulders stable under your body weight." },
+      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A tight middle keeps the knees glued to the arms." }
+    ],
+    "cues": [
+      "Spread and claw the fingers",
+      "Knees high on the backs of the elbows",
+      "Arms slightly bent",
+      "Head up, eyes a little ahead",
+      "Lean until the feet get light"
+    ],
+    "safety": [
+      "Keep a pillow or folded mat in front of your head until the balance is steady.",
+      "Warm up your wrists before you start.",
+      "Sharp or lingering wrist pain: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DebZH_1uxJB", "title": "Rep-gated progression toward the frog stand (knees on elbows)", "t": "00:16" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DfeUZYuOUzp", "title": "Crow pose with a pillow (beginner)", "t": "00:35" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DgEyvgLowIc", "title": "Frog stand tutorial using a pillow", "t": "00:17" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DZMh7eWMLd0", "title": "Five-move beginner push workout with easier fallbacks", "t": "00:15" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "iJBNoRPZlWY", "title": "10 Easier Ways To Learn to Hold A Handstand", "t": "05:29" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "iT1q1Ff02mk", "title": "Tucked Planche Progressions Fix", "t": "01:55" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DevxQKUObIa", "title": "Superman push-up, pistol squat and crow pose (part 3)", "t": "00:50" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DcTVn2gMpaQ", "title": "Suggested order of the first ten calisthenics skills for beginners", "t": "00:03" }
+    ]
+  },
+
+  "pseudo-planche-pushup": {
+    "summary": "A push-up done in a planche lean: your shoulders stay in front of your hands for the whole rep and your hands finish by your waist. It builds the front shoulders, chest and triceps in the planche angle and is the main pressing drill for the tuck stages.",
+    "equipment": ["floor-mat", "parallettes"],
+    "muscles": { "primary": ["front-delts", "pecs", "triceps"], "secondary": ["serratus", "wrist-flexors", "abs", "biceps"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "pseudo-planche-pushup/1",
+        "name": "Tempo push-up",
+        "how": "Hands under your chest and elbows close to your sides. Lower for 2 seconds, pause for 1 second at the bottom, then press up.",
+        "benchmark": { "kind": "reps", "target": 10, "sets": 3, "from": "calym" },
+        "pose": "pushup"
+      },
+      {
+        "id": "pseudo-planche-pushup/2",
+        "name": "Turned-out lean push-up",
+        "how": "Turn your fingers outward, shift your shoulders a little ahead of your hands and keep that small lean through every rep.",
+        "benchmark": { "kind": "reps", "target": 8, "sets": 3, "from": "calym" },
+        "pose": "planche-lean"
+      },
+      {
+        "id": "pseudo-planche-pushup/3",
+        "name": "Pseudo planche negatives",
+        "how": "Set a full lean with your shoulders past your fingertips and lower over 3 seconds without losing it. Drop to your knees to reset for the next rep.",
+        "benchmark": { "kind": "reps", "target": 5, "sets": 3, "from": "calym" },
+        "pose": "planche-lean"
+      },
+      {
+        "id": "pseudo-planche-pushup/4",
+        "name": "Pseudo planche push-up",
+        "how": "Lean until your shoulders pass your fingertips, lower with elbows brushing your ribs until your hands sit by your waist, then press up without leaning back. Push the floor away at the top of each rep.",
+        "benchmark": { "kind": "reps", "target": 10, "sets": 3, "from": "calym", "note": "lean kept on every rep" },
+        "pose": "planche-lean"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "I lose the lean and end up doing a normal push-up",
+        "cause": "As you tire, your shoulders drift back over your hands, usually on the way down or on the press.",
+        "step": "pseudo-planche-pushup/4",
+        "fixes": [
+          { "name": "End the set when the lean goes", "dose": "stop at the first rep that leans back", "why": "Reps without the lean train a regular push-up, not planche strength." },
+          { "name": "Side-view check", "dose": "film one set per session", "why": "Shows whether your shoulders really stay past your fingertips." }
+        ]
+      },
+      {
+        "problem": "I can't press up from the bottom of the lean",
+        "cause": "The bottom is the weakest point when the shoulders are far forward.",
+        "step": "pseudo-planche-pushup/3",
+        "fixes": [
+          { "name": "Pseudo planche negatives", "dose": "3x5", "why": "Builds strength in the range you cannot press yet." },
+          { "name": "Smaller lean", "dose": "3x8", "why": "Press with the lean you can control, then add lean over the weeks." }
+        ]
+      },
+      {
+        "problem": "My wrists hurt with my hands turned out and leaning",
+        "cause": "The lean bends the wrist sharply under load, and cold wrists do not tolerate it.",
+        "fixes": [
+          { "name": "Parallettes", "dose": "for all sets", "why": "Keeps the wrist close to straight while you lean." },
+          { "name": "Wrist prep", "dose": "5 minutes before the first set", "why": "Rotations plus gentle loading prepare the joint for the angle." }
+        ]
+      },
+      {
+        "problem": "My elbows flare out at the bottom",
+        "cause": "Flared elbows take load off the front shoulders and triceps and strain the shoulder joint.",
+        "fixes": [
+          { "name": "Elbows to the ribs", "dose": "cue on every rep", "why": "Keeps the push in the planche pattern." },
+          { "name": "Tempo push-ups", "dose": "3x10, 2 s down and 1 s pause", "why": "The slow lowering lets you feel and fix the elbow path." }
+        ]
+      },
+      {
+        "problem": "My hips sag at the bottom",
+        "cause": "The core lets go when the shoulders are far forward.",
+        "fixes": [
+          { "name": "Hollow body hold", "dose": "3x20 s", "why": "Builds the tight middle the lean needs." },
+          { "name": "Squeeze the glutes", "dose": "cue on every rep", "why": "Locks the hips in line with the shoulders." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Planche lean hold", "dose": "3x20 s", "muscles": ["front-delts", "serratus", "wrist-flexors"], "why": "Builds the static version of the same position." },
+      { "name": "Scapula push-ups", "dose": "3x10", "muscles": ["serratus"], "why": "Strengthens the push-away at the top of each rep." },
+      { "name": "Dips", "dose": "3x8", "muscles": ["triceps", "pecs", "front-delts"], "why": "General pressing strength that carries into the bottom of the rep." },
+      { "name": "Weighted pseudo planche push-up", "dose": "3x6 once 3x10 at body weight is clean", "muscles": ["front-delts", "pecs", "triceps"], "why": "A weight vest is the next overload once body weight is easy." }
+    ],
+    "cues": [
+      "Shoulders past the fingertips",
+      "Hands finish by your waist",
+      "Elbows brush your ribs",
+      "Never lean back to finish a rep",
+      "Push the floor away at the top"
+    ],
+    "safety": [
+      "Warm up the wrists first; the turned-out hands and lean put them at a steep angle.",
+      "Add a weight vest only after body-weight sets are clean; more lean already means more load on the shoulders.",
+      "Sharp wrist or shoulder pain: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "yellowdude", "platform": "yt", "id": "_cz0ijnYBJ4", "title": "Your chest needs these exercises", "t": "01:33" },
+      { "creator": "yellowdude", "platform": "yt", "id": "-4_hLGqfgPs", "title": "5 levels of push-ups", "t": "00:44" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DdQ2MNju8u_", "title": "Five-step push-up technique with turned-out hands", "t": "00:09" },
+      { "creator": "yellowdude", "platform": "yt", "id": "CHuKBugD8Zk", "title": "You're not too weak for the planche", "t": "03:21" }
+    ]
+  },
+
+  "elbow-lever": {
+    "summary": "You balance horizontally on your hands with your elbows braced into your stomach and your feet off the floor. It looks harder than it is, teaches balance on bent arms and is the base for the one-arm elbow lever, the airchair and the bent-arm planche.",
+    "equipment": ["floor-mat", "parallettes"],
+    "muscles": { "primary": ["forearms", "wrist-flexors", "abs"], "secondary": ["front-delts", "triceps", "obliques", "lower-back", "glutes"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "elbow-lever/1",
+        "name": "Kneeling elbow set",
+        "how": "Kneel with your hands together, fingers spread and turned out or back. Press your elbows into your belly just above the navel, brace your abs and lean forward until your weight is in your hands, knees still down.",
+        "benchmark": { "kind": "hold", "target": 15, "sets": 3, "from": "calym" },
+        "pose": "elbow-lever"
+      },
+      {
+        "id": "elbow-lever/2",
+        "name": "Pillow lean",
+        "how": "Put a pillow in front of you, straighten your legs onto your toes and lean until your head rests on the pillow. Then lift your head and look forward.",
+        "benchmark": { "kind": "hold", "target": 10, "sets": 3, "from": "calym", "note": "head lifted, toes still down" },
+        "pose": "elbow-lever"
+      },
+      {
+        "id": "elbow-lever/3",
+        "name": "Toe taps",
+        "how": "Without the pillow, lean until your feet go light and alternately lift and tap each foot.",
+        "benchmark": { "kind": "reps", "target": 10, "sets": 1, "from": "creator" },
+        "pose": "elbow-lever"
+      },
+      {
+        "id": "elbow-lever/4",
+        "name": "First float",
+        "how": "Legs together and head up, lean forward until both feet leave the floor and the body is roughly level.",
+        "benchmark": { "kind": "hold", "target": 5, "sets": 1, "from": "creator", "note": "the gate before trying it on parallettes" },
+        "pose": "elbow-lever"
+      },
+      {
+        "id": "elbow-lever/5",
+        "name": "Elbow lever",
+        "how": "Hold your body straight and horizontal with glutes squeezed and legs together.",
+        "benchmark": { "kind": "hold", "target": 10, "sets": 1, "from": "creator" },
+        "pose": "elbow-lever"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My elbows slide apart or off my belly",
+        "cause": "Your hands are too wide or your elbows are not squeezed in, so there is no stable shelf.",
+        "step": "elbow-lever/1",
+        "fixes": [
+          { "name": "Hands touching", "dose": "every setup", "why": "Close hands bring the elbows together under the belly." },
+          { "name": "Squeeze the elbows in", "dose": "as hard as you can, every attempt", "why": "Locks the arms into one solid support." }
+        ]
+      },
+      {
+        "problem": "My feet won't come up",
+        "cause": "You are not leaning far enough, often because your head drops and you are afraid of tipping.",
+        "step": "elbow-lever/3",
+        "fixes": [
+          { "name": "Toe taps", "dose": "10 reps", "why": "Teaches you to shift weight forward one foot at a time." },
+          { "name": "Head up, lean further", "dose": "cue on every attempt", "why": "The lift comes from the lean, not from kicking the legs up." }
+        ]
+      },
+      {
+        "problem": "I tip forward onto my face",
+        "cause": "You lean past the balance point and have nothing to brake with.",
+        "step": "elbow-lever/4",
+        "fixes": [
+          { "name": "Pillow in front", "dose": "until 5 s holds are steady", "why": "Makes the forward tip harmless while you learn the balance." },
+          { "name": "Fingertip brake", "dose": "cue on every attempt", "why": "Pressing the fingertips into the floor pulls you back from a tip." }
+        ]
+      },
+      {
+        "problem": "My legs drop and my hips pike",
+        "cause": "Your glutes and lower back are off, so the body folds at the hips.",
+        "step": "elbow-lever/5",
+        "fixes": [
+          { "name": "Arch hold", "dose": "3x20 s", "why": "Strengthens the back of the body that keeps the legs up." },
+          { "name": "Squeeze glutes, legs together", "dose": "cue on every hold", "why": "Makes the body one rigid lever." }
+        ]
+      },
+      {
+        "problem": "It hurts where my elbows press into my stomach",
+        "cause": "The elbows sit on soft tissue below the navel, or the abs are not braced before you load them.",
+        "fixes": [
+          { "name": "Elbows above the navel", "dose": "every setup", "why": "Braced abs above the navel make a firmer platform." },
+          { "name": "Brace first, then lean", "dose": "every attempt", "why": "Tensing the abs before loading spreads the pressure." }
+        ]
+      },
+      {
+        "problem": "My wrists hurt with the fingers turned back",
+        "cause": "Turned-back hands need wrist range you have not built yet.",
+        "fixes": [
+          { "name": "Turn the hands only slightly out", "dose": "until the wrists adapt", "why": "A smaller rotation still lets the elbows meet under the belly." },
+          { "name": "Wrist prep", "dose": "10 circles each way and 2x10 rocks with fingers turned back", "why": "Prepares the wrist for this specific angle." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Arch hold", "dose": "3x20 s", "muscles": ["lower-back", "glutes"], "why": "Holds the legs level behind you." },
+      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A strong brace makes the elbow platform firm and comfortable." },
+      { "name": "Close-grip push-ups", "dose": "3x10", "muscles": ["triceps", "pecs"], "why": "Builds the bent-arm strength the lever sits on." },
+      { "name": "Wrist rocks, fingers turned back", "dose": "2x10", "muscles": ["wrist-flexors", "forearms"], "why": "Gets the wrist used to the hand position." }
+    ],
+    "cues": [
+      "Hands together, fingers spread",
+      "Elbows into the belly above the navel",
+      "Brace before you lean",
+      "Head up, look ahead",
+      "Squeeze glutes, legs together"
+    ],
+    "safety": [
+      "Use a pillow in front of your face while learning.",
+      "Train it on a fairly empty stomach, since the elbows press into your belly.",
+      "Warm up the wrists, and stop on sharp wrist or elbow pain."
+    ],
+    "sources": [
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Df9EUyrO5rF", "title": "Elbow lever tutorial using a pillow", "t": "00:21" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Dg9d7sQI43E", "title": "Tilted elbow lever on parallettes, step-by-step tutorial", "t": "00:21" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Dae-pH4MLZE", "title": "Five steps toward a one-arm elbow lever", "t": "00:13" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "rGLQDrfBao0", "title": "Learn The Elbow Lever | In Only 5 Minutes", "t": "00:21" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "U2s9uJGG3fA", "title": "How to Elbow Lever to Handstand | Learn in 5 Minutes Progressions", "t": "01:07" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "De8vMvnun0H", "title": "Elbow lever to one-arm elbow lever with a pillow (part 1)", "t": "00:18" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DeoRfqqubaG", "title": "Handstand, elbow lever and behind-the-back clap push-up (part 1)", "t": "00:26" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DgUg16fotA5", "title": "Five skills ranked by looks versus actual difficulty" }
+    ]
+  },
+
+  "tuck-planche": {
+    "summary": "You balance on straight arms with your knees tucked to your chest, hips lifted to shoulder height and feet off the floor. It is the first true planche hold and builds straight-arm strength in the front shoulders, serratus and wrists.",
+    "equipment": ["floor-mat", "parallettes", "box", "chair", "band"],
+    "muscles": { "primary": ["front-delts", "serratus", "wrist-flexors"], "secondary": ["abs", "hip-flexors", "biceps", "triceps", "forearms", "glutes"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "tuck-planche/1",
+        "name": "Straight-arm frog",
+        "how": "From a frog stand, push your arms straight and push your shoulder blades apart so your upper back does not sag. Keep the knees resting on the arms.",
+        "benchmark": { "kind": "hold", "target": 10, "sets": 3, "from": "calym" },
+        "pose": "crow"
+      },
+      {
+        "id": "tuck-planche/2",
+        "name": "Box-supported tuck lean",
+        "how": "On parallettes, or on the floor with hands turned out about 45 degrees, tuck your knees and rest your feet on a box behind you. Lock your arms, push the floor away and lean until your feet carry almost no weight.",
+        "benchmark": { "kind": "hold", "target": 15, "sets": 3, "from": "calym" },
+        "pose": "tuck-planche"
+      },
+      {
+        "id": "tuck-planche/3",
+        "name": "Single-leg tuck",
+        "how": "In the tuck lean with locked arms, keep one foot on the floor and lift the other knee toward your chest with your abs tight. Switch legs.",
+        "benchmark": { "kind": "hold", "target": 5, "sets": 3, "perSide": true, "from": "calym" },
+        "pose": "tuck-planche"
+      },
+      {
+        "id": "tuck-planche/4",
+        "name": "Tuck toe taps",
+        "how": "Lean until both feet lift for a moment, tap them down softly and lift again without losing the lean.",
+        "benchmark": { "kind": "reps", "target": 8, "sets": 1, "from": "creator" },
+        "pose": "tuck-planche"
+      },
+      {
+        "id": "tuck-planche/5",
+        "name": "First tuck hold",
+        "how": "Hands turned out about 45 degrees and arms locked, press the floor away with your shoulders held down, away from your ears, and tighten core and glutes. Lean until both feet float.",
+        "benchmark": { "kind": "hold", "target": 5, "sets": 1, "from": "creator" },
+        "pose": "tuck-planche"
+      },
+      {
+        "id": "tuck-planche/6",
+        "name": "Tuck planche gate",
+        "how": "Knees to chest, hips at shoulder height, arms locked. Hold without the hips sagging or the upper back caving in.",
+        "benchmark": { "kind": "hold", "target": 10, "sets": 1, "from": "creator", "note": "clean: hips up, back not caving; build to 15 s before moving on" },
+        "pose": "tuck-planche"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My hips won't come up in the tuck",
+        "cause": "The core lets go once the feet leave the floor, and the shoulders are often not far enough past the wrists to balance the hips.",
+        "step": "tuck-planche/6",
+        "fixes": [
+          { "name": "Box-supported tuck holds", "dose": "3x15 s on parallettes, feet on a box behind", "why": "Lets you hold the right hip height with part of the load taken away." },
+          { "name": "Lean further", "dose": "cue on every attempt", "why": "Hips rise when the shoulders travel forward, not when you lift the legs." },
+          { "name": "Seated knee tucks", "dose": "3x10", "why": "Stronger abs and hip flexors keep the knees pinned to the chest." }
+        ]
+      },
+      {
+        "problem": "My upper back caves in between my shoulder blades",
+        "cause": "You are bracing instead of pushing the shoulder blades apart.",
+        "step": "tuck-planche/1",
+        "fixes": [
+          { "name": "Straight-arm frog with protraction", "dose": "3x10 s", "why": "Practise the push-apart while the knees still help hold you." },
+          { "name": "Scapula push-ups", "dose": "3x10", "why": "Strengthens the serratus that holds the blades apart." }
+        ]
+      },
+      {
+        "problem": "I can't pull my knees in tight",
+        "cause": "Tight hamstrings and lower back stop the hips from folding.",
+        "fixes": [
+          { "name": "Hamstring and lower-back stretch", "dose": "2x30 s each before holds, ending curled into a ball", "why": "More hip fold makes a smaller, easier tuck." }
+        ]
+      },
+      {
+        "problem": "I have the strength but can't find the balance",
+        "cause": "Going straight from feet down to both feet up is too big a jump for your balance.",
+        "step": "tuck-planche/3",
+        "fixes": [
+          { "name": "Single-leg tuck", "dose": "3x5 s per side", "why": "One foot down keeps a safety point while you feel the balance." },
+          { "name": "Tuck toe taps", "dose": "8 reps", "why": "Brief lifts teach where the balance point is." }
+        ]
+      },
+      {
+        "problem": "I can't lift off at all",
+        "cause": "The full tuck is still too heavy for your shoulders.",
+        "step": "tuck-planche/5",
+        "fixes": [
+          { "name": "Chair one-foot hops", "dose": "3x6 per side", "why": "Hands on a sturdy chair with shoulders pushed out and one foot on the floor, hop the other; move the chair further away to make it harder." },
+          { "name": "Band-assisted tuck hold", "dose": "3x10 s", "why": "A band takes part of your weight so you practise the real position." }
+        ]
+      },
+      {
+        "problem": "My elbows bend when my feet leave the floor",
+        "cause": "You are using bent arms to cheat the lean.",
+        "fixes": [
+          { "name": "Lock the elbows, lean less", "dose": "every attempt", "why": "Only straight-arm holds build planche strength." },
+          { "name": "Planche lean", "dose": "3x20 s", "why": "Builds straight-arm strength at the lean you need." }
+        ]
+      },
+      {
+        "problem": "My wrists hurt in the tuck",
+        "cause": "Fingers pointing straight ahead with a deep lean push the wrist to its limit.",
+        "fixes": [
+          { "name": "Hands turned out", "dose": "about 45 degrees", "why": "Reduces the wrist bend at the same lean." },
+          { "name": "Parallettes", "dose": "for all tuck holds", "why": "A neutral grip keeps the wrist straighter." }
+        ]
+      },
+      {
+        "problem": "I've made lots of tuck attempts for weeks, but my hips stay low and my holds stay short",
+        "cause": "Attempts alone don't build the base. The straight-arm lean strength mostly comes from basics such as pseudo planche push-ups and steady pushing and pulling work.",
+        "step": "tuck-planche/6",
+        "fixes": [
+          { "name": "Basics block", "dose": "8-12 weeks of pseudo planche push-ups, pulling work and a few short tuck holds, 3 sessions a week", "why": "In one creator's training log, a tuck hold without parallettes grew from about 2-3 s to 15 s over roughly three months of a plan built like this." },
+          { "name": "Pseudo planche push-up", "dose": "3 x 8", "why": "Builds the forward-lean pressing strength the tuck sits on." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Planche lean", "dose": "3x20 s", "muscles": ["front-delts", "serratus", "wrist-flexors"], "why": "Plain leans can make up most of your planche volume." },
+      { "name": "Forward-lean tuck push-up ladder", "dose": "build the easiest version to 10 reps, then harder versions to 8, 6, 5, 4 and 3", "muscles": ["front-delts", "triceps", "pecs", "serratus"], "why": "Rep gates that lead to the tuck planche push-up." },
+      { "name": "Band-assisted tuck planche", "dose": "3x10 s", "muscles": ["front-delts", "serratus"], "why": "Time in the real position before you can hold it alone." },
+      { "name": "Seated knee tucks", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Keeps the tuck small and tight." },
+      { "name": "Scapula push-ups", "dose": "3x10", "muscles": ["serratus"], "why": "Holds the upper back up in the tuck." },
+      { "name": "Pseudo planche push-up", "dose": "3 x 8", "muscles": ["front-delts", "pecs", "triceps", "serratus"], "why": "The lean-pressing base worth building before and alongside tuck holds." }
+    ],
+    "cues": [
+      "Hands turned out about 45 degrees",
+      "Arms locked",
+      "Shoulders down, push the floor away",
+      "Knees tight to the chest",
+      "Lean until the feet float",
+      "Core and glutes on"
+    ],
+    "safety": [
+      "Warm up for at least 5 minutes, wrists included, before the first hold.",
+      "Keep sessions short and stop before failure; a dull elbow ache the next day means keep the load the same for a few weeks.",
+      "Use a stable chair or box for assisted work."
+    ],
+    "sources": [
+      { "creator": "yellowdude", "platform": "yt", "id": "CHuKBugD8Zk", "title": "You're not too weak for the planche", "t": "04:08" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "iT1q1Ff02mk", "title": "Tucked Planche Progressions Fix", "t": "03:09" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DgZZWHjonoK", "title": "Tuck planche tutorial (part 2)", "t": "00:27" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "Ap-CQUT79aY", "title": "Tuck Planche Too Hard? Try These Chair Progressions", "t": "01:56" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "De_UMELu_aJ", "title": "Tuck planche push-up progression (part 2)", "t": "00:16" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Dft5TJKOXuJ", "title": "Fingertip tuck planche from kneeling (day 6)", "t": "00:29" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Dc1Imn2MBY6", "title": "Rep-target ladder leading to the tuck planche push-up", "t": "00:00" },
+      { "creator": "gravitydefiancex", "platform": "yt", "id": "b9aosg9Cgzk", "title": "How I ACTUALLY Did it (MY FAST TRANSFORMATION)", "t": "01:31" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DeHiq7pMWkT", "title": "Tuck planche tutorial built from hand placement and lean", "t": "00:16" },
+      { "creator": "gravitydefiancex", "platform": "yt", "id": "b9PNF0X-hoY", "title": "My 18 Month Calisthenics Transformation", "t": "02:00" }
+    ]
+  },
+
+  "one-arm-elbow-lever": {
+    "summary": "An elbow lever on a single arm: one hand on the floor, that elbow braced under your belly and the body held level. It builds side-core strength, wrist and forearm strength and fine balance, and leads into the airchair.",
+    "equipment": ["floor-mat", "parallettes", "box"],
+    "muscles": { "primary": ["forearms", "wrist-flexors", "obliques"], "secondary": ["abs", "front-delts", "triceps", "lower-back", "glutes"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "one-arm-elbow-lever/1",
+        "name": "Set the working arm",
+        "how": "On all fours, turn one hand out so the fingers point to the side or back. Bring that elbow under your belly beside the navel with the upper arm along your side, press back into it, place the other hand flat in front and lean in on your toes.",
+        "benchmark": { "kind": "hold", "target": 20, "sets": 2, "from": "calym", "note": "toes and both hands down" },
+        "pose": "elbow-lever"
+      },
+      {
+        "id": "one-arm-elbow-lever/2",
+        "name": "Single-foot lifts",
+        "how": "Sink your weight into the working arm and lift one foot, then the other.",
+        "benchmark": { "kind": "hold", "target": 15, "sets": 1, "perSide": true, "from": "creator", "note": "each foot" },
+        "pose": "elbow-lever"
+      },
+      {
+        "id": "one-arm-elbow-lever/3",
+        "name": "Both feet up, hand on a block",
+        "how": "Lean until both feet float while the free hand rests flat on a block or the floor for support.",
+        "benchmark": { "kind": "hold", "target": 8, "sets": 1, "from": "creator" },
+        "pose": "elbow-lever"
+      },
+      {
+        "id": "one-arm-elbow-lever/4",
+        "name": "Fingertip assist",
+        "how": "Reduce the free hand to its fingertips so the working arm carries almost all of your weight.",
+        "benchmark": { "kind": "hold", "target": 6, "sets": 1, "from": "creator" },
+        "pose": "elbow-lever"
+      },
+      {
+        "id": "one-arm-elbow-lever/5",
+        "name": "One-finger assist, legs together",
+        "how": "Start with the legs straddled for balance, then bring them together and support with a single finger.",
+        "benchmark": { "kind": "hold", "target": 5, "sets": 1, "from": "creator" },
+        "pose": "elbow-lever"
+      },
+      {
+        "id": "one-arm-elbow-lever/6",
+        "name": "One-arm elbow lever",
+        "how": "Lean a touch further and lift the free hand off. Build from a first 1-second float to a steady hold.",
+        "benchmark": { "kind": "hold", "target": 6, "sets": 1, "from": "creator", "note": "aim for 1 s first, then 6 s; train the other arm too" },
+        "pose": "elbow-lever"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My elbow digs in and the joint hurts",
+        "cause": "The point of the elbow is taking the load instead of the whole upper arm.",
+        "step": "one-arm-elbow-lever/1",
+        "fixes": [
+          { "name": "Lie on the upper arm", "dose": "every setup", "why": "Pressing back so the upper arm rests along your side spreads the load and spares the elbow joint." },
+          { "name": "Squeeze the core fully", "dose": "before every lean", "why": "A hard brace gives the elbow a firm surface to sit on." }
+        ]
+      },
+      {
+        "problem": "I roll toward the free-hand side",
+        "cause": "Your hips are not stacked over the working elbow and the legs are not working as a counterweight.",
+        "fixes": [
+          { "name": "Straddle the legs", "dose": "3x5 s", "why": "Wide legs make side-to-side balance easier while you learn." },
+          { "name": "Fingertip brake", "dose": "keep the free fingertips down", "why": "Lets you catch a roll before it becomes a fall." }
+        ]
+      },
+      {
+        "problem": "I can't take the free hand off",
+        "cause": "Too much weight is still in the helper hand.",
+        "step": "one-arm-elbow-lever/5",
+        "fixes": [
+          { "name": "Helper-hand fade", "dose": "flat hand, then fingertips, finger and thumb, one finger", "why": "Each stage moves a little more weight onto the working arm." },
+          { "name": "Finger taps", "dose": "5 taps", "why": "Brief lifts of the last finger teach the final balance." }
+        ]
+      },
+      {
+        "problem": "My legs drop as soon as I go one-armed",
+        "cause": "The core and glutes relax when the balance gets harder.",
+        "step": "one-arm-elbow-lever/6",
+        "fixes": [
+          { "name": "Core tight, glutes squeezed", "dose": "cue on every hold", "why": "A rigid body is easier to balance on one point." },
+          { "name": "Side plank", "dose": "3x30 s per side", "why": "Builds the side-core strength that holds you level." }
+        ]
+      },
+      {
+        "problem": "The working elbow slides off my body",
+        "cause": "The arm is loose and the elbow is not locked into place.",
+        "fixes": [
+          { "name": "Keep the arm tight", "dose": "cue on every attempt", "why": "A tense arm stays where you put it." },
+          { "name": "Tilted elbow lever on parallettes", "dose": "3x5 s", "why": "With grips turned 45 degrees out and tilted up, you learn to squeeze the elbows in hard." }
+        ]
+      },
+      {
+        "problem": "My wrist hurts with the hand turned out",
+        "cause": "The rotated hand position needs wrist range and strength you have not built yet.",
+        "fixes": [
+          { "name": "Parallettes", "dose": "grips turned about 45 degrees out", "why": "A handle lets you rotate less at the wrist." },
+          { "name": "Wrist prep", "dose": "5 minutes before training", "why": "Warm wrists handle the one-arm load better." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Side plank", "dose": "3x30 s per side", "muscles": ["obliques", "deep-core"], "why": "Holds the body level over one arm." },
+      { "name": "Elbow lever toe taps", "dose": "12 reps", "muscles": ["forearms", "abs"], "why": "Practises shifting weight while balanced." },
+      { "name": "Tilted elbow lever on parallettes", "dose": "3x5 s", "muscles": ["forearms", "wrist-flexors", "obliques"], "why": "Builds the elbow squeeze in a wrist-friendly grip." },
+      { "name": "Arch hold", "dose": "3x20 s", "muscles": ["lower-back", "glutes"], "why": "Keeps the legs from dropping." }
+    ],
+    "cues": [
+      "Hand turned out, fingers spread",
+      "Elbow under the belly, upper arm along your side",
+      "Squeeze the core fully",
+      "Keep the arm tight",
+      "Straddle first, close the legs later",
+      "Lean until the feet float"
+    ],
+    "safety": [
+      "Build strength on the all-fours stages before lifting the feet.",
+      "Warm up the wrists and keep a mat or pillow beside you for falls to the side.",
+      "Elbow joint pain means fix the arm position first; if it lingers, stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Dae-pH4MLZE", "title": "Five steps toward a one-arm elbow lever", "t": "00:19" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "hz8aHK2DFPc", "title": "How to Parkour: One Arm Elbow Lever", "t": "00:23" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DgwnrLmI5y4", "title": "One-arm elbow lever tutorial", "t": "00:37" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "rGLQDrfBao0", "title": "Learn The Elbow Lever | In Only 5 Minutes", "t": "01:31" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "De8vMvnun0H", "title": "Elbow lever to one-arm elbow lever with a pillow (part 1)", "t": "00:38" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DcA4GhxOspC", "title": "Rep-target ladder to the full one-arm elbow lever", "t": "00:24" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Dg9d7sQI43E", "title": "Tilted elbow lever on parallettes, step-by-step tutorial", "t": "00:42" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Df1YHrLOZyF", "title": "One-arm elbow lever while solving a Rubik's cube", "t": "00:22" }
+    ]
+  },
+
+  "bent-arm-planche": {
+    "summary": "A planche held on bent arms, with your elbows tucked against the sides of your body and the body low and level. It links the elbow lever to the straight-arm planche and builds the bent-arm pressing strength used in planche push-ups and the 90-degree push-up.",
+    "equipment": ["floor-mat", "parallettes"],
+    "muscles": { "primary": ["front-delts", "triceps", "pecs"], "secondary": ["wrist-flexors", "forearms", "abs", "serratus", "glutes", "lower-back"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "bent-arm-planche/1",
+        "name": "Low lean push-ups",
+        "how": "Hands turned out about 45 degrees and elbows brushing your ribs, lower to the bottom of a push-up and shift your shoulders forward over your hands before pressing up.",
+        "benchmark": { "kind": "reps", "target": 20, "sets": 1, "from": "creator" },
+        "pose": "pushup"
+      },
+      {
+        "id": "bent-arm-planche/2",
+        "name": "Tuck bent-arm planche",
+        "how": "Bend your arms with the elbows pressed against the sides of your hips. Pull your shoulders back and down, push into the floor, tuck your knees and lean until your feet float.",
+        "benchmark": { "kind": "hold", "target": 5, "sets": 1, "from": "creator" },
+        "pose": "tuck-planche"
+      },
+      {
+        "id": "bent-arm-planche/3",
+        "name": "Straddle bent-arm planche",
+        "how": "From the tuck, open your legs wide and straighten them, leaning further forward to balance the longer body.",
+        "benchmark": { "kind": "hold", "target": 5, "sets": 3, "from": "calym" },
+        "pose": "straddle-planche"
+      },
+      {
+        "id": "bent-arm-planche/4",
+        "name": "Bent-arm planche",
+        "how": "Bring your legs together and lean a little more, body straight and level, elbows still tucked to your sides and head up.",
+        "benchmark": { "kind": "hold", "target": 5, "sets": 2, "from": "calym" },
+        "pose": "planche"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My elbows slip off my hips",
+        "cause": "Your hands are too wide or your elbows are not squeezed into your sides.",
+        "step": "bent-arm-planche/2",
+        "fixes": [
+          { "name": "Hands closer", "dose": "every setup", "why": "A narrower base puts the elbows right against the hips." },
+          { "name": "Squeeze the elbows in", "dose": "cue on every hold", "why": "Keeps the support from sliding as you lean." }
+        ]
+      },
+      {
+        "problem": "My shoulders sink below my elbows",
+        "cause": "You stop pushing into the floor and hang on the joints.",
+        "fixes": [
+          { "name": "Push the floor away", "dose": "cue on every hold", "why": "Keeps the shoulders up at elbow height." },
+          { "name": "Low lean push-ups", "dose": "3x10", "why": "Builds strength at the exact depth of the hold." }
+        ]
+      },
+      {
+        "problem": "My legs drop when I straddle or straighten them",
+        "cause": "The longer body needs more lean, and the glutes switch off.",
+        "step": "bent-arm-planche/3",
+        "fixes": [
+          { "name": "Lean more as the legs extend", "dose": "cue on every attempt", "why": "Moving the shoulders forward balances the extra leg length." },
+          { "name": "Arch hold", "dose": "3x20 s", "why": "Strengthens the back of the body that holds the legs up." }
+        ]
+      },
+      {
+        "problem": "My wrists hurt",
+        "cause": "Bent arms with a deep lean put the wrist at a steep angle.",
+        "fixes": [
+          { "name": "Hands turned out", "dose": "about 45 degrees", "why": "Reduces the bend at the wrist." },
+          { "name": "Parallettes", "dose": "for all holds", "why": "A neutral grip spares the wrist." }
+        ]
+      },
+      {
+        "problem": "I tip forward onto my face",
+        "cause": "You lean past the balance point with nothing to stop you.",
+        "fixes": [
+          { "name": "Pillow in front", "dose": "until holds are steady", "why": "Makes the forward tip harmless while you learn the lean." },
+          { "name": "Head up", "dose": "cue on every attempt", "why": "A lifted head helps you feel where the balance is." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Bent-arm lean push-up ladder", "dose": "20 reps of the easiest version, then harder versions at 12, 10, 8, 6, 5, 4, 3 and 2", "muscles": ["front-delts", "triceps", "pecs"], "why": "Rep gates with the legs moving further back each rung." },
+      { "name": "Dips", "dose": "3x8", "muscles": ["triceps", "pecs", "front-delts"], "why": "Basic bent-arm pressing strength." },
+      { "name": "Pseudo planche push-up", "dose": "3x8", "muscles": ["front-delts", "pecs", "triceps"], "why": "Trains pressing with the shoulders ahead of the hands." },
+      { "name": "Arch hold", "dose": "3x20 s", "muscles": ["lower-back", "glutes"], "why": "Keeps the legs level when they straighten." }
+    ],
+    "cues": [
+      "Hands turned out about 45 degrees",
+      "Elbows pinned to your sides",
+      "Shoulders back and down, push into the floor",
+      "Head up",
+      "Lean more as the legs get longer"
+    ],
+    "safety": [
+      "Keep a pillow in front of your face while learning the lean.",
+      "Warm up the wrists; the bent-arm angle loads them hard.",
+      "Sharp elbow or wrist pain: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DghKVd2IvFd", "title": "Bent-arm planche tutorial", "t": "00:17" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DeMRlvpOVpV", "title": "Rep-gated progression to the fingertip bent-arm planche", "t": "00:00" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DfWeeajuDsb", "title": "Fingertip bent-arm planche from kneeling", "t": "00:36" }
+    ]
+  },
+
+  "adv-tuck-planche": {
+    "summary": "A tuck planche with a flat back and the hips opened, so the knees sit further from the chest and the lever gets longer. It bridges the tuck and the straddle planche and adds a lot of straight-arm shoulder load.",
+    "equipment": ["floor-mat", "parallettes", "box", "band"],
+    "muscles": { "primary": ["front-delts", "serratus", "wrist-flexors"], "secondary": ["abs", "biceps", "triceps", "lower-back", "glutes", "hip-flexors"] },
+    "risk": "low",
+    "steps": [
+      {
+        "id": "adv-tuck-planche/1",
+        "name": "Tuck planche, 15 s",
+        "how": "Own the tuck first: knees to chest, hips at shoulder height, arms locked and no sagging.",
+        "benchmark": { "kind": "hold", "target": 15, "sets": 1, "from": "creator" },
+        "pose": "tuck-planche"
+      },
+      {
+        "id": "adv-tuck-planche/2",
+        "name": "Box-supported advanced tuck",
+        "how": "On parallettes, rest your feet on a box behind you with a flat back and hips opened so your thighs sit at about a right angle to your torso. Lock your arms and lean until the feet carry almost nothing.",
+        "benchmark": { "kind": "hold", "target": 15, "sets": 3, "from": "calym" },
+        "pose": "adv-tuck-planche"
+      },
+      {
+        "id": "adv-tuck-planche/3",
+        "name": "Tuck-to-open pulses",
+        "how": "In a tuck planche, push your knees back away from your chest to flatten your back for 2 to 3 seconds, then return to the tuck. Lean further as the knees move back.",
+        "benchmark": { "kind": "reps", "target": 5, "sets": 3, "from": "calym" },
+        "pose": "adv-tuck-planche"
+      },
+      {
+        "id": "adv-tuck-planche/4",
+        "name": "Advanced tuck planche",
+        "how": "Hold with a flat back, hips level with your shoulders, knees under the hips and arms locked.",
+        "benchmark": { "kind": "hold", "target": 10, "sets": 1, "from": "calym", "note": "flat back, hips level" },
+        "pose": "adv-tuck-planche"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My back rounds and it turns back into a regular tuck",
+        "cause": "Opening the hips needs more shoulder strength, so the body sneaks back to the shorter lever.",
+        "step": "adv-tuck-planche/4",
+        "fixes": [
+          { "name": "Box-supported advanced tuck", "dose": "3x15 s", "why": "Lets you hold the flat-back shape with part of the load taken away." },
+          { "name": "Tuck-to-open pulses", "dose": "3x5", "why": "Short visits to the open position build strength there." }
+        ]
+      },
+      {
+        "problem": "My hips drop below my shoulders when I open up",
+        "cause": "The longer body needs more lean, but your shoulders stayed where they were in the tuck.",
+        "step": "adv-tuck-planche/3",
+        "fixes": [
+          { "name": "Deeper planche leans", "dose": "3x10 s, one hand width further than your usual lean", "why": "Builds strength at the shoulder position this stage needs." },
+          { "name": "Lean as the knees move back", "dose": "cue on every attempt", "why": "The shoulders and legs move in opposite directions to stay balanced." }
+        ]
+      },
+      {
+        "problem": "My elbows bend as the lever gets longer",
+        "cause": "Your straight-arm strength is not ready for the longer lever yet.",
+        "fixes": [
+          { "name": "Band-assisted advanced tuck", "dose": "3x10 s", "why": "Takes off enough load to keep the arms locked." },
+          { "name": "Shorten the lever", "dose": "go back to the tuck when the arms bend", "why": "Bent-arm seconds do not count toward straight-arm strength." }
+        ]
+      },
+      {
+        "problem": "My upper back collapses in the open position",
+        "cause": "You are bracing rather than pushing the shoulder blades apart.",
+        "fixes": [
+          { "name": "Push the blades apart", "dose": "cue on every hold", "why": "Protraction holds the upper back up as the load rises." },
+          { "name": "Scapula push-ups", "dose": "3x10", "why": "Strengthens the serratus for that push." }
+        ]
+      },
+      {
+        "problem": "My inner elbow aches after sessions",
+        "cause": "The load is rising faster than your tendons adapt.",
+        "fixes": [
+          { "name": "Freeze the load", "dose": "same position and seconds for 2 to 3 weeks", "why": "Tendons need weeks, not days, to catch up." },
+          { "name": "Short, low-fatigue sessions", "dose": "3 to 4 per week, never to failure", "why": "Frequent fresh practice beats one exhausting session." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Weighted pseudo planche push-up", "dose": "3x6", "muscles": ["front-delts", "pecs", "triceps"], "why": "Heavy pressing in the planche angle." },
+      { "name": "Deep planche lean", "dose": "3x10 s", "muscles": ["front-delts", "serratus", "wrist-flexors"], "why": "Moves your lean position forward toward what the open tuck needs." },
+      { "name": "Band-assisted advanced tuck", "dose": "3x10 s", "muscles": ["front-delts", "serratus"], "why": "Time in the real shape before you can hold it alone." },
+      { "name": "Tuck planche push-up negatives", "dose": "3x3, slow lowering, 5 s hold at the bottom", "muscles": ["front-delts", "triceps", "pecs"], "why": "Builds strength through the whole planche push-up range." },
+      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "Keeps the trunk solid as the hips open." }
+    ],
+    "cues": [
+      "Flat back, hips open",
+      "Hips level with the shoulders",
+      "Lean further as the knees move back",
+      "Arms locked",
+      "Push the shoulder blades apart"
+    ],
+    "safety": [
+      "This stage puts a lot of load on the elbows; keep sessions short and stop before failure.",
+      "Warm up wrists and shoulders before the first hold.",
+      "Elbow pain that lingers: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "yellowdude", "platform": "yt", "id": "CHuKBugD8Zk", "title": "You're not too weak for the planche", "t": "04:32" },
+      { "creator": "yellowdude", "platform": "yt", "id": "ZmG6jt432Y8", "title": "You're already strong enough for a planche", "t": "07:06" },
+      { "creator": "gravitydefiancex", "platform": "yt", "id": "b9aosg9Cgzk", "title": "How I ACTUALLY Did it (MY FAST TRANSFORMATION)", "t": "01:31" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "De_UMELu_aJ", "title": "Tuck planche push-up progression (part 2)", "t": "00:23" },
+      { "creator": "yellowdude", "platform": "yt", "id": "_cz0ijnYBJ4", "title": "Your chest needs these exercises", "t": "01:33" }
+    ]
+  },
+
+  "airchair": {
+    "summary": "A breakdance freeze where you balance on one hand with that elbow braced into the side of your hip, chest turned open and legs bent in the air. It builds one-arm wrist, shoulder and side-core strength on top of the one-arm elbow lever.",
+    "equipment": ["floor-mat", "wall"],
+    "muscles": { "primary": ["wrist-flexors", "forearms", "obliques"], "secondary": ["rotator-cuff", "front-delts", "triceps", "abs", "glutes"] },
+    "risk": "medium",
+    "steps": [
+      {
+        "id": "airchair/1",
+        "name": "Side crow with finger assist",
+        "how": "Squat with hands shoulder-width and fingers spread, turn your knees to one side and rest them on your bent elbows, then press into the floor until your feet leave it. Shift your weight until one hand only touches with its fingertips, then lift those fingers briefly.",
+        "benchmark": { "kind": "reps", "target": 5, "sets": 1, "from": "creator", "note": "finger taps with the assisting hand" },
+        "pose": "crow"
+      },
+      {
+        "id": "airchair/2",
+        "name": "Side-chair lean",
+        "how": "From the one-arm elbow lever setup, tighten the arm first, then turn your hips to the side and press the arm out against your hip. The free hand and feet stay down.",
+        "benchmark": { "kind": "hold", "target": 15, "sets": 3, "from": "calym" },
+        "pose": "elbow-lever"
+      },
+      {
+        "id": "airchair/3",
+        "name": "Hips-up turn",
+        "how": "Keep the arm braced and turn your hips up toward the ceiling, free palm gripping the floor, opening your chest. Feet stay down.",
+        "benchmark": { "kind": "hold", "target": 10, "sets": 3, "from": "calym" },
+        "pose": "elbow-lever"
+      },
+      {
+        "id": "airchair/4",
+        "name": "Tiptoe in",
+        "how": "With your legs spread wide and the free arm reaching behind you as a counterweight, lift one foot, then the other, rising a little at a time.",
+        "benchmark": { "kind": "hold", "target": 5, "sets": 3, "perSide": true, "from": "calym", "note": "one foot up at a time" },
+        "pose": "elbow-lever"
+      },
+      {
+        "id": "airchair/5",
+        "name": "Fingertip-assisted airchair",
+        "how": "Lift both feet while the free hand touches down on its fingertips only. Steer the balance with the fingertips of the support hand.",
+        "benchmark": { "kind": "hold", "target": 5, "sets": 3, "from": "calym" },
+        "pose": "elbow-lever"
+      },
+      {
+        "id": "airchair/6",
+        "name": "Airchair",
+        "how": "Lift the free hand off and hold with the support arm tight, legs bent and slightly spread and your weight kept toward the back.",
+        "benchmark": { "kind": "hold", "target": 5, "sets": 1, "from": "calym" },
+        "pose": "elbow-lever"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My shoulder tweaks as I turn into it",
+        "cause": "Relaxing the arm and tightening it partway through the turn lets the shoulder take a sudden load.",
+        "step": "airchair/2",
+        "fixes": [
+          { "name": "Brace first, then turn", "dose": "every rep", "why": "A tense arm before the turn keeps the shoulder protected through it." },
+          { "name": "Side-chair lean", "dose": "3x15 s", "why": "Builds strength in the turned position with your feet still down." }
+        ]
+      },
+      {
+        "problem": "I tip forward over my hand",
+        "cause": "All of your weight sits on top of the hand with nothing behind it as a counterweight.",
+        "step": "airchair/5",
+        "fixes": [
+          { "name": "Counterweight", "dose": "legs spread, free arm behind you", "why": "Puts some weight back behind the hand so you stop tipping." },
+          { "name": "Weight toward the back", "dose": "cue on every attempt", "why": "The balance point is further back than it feels." }
+        ]
+      },
+      {
+        "problem": "I jump in and crash",
+        "cause": "You go up too fast before the balance is set.",
+        "step": "airchair/4",
+        "fixes": [
+          { "name": "Tiptoe in", "dose": "3x5 s per foot", "why": "Lifting one foot at a time lets you find the balance before you commit." }
+        ]
+      },
+      {
+        "problem": "My elbow slides off my hip",
+        "cause": "The arm placement is loose and the elbow is not locked into your side.",
+        "fixes": [
+          { "name": "Set the elbow into your side", "dose": "every setup", "why": "Low on the side of the hip gives the most stable shelf." },
+          { "name": "One-arm elbow lever", "dose": "3x5 s", "why": "Rebuilds a solid single-arm base." }
+        ]
+      },
+      {
+        "problem": "My wrist hurts under the one-arm load",
+        "cause": "A cold wrist and all the load sitting in the heel of the palm.",
+        "fixes": [
+          { "name": "Fingertips as the base", "dose": "spread and press the fingers on every attempt", "why": "Working the fingers like in a handstand spreads the load and steers the balance." },
+          { "name": "Wrist prep", "dose": "5 minutes before training", "why": "Prepares the joint for a heavy one-arm load." }
+        ]
+      },
+      {
+        "problem": "My hips drop toward the floor",
+        "cause": "The chest is not open and the hips are not turned up, so the side core is not working.",
+        "step": "airchair/3",
+        "fixes": [
+          { "name": "Hips-up turn", "dose": "3x10 s", "why": "Practises the open, hips-high shape with the feet down." },
+          { "name": "Side plank hip raises", "dose": "3x10 per side", "why": "Strengthens the side core that lifts the hips." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Side plank", "dose": "3x30 s per side", "muscles": ["obliques", "deep-core"], "why": "Holds the body up over one arm." },
+      { "name": "Airchair-position push-ups, feet down", "dose": "3x5 per side", "muscles": ["triceps", "front-delts"], "why": "Builds triceps strength in the freeze position." },
+      { "name": "Wall shoulder and chest stretch", "dose": "2x30 s per side", "muscles": ["pecs", "front-delts"], "why": "An open chest makes the turned position easier and safer." },
+      { "name": "One-arm elbow lever", "dose": "3x5 s", "muscles": ["forearms", "wrist-flexors", "obliques"], "why": "The base the airchair is built on." }
+    ],
+    "cues": [
+      "Brace the arm before you turn",
+      "Elbow locked into your side",
+      "Fingertips steer the balance",
+      "Weight toward the back",
+      "Open the chest",
+      "Tiptoe in, one foot at a time"
+    ],
+    "safety": [
+      "Shoulder injuries are common here: tighten the arm before you load it and never relax halfway through the turn.",
+      "Practise on a mat and step the feet down to bail.",
+      "Warm up wrists and shoulders, and stop on joint pain; if it lingers, get it checked."
+    ],
+    "sources": [
+      { "creator": "focusedlucas", "platform": "yt", "id": "6DczXw_ywAs", "title": "How to Airchair | In Only 5 Minutes ASAP", "t": "01:35" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "G9nkwW4w2-I", "title": "Advanced Airchair | How to Hold it For a Long Time", "t": "00:23" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DgmbrzloRmc", "title": "Baki pose tutorial with finger assist", "t": "00:46" }
+    ]
+  },
+
+  "ninety-degree-pushup": {
+    "summary": "From a handstand you lower until your body tilts to roughly horizontal on bent arms, like a bent-arm planche, then press back up to the handstand. It combines handstand push-up power, bent-arm planche strength and balance through the whole range.",
+    "aka": ["90-degree handstand push-up"],
+    "equipment": ["floor-mat", "parallettes", "wall"],
+    "muscles": { "primary": ["front-delts", "triceps", "pecs"], "secondary": ["serratus", "lower-traps", "wrist-flexors", "abs", "forearms"] },
+    "risk": "medium",
+    "steps": [
+      {
+        "id": "ninety-degree-pushup/1",
+        "name": "Wall handstand push-up",
+        "how": "Facing the wall, lower under control until your head nearly touches the floor, then press back up.",
+        "benchmark": { "kind": "reps", "target": 4, "sets": 1, "from": "creator" },
+        "pose": "hspu"
+      },
+      {
+        "id": "ninety-degree-pushup/2",
+        "name": "Deep handstand push-up",
+        "how": "On parallettes against the wall, lower until your head drops below hand level, then press out. Keep the descent slow.",
+        "benchmark": { "kind": "reps", "target": 2, "sets": 1, "from": "creator", "note": "full depth" },
+        "pose": "hspu"
+      },
+      {
+        "id": "ninety-degree-pushup/3",
+        "name": "Freestanding handstand push-up",
+        "how": "Lower and press without the wall, finishing each rep in a stacked handstand.",
+        "benchmark": { "kind": "reps", "target": 5, "sets": 1, "from": "creator", "note": "the gate before tucking the legs" },
+        "pose": "hspu"
+      },
+      {
+        "id": "ninety-degree-pushup/4",
+        "name": "Tuck 90-degree negative",
+        "how": "From a handstand, lower slowly while tucking your knees and shifting your shoulders forward until you reach a tuck bent-arm planche, then put your feet down.",
+        "benchmark": { "kind": "reps", "target": 3, "sets": 3, "from": "calym" },
+        "pose": "tuck-planche"
+      },
+      {
+        "id": "ninety-degree-pushup/5",
+        "name": "Tuck 90-degree push-up",
+        "how": "Lower into the tuck bent-arm planche and press back up to the handstand, keeping the knees tucked through the bottom.",
+        "benchmark": { "kind": "reps", "target": 1, "sets": 3, "from": "calym" },
+        "pose": "hspu"
+      },
+      {
+        "id": "ninety-degree-pushup/6",
+        "name": "Straddle 90-degree push-up",
+        "how": "Open your legs into a straddle as you lower so the body reaches horizontal, then press back to the handstand.",
+        "benchmark": { "kind": "reps", "target": 1, "sets": 3, "from": "calym" },
+        "pose": "hspu"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "I fall over the top as I lower",
+        "cause": "Your shoulders move forward but your legs stay overhead, so the balance tips past your hands.",
+        "step": "ninety-degree-pushup/4",
+        "fixes": [
+          { "name": "Tuck as you lower", "dose": "every rep", "why": "Bringing the knees down as the shoulders go forward keeps the weight over your hands." },
+          { "name": "Negatives onto a mat", "dose": "3x3", "why": "Practise the lowering path where a mistake costs nothing." }
+        ]
+      },
+      {
+        "problem": "I can't press out of the bottom",
+        "cause": "The bent-arm planche position is the weakest point of the range.",
+        "step": "ninety-degree-pushup/5",
+        "fixes": [
+          { "name": "Bent-arm planche holds", "dose": "3x5 s", "why": "Builds strength right where you get stuck." },
+          { "name": "Deep handstand push-ups", "dose": "3x2", "why": "Trains pressing from below hand level." },
+          { "name": "Weighted dips", "dose": "3x5, adding load in small steps", "why": "Raises the pressing strength behind the whole move." }
+        ]
+      },
+      {
+        "problem": "I collapse to the floor at the bottom",
+        "cause": "Your elbows flare and your shoulders drop below your elbows.",
+        "fixes": [
+          { "name": "Elbows to your sides", "dose": "cue on every rep", "why": "Keeps the bottom position in a strong bent-arm planche." },
+          { "name": "Pseudo planche push-ups", "dose": "3x8", "why": "Builds pressing with the shoulders ahead of the hands." }
+        ]
+      },
+      {
+        "problem": "I lose the handstand at the top of the press",
+        "cause": "Your freestanding handstand push-up strength and balance are not solid yet.",
+        "fixes": [
+          { "name": "Freestanding handstand push-ups", "dose": "work up to 5 clean reps", "why": "The gate that shows you can finish every press in balance." }
+        ]
+      },
+      {
+        "problem": "My elbows or wrists ache after sessions",
+        "cause": "The joints are loaded beyond what your base strength protects.",
+        "fixes": [
+          { "name": "Weighted dip base", "dose": "a strict dip with about half your body weight added before you start", "why": "A heavy basic base protects joints; closer to your full body weight added is ideal for this skill." },
+          { "name": "Parallettes", "dose": "for all deep work", "why": "A neutral grip spares the wrists at the bottom." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Weighted dips", "dose": "3x5, adding load in small steps", "muscles": ["triceps", "pecs", "front-delts"], "why": "The pressing base for the bottom of the range." },
+      { "name": "Feet-elevated pike push-ups", "dose": "3x4", "muscles": ["front-delts", "triceps"], "why": "Builds overhead pressing at a steep angle." },
+      { "name": "Bent-arm planche holds", "dose": "3x5 s", "muscles": ["front-delts", "triceps", "pecs"], "why": "Strength in the turnaround position." },
+      { "name": "Pseudo planche push-ups", "dose": "3x8", "muscles": ["front-delts", "pecs", "triceps"], "why": "Pressing with the shoulders forward of the hands." }
+    ],
+    "cues": [
+      "Tuck before you tip",
+      "Shoulders forward as the legs come down",
+      "Elbows close to your sides",
+      "Do not pause long at the bottom",
+      "Stack back into the handstand at the top"
+    ],
+    "safety": [
+      "Practise over a soft mat and learn to bail by stepping down or rolling out before full attempts.",
+      "Build the weighted dip base first; the bottom position is hard on elbows and shoulders.",
+      "Sharp elbow, shoulder or wrist pain: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DfrE5E-uW6K", "title": "Freestanding handstand push-up to straddle 90-degree push-up (day 5)", "t": "00:28" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "Db6DcMeMhR_", "title": "Rep-target ladder to the 90-degree handstand push-up", "t": "00:24" },
+      { "creator": "gravitydefiancex", "platform": "yt", "id": "tgGAhFAPKkU", "title": "Answering YOUR Questions (About ME and CALISTHENICS)" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "DdL_ZYYsgrS", "title": "Rep-gated progression to the tiger-bend handstand push-up", "t": "00:28" }
+    ]
+  },
+
+  "straddle-planche": {
+    "summary": "A straight-arm planche with your legs spread wide, body level and hips at shoulder height. The wide legs shorten the lever, which makes it the stage between the advanced tuck and the full planche.",
+    "equipment": ["floor-mat", "parallettes", "box", "band"],
+    "muscles": { "primary": ["front-delts", "serratus", "wrist-flexors"], "secondary": ["abs", "glutes", "biceps", "pecs", "adductors", "lower-back"] },
+    "risk": "medium",
+    "steps": [
+      {
+        "id": "straddle-planche/1",
+        "name": "Box-supported straddle lean",
+        "how": "On parallettes, open your legs wide and rest your feet lightly on a low box behind you. Lock your arms, push the floor away and lean until your feet carry almost no weight.",
+        "benchmark": { "kind": "hold", "target": 15, "sets": 3, "from": "calym" },
+        "pose": "straddle-planche"
+      },
+      {
+        "id": "straddle-planche/2",
+        "name": "Box-assisted straddle planche push-ups",
+        "how": "From the same setup, bend your arms and press back up while keeping the lean. Lower the box as it gets easier.",
+        "benchmark": { "kind": "reps", "target": 5, "sets": 3, "from": "calym" },
+        "pose": "straddle-planche"
+      },
+      {
+        "id": "straddle-planche/3",
+        "name": "One leg out",
+        "how": "From an advanced tuck, extend one leg out to the side and hold, letting your weight shift slightly toward the opposite arm. Switch legs.",
+        "benchmark": { "kind": "hold", "target": 5, "sets": 3, "perSide": true, "from": "calym" },
+        "pose": "adv-tuck-planche"
+      },
+      {
+        "id": "straddle-planche/4",
+        "name": "Straddle singles",
+        "how": "Lean, lift both legs into a wide straddle with your hips at shoulder height and hold briefly. Rest fully between attempts.",
+        "benchmark": { "kind": "hold", "target": 3, "sets": 3, "from": "calym" },
+        "pose": "straddle-planche"
+      },
+      {
+        "id": "straddle-planche/5",
+        "name": "Straddle planche gate",
+        "how": "Hold with locked arms, hips level with your shoulders and legs wide and straight.",
+        "benchmark": { "kind": "hold", "target": 5, "sets": 1, "from": "creator", "note": "hips level; build to 8 s before narrowing the legs" },
+        "pose": "straddle-planche"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My hips drop when I open my legs",
+        "cause": "You opened the legs before the shoulders were ready, so the hips sink to fake a shorter lever.",
+        "step": "straddle-planche/4",
+        "fixes": [
+          { "name": "Box-assisted straddle planche push-ups", "dose": "3x5, lowering the box a little every few weeks", "why": "You control how much weight you carry and remove the help step by step." }
+        ]
+      },
+      {
+        "problem": "I can't feel the balance with my legs out",
+        "cause": "The legs act as a counterweight, so the balance point moves when they extend.",
+        "step": "straddle-planche/3",
+        "fixes": [
+          { "name": "One leg out at a time", "dose": "3x5 s per side", "why": "Teaches the counterweight one leg at a time." },
+          { "name": "Bent-arm frog straddle", "dose": "1 minute of practice, legs out one at a time", "why": "Hips low and elbows slightly bent make the balance easier to learn. Use it as a learning tool, not as your logged hold." }
+        ]
+      },
+      {
+        "problem": "I fall forward",
+        "cause": "Your weight goes too far over your fingers.",
+        "fixes": [
+          { "name": "Push with the fingers", "dose": "cue on every attempt", "why": "Pressing the fingertips down pulls you back from a forward fall." },
+          { "name": "Lean back a touch", "dose": "when you feel the tip", "why": "Small corrections keep you on the balance point." }
+        ]
+      },
+      {
+        "problem": "My elbows bend during attempts",
+        "cause": "Your straight-arm strength or wrist range is short, so the arms bend to help.",
+        "fixes": [
+          { "name": "Count only straight-arm seconds", "dose": "every attempt", "why": "Bent-arm holds feel easier but do not build the straight-arm planche." },
+          { "name": "Deep planche leans", "dose": "3x10 s with locked elbows", "why": "Builds straight-arm strength at the angle the straddle needs." },
+          { "name": "Wrist prep", "dose": "5 minutes before training", "why": "More wrist range makes locked arms easier." }
+        ]
+      },
+      {
+        "problem": "My shoulders feel loose and wobble",
+        "cause": "The shoulder girdle is not locked in place.",
+        "fixes": [
+          { "name": "Turn-lock the hands", "dose": "every attempt", "why": "Try to twist the hands outward without letting them move; it locks the armpits into the body." }
+        ]
+      },
+      {
+        "problem": "My legs won't stay wide and straight",
+        "cause": "Limited straddle flexibility and lazy glutes let the legs bend or sag.",
+        "fixes": [
+          { "name": "Pancake stretch", "dose": "2x60 s", "why": "A wider straddle spreads weight sideways and makes the hold easier." },
+          { "name": "Squeeze the glutes, point the toes", "dose": "cue on every attempt", "why": "Active legs stay level with the hips." }
+        ]
+      },
+      {
+        "problem": "My elbows ache after sessions",
+        "cause": "The load is rising faster than your tendons adapt.",
+        "fixes": [
+          { "name": "Freeze the load", "dose": "same box height and seconds for 2 to 3 weeks", "why": "Gives the tendons time to catch up." },
+          { "name": "Short, frequent sessions", "dose": "about 5 short attempt sessions a week, never to failure", "why": "Fresh practice often beats one exhausting session." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Box-assisted straddle planche push-ups", "dose": "3x5", "muscles": ["front-delts", "serratus", "triceps"], "why": "Lets you carry part of your weight in the real position." },
+      { "name": "Band-assisted straddle planche", "dose": "3x8 s", "muscles": ["front-delts", "serratus"], "why": "Time in the straddle shape before you own it." },
+      { "name": "Weighted pseudo planche push-up", "dose": "3x6", "muscles": ["front-delts", "pecs", "triceps"], "why": "Heavy pressing in the planche angle." },
+      { "name": "Pancake stretch", "dose": "2x60 s", "muscles": ["adductors", "hamstrings"], "why": "A wider straddle shortens the lever further." },
+      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "Keeps the body flat from shoulders to hips." }
+    ],
+    "cues": [
+      "Arms locked, shoulders past the wrists",
+      "Twist the hands out without moving them",
+      "Hips level with the shoulders",
+      "Legs wide and active",
+      "Film your attempts"
+    ],
+    "safety": [
+      "Several short sessions across the week beat one long one; stop before failure.",
+      "Warm up wrists and shoulders before any straddle work.",
+      "A dull elbow ache the next day means keep the load the same for a few weeks; pain that lingers, get it checked."
+    ],
+    "sources": [
+      { "creator": "yellowdude", "platform": "yt", "id": "CHuKBugD8Zk", "title": "You're not too weak for the planche", "t": "06:05" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "BNr8a1LODeo", "title": "Learn to Achieve a Straddle Planche - Hacks Make it Easy!", "t": "04:52" },
+      { "creator": "focusedlucas", "platform": "yt", "id": "5bb-6PCUOGI", "title": "Straddle Planche Progression", "t": "03:15" },
+      { "creator": "gravitydefiancex", "platform": "yt", "id": "b9aosg9Cgzk", "title": "How I ACTUALLY Did it (MY FAST TRANSFORMATION)", "t": "01:31" },
+      { "creator": "yellowdude", "platform": "yt", "id": "_cz0ijnYBJ4", "title": "Your chest needs these exercises", "t": "01:33" }
+    ]
+  },
+
+  "full-planche": {
+    "summary": "You hold your whole body straight and level above the floor on locked arms, legs together, with only your hands touching. It is the top of the planche ladder and asks the most of your front shoulders, serratus, wrists and elbow tendons.",
+    "equipment": ["floor-mat", "parallettes", "band"],
+    "muscles": { "primary": ["front-delts", "serratus", "wrist-flexors"], "secondary": ["abs", "biceps", "pecs", "glutes", "lower-back", "triceps"] },
+    "risk": "medium",
+    "steps": [
+      {
+        "id": "full-planche/1",
+        "name": "Straddle planche, 8 s",
+        "how": "Own the straddle first: hips level with your shoulders and arms locked.",
+        "benchmark": { "kind": "hold", "target": 8, "sets": 1, "from": "creator" },
+        "pose": "straddle-planche"
+      },
+      {
+        "id": "full-planche/2",
+        "name": "Narrower straddle",
+        "how": "Bring your legs a few centimetres closer and hold until that width is clean before narrowing again.",
+        "benchmark": { "kind": "hold", "target": 5, "sets": 3, "from": "calym", "note": "hold each width clean before narrowing" },
+        "pose": "straddle-planche"
+      },
+      {
+        "id": "full-planche/3",
+        "name": "Legs almost together",
+        "how": "With your legs nearly closed, keep your body straight from shoulders to heels. Let the hold time drop rather than piking your hips.",
+        "benchmark": { "kind": "hold", "target": 3, "sets": 3, "from": "calym" },
+        "pose": "planche"
+      },
+      {
+        "id": "full-planche/4",
+        "name": "First full planche",
+        "how": "Legs together, arms locked, shoulder blades pushed apart and down, pelvis tucked. Count only the seconds where your body is genuinely straight.",
+        "benchmark": { "kind": "hold", "target": 1, "sets": 1, "from": "creator", "note": "one clean second with a straight body" },
+        "pose": "planche"
+      },
+      {
+        "id": "full-planche/5",
+        "name": "Full planche",
+        "how": "Build the straight-body hold, adding time only while the line stays clean.",
+        "benchmark": { "kind": "hold", "target": 5, "sets": 1, "from": "calym" },
+        "pose": "planche"
+      }
+    ],
+    "faults": [
+      {
+        "problem": "My hips pike up and I'm counting a half planche",
+        "cause": "Lifting the hips shortens the lever and makes it feel like a full planche when it is not.",
+        "step": "full-planche/4",
+        "fixes": [
+          { "name": "Straight-body seconds only", "dose": "film every attempt", "why": "A short clean hold builds more than a long piked one." },
+          { "name": "Hollow body hold", "dose": "3x30 s", "why": "Trains the tucked-pelvis line you need to hold flat." }
+        ]
+      },
+      {
+        "problem": "My legs drop as I close them",
+        "cause": "You are closing the straddle faster than your shoulders can handle the longer lever.",
+        "step": "full-planche/2",
+        "fixes": [
+          { "name": "Close a few centimetres at a time", "dose": "hold each width clean before narrowing", "why": "Small steps keep the hips level the whole way." },
+          { "name": "Band-assisted full planche", "dose": "3x5 s", "why": "Time in the full shape with some weight taken off." }
+        ]
+      },
+      {
+        "problem": "My lower back arches into a banana shape",
+        "cause": "Your pelvis tips forward and your glutes switch off.",
+        "fixes": [
+          { "name": "Tuck the pelvis", "dose": "cue on every attempt", "why": "A slight backward tilt flattens the lower back." },
+          { "name": "Hollow body hold", "dose": "3x30 s", "why": "Builds the abs that hold that tilt." }
+        ]
+      },
+      {
+        "problem": "My shoulders shrug up and the blades pinch together",
+        "cause": "You are not pushing the shoulder blades apart and down.",
+        "fixes": [
+          { "name": "Push apart and down", "dose": "cue on every attempt", "why": "Spread and lowered blades hold the shoulders in their strongest position." },
+          { "name": "Scapula push-ups in a planche lean", "dose": "3x10", "why": "Trains the push-apart at the planche angle." }
+        ]
+      },
+      {
+        "problem": "My elbows or biceps ache",
+        "cause": "Joints and tendons are taking planche loads before you have a strength base to protect them.",
+        "fixes": [
+          { "name": "Weighted basics", "dose": "weighted dips and pull-ups, working toward about half your body weight added", "why": "A heavy basic base protects the joints for straight-arm work." },
+          { "name": "Freeze the load", "dose": "same width and seconds for 2 to 3 weeks", "why": "Tendons adapt slowly; give them time." }
+        ]
+      },
+      {
+        "problem": "I've been stuck for months",
+        "cause": "Long, exhausting sessions and training to failure leave you too tired to practise good holds.",
+        "fixes": [
+          { "name": "Short, low-fatigue sessions", "dose": "3 to 4 per week, never to failure", "why": "Fresh, frequent practice is how the planche improves." },
+          { "name": "Film every session", "dose": "one side-view clip per session", "why": "Comparing clips shows progress you cannot feel." }
+        ]
+      }
+    ],
+    "conditioning": [
+      { "name": "Weighted dips", "dose": "3x8, adding load in small steps", "muscles": ["triceps", "pecs", "front-delts"], "why": "Part of the strength base that protects the joints." },
+      { "name": "Weighted pull-ups", "dose": "3x8, adding load in small steps", "muscles": ["lats", "biceps"], "why": "Balances all the pushing and strengthens the biceps tendon the planche loads." },
+      { "name": "Tuck planche push-up negatives", "dose": "3x3, slow lowering, 5 s hold at the bottom", "muscles": ["front-delts", "triceps", "pecs"], "why": "Builds strength through the planche push-up range." },
+      { "name": "Band-assisted full planche", "dose": "3x5 s", "muscles": ["front-delts", "serratus"], "why": "Time in the full shape before you own it." },
+      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "Keeps the body straight." }
+    ],
+    "cues": [
+      "Push the shoulder blades apart",
+      "Shoulders down, away from your ears",
+      "Tuck the pelvis, squeeze the glutes",
+      "Straight body first, time after",
+      "Arms locked"
+    ],
+    "safety": [
+      "Three to four short, low-fatigue sessions a week beat one exhausting session; never train it to failure.",
+      "Build a solid weighted dip and pull-up base before straddle-to-full work.",
+      "Elbow or biceps tendon pain that lingers: stop and get it checked."
+    ],
+    "sources": [
+      { "creator": "yellowdude", "platform": "yt", "id": "CHuKBugD8Zk", "title": "You're not too weak for the planche", "t": "06:50" },
+      { "creator": "gravitydefiancex", "platform": "yt", "id": "GnIS8tnoytM", "title": "The 10 Calisthenics MISTAKES Destroying YOUR Progress" },
+      { "creator": "gravitydefiancex", "platform": "ig", "id": "De_UMELu_aJ", "title": "Tuck planche push-up progression (part 2)", "t": "00:23" },
+      { "creator": "gravitydefiancex", "platform": "yt", "id": "tgGAhFAPKkU", "title": "Answering YOUR Questions (About ME and CALISTHENICS)" },
+      { "creator": "gravitydefiancex", "platform": "yt", "id": "b9aosg9Cgzk", "title": "How I ACTUALLY Did it (MY FAST TRANSFORMATION)", "t": "01:31" }
+    ]
+  }
+}

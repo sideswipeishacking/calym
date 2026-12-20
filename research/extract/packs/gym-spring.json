@@ -1,0 +1,3049 @@
+{
+ "path": "gym",
+ "branch": "spring",
+ "nodes": [
+  {
+   "id": "kip-up",
+   "name": "Kip-up",
+   "tier": 1,
+   "prereqs": [
+    "backward-roll"
+   ],
+   "pose": "kip-up",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "bridge-kickover",
+   "name": "Bridge kickover",
+   "tier": 2,
+   "prereqs": [
+    "bridge"
+   ],
+   "pose": "bridge",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "headspring",
+   "name": "Front headspring",
+   "tier": 3,
+   "prereqs": [
+    "dive-roll",
+    "bridge"
+   ],
+   "pose": "front-handspring",
+   "risk": "medium",
+   "aka": null
+  },
+  {
+   "id": "no-hands-kip-up",
+   "name": "No-hands kip-up",
+   "tier": 3,
+   "prereqs": [
+    "kip-up"
+   ],
+   "pose": "kip-up",
+   "risk": "medium",
+   "aka": null
+  },
+  {
+   "id": "back-walkover",
+   "name": "Back walkover",
+   "tier": 3,
+   "prereqs": [
+    "bridge-kickover",
+    "handstand-kickup"
+   ],
+   "pose": "back-walkover",
+   "risk": null,
+   "aka": null
+  },
+  {
+   "id": "back-handspring",
+   "name": "Back handspring",
+   "tier": 4,
+   "prereqs": [
+    "bridge-kickover",
+    "handstand-kickup"
+   ],
+   "pose": "back-handspring",
+   "risk": "high",
+   "aka": null
+  },
+  {
+   "id": "front-handspring",
+   "name": "Front handspring",
+   "tier": 4,
+   "prereqs": [
+    "handstand-kickup",
+    "dive-roll"
+   ],
+   "pose": "front-handspring",
+   "risk": "high",
+   "aka": null
+  }
+ ],
+ "evidence": {
+  "kip-up": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "YuRSTEyteBg",
+     "title": "Learn Parkour Kip-Up Catch move Easily - Turn a backroll into Air Catch",
+     "kind": "progression"
+    },
+    "notes": "No speech; this is an air-catch style kip-up finishing with a one-hand catch. Steps from on-screen captions.",
+    "skill": "Kip-up",
+    "steps": [
+     {
+      "name": "Back roll to a side",
+      "how": "Roll backward and over to one side, placing that arm down and out and rolling to the side and back along that path.",
+      "target": null,
+      "t": "00:16"
+     },
+     {
+      "name": "Use the path as a shock absorber",
+      "how": "This side path softens the landing and reduces fear; roll back up, down to the side and back.",
+      "target": null,
+      "t": "00:52"
+     },
+     {
+      "name": "Add the kip going up",
+      "how": "Keep it low but jump slightly to the side and back; use the path and arm to absorb shock, then get higher and slow the fall with the arm.",
+      "target": null,
+      "t": "01:14"
+     },
+     {
+      "name": "Smooth, head forward, legs in",
+      "how": "Keep the head looking forward and bring the legs in to absorb more.",
+      "target": null,
+      "t": "01:34"
+     },
+     {
+      "name": "Regular kip-up at the start",
+      "how": "Add a normal kip-up first, then side and back; keep getting higher and add more kip-ups.",
+      "target": null,
+      "t": "02:06"
+     },
+     {
+      "name": "Side arm up",
+      "how": "Bring the side arm up and still go to the side and back, then more straight back.",
+      "target": null,
+      "t": "02:38"
+     },
+     {
+      "name": "Open hand and catch",
+      "how": "Catch with the open hand, fingers turned in toward the head and scooping so they do not jam.",
+      "target": null,
+      "t": "03:20"
+     },
+     {
+      "name": "Continuous kip-ups",
+      "how": "String kip-ups back to back, rubber-band style.",
+      "target": null,
+      "t": "03:54"
+     }
+    ],
+    "cues": [
+     "scoop the hand with fingers toward the head",
+     "head looking forward"
+    ],
+    "faults": [
+     {
+      "fault": "hand jams on the catch",
+      "why": "fingers pointing the wrong way",
+      "fix": [
+       "fingers face in toward the head and scoop"
+      ]
+     }
+    ],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [
+     "Backward Roll"
+    ],
+    "safety": [
+     "practice safely"
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "pQ-NeWSb3m8",
+     "title": "Learn to Kip-Up Today with Easy Front Roll Hack - Cool Parkour for Weekend",
+     "kind": "progression"
+    },
+    "notes": "No speech; steps from on-screen captions.",
+    "skill": "Kip-up",
+    "steps": [
+     {
+      "name": "Front roll to a comfortable side",
+      "how": "Roll over one shoulder, placing that forearm on the ground before the roll.",
+      "target": null,
+      "t": "00:12"
+     },
+     {
+      "name": "Other arm out to the side, push at the end",
+      "how": "Put the other arm out to the side during the roll and push yourself up with it at the end.",
+      "target": null,
+      "t": "00:38"
+     },
+     {
+      "name": "Add the leg kip",
+      "how": "When coming round start a kip with the legs, using the side arm to help push up; it may be sloppy at first.",
+      "target": null,
+      "t": "00:58"
+     },
+     {
+      "name": "Time kip and push",
+      "how": "Work on kip and push timing; start the kip and push more on the upper back; get higher on the feet.",
+      "target": null,
+      "t": "01:34"
+     },
+     {
+      "name": "Push in an upward position",
+      "how": "After the kip bring the arm forward and down; the front roll is optional from here but helps momentum.",
+      "target": null,
+      "t": "02:02"
+     },
+     {
+      "name": "Start the roll with both hands",
+      "how": "Bring the arm around when kipping to help push up.",
+      "target": null,
+      "t": "02:20"
+     },
+     {
+      "name": "Arms back but still push",
+      "how": "Keep the arms back yet still push, using more momentum when ready.",
+      "target": null,
+      "t": "02:44"
+     },
+     {
+      "name": "Clean it up",
+      "how": "Refine into a kip-up.",
+      "target": null,
+      "t": "03:16"
+     }
+    ],
+    "cues": [
+     "kip with the legs, push with the side arm",
+     "start the push on the upper back"
+    ],
+    "faults": [
+     {
+      "fault": "sloppy first kips",
+      "why": "timing of kip and push not aligned",
+      "fix": [
+       "work on timing",
+       "start the push on the upper back"
+      ]
+     }
+    ],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [
+     "Forward Roll"
+    ],
+    "safety": [
+     "practice safely"
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "3kOmPyb16Ww",
+     "title": "How To do Multiple Kip-Ups - Additional Help & Exercises",
+     "kind": "tips"
+    },
+    "notes": "Supplementary video for a full kip-up tutorial on his channel.",
+    "skill": "Kip-up",
+    "steps": [
+     {
+      "name": "Single kip-up along a 45 degree arch",
+      "how": "Throw the body up and over along an arc about 45 degrees from the floor, in a reverse camel back shape, landing on the feet.",
+      "target": null,
+      "t": "00:47"
+     },
+     {
+      "name": "Hands catch first when going back",
+      "how": "When jumping back, the palms land first with fingers pointing down the body, starting the deceleration.",
+      "target": null,
+      "t": "02:19"
+     },
+     {
+      "name": "Absorb with the whole body",
+      "how": "As the hands grab, let the hips and legs crunch in like a spring, then rebound from that bottom point and continue the next kip-up.",
+      "target": null,
+      "t": "03:05"
+     },
+     {
+      "name": "Continuous back and forth",
+      "how": "Follow the same imaginary arch both ways with a steady tempo, land on the upper shoulder blades, and keep the head only slightly bent forward.",
+      "target": null,
+      "t": "04:41"
+     }
+    ],
+    "cues": [
+     "force should feel like normal jumping up and down",
+     "do not let the back of the head take impact"
+    ],
+    "faults": [
+     {
+      "fault": "shooting out too far or straight up on the kip",
+      "why": "wrong arc",
+      "fix": [
+       "aim about 45 degrees and arch over",
+       "practise the reverse camel back shape on the floor"
+      ]
+     },
+     {
+      "fault": "hurting yourself jumping back",
+      "why": "arms alone absorbing the shock, hands landing late",
+      "fix": [
+       "hands touch first",
+       "crunch hips and legs as hands land",
+       "time the next kip-up at the end of the absorb"
+      ]
+     },
+     {
+      "fault": "throwing head back",
+      "why": "fear and habit",
+      "fix": [
+       "keep the head bent roughly 45 degrees forward"
+      ]
+     }
+    ],
+    "muscles": [
+     "lats",
+     "rear deltoids",
+     "rectus abdominis",
+     "quads"
+    ],
+    "exercises": [
+     {
+      "name": "Lie on back with palms up and throw over",
+      "dose": null,
+      "purpose": "learn hand placement"
+     }
+    ],
+    "prerequisites": [
+     "one clean kip-up",
+     "bridge shoulder flexibility helps"
+    ],
+    "safety": [
+     "land on the upper shoulder blades",
+     "avoid the back of the head and neck"
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "oxrBgnz-wX4",
+     "title": "How I Learned The Back Handspring",
+     "kind": "progression"
+    },
+    "notes": "Creator's unconventional route to a back handspring through continuous kip-ups (controlled arm lowering, then a choice point near vertical). He admits his form is imperfect and that the method is odd but gave confidence.",
+    "skill": "Kip-up",
+    "steps": [
+     {
+      "name": "First kip-up with wide legs",
+      "how": "Hands by your hips with fingers toward your feet, roll back onto the shoulders, kick up and push off the arms; land in a wide deep squat with the pelvis in the middle instead of feet together.",
+      "target": null,
+      "t": "01:52"
+     },
+     {
+      "name": "Continuous kip-ups",
+      "how": "Just commit, preferably on something soft; once up in the kip position, relax and drop back down the same path, landing on the upper shoulders and bringing the legs in to absorb the impact like a spring.",
+      "target": null,
+      "t": "02:35"
+     }
+    ],
+    "cues": [
+     "wider legs lets you land lower and easier",
+     "absorb the landing like a shock absorber"
+    ],
+    "faults": [
+     {
+      "fault": "cannot land the first kip-up",
+      "why": "landing with legs close together",
+      "fix": [
+       "widen the legs into a deep squat",
+       "land low with pelvis centered"
+      ]
+     }
+    ],
+    "muscles": [
+     "triceps",
+     "front deltoids",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "use a pillow, mattress or soft grass for first continuous kip-ups"
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "J6V-F3r_DsE",
+     "title": "Learn To Kip Up After Watching This Video",
+     "kind": "progression"
+    },
+    "notes": "He claims the wide-legged low landing fixes the problem for 80-90% of learners (his estimate, not tested data). Includes a backup side-roll technique from his b-boy days.",
+    "skill": "Kip-up",
+    "steps": [
+     {
+      "name": "Wide deep squat position",
+      "how": "Spread feet apart and turn toes out into a deep squat with the pelvis a few inches off the floor; this is where you will land.",
+      "target": null,
+      "t": "00:46"
+     },
+     {
+      "name": "Roll back and roll forward to the squat",
+      "how": "From the wide squat roll to your butt and back up, driving the momentum forward to return to the squat, with no kick yet; this trains the momentum change and builds confidence.",
+      "target": null,
+      "t": "01:32"
+     },
+     {
+      "name": "Add the hip-up kick",
+      "how": "Apply the kick but land wide and low, like the roll; you can land very low at first and stand up afterward.",
+      "target": null,
+      "t": "03:03"
+     },
+     {
+      "name": "Rise higher gradually",
+      "how": "Slowly increase how high you finish.",
+      "target": null,
+      "t": "06:11"
+     }
+    ],
+    "cues": [
+     "land with legs spread so the chest comes up easily",
+     "a low landing is fine at first"
+    ],
+    "faults": [
+     {
+      "fault": "chest falls back after the kick",
+      "why": "landing with feet close together and not kicking high enough",
+      "fix": [
+       "land wide in a deep squat",
+       "practice the roll-to-squat drill without kicking"
+      ]
+     }
+    ],
+    "muscles": [
+     "hip flexors",
+     "quads",
+     "rectus abdominis"
+    ],
+    "exercises": [
+     {
+      "name": "Pillow stack or couch cushions, removed one by one",
+      "dose": null,
+      "purpose": "start with the chest already up, then lower the stack until flat"
+     },
+     {
+      "name": "Resistance band assist",
+      "dose": null,
+      "purpose": "helps bring the chest up"
+     },
+     {
+      "name": "Side kip-up (opposite leg and arm, keep one hand on ground)",
+      "dose": null,
+      "purpose": "alternative for people with arm strength who cannot kip straight; hand stays on the ground for guidance"
+     }
+    ],
+    "prerequisites": [
+     "deep squat"
+    ],
+    "safety": [],
+    "equipment": [
+     "floor-mat",
+     "band"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "ElkxuQQFiso",
+     "title": "How to Kip Up NOW | Secret to Make it Easy",
+     "kind": "tips"
+    },
+    "notes": "Refers to a separate 5-minute kip-up tutorial and a longer one using pillows.",
+    "skill": "Kip-up",
+    "steps": [
+     {
+      "name": "Wide-stance deep squat landing",
+      "how": "Take legs wider than shoulder-width, toes slightly out, and land with the pelvis low and in the middle.",
+      "target": null,
+      "t": "00:00"
+     },
+     {
+      "name": "Stand up from the squat",
+      "how": "Kick off then land in that deep wide squat and rise.",
+      "target": null,
+      "t": "00:47"
+     }
+    ],
+    "cues": [
+     "spread legs wide so the pelvis lands low"
+    ],
+    "faults": [
+     {
+      "fault": "landing with narrow feet, hips high, forced to lean forward",
+      "why": "limited ankle mobility",
+      "fix": [
+       "land wide with toes out"
+      ]
+     }
+    ],
+    "muscles": [
+     "quads",
+     "hip flexors",
+     "adductors"
+    ],
+    "exercises": [
+     {
+      "name": "Wide deep squat stretch",
+      "dose": null,
+      "purpose": "mobility for a low landing"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "3jjlckENkRs",
+     "title": "Learn Continuous Kip-Ups | Rubberbands | In Only 5 Minutes",
+     "kind": "progression"
+    },
+    "notes": "Needs a sloppy kip-up first.",
+    "skill": "Kip-up",
+    "steps": [
+     {
+      "name": "Sloppy kip-up with wide landing",
+      "how": "Land low with the pelvis between spread legs; you do not need to stand fully.",
+      "target": "1 minute",
+      "t": "00:45"
+     },
+     {
+      "name": "Absorb the back fall",
+      "how": "Kick feet up from the back and absorb the return with the legs by bringing them in.",
+      "target": "1 minute",
+      "t": "01:56"
+     },
+     {
+      "name": "Kip up, roll back, gut-buster",
+      "how": "Link a kip, rolling back, bringing the legs in.",
+      "target": "1 minute",
+      "t": "02:24"
+     },
+     {
+      "name": "Shoulder-first landing",
+      "how": "Go back sideways onto an arm and shoulder, then back, on a soft surface.",
+      "target": "1 minute",
+      "t": "02:50"
+     },
+     {
+      "name": "Convert to hands",
+      "how": "Alternate shoulder reps then use the hands.",
+      "target": "final minute",
+      "t": "04:22"
+     }
+    ],
+    "cues": [
+     "Legs, pelvis, legs, pelvis"
+    ],
+    "faults": [
+     {
+      "fault": "Fear of breaking fingers",
+      "why": "hands jam when jumping back",
+      "fix": [
+       "land on the arm and shoulder first"
+      ]
+     }
+    ],
+    "muscles": [
+     "rectus abdominis",
+     "hip flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "one kip-up"
+    ],
+    "safety": [
+     "soft surface"
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "fPTEhaZUd6k",
+     "title": "Learn How to Kip-Up Fast with this Simple \"Hack\"",
+     "kind": "progression"
+    },
+    "notes": "Pillows remove the mental block.",
+    "skill": "Kip-up",
+    "steps": [
+     {
+      "name": "Pillow stack",
+      "how": "Squat in front of firm cushions, roll back onto them, throw legs up then forward and use the abs to come to squat.",
+      "target": null,
+      "t": "00:21"
+     },
+     {
+      "name": "Lower the stack",
+      "how": "Remove cushions gradually until almost floor level.",
+      "target": null,
+      "t": "01:12"
+     },
+     {
+      "name": "Use hands",
+      "how": "Palms face up, then rotate backward; push as you kick.",
+      "target": null,
+      "t": "01:57"
+     },
+     {
+      "name": "Wide deep landing",
+      "how": "Spread legs with toes out in a deep squat.",
+      "target": null,
+      "t": "02:25"
+     }
+    ],
+    "cues": [
+     "Legs first, chest up, connect like a spring"
+    ],
+    "faults": [
+     {
+      "fault": "Throwing legs without bringing the chest up",
+      "why": "body not connected",
+      "fix": [
+       "pillow stack drill",
+       "chest up cue"
+      ]
+     }
+    ],
+    "muscles": [
+     "rectus abdominis",
+     "hip flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "QFPRXqQe09U",
+     "title": "Learn Continuous Kip-Ups - In Only 5 Minutes",
+     "kind": "progression"
+    },
+    "notes": "Continuous kip-ups are also called rubber bands.",
+    "skill": "Kip-up",
+    "steps": [
+     {
+      "name": "Prerequisite low kip-up",
+      "how": "Be able to do at least a low kip-up because continuous kip-ups land low.",
+      "target": null,
+      "t": "00:22"
+     },
+     {
+      "name": "Absorb the landing",
+      "how": "Roll to the shoulders, kick up and, on the way down, contract and spring the legs like a spring to avoid slapping the back.",
+      "target": "first minute",
+      "t": "00:43"
+     },
+     {
+      "name": "Low kip-ups",
+      "how": "Kick only to about 45 degrees rather than vertical and sit down slowly.",
+      "target": "minute 2",
+      "t": "01:57"
+     },
+     {
+      "name": "Arm-roll hack",
+      "how": "Put the dominant forearm down behind you in a bridge-like position, fall back to it and roll over the shoulder; then become more jumpy; it feels like jumping sideways.",
+      "target": "minute 3",
+      "t": "02:23"
+     },
+     {
+      "name": "Kip-up into the roll",
+      "how": "Combine a low kip-up with the arm roll.",
+      "target": "minute 4",
+      "t": "04:04"
+     },
+     {
+      "name": "Hands motion",
+      "how": "The hand push on the way down mirrors the push up; slowly replace the arm hack with the hands.",
+      "target": "final minute",
+      "t": "04:04"
+     }
+    ],
+    "cues": [
+     "spring the legs to absorb",
+     "hips up on the way up"
+    ],
+    "faults": [
+     {
+      "fault": "back slaps on the ground",
+      "why": "legs stay straight",
+      "fix": [
+       "bend and contract the legs to absorb",
+       "start slow"
+      ]
+     },
+     {
+      "fault": "fear of jumping backward",
+      "why": "fear of hitting the head",
+      "fix": [
+       "arm-roll hack"
+      ]
+     }
+    ],
+    "muscles": [
+     "hip flexors",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "low kip-up"
+    ],
+    "safety": [
+     "something soft underneath",
+     "practice at your own risk"
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "pjqfJeSpxRI",
+     "title": "Learn to Kip-Up - Ninja Fast - Resistance Band Hacks!",
+     "kind": "tips"
+    },
+    "notes": "Part of a band-hacks series.",
+    "skill": "Kip-up",
+    "steps": [
+     {
+      "name": "Band between two poles",
+      "how": "Tie the band tightly, sit back so the upper back touches the ground, then practice the launch with hands on the band or ground.",
+      "target": null,
+      "t": "00:22"
+     },
+     {
+      "name": "Two-band bouncer",
+      "how": "Hold two bands around poles about an arm apart and pull your upper body up as you kick; reach higher on the band for more resistance.",
+      "target": null,
+      "t": "00:46"
+     },
+     {
+      "name": "Ankle and shoulder band",
+      "how": "Loop a band around both ankles and another through its tip over both shoulders, in front of the body, to pull you into hip flexion.",
+      "target": null,
+      "t": "01:57"
+     },
+     {
+      "name": "Air sit-ups on a band",
+      "how": "Using one pole to practice bringing the torso forward.",
+      "target": null,
+      "t": "02:44"
+     }
+    ],
+    "cues": [
+     "bring the torso forward after the kick"
+    ],
+    "faults": [
+     {
+      "fault": "upper body does not come forward after the kick",
+      "why": "hip flexion not learned",
+      "fix": [
+       "band assisted drills",
+       "air sit-ups"
+      ]
+     }
+    ],
+    "muscles": [
+     "hip flexors",
+     "rectus abdominis"
+    ],
+    "exercises": [
+     {
+      "name": "Air sit-up",
+      "dose": null,
+      "purpose": "torso forward motion"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [
+     "avoid choking yourself with the band",
+     "pinching, adjust band",
+     "use at your own risk"
+    ],
+    "equipment": [
+     "band"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "C9TVnwsTAJI",
+     "title": "Learn How to Kip Up In 5 Minutes",
+     "kind": "progression"
+    },
+    "notes": "",
+    "skill": "Kip-up",
+    "steps": [
+     {
+      "name": "Rolls with hands at launch position",
+      "how": "Squat, sit and roll back, then put the fingers back on the floor near the shoulders as you roll.",
+      "target": "About 1 minute",
+      "t": "00:22"
+     },
+     {
+      "name": "Add leg kick but return to normal roll",
+      "how": "Kick the legs back on the roll without launching.",
+      "target": "30 seconds",
+      "t": "01:06"
+     },
+     {
+      "name": "Roll up to the feet",
+      "how": "Roll up to standing to feel the change in orientation.",
+      "target": "About 1 minute",
+      "t": "01:29"
+     },
+     {
+      "name": "Core stretch",
+      "how": "Yoga-style back extensions to prepare spinal flexibility.",
+      "target": "30 seconds",
+      "t": "01:51"
+     },
+     {
+      "name": "Full attempts",
+      "how": "Lower body goes down first, then push, then bring the upper body up as the feet land.",
+      "target": null,
+      "t": "02:13"
+     }
+    ],
+    "cues": [
+     "Contract the upper body as soon as feet touch",
+     "Start low with legs a little spread"
+    ],
+    "faults": [
+     {
+      "fault": "Landing too low",
+      "why": "Insufficient upper-body lift",
+      "fix": [
+       "Start low then reach higher as you improve"
+      ]
+     }
+    ],
+    "muscles": [
+     "rectus abdominis",
+     "front deltoids",
+     "triceps"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "Warm up",
+     "Practice at own risk"
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "eu54shSP0iQ",
+     "title": "Learn 15 Easy Kip-Up Variations At Home - Skool Everyone",
+     "kind": "progression"
+    },
+    "notes": "Covers about 15 kip-up variations, including 180 kip-up, coin-drop kip-up, curve-up, kip-up to back handspring (learn the back handspring first), pistol squat hip-up, handstand to kip-up, and an inverted kip. Several are b-boy style; only the core ones are captured.",
+    "skill": "Kip-up",
+    "steps": [
+     {
+      "name": "Ease-up (wide legs, pelvis between feet)",
+      "how": "Spread the legs, stay low with hips between the feet, pull forward with the hands while kicking the feet up and pushing down like an L-sit.",
+      "target": null,
+      "t": "01:13"
+     },
+     {
+      "name": "Partner-assisted kip-up",
+      "how": "A friend pulls one arm to help you up.",
+      "target": null,
+      "t": "01:57"
+     },
+     {
+      "name": "One-armed hip-up",
+      "how": "Use one arm only, using the free arm to push if needed.",
+      "target": null,
+      "t": "02:21"
+     },
+     {
+      "name": "Roll to kip-up",
+      "how": "Front roll onto the upper shoulders, kept to one side to avoid the spine, then hip-up into the kip.",
+      "target": null,
+      "t": "02:44"
+     },
+     {
+      "name": "Standard kip-up with hands behind shoulders",
+      "how": "Once the ease-up works, place hands behind shoulders and do the normal kip.",
+      "target": null,
+      "t": "01:35"
+     }
+    ],
+    "cues": [
+     "deep squat mobility is the key to a basic kip-up: lower position means shorter distance to stand"
+    ],
+    "faults": [
+     {
+      "fault": "cannot reach standing from the floor",
+      "why": "limited hip and ankle mobility for deep squat",
+      "fix": [
+       "work on bodyweight deep squat",
+       "ease-up with wide legs"
+      ]
+     }
+    ],
+    "muscles": [
+     "hip flexors",
+     "rectus abdominis",
+     "glutes",
+     "quads"
+    ],
+    "exercises": [
+     {
+      "name": "Deep bodyweight squat",
+      "dose": null,
+      "purpose": "ankle and hip mobility so the landing position is easy"
+     }
+    ],
+    "prerequisites": [
+     "deep squat mobility"
+    ],
+    "safety": [
+     "practice safely at your own pace"
+    ],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "pgOI9w_n05M",
+     "title": "5 Rare Bodyweight Exercises You Should Learn Now",
+     "kind": "tips"
+    },
+    "notes": "Also recommends jump switch lunges done explosively (after working up safely) for jump height and sprint speed, and simple neck range-of-motion work (side to side, up and down, light stretching) for posture and crash resilience.",
+    "skill": "Kip-up",
+    "steps": [
+     {
+      "name": "Get a comfortable, low deep squat first",
+      "how": "Do not attempt kip-up into a deep squat until a deep squat is easy and low.",
+      "target": null,
+      "t": "03:00"
+     },
+     {
+      "name": "Back roll to deep squat, stand up",
+      "how": "The simplest version: roll back, land in a deep squat and walk out; it trains flexibility, coordination and momentum control.",
+      "target": null,
+      "t": "03:22"
+     },
+     {
+      "name": "Kip-up variations into deep squat then standing",
+      "how": "Explore different safe ways to get from your back or side to your feet; he says the more variations you own, the better you can recover from a bad landing.",
+      "target": null,
+      "t": "04:07"
+     }
+    ],
+    "cues": [
+     "progress slowly and stay comfortable before advancing"
+    ],
+    "faults": [],
+    "muscles": [
+     "hip flexors",
+     "quads",
+     "glutes"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "comfortable deep squat"
+    ],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "e_vPktLDtJo",
+     "title": "How to Learn 5 Awesome Ground Tricks Easily - At Home ASAP",
+     "kind": "tutorial"
+    },
+    "notes": "Also covers the coin drop (side-fall roll over the arm with leg sweep behind, smooth and tight, rug burn on carpet) and a power-move prep he calls the spin up (roll, whip of the legs, roll to the front with an arm ramp); both are breaking moves and not treated as separate skills here.",
+    "skill": "Kip-up",
+    "steps": [
+     {
+      "name": "Roll to upper shoulders, snap the legs",
+      "how": "Sitting on a mattress, roll back to the shoulders and quickly kick the legs out then bring them in, so you feel your back lift; it is the childhood motion.",
+      "target": null,
+      "t": "05:39"
+     },
+     {
+      "name": "Hand placement",
+      "how": "Turn the fingers inward, not straight back, with the hands by the ears; this protects the fingers and gives better push.",
+      "target": null,
+      "t": "06:26"
+     },
+     {
+      "name": "Push with the hands as the legs kip",
+      "how": "A quick, not exaggerated push, with a similar arch to the front deep squat but from the back.",
+      "target": null,
+      "t": "06:50"
+     },
+     {
+      "name": "Barrier of cushions",
+      "how": "Sit on the edge of stacked cushions with legs over the side and kip up from there so the barrier does half the work; then rely more on momentum and abs, and remove the barrier.",
+      "target": null,
+      "t": "07:12"
+     },
+     {
+      "name": "Do it on the ground, landing wide",
+      "how": "Land with legs apart and the pelvis low rather than legs together and high.",
+      "target": null,
+      "t": "08:20"
+     }
+    ],
+    "cues": [
+     "the key is controlling the momentum change",
+     "land low with legs spread"
+    ],
+    "faults": [
+     {
+      "fault": "Legs too close together and landing too high",
+      "why": "pelvis cannot get low enough to absorb the arrival",
+      "fix": [
+       "land with legs wider",
+       "develop a deep squat with the pelvis low"
+      ]
+     },
+     {
+      "fault": "Fingers thrown straight back",
+      "why": "poor wrist position",
+      "fix": [
+       "turn the fingers inward"
+      ]
+     }
+    ],
+    "muscles": [
+     "rectus abdominis",
+     "hip flexors",
+     "triceps",
+     "front deltoids"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "deep squat"
+    ],
+    "safety": [
+     "learn on a soft surface"
+    ],
+    "equipment": [
+     "floor-mat",
+     "box"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "WxEavgk3jr4",
+     "title": "The Secret to Learning Flips, Breakdance, Gymnastics - Good Momentum Control",
+     "kind": "tutorial"
+    },
+    "notes": "He says good momentum control separates clean and sloppy versions of the 360, backflip, side flip and kip-up. The channel offers a backflip program, mentioned only in passing.",
+    "skill": "Kip-up",
+    "steps": [
+     {
+      "name": "Leg-swing bounce as kip-up groundwork",
+      "how": "The back-bounce drill teaches the snap and leg-return that people try to skip, before worrying about hand position and arch.",
+      "target": null,
+      "t": "04:31"
+     }
+    ],
+    "cues": [
+     "snap and bring the legs back in"
+    ],
+    "faults": [],
+    "muscles": [
+     "rectus abdominis",
+     "hip flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "MG1LMEx2oQg",
+     "title": "Learn 5 Crazy Skills Fast Using Pillow Hacks - Gymnastics & Calisthenics In Home",
+     "kind": "tips"
+    },
+    "notes": "The shared idea is regressing range with a stack that you thin out; the video is quick and shows few specifics, so treat doses as unspecified.",
+    "skill": "Kip-up",
+    "steps": [
+     {
+      "name": "Squeeze between two firm cushions and rock",
+      "how": "Rock back and forth to pull yourself up to your feet; then add a kick and push down on the cushions with the arms.",
+      "target": null,
+      "t": "02:27"
+     },
+     {
+      "name": "Stack the pillows, hips hanging over the edge",
+      "how": "Kick up to your feet to feel the pelvis come forward.",
+      "target": null,
+      "t": "02:52"
+     },
+     {
+      "name": "Pillow under the back, kick over it",
+      "how": "Combine both feelings, with the pillow guarding against slamming the butt; remove it when confident.",
+      "target": null,
+      "t": "03:14"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "rectus abdominis",
+     "hip flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "5lVUKmaiN58",
+     "title": "How to Breakdance - Kip up (kick up) Rubberbands Tutorial",
+     "kind": "progression"
+    },
+    "notes": "Breakdance-style kip-up tutorial (kick-up) with a classic pad-based progression and continuous kip-up practice.",
+    "skill": "Kip-up",
+    "steps": [
+     {
+      "name": "Stretch and bridge",
+      "how": "Stretch the whole body first, including wrists, neck and back. A bridge is a helpful warm-up but not required.",
+      "target": null,
+      "t": "00:00"
+     },
+     {
+      "name": "Roll back with palms flipped",
+      "how": "Sit, roll back onto the upper shoulders with palms facing away from the body touching the floor. Repeat until comfortable, then push up a little.",
+      "target": null,
+      "t": "00:46"
+     },
+     {
+      "name": "Use a pad",
+      "how": "Sit on the edge of a couch cushion or soft surface and roll back as on the floor. With legs contracted then released, push with the arms, kick the legs out, push the chest out and follow with the upper body, trying to land on the feet.",
+      "target": null,
+      "t": "01:08"
+     },
+     {
+      "name": "Move to a normal surface",
+      "how": "A beginner kip-up lands low, which is fine. Think of going under a limbo bar then straight back up to get higher.",
+      "target": null,
+      "t": "02:13"
+     },
+     {
+      "name": "Continuous kip-ups",
+      "how": "Do a low kip-up without standing fully, jump back and catch yourself with palms backward, absorbing the shock with the legs and hips, then go straight into the next one. Finish with a full pull-up on the last.",
+      "target": null,
+      "t": "03:01"
+     }
+    ],
+    "cues": [
+     "push with arms, arch the back, pull up with the abs",
+     "look straight forward, keep the head parallel to the floor",
+     "limbo-style arch for height"
+    ],
+    "faults": [
+     {
+      "fault": "fear of falling on the back",
+      "why": "landing on the floor feels risky",
+      "fix": [
+       "practise on a couch cushion or soft grass",
+       "do super low versions first"
+      ]
+     },
+     {
+      "fault": "looking back during the throw-back",
+      "why": "head position change can be dangerous",
+      "fix": [
+       "always look straight forward"
+      ]
+     },
+     {
+      "fault": "landing hard on the palms when jumping back",
+      "why": "not absorbing the shock",
+      "fix": [
+       "absorb with legs and hips, and at first with the whole forearm"
+      ]
+     }
+    ],
+    "muscles": [
+     "rectus abdominis",
+     "hip flexors",
+     "triceps",
+     "lower back"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "stretch before practising",
+     "use a soft surface at first"
+    ],
+    "equipment": [
+     "floor-mat",
+     "chair"
+    ]
+   }
+  ],
+  "bridge-kickover": [],
+  "headspring": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "e_vPktLDtJo",
+     "title": "How to Learn 5 Awesome Ground Tricks Easily - At Home ASAP",
+     "kind": "tutorial"
+    },
+    "notes": "Also covers the coin drop (side-fall roll over the arm with leg sweep behind, smooth and tight, rug burn on carpet) and a power-move prep he calls the spin up (roll, whip of the legs, roll to the front with an arm ramp); both are breaking moves and not treated as separate skills here.",
+    "skill": "Front Headspring",
+    "steps": [
+     {
+      "name": "Smooth front rolls on a soft surface",
+      "how": "Roll straight down the back (soft surface only), kick up with one foot and jump with the other to start the roll.",
+      "target": null,
+      "t": "00:45"
+     },
+     {
+      "name": "Deep squat with feet turned out",
+      "how": "Get a low squat with feet apart and turned slightly out; this lets the pelvis sit low and makes landing forward flips easier.",
+      "target": null,
+      "t": "01:08"
+     },
+     {
+      "name": "Roll over a barrier into a sit, then into a deep squat",
+      "how": "Start the roll in front of a low barrier so you swoop over it, first landing seated, then landing in the squat.",
+      "target": null,
+      "t": "01:52"
+     },
+     {
+      "name": "Soft head placement and kip at the top",
+      "how": "Place the head lightly using arm strength, keep weight on the shoulders and tension in the arms, then kick and push through the shoulders to throw over the barrier with an arch.",
+      "target": null,
+      "t": "02:36"
+     },
+     {
+      "name": "Take it to the ground starting nearly kneeling",
+      "how": "Begin extremely low, hands firm, head light, kick with one leg and jump with the other, arch over into the squat; reduce the barrier gradually and mind height differences between surfaces.",
+      "target": null,
+      "t": "03:44"
+     }
+    ],
+    "cues": [
+     "go very low and very slow",
+     "never slam or jam the head",
+     "legs apart to land deep"
+    ],
+    "faults": [
+     {
+      "fault": "Slamming the head down",
+      "why": "arms not controlling the descent",
+      "fix": [
+       "use shoulder and arm strength to lower the head softly",
+       "extra cushion under the head while learning"
+      ]
+     },
+     {
+      "fault": "Cannot land in the squat",
+      "why": "poor hip mobility for a deep squat",
+      "fix": [
+       "warm up hips",
+       "work the deep squat with feet turned out"
+      ]
+     }
+    ],
+    "muscles": [
+     "triceps",
+     "front deltoids",
+     "hip flexors",
+     "lower back"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "smooth front roll",
+     "comfortable deep squat"
+    ],
+    "safety": [
+     "learn on a mattress or cushions first",
+     "control the head contact, never jam it"
+    ],
+    "equipment": [
+     "floor-mat",
+     "box"
+    ]
+   }
+  ],
+  "no-hands-kip-up": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "ElkxuQQFiso",
+     "title": "How to Kip Up NOW | Secret to Make it Easy",
+     "kind": "tips"
+    },
+    "notes": "Refers to a separate 5-minute kip-up tutorial and a longer one using pillows.",
+    "skill": "No-hands Kip-up",
+    "steps": [
+     {
+      "name": "Same wide landing, momentum only",
+      "how": "The same wide low landing makes the no-hands version possible.",
+      "target": null,
+      "t": "01:11"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "d24Z5qpNQbY",
+     "title": "Learn Kip Up Without Hands - In Only 5 Minutes!",
+     "kind": "progression"
+    },
+    "notes": "",
+    "skill": "No-hands Kip-up",
+    "steps": [
+     {
+      "name": "Roll back and sit up",
+      "how": "Sit, roll to the back with hips up, throw the legs forward and use the abs to come up to sitting.",
+      "target": "First minute",
+      "t": "00:22"
+     },
+     {
+      "name": "Roll back to your feet with knees wide",
+      "how": "Spread the knees so the pelvis can fit between the feet, bring the chest between the knees, toss the chest up with arms forward.",
+      "target": null,
+      "t": "01:10"
+     },
+     {
+      "name": "Hip thrust off the back",
+      "how": "Kick the feet up so the pelvis comes off the floor and the upper body tightens; start on a mattress.",
+      "target": null,
+      "t": "02:18"
+     },
+     {
+      "name": "Combine the roll with the kick",
+      "how": "Throw the legs in an arc, not far out, bring chest forward with pelvis and land with legs to the side, knees spread.",
+      "target": null,
+      "t": "03:33"
+     }
+    ],
+    "cues": [
+     "Bring the knees in, not out"
+    ],
+    "faults": [
+     {
+      "fault": "Cannot get to feet from sitting",
+      "why": "Feet and knees together",
+      "fix": [
+       "Spread the knees to let the pelvis land between the feet"
+      ]
+     },
+     {
+      "fault": "Back hurts on hard floor",
+      "why": "Hard landing",
+      "fix": [
+       "Use a mattress, firm gymnastics pad or spring floor"
+      ]
+     }
+    ],
+    "muscles": [
+     "rectus abdominis",
+     "hip flexors",
+     "quads"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "Decent physical shape",
+     "Ability to do a deep bodyweight squat"
+    ],
+    "safety": [
+     "Warm up; practice at own risk",
+     "Do not do on hardwood without padding"
+    ],
+    "equipment": [
+     "crash-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "eu54shSP0iQ",
+     "title": "Learn 15 Easy Kip-Up Variations At Home - Skool Everyone",
+     "kind": "progression"
+    },
+    "notes": "Covers about 15 kip-up variations, including 180 kip-up, coin-drop kip-up, curve-up, kip-up to back handspring (learn the back handspring first), pistol squat hip-up, handstand to kip-up, and an inverted kip. Several are b-boy style; only the core ones are captured.",
+    "skill": "No-hands Kip-up",
+    "steps": [
+     {
+      "name": "Leg-driven kip with tight core",
+      "how": "Use leg momentum and a tight core to bring the upper body up; deep squat mobility makes the landing easy.",
+      "target": null,
+      "t": "03:07"
+     },
+     {
+      "name": "Continuous kip-ups",
+      "how": "Find a rhythm, stay low, hands down first to absorb, legs act like springs; a pillow behind you or an elevated back surface helps at first.",
+      "target": null,
+      "t": "03:30"
+     },
+     {
+      "name": "Side-to-side continuous kip-up",
+      "how": "Use the one-arm roll on one side then switch to the other side on the way down; much softer than continuous no-handed kip-ups.",
+      "target": null,
+      "t": "05:01"
+     }
+    ],
+    "cues": [
+     "roll from the opposite hip to the opposite arm and push with the whole forearm"
+    ],
+    "faults": [
+     {
+      "fault": "continuous no-handed kip-ups hurt the body",
+      "why": "legs take all the impact",
+      "fix": [
+       "do the side-to-side version instead",
+       "use the full arm to absorb"
+      ]
+     }
+    ],
+    "muscles": [
+     "rectus abdominis",
+     "quads",
+     "hip flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "standard kip-up"
+    ],
+    "safety": [
+     "pillow behind or elevated surface for early continuous kip-ups"
+    ],
+    "equipment": [
+     "none"
+    ]
+   }
+  ],
+  "back-walkover": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "6sNWhD33YeU",
+     "title": "How to Bridge (stretch) Tutorial and Progression Exercises",
+     "kind": "progression"
+    },
+    "notes": "Bridge flexibility is said to help back handsprings, front handspring arch and backflip fear. Covered mostly as a safe progression order.",
+    "skill": "Back Walkover",
+    "steps": [
+     {
+      "name": "Wall-assisted walkover",
+      "how": "Do this on soft ground. Go up into a handstand against the wall, walk one foot down onto the wall and the other to the floor, then walk over. Eventually the wall is removed.",
+      "target": null,
+      "t": "07:43"
+     }
+    ],
+    "cues": [],
+    "faults": [
+     {
+      "fault": "slipping out while going over",
+      "why": "unstable bridge position",
+      "fix": [
+       "roll out tucking the chin",
+       "bail sideways"
+      ]
+     }
+    ],
+    "muscles": [
+     "lower back",
+     "front deltoids"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "comfortable bridge"
+    ],
+    "safety": [
+     "soft carpet surface near the wall"
+    ],
+    "equipment": [
+     "wall",
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "ggiU9R9iiio",
+     "title": "Learn Back Walkover In 5 Minutes",
+     "kind": "tutorial"
+    },
+    "notes": "Called a good bridge to back handspring prerequisite.",
+    "skill": "Back Walkover",
+    "steps": [
+     {
+      "name": "Warm up for the back",
+      "how": "About 1 minute of lower-back, abs and shoulder stretching on hands and knees.",
+      "target": "30 s back and forth",
+      "t": "00:23"
+     },
+     {
+      "name": "Fall back to hands from crab position",
+      "how": "Choose a dominant side, use one hand and push up from a kneeling squat, then fall back onto the hands, fingers turned inward.",
+      "target": null,
+      "t": "01:09"
+     },
+     {
+      "name": "Squat less, bend more",
+      "how": "Gradually reduce the squat and lean back more, and shift from going sideways toward the center.",
+      "target": null,
+      "t": "01:52"
+     },
+     {
+      "name": "Hands turned in and scooping",
+      "how": "Do not reach with fingers out; turn the hands in and scoop the ground to avoid jamming fingers.",
+      "target": null,
+      "t": "02:40"
+     },
+     {
+      "name": "Macaco over a wall or bench",
+      "how": "Use a little bridge with the hands on a raised surface; thrust the hips and kick through to come around the side.",
+      "target": null,
+      "t": "03:26"
+     },
+     {
+      "name": "Combine into the walkover",
+      "how": "Back drop, push, kick over; hands wider at first and legs spread to get the first one.",
+      "target": null,
+      "t": "04:33"
+     }
+    ],
+    "cues": [
+     "fingers inward",
+     "arm goes up and over",
+     "wider arms and legs at first"
+    ],
+    "faults": [
+     {
+      "fault": "fear of falling on the head",
+      "why": "not enough arm support",
+      "fix": [
+       "pillows or a pad",
+       "stand away from the stack",
+       "a wall or bench to shorten the arc"
+      ]
+     },
+     {
+      "fault": "jammed fingers",
+      "why": "fingers pointing out",
+      "fix": [
+       "turn hands in and scoop"
+      ]
+     },
+     {
+      "fault": "stiff back",
+      "why": "low flexibility",
+      "fix": [
+       "bridge stretch before and warm-up"
+      ]
+     }
+    ],
+    "muscles": [
+     "lower back",
+     "front deltoids",
+     "rectus abdominis",
+     "triceps"
+    ],
+    "exercises": [
+     {
+      "name": "Bridge",
+      "dose": null,
+      "purpose": "flexibility prerequisite"
+     }
+    ],
+    "prerequisites": [
+     "decent bridge"
+    ],
+    "safety": [
+     "pillows or pads for the first tries",
+     "or train at a gym center",
+     "knee-over-toe squat is bad for knees, stop if painful"
+    ],
+    "equipment": [
+     "wall",
+     "box",
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "GLIAd76PHEo",
+     "title": "Back Handspring Fear - Eliminated - Hacking this Move",
+     "kind": "progression"
+    },
+    "notes": "Frames a slow back walkover as a fear-breaker for back handspring.",
+    "skill": "Back Walkover",
+    "steps": [
+     {
+      "name": "Warm up and open the chest and core",
+      "how": "Jog in place, then stretch the core and chest by lying down and pushing up evenly.",
+      "target": null,
+      "t": "00:26"
+     },
+     {
+      "name": "Hold a full bridge",
+      "how": "From a hip bridge, bring the hands behind the head, push into a full bridge, and hold briefly to loosen wrists, shoulders, chest, core and hips.",
+      "target": null,
+      "t": "01:10"
+     },
+     {
+      "name": "Kick over a wall",
+      "how": "Bridge position, walk up the wall, then kick over with strong shoulders and arms.",
+      "target": null,
+      "t": "02:15"
+     },
+     {
+      "name": "One step up the wall, then onto the ground",
+      "how": "Use only one step up the wall with the other leg kicking over; on the ground use more kick and slightly wider arms.",
+      "target": null,
+      "t": "03:01"
+     },
+     {
+      "name": "Fall back into a bridge from standing with support",
+      "how": "Use a wider stance and a prop, put one hand down, then kick around and up and over.",
+      "target": null,
+      "t": "04:10"
+     }
+    ],
+    "cues": [
+     "The point is conquering fear, not form",
+     "Arms slightly wider than shoulder width helps when speed is low"
+    ],
+    "faults": [
+     {
+      "fault": "Too fast flexibility push causing weird injuries",
+      "why": "Pushing the bridge too far",
+      "fix": [
+       "Increase range gradually"
+      ]
+     },
+     {
+      "fault": "Cannot do the bridge stretch at all",
+      "why": "Limited flexibility",
+      "fix": [
+       "Work on it slowly before trying the walkover"
+      ]
+     }
+    ],
+    "muscles": [
+     "front deltoids",
+     "triceps",
+     "lower back",
+     "hip flexors"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "Bridge",
+     "Wall kick-over"
+    ],
+    "safety": [
+     "Warm up first"
+    ],
+    "equipment": [
+     "wall"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "MG1LMEx2oQg",
+     "title": "Learn 5 Crazy Skills Fast Using Pillow Hacks - Gymnastics & Calisthenics In Home",
+     "kind": "tips"
+    },
+    "notes": "The shared idea is regressing range with a stack that you thin out; the video is quick and shows few specifics, so treat doses as unspecified.",
+    "skill": "Back Walkover",
+    "steps": [
+     {
+      "name": "Heel hook off a pillow on a wall",
+      "how": "Put a pillow against a wall and use it as a heel hook so kicking over is easier than from flat ground.",
+      "target": null,
+      "t": "01:39"
+     },
+     {
+      "name": "Remove the pillow and wall",
+      "how": "Practise until comfortable and quick, then do the walkover without them; it is a prerequisite for the back handspring and helps with fear.",
+      "target": null,
+      "t": "02:02"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [
+     "lower back",
+     "front deltoids",
+     "glutes"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "bridge"
+    ],
+    "safety": [],
+    "equipment": [
+     "wall"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "es-zUm96o6c",
+     "title": "If You Can Do this Stretch then You Can Do A Backflip",
+     "kind": "progression"
+    },
+    "notes": "Clickbait three-minute claim; he adds that you should take your time. Short transcript, steps are described loosely.",
+    "skill": "Back Walkover",
+    "steps": [
+     {
+      "name": "Pre-bridge stretch from a squat",
+      "how": "Squat with one hand out and fingers pointing in, push the hips up and set the other arm over and back to reach a bridge; the opposite-side leg and arm do the work.",
+      "target": null,
+      "t": "00:00"
+     },
+     {
+      "name": "Kick and swing over from the stretch",
+      "how": "From the pre-bridge, kick the same-side leg and thrust the same-side arm; if going upside down is confusing, walk around on the hands first and then kick toward that shoulder.",
+      "target": null,
+      "t": "00:51"
+     },
+     {
+      "name": "Arm path with fingers turned in",
+      "how": "Arm goes up and around, sideways in front and behind, fingers pointing inward, one continuous drive and kick over.",
+      "target": null,
+      "t": "01:51"
+     },
+     {
+      "name": "Do it from standing",
+      "how": "Enter the pre-bridge from standing, only a second in the position, kick around the side and gradually go more upside down.",
+      "target": null,
+      "t": "02:25"
+     }
+    ],
+    "cues": [
+     "keep following through",
+     "go slow at first"
+    ],
+    "faults": [],
+    "muscles": [
+     "lower back",
+     "front deltoids",
+     "glutes"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "pre-bridge stretch"
+    ],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   }
+  ],
+  "back-handspring": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "m_mwGRFKR5g",
+     "title": "Learn Back Handspring Parkour Easy by - Turning Ground Roll Over Back",
+     "kind": "progression"
+    },
+    "notes": "No speech; steps from on-screen captions.",
+    "skill": "Back Handspring",
+    "steps": [
+     {
+      "name": "Back roll to the side",
+      "how": "Roll backward over to the side from a squat, then from standing; turn the hands so the fingers point in and bring them up in front of the face above the head.",
+      "target": null,
+      "t": "00:14"
+     },
+     {
+      "name": "Back roll with hand push",
+      "how": "Place the hands down, bring them up as you roll, push off the ground with the hands, roll faster and push harder, up to standing.",
+      "target": null,
+      "t": "01:08"
+     },
+     {
+      "name": "Squat, hand to the side you roll toward",
+      "how": "From a squat place one hand over to the side, push the hips up, kick the opposite leg up over the opposite arm and thrust the hips while leaning back over the arm.",
+      "target": null,
+      "t": "02:20"
+     },
+     {
+      "name": "Repeat from standing",
+      "how": "Keep the hands turned in; arms out and steady; push up to standing, then lean back more.",
+      "target": null,
+      "t": "03:12"
+     },
+     {
+      "name": "Clean it up",
+      "how": "When ready lean back more and refine it into a back handspring.",
+      "target": null,
+      "t": "04:22"
+     }
+    ],
+    "cues": [
+     "hands turned in",
+     "thrust hips and lean back",
+     "arms out and steady"
+    ],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [
+     "Backward Roll"
+    ],
+    "safety": [
+     "practice safely"
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "ENauRP_u7kw",
+     "title": "Learn Back Handspring Fast by Turning a 360 into a Backwards Flip with Hands",
+     "kind": "progression"
+    },
+    "notes": "No usable speech; steps from on-screen text and frames. Outdoors on grass, no mat shown.",
+    "skill": "Back Handspring",
+    "steps": [
+     {
+      "name": "Standing 360 with arm swing",
+      "how": "Find your dominant side as the side you naturally spin toward, then swing the arms up and jump through a full turn.",
+      "target": null,
+      "t": "00:20"
+     },
+     {
+      "name": "Reach up, around and down with the dominant hand",
+      "how": "Reach the dominant arm up, around and down toward the floor.",
+      "target": null,
+      "t": "00:54"
+     },
+     {
+      "name": "360 around one hand",
+      "how": "Squat and place the dominant hand with fingers facing inward, then spin the body around that hand.",
+      "target": null,
+      "t": "01:08"
+     },
+     {
+      "name": "Optional fear-reducer: one foot and one hand down",
+      "how": "Keep the dominant foot and hand on the ground, kick the other leg up and around, and arch the back while the hand stays planted.",
+      "target": null,
+      "t": "01:46"
+     },
+     {
+      "name": "Spin around the hand leaning back more",
+      "how": "Lean further back, jump and thrust harder each rep.",
+      "target": null,
+      "t": "02:14"
+     },
+     {
+      "name": "Start with hands in front",
+      "how": "Begin the spin with the hands out in front and fingers arched back facing inward, becoming progressively more aggressive.",
+      "target": null,
+      "t": "02:32"
+     },
+     {
+      "name": "Slowly bring in the second hand",
+      "how": "Gradually get both hands onto the floor.",
+      "target": null,
+      "t": "03:18"
+     },
+     {
+      "name": "Back handspring",
+      "how": "Squat, swing the arms, jump backward, put both hands down, and follow through.",
+      "target": null,
+      "t": "03:28"
+     }
+    ],
+    "cues": [
+     "keep the fingers arched back facing inward - he calls it very important",
+     "be more aggressive with the jump and thrust"
+    ],
+    "faults": [
+     {
+      "fault": "fear of going backward",
+      "why": "unfamiliar blind movement",
+      "fix": [
+       "use the one-hand, one-foot arch variation as a lower-fear step"
+      ]
+     }
+    ],
+    "muscles": [
+     "quads",
+     "glutes",
+     "front deltoids",
+     "obliques"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "practice safely"
+    ],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "-erOWYCTr_U",
+     "title": "Continuous Back Handsprings Tutorial | Learn ASAP NO GYM NEEDED",
+     "kind": "progression"
+    },
+    "notes": "Hard ground is mentioned.",
+    "skill": "Back Handspring",
+    "steps": [
+     {
+      "name": "Keep hands out and throw up",
+      "how": "Keep arms out when landing and throw the body up and back.",
+      "target": null,
+      "t": "00:23"
+     },
+     {
+      "name": "Scoot",
+      "how": "Hand on an angle, jump over the side to face where you came from.",
+      "target": "about 1 min",
+      "t": "01:09"
+     },
+     {
+      "name": "Macaco",
+      "how": "Same hand same angle, throw yourself over backward.",
+      "target": "about 1 min",
+      "t": "01:55"
+     },
+     {
+      "name": "Scoot into macaco and macaco-macaco",
+      "how": "Combine them for orientation without going fully upside down too fast.",
+      "target": "about 30 s each",
+      "t": "02:17"
+     },
+     {
+      "name": "Single back handspring into macaco",
+      "how": "Reduce the pause in the middle until it is a solid back handspring.",
+      "target": null,
+      "t": "03:27"
+     }
+    ],
+    "cues": [
+     "core tight",
+     "fingers above the head",
+     "lead with the palms"
+    ],
+    "faults": [
+     {
+      "fault": "fear of the second back handspring",
+      "why": "landing then pausing",
+      "fix": [
+       "scoot, macaco combos"
+      ]
+     },
+     {
+      "fault": "snapped fingers",
+      "why": "leading with fingertips",
+      "fix": [
+       "lead with the palms"
+      ]
+     }
+    ],
+    "muscles": [
+     "rectus abdominis",
+     "quads",
+     "glutes",
+     "front deltoids"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "one back handspring landing with some momentum"
+    ],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "oxrBgnz-wX4",
+     "title": "How I Learned The Back Handspring",
+     "kind": "progression"
+    },
+    "notes": "Creator's unconventional route to a back handspring through continuous kip-ups (controlled arm lowering, then a choice point near vertical). He admits his form is imperfect and that the method is odd but gave confidence.",
+    "skill": "Back Handspring",
+    "steps": [
+     {
+      "name": "Controlled lowering",
+      "how": "From a continuous kip-up, put your hands back down first and lower yourself with your triceps and shoulders instead of crashing, then use legs like a spring.",
+      "target": null,
+      "t": "03:42"
+     },
+     {
+      "name": "Go more vertical",
+      "how": "Each rep, jump back a bit further so you reach nearly vertical, then choose to either kick back up into a kip-up or continue over backward into a back handspring.",
+      "target": null,
+      "t": "04:26"
+     }
+    ],
+    "cues": [
+     "having the choice of forward or backward builds confidence",
+     "control the lowering with the arms"
+    ],
+    "faults": [
+     {
+      "fault": "fear of the back handspring and fear of landing on the head",
+      "why": "hands-down backward rotation feels scarier than a backflip",
+      "fix": [
+       "use the kip-up route so the arms control the descent and any mistake becomes a light roll-out",
+       "do the back-and-forth on a trampoline for repeats"
+      ]
+     }
+    ],
+    "muscles": [
+     "triceps",
+     "front deltoids",
+     "pecs"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "continuous kip-up"
+    ],
+    "safety": [
+     "practice on soft surface",
+     "if you butcher it, roll out rather than fight it"
+    ],
+    "equipment": [
+     "trampoline",
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "n5fsKpnECms",
+     "title": "How to: One Handed Back-Handspring",
+     "kind": "progression"
+    },
+    "notes": "He learns the one-handed back handspring live; the macaco is his go-to for anything backwards.",
+    "skill": "Back Handspring",
+    "steps": [
+     {
+      "name": "Three routes to one hand",
+      "how": "Lighten one hand more on a normal back handspring, or put one hand lower and lower on a back tuck, or (his pick) use the macaco leaning more and more back until one hand.",
+      "target": null,
+      "t": "00:47"
+     },
+     {
+      "name": "Macaco to one-hand BHS",
+      "how": "Keep the same palm pressure while leaning more backward and jumping more straight back.",
+      "target": null,
+      "t": "02:40"
+     },
+     {
+      "name": "Drill a few reps for confidence",
+      "how": "Keep shoulders tight and keep going lighter.",
+      "target": null,
+      "t": "03:08"
+     }
+    ],
+    "cues": [
+     "Keep shoulders tight",
+     "Scoop the ground with a rounded hand, do not jam the fingers"
+    ],
+    "faults": [
+     {
+      "fault": "Jammed elbow",
+      "why": "locked-out arm on landing",
+      "fix": [
+       "never fully lock the elbow",
+       "stay ready to bend"
+      ]
+     },
+     {
+      "fault": "Jammed or broken fingers",
+      "why": "fingers pointing straight back into the ground on a backward jump",
+      "fix": [
+       "turn the hand and flex it so the hand is rounded",
+       "scoop the ground when landing"
+      ]
+     }
+    ],
+    "muscles": [
+     "triceps",
+     "front deltoids"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "regular back handspring or macaco"
+    ],
+    "safety": [
+     "tight shoulders",
+     "rounded-hand placement protects fingers"
+    ],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "XXvjQsw0ooM",
+     "title": "Getting Over Back Handspring Fear - Back Handspring FEAR Help",
+     "kind": "tips"
+    },
+    "notes": "Fear-management advice; flexibility lets bones be safe because muscles bend first.",
+    "skill": "Back Handspring",
+    "steps": [
+     {
+      "name": "Spine and neck flexibility",
+      "how": "Warm up, do neck circles and bridge stretches (start from lying on the stomach if a full bridge is not possible), and stretch the other direction too.",
+      "target": null,
+      "t": "01:10"
+     },
+     {
+      "name": "10-second handstand and hop-ins",
+      "how": "Hold a handstand for about 10 s, then practice small hop jumps into handstand so the arms get used to taking impact.",
+      "target": "10 s hold",
+      "t": "01:55"
+     },
+     {
+      "name": "Roll back to handstand",
+      "how": "Roll backward into handstand; going with hands a bit wider makes it easier.",
+      "target": null,
+      "t": "02:18"
+     },
+     {
+      "name": "Back walkover",
+      "how": "Combine strength and flexibility; use a wall first, and keep the arms wider.",
+      "target": null,
+      "t": "02:40"
+     },
+     {
+      "name": "Sideways hack practice",
+      "how": "Do sideways throws repeatedly until you can push yourself completely backward.",
+      "target": null,
+      "t": "04:56"
+     },
+     {
+      "name": "Think of the upper body as one unit",
+      "how": "Arms overhead, head and torso bend back together so the hands land first.",
+      "target": null,
+      "t": "03:47"
+     }
+    ],
+    "cues": [
+     "arms overhead protect head and neck",
+     "upper body moves as one piece"
+    ],
+    "faults": [
+     {
+      "fault": "fear makes you second-guess mid-move",
+      "why": "low confidence in arm strength or flexibility",
+      "fix": [
+       "build prerequisites: bridge, handstand hops, roll back to handstand, back walkover"
+      ]
+     },
+     {
+      "fault": "throwing the head back separately from the arms",
+      "why": "parts of the upper body separating",
+      "fix": [
+       "keep arms by the ears and move everything as one unit"
+      ]
+     }
+    ],
+    "muscles": [
+     "front deltoids",
+     "triceps",
+     "lower back",
+     "rectus abdominis"
+    ],
+    "exercises": [
+     {
+      "name": "Bridge stretch",
+      "dose": null,
+      "purpose": "spinal and core flexibility"
+     },
+     {
+      "name": "Handstand hops",
+      "dose": null,
+      "purpose": "impact timing on the arms"
+     }
+    ],
+    "prerequisites": [
+     "bridge",
+     "10 s handstand"
+    ],
+    "safety": [
+     "practice on soft ground such as damp grass",
+     "stay warm and loose",
+     "stay balanced in stretching"
+    ],
+    "equipment": [
+     "none",
+     "wall"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "RmMvdIbZUfg",
+     "title": "How to do a Back Handspring - Tutorial",
+     "kind": "tutorial"
+    },
+    "notes": "Head-looking style is optional; gymnastics standards would differ.",
+    "skill": "Back Handspring",
+    "steps": [
+     {
+      "name": "Warm up",
+      "how": "On all fours push up to stretch the abs, stretch the back too, loosen wrists and legs.",
+      "target": null,
+      "t": "00:01"
+     },
+     {
+      "name": "Bridge stretch",
+      "how": "Lie on the back with fingers pointing to the feet and push up, starting with a shallow arch and feet and hands further apart.",
+      "target": null,
+      "t": "00:46"
+     },
+     {
+      "name": "Sideways flop-over drill",
+      "how": "Squat, choose a side, fingers toward the feet, push off, arch and pull over like a sloppy cartwheel, going more upside down each time.",
+      "target": null,
+      "t": "01:32"
+     },
+     {
+      "name": "First back handspring",
+      "how": "Commit with hands starting back, whip up and around, and throw the hands down to the ground instead of straight up, like a slinky going down stairs.",
+      "target": null,
+      "t": "02:17"
+     },
+     {
+      "name": "Pop off the arms",
+      "how": "Extend arms, pop off the hands as you tighten the abs and whip the legs down, bring the chest up for the next one.",
+      "target": null,
+      "t": "03:03"
+     },
+     {
+      "name": "Multiples or off a round-off",
+      "how": "Swoop the arms back up and over after each landing; from a round-off the hands go up and around right away.",
+      "target": null,
+      "t": "03:47"
+     }
+    ],
+    "cues": [
+     "throw the hands down while going back",
+     "tight and solid arms when pushing off"
+    ],
+    "faults": [
+     {
+      "fault": "overshooting into a back whip",
+      "why": "arms thrown straight up",
+      "fix": [
+       "throw the hands down as you travel back"
+      ]
+     },
+     {
+      "fault": "fear of jumping backward",
+      "why": "unfamiliar load on the hands",
+      "fix": [
+       "sideways flop-over drill",
+       "increase inversion gradually"
+      ]
+     }
+    ],
+    "muscles": [
+     "lower back",
+     "triceps",
+     "rectus abdominis"
+    ],
+    "exercises": [
+     {
+      "name": "Bridge stretch",
+      "dose": null,
+      "purpose": "extra range of motion and security"
+     }
+    ],
+    "prerequisites": [],
+    "safety": [
+     "warm up and stretch",
+     "take it slow, bridge not strictly required"
+    ],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "zQTuK2353gs",
+     "title": "Learn How to: Back Handspring Easy",
+     "kind": "progression"
+    },
+    "notes": "Inside-the-house series.",
+    "skill": "Back Handspring",
+    "steps": [
+     {
+      "name": "Set up a raised mattress",
+      "how": "Put a mattress or cushions with a blanket on the floor and build a waist-high edge platform from a bed.",
+      "target": null,
+      "t": "00:00"
+     },
+     {
+      "name": "Elbow landing sideways",
+      "how": "Throw yourself sideways and over to land on the elbow on the elevated mattress, which is more forgiving than fingers.",
+      "target": null,
+      "t": "00:23"
+     },
+     {
+      "name": "More jump, more backward",
+      "how": "Use more jump and arm swing and go further backward until upside down.",
+      "target": null,
+      "t": "01:09"
+     },
+     {
+      "name": "Move to the ground",
+      "how": "Remove the platform, repeat macaco-style from the side with hands facing inward and keep leaning back until it is a back handspring.",
+      "target": null,
+      "t": "02:40"
+     }
+    ],
+    "cues": [
+     "fingers inward",
+     "gymnastics style usually has the arms straighter, shoulder width"
+    ],
+    "faults": [
+     {
+      "fault": "fear",
+      "why": "going backwards",
+      "fix": [
+       "elevated surface and elbow landing",
+       "watch back walkover video for flexibility"
+      ]
+     }
+    ],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [
+     "soft mattress",
+     "ask a gymnastics coach if unsure"
+    ],
+    "equipment": [
+     "floor-mat",
+     "box"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "GLIAd76PHEo",
+     "title": "Back Handspring Fear - Eliminated - Hacking this Move",
+     "kind": "progression"
+    },
+    "notes": "Frames a slow back walkover as a fear-breaker for back handspring.",
+    "skill": "Back Handspring",
+    "steps": [],
+    "cues": [
+     "A slow ugly back walkover gives the same upside-down-backward feeling, which reduces fear of the handspring"
+    ],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": []
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "Iq_EIj8x5ko",
+     "title": "8 Flips Anyone Can Learn At Home - By Turning A CartWheel into The Flip",
+     "kind": "progression"
+    },
+    "notes": "Eight flips morphed from a loose, sideways beginner cartwheel (his crap wheel). Each is only sketched; follow his longer tutorials for each skill.",
+    "skill": "Back Handspring",
+    "steps": [
+     {
+      "name": "Sideways cartwheel base",
+      "how": "Use a simple beginner cartwheel straight to the side, not forward and back.",
+      "target": null,
+      "t": "00:29"
+     },
+     {
+      "name": "Turn it backward progressively",
+      "how": "Keep hand pointing toward your butt, turn the body further to the back each rep, then jump sooner until it becomes a back handspring.",
+      "target": null,
+      "t": "00:51"
+     }
+    ],
+    "cues": [],
+    "faults": [],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [
+     "cartwheel"
+    ],
+    "safety": [
+     "practice at your own risk"
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "VP5UPUSDC4M",
+     "title": "Learn How to BACKHANDSPRING IN ONLY 5 MINUTES!",
+     "kind": "progression"
+    },
+    "notes": "Timed five-minute routine; the end of the file has an unrelated plyometrics teaser.",
+    "skill": "Back Handspring",
+    "steps": [
+     {
+      "name": "Chills (side-to-side hand drops)",
+      "how": "Legs a bit wider than shoulders, hand on the floor and push up, alternating sides; warms the spine.",
+      "target": "1 minute",
+      "t": "00:00"
+     },
+     {
+      "name": "Macacos",
+      "how": "Fingers facing back, throw yourself over and come up.",
+      "target": "1 minute",
+      "t": "00:22"
+     },
+     {
+      "name": "Chill-chill-macaco combo",
+      "how": "Two chills then a macaco to get used to shifting orientation.",
+      "target": "1 minute",
+      "t": "01:07"
+     },
+     {
+      "name": "Round-off, pop and throw hands up and back",
+      "how": "Do the round-off and throw both arms up without going back yet.",
+      "target": "30 seconds",
+      "t": "01:30"
+     },
+     {
+      "name": "Spinal flexibility",
+      "how": "Hold a forward and back bend for a stretch of abs and then back; the bridge optional for flexible people.",
+      "target": "30 seconds",
+      "t": "01:53"
+     },
+     {
+      "name": "Macaco with the other hand thrown overhead",
+      "how": "Throw the second hand over and keep arms overhead always.",
+      "target": "30 seconds",
+      "t": "02:40"
+     },
+     {
+      "name": "Commit: spring off the hands to the feet",
+      "how": "After a round-off, go back and pop off the hands to stand.",
+      "target": null,
+      "t": "03:27"
+     }
+    ],
+    "cues": [
+     "arms stay above the head after the round-off",
+     "flex through the spine"
+    ],
+    "faults": [
+     {
+      "fault": "arms drop or go to the sides while going back",
+      "why": "falling on the head or arm",
+      "fix": [
+       "keep arms above the head at all times, so a fall hits the arm rather than the head"
+      ]
+     }
+    ],
+    "muscles": [
+     "rectus abdominis",
+     "lower back",
+     "front deltoids"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "round-off"
+    ],
+    "safety": [
+     "be warmed up before the spinal flexibility drill",
+     "keep arms over the head"
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "es-zUm96o6c",
+     "title": "If You Can Do this Stretch then You Can Do A Backflip",
+     "kind": "progression"
+    },
+    "notes": "Clickbait three-minute claim; he adds that you should take your time. Short transcript, steps are described loosely.",
+    "skill": "Back Handspring",
+    "steps": [
+     {
+      "name": "Throw the second hand over as well, feet together",
+      "how": "Increase aggression on the jump, drive both arms over and close the gap between the legs; this gives a first, wobbly handspring.",
+      "target": null,
+      "t": "02:51"
+     }
+    ],
+    "cues": [],
+    "faults": [
+     {
+      "fault": "Handspring still wobbly",
+      "why": "not enough speed and control yet",
+      "fix": [
+       "clean up with more repetitions",
+       "lean farther back as you work the jump"
+      ]
+     }
+    ],
+    "muscles": [
+     "front deltoids",
+     "glutes"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "back walkover"
+    ],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   }
+  ],
+  "front-handspring": [
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "Dx75Q0A3V5A",
+     "title": "Learn Front Handspring Easy by Turning a 360 into a Front Flip with Hands",
+     "kind": "progression"
+    },
+    "notes": "No speech; steps come from on-screen text, timestamps approximate to the OCR frame. Creator moves from one-hand spin to a two-hand handspring over a series of stages with no numbers given.",
+    "skill": "Front Handspring",
+    "steps": [
+     {
+      "name": "Choose the takeoff leg",
+      "how": "Decide which leg you will jump off for the handspring; the hand on the same side as that leg is the one that goes down first.",
+      "target": null,
+      "t": "00:18"
+     },
+     {
+      "name": "Standing 360 turn",
+      "how": "Practise the plain 360 spin first.",
+      "target": null,
+      "t": "00:34"
+     },
+     {
+      "name": "Squat, lean and plant the first hand",
+      "how": "Squat down, lean forward and put the same-side hand on the ground with the fingers turned inward, then walk around that hand in a 360.",
+      "target": null,
+      "t": "00:44"
+     },
+     {
+      "name": "Jump around the hand",
+      "how": "Instead of walking, hop the feet around the planted hand, with the jumping leg stepped out in front.",
+      "target": null,
+      "t": "01:12"
+     },
+     {
+      "name": "Speed it up and kick the other leg higher",
+      "how": "Spin faster and throw the opposite leg up higher.",
+      "target": null,
+      "t": "01:38"
+     },
+     {
+      "name": "Lean forward and down more",
+      "how": "Lean further forward and down so the body moves toward vertical with each attempt.",
+      "target": null,
+      "t": "02:04"
+     },
+     {
+      "name": "Bring the second hand in",
+      "how": "Bring the other hand to the ground too and push through the shoulders, getting more and more vertical with each rep until it turns into a handspring.",
+      "target": null,
+      "t": "02:42"
+     }
+    ],
+    "cues": [
+     "Fingers turned in on the first hand",
+     "Push from the shoulders",
+     "Get more vertical each rep",
+     "Bring the second hand in more over time"
+    ],
+    "faults": [
+     {
+      "fault": "Body stays low and spins rather than flipping over the hands",
+      "why": "Not enough forward lean and not enough vertical travel",
+      "fix": [
+       "Lean forward and down more",
+       "Kick the opposite leg up higher",
+       "Speed up the movement"
+      ]
+     }
+    ],
+    "muscles": [],
+    "exercises": [],
+    "prerequisites": [
+     "Comfortable with a standing 360 turn"
+    ],
+    "safety": [
+     "Practise safely, grass field in this video"
+    ],
+    "equipment": [
+     "none"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "PCp4fl8F3G4",
+     "title": "Learn Front Handspring in 5 Minutes | ASAP",
+     "kind": "progression"
+    },
+    "notes": "Quick.",
+    "skill": "Front Handspring",
+    "steps": [
+     {
+      "name": "Kick to arm support",
+      "how": "Arms out, kick up with one foot in front.",
+      "target": "30 s",
+      "t": "00:00"
+     },
+     {
+      "name": "Shoulder depression",
+      "how": "Do tiny up-and-down pushes.",
+      "target": null,
+      "t": "00:25"
+     },
+     {
+      "name": "Front roll and standing roll",
+      "how": "Roll on the shoulder both sides.",
+      "target": "30 s",
+      "t": "00:49"
+     },
+     {
+      "name": "The chill drill",
+      "how": "Lean back and rise repeatedly.",
+      "target": null,
+      "t": "01:34"
+     },
+     {
+      "name": "Tie together",
+      "how": "Commit, add a run-up.",
+      "target": null,
+      "t": "02:23"
+     }
+    ],
+    "cues": [
+     "spine and core tight"
+    ],
+    "faults": [],
+    "muscles": [
+     "front deltoids",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "m5R2sbhtyDU",
+     "title": "Front Handspring Help \"Landing Straight Up\"",
+     "kind": "tips"
+    },
+    "notes": "Bridge push-ups reduce knee impact compared with repeated landings.",
+    "skill": "Front Handspring",
+    "steps": [
+     {
+      "name": "Bridge flexibility",
+      "how": "Build a comfortable bridge; no pain is the target.",
+      "target": null,
+      "t": "00:28"
+     },
+     {
+      "name": "Push up out of the bridge, one side",
+      "how": "Push up to standing from the bridge using one arm side and go over only as much as needed; do the other side.",
+      "target": null,
+      "t": "01:37"
+     },
+     {
+      "name": "Double-hand push out of bridge",
+      "how": "Bring the sides closer until a two-handed push to standing, pulling up with the core, no whiplash.",
+      "target": null,
+      "t": "02:46"
+     },
+     {
+      "name": "Walkover option",
+      "how": "Walk forward, land on feet, push up to standing for extra ab coordination.",
+      "target": null,
+      "t": "03:08"
+     },
+     {
+      "name": "Use it in the handspring",
+      "how": "Do a little bully push-up off the arms for height; arch the feet over and glue them to the ground.",
+      "target": null,
+      "t": "03:30"
+     }
+    ],
+    "cues": [
+     "arch the feet over and glue them down",
+     "push through the arms off the floor"
+    ],
+    "faults": [
+     {
+      "fault": "landing low in a squat",
+      "why": "not enough ab strength and push to whip up",
+      "fix": [
+       "bridge push-ups",
+       "one-side bridge push-ups",
+       "walkover"
+      ]
+     },
+     {
+      "fault": "feet shooting straight up",
+      "why": "no arch",
+      "fix": [
+       "arch over and glue the feet to the floor"
+      ]
+     }
+    ],
+    "muscles": [
+     "rectus abdominis",
+     "hip flexors",
+     "lower back",
+     "front deltoids"
+    ],
+    "exercises": [
+     {
+      "name": "Bridge push-up to standing",
+      "dose": null,
+      "purpose": "core and flexibility to whip up"
+     }
+    ],
+    "prerequisites": [
+     "bridge"
+    ],
+    "safety": [
+     "stop if you feel pinching"
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "l6WNPJJn8OU",
+     "title": "Learn How to: Front Handspring Easy",
+     "kind": "progression"
+    },
+    "notes": "Self-described as self-taught with no gymnastics background.",
+    "skill": "Front Handspring",
+    "steps": [
+     {
+      "name": "Kick up to handstand near a wall",
+      "how": "Hands about a foot from the wall, one leg kicks and the other jumps; stay strong in the shoulders and speed up gradually.",
+      "target": null,
+      "t": "00:43"
+     },
+     {
+      "name": "Kick over a low obstacle",
+      "how": "Make a padded obstacle (couch cushion or similar) and kick up and over it onto your feet; keep it a bit under waist height and put a mattress on the other side.",
+      "target": null,
+      "t": "01:09"
+     },
+     {
+      "name": "Add a shoulder pop",
+      "how": "As you go up, give a small shoulder push through the handstand to help you pop over.",
+      "target": null,
+      "t": "02:43"
+     },
+     {
+      "name": "Bring the chest up on landing",
+      "how": "After pushing off the arms, lift the chest as you land, like a kip-up.",
+      "target": null,
+      "t": "03:05"
+     },
+     {
+      "name": "Remove the obstacle",
+      "how": "Do the same movement on the ground.",
+      "target": null,
+      "t": "04:13"
+     }
+    ],
+    "cues": [
+     "Feet go up, momentum goes over, shoulders push, feet down, chest up",
+     "Imagine clearing an object above you"
+    ],
+    "faults": [
+     {
+      "fault": "Falling onto the legs and being flattened on landing",
+      "why": "Chest not lifted after the push",
+      "fix": [
+       "Practice chest throws seated like a sit-up",
+       "Learn a kip-up"
+      ]
+     }
+    ],
+    "muscles": [
+     "front deltoids",
+     "triceps",
+     "rectus abdominis"
+    ],
+    "exercises": [
+     {
+      "name": "Seated chest throw (sit-up motion)",
+      "dose": null,
+      "purpose": "Learn to lift the chest on landing"
+     }
+    ],
+    "prerequisites": [
+     "Kick up to handstand"
+    ],
+    "safety": [
+     "Use a mattress or cushions on the far side",
+     "The lesson is from a self-taught athlete, not a gymnast"
+    ],
+    "equipment": [
+     "wall",
+     "crash-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "Ri9MqXgl6o4",
+     "title": "How to Do A Front Handspring - Back Yard Style",
+     "kind": "tutorial"
+    },
+    "notes": "Bridge stretch helps but is not required.",
+    "skill": "Front Handspring",
+    "steps": [
+     {
+      "name": "Handstand kick-ups in place",
+      "how": "Pick the strong takeoff leg, hands down and shoulders pushed out, swing the other leg up while hopping off the strong leg.",
+      "target": null,
+      "t": "00:23"
+     },
+     {
+      "name": "Slow approaches, bail with a roll or bridge",
+      "how": "Take a few slow approaches and roll or step out, or land into a bridge.",
+      "target": null,
+      "t": "01:08"
+     },
+     {
+      "name": "Arc the feet over",
+      "how": "Kick in a U shape so the legs arc over and back to the ground.",
+      "target": null,
+      "t": "02:20"
+     },
+     {
+      "name": "Little compression and recompression of the arms",
+      "how": "Slight bend then push, to help throw you and stay tight.",
+      "target": null,
+      "t": "02:42"
+     },
+     {
+      "name": "Soft surface and more run-up",
+      "how": "Practice on grass or a soft pit area, adding a running start and following through.",
+      "target": null,
+      "t": "03:32"
+     },
+     {
+      "name": "Cartwheel approach",
+      "how": "If you feel unsure, approach with an angle and cartwheel, slowly turning it forward.",
+      "target": null,
+      "t": "05:03"
+     }
+    ],
+    "cues": [
+     "Keep shoulders and elbows pushed out",
+     "Follow the feet in a U motion"
+    ],
+    "faults": [
+     {
+      "fault": "Kicking straight up then dropping back down on the hands",
+      "why": "No arc",
+      "fix": [
+       "Think of the feet moving in a U path"
+      ]
+     }
+    ],
+    "muscles": [
+     "front deltoids",
+     "triceps",
+     "rectus abdominis"
+    ],
+    "exercises": [],
+    "prerequisites": [
+     "Decent handstand or arm strength"
+    ],
+    "safety": [
+     "Use a soft surface"
+    ],
+    "equipment": [
+     "floor-mat"
+    ]
+   },
+   {
+    "src": {
+     "creator": "focusedlucas",
+     "platform": "yt",
+     "id": "Iq_EIj8x5ko",
+     "title": "8 Flips Anyone Can Learn At Home - By Turning A CartWheel into The Flip",
+     "kind": "progression"
+    },
+    "notes": "Eight flips morphed from a loose, sideways beginner cartwheel (his crap wheel). Each is only sketched; follow his longer tutorials for each skill.",
+    "skill": "Front Handspring",
+    "steps": [
+     {
+      "name": "Place one hand inside, fingers facing in, and go around it",
+      "how": "Turn more forward around that hand, then try to go over it with more shoulder pop and momentum.",
+      "target": null,
+      "t": "05:07"
+     }
+    ],
+    "cues": [
+     "go around the hand then over it"
+    ],
+    "faults": [],
+    "muscles": [
+     "front deltoids"
+    ],
+    "exercises": [],
+    "prerequisites": [],
+    "safety": [],
+    "equipment": [
+     "floor-mat"
+    ]
+   }
+  ]
+ }
+}
