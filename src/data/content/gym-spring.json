@@ -126,8 +126,8 @@
     ],
     "conditioning": [
       { "name": "Deep squat hold", "dose": "3x30 s", "muscles": ["quads", "glutes", "adductors", "calves"], "why": "The low, wide landing position.", "pose": "squat-hold" },
-      { "name": "V-ups", "dose": "3x8", "muscles": ["abs", "hip-flexors"], "why": "The fast fold that brings the chest up after the legs.", "pose": "l-to-v" },
-      { "name": "Reverse crunch", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Lifts the hips off the floor the way the leg snap does.", "pose": "lying-leg-raises" },
+      { "name": "V-ups", "dose": "3x8", "muscles": ["abs", "hip-flexors"], "why": "The fast fold that brings the chest up after the legs.", "pose": "v-up" },
+      { "name": "Reverse crunch", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Lifts the hips off the floor the way the leg snap does.", "pose": "reverse-crunch" },
       { "name": "Pike push-up", "dose": "3x8", "muscles": ["front-delts", "triceps"], "why": "The push from the hands beside your head.", "pose": "pike-pushup" },
       { "name": "Bridge hold", "dose": "3x20 s", "muscles": ["lower-back", "front-delts", "glutes"], "why": "An easy arch makes the curve over the top feel natural.", "pose": "bridge" },
       { "name": "Kneeling palm rocks", "dose": "2x10", "muscles": ["forearms", "wrist-flexors"], "why": "Warms the wrists for the push.", "pose": "wrist-rocks" }
@@ -186,28 +186,28 @@
         "name": "One-leg bridge",
         "how": "In the bridge with your shoulders pushed forward, lift one straight leg toward the ceiling and hold without letting the hips sink, then change legs. The leg that lifts more easily is usually your kicking leg.",
         "benchmark": { "kind": "hold", "target": 10, "sets": 2, "perSide": true, "from": "calym", "note": "hips stay high, arms straight" },
-        "pose": "bridge"
+        "pose": "one-leg-bridge"
       },
       {
         "id": "bridge-kickover/3",
         "name": "Walk up the wall and kick over",
         "how": "Set up in a bridge with your feet at the base of a solid wall. Walk your feet up the wall until your hips are above your shoulders and your shoulders are over your hands, then kick one leg off the wall and over, the other following, and land in a lunge facing away from the wall.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "feet on a solid wall, mat under you" },
-        "pose": "bridge-kickover"
+        "pose": "wall-kickover"
       },
       {
         "id": "bridge-kickover/4",
         "name": "One foot up the wall",
         "how": "Do the same with only the push foot on the wall and the kicking leg already lifted, so the kick and the shoulder push have to do more of the work. A pillow pressed against the wall as a heel rest makes the first tries easier.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "one foot on the wall" },
-        "pose": "bridge-kickover"
+        "pose": "one-foot-wall-kickover"
       },
       {
         "id": "bridge-kickover/5",
         "name": "Kickover from raised feet",
         "how": "Away from the wall, start the bridge with your feet on a low, stable step or a firm stack of mats so your hips sit higher than your hands. Rock the shoulders over, lift the kicking leg, push off the standing foot and pass over into a lunge.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "feet on a shin-high firm surface" },
-        "pose": "bridge-kickover"
+        "pose": "raised-feet-kickover"
       },
       {
         "id": "bridge-kickover/6",
@@ -305,7 +305,7 @@
   },
 
   "headspring": {
-    "pose": "front-handspring",
+    "pose": "headspring",
     "summary": "From a crouch you place your hands and the front of your head on the mat, let your hips tip past your head, then snap your legs over and push through your arms to arch onto your feet. It teaches the delayed kick and arm push that the front handspring uses, with the head only a light pivot.",
     "aka": ["Headspring"],
     "equipment": ["floor-mat", "crash-mat", "box", "partner"],
@@ -331,28 +331,28 @@
         "name": "Headspring off a raised soft stack",
         "how": "Put the triangle of hands and head on top of a firm, knee-high stack of mats with a mattress beyond it. Let your hips tip forward past your head, then kick the legs up and over and push hard through your shoulders, arching over onto your feet in a deep, wide squat. A trained spotter can support your upper back and hips on the first tries.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "raised soft stack, mattress landing, spotter if available" },
-        "pose": "front-handspring"
+        "pose": "headspring"
       },
       {
         "id": "headspring/4",
         "name": "Lower the stack",
         "how": "Take the stack down one layer at a time with the same light head and strong arms. Mind the height difference between the stack and the landing; it shrinks each time you remove a layer.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "remove a layer after 5 good landings" },
-        "pose": "front-handspring"
+        "pose": "headspring"
       },
       {
         "id": "headspring/5",
         "name": "Headspring on a flat mat from a crouch",
         "how": "Start very low, almost kneeling, pressing firmly through the hands while the head barely touches. Swing one leg up as the other foot springs off the floor, wait until your hips pass over your head, then snap and push, arching over into a squat.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "thick flat mat" },
-        "pose": "front-handspring"
+        "pose": "headspring"
       },
       {
         "id": "headspring/6",
         "name": "Headspring to standing",
         "how": "Step in from standing, place hands and head, and make the snap and push sharper so your chest rises as your feet land and you stand up without a hand touching down.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat mat, land on your feet and stand" },
-        "pose": "front-handspring"
+        "pose": "headspring"
       }
     ],
     "faults": [
@@ -416,7 +416,7 @@
     "conditioning": [
       { "name": "Pike push-up", "dose": "3x8", "muscles": ["front-delts", "triceps"], "why": "The overhead push that controls the head and throws you over.", "pose": "pike-pushup" },
       { "name": "Deep squat hold", "dose": "3x30 s", "muscles": ["quads", "glutes", "adductors"], "why": "The low landing position.", "pose": "squat-hold" },
-      { "name": "V-ups", "dose": "3x8", "muscles": ["abs", "hip-flexors"], "why": "The snap of the legs and the chest coming up.", "pose": "l-to-v" },
+      { "name": "V-ups", "dose": "3x8", "muscles": ["abs", "hip-flexors"], "why": "The snap of the legs and the chest coming up.", "pose": "v-up" },
       { "name": "Bridge hold", "dose": "3x20 s", "muscles": ["lower-back", "front-delts"], "why": "The arch over the top.", "pose": "bridge" },
       { "name": "Gentle neck range of motion", "dose": "5 slow turns each way", "muscles": ["neck"], "why": "A warm, mobile neck copes better with light head contact.", "pose": "neck-rolls" }
     ],
@@ -440,7 +440,7 @@
   },
 
   "no-hands-kip-up": {
-    "pose": "kip-up",
+    "pose": "no-hands-kip-up",
     "summary": "A kip-up with the hands off the floor, so the leg whip and a tight core alone bring your chest up and onto your feet. It needs a solid kip-up and an easy deep squat, and it is harder on the back, so it is learned on padding.",
     "aka": ["Hands-free kip-up", "No-handed kip-up"],
     "equipment": ["floor-mat", "crash-mat"],
@@ -480,14 +480,14 @@
         "name": "No-hands kip-up on a mattress",
         "how": "Roll back, whip the legs over in a short arc rather than far out, drive the chest forward with the pelvis and land with the knees spread and the arms reaching forward.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "mattress, firm pad or sprung floor" },
-        "pose": "kip-up"
+        "pose": "no-hands-kip-up"
       },
       {
         "id": "no-hands-kip-up/6",
         "name": "No-hands kip-up on a mat",
         "how": "Move to a firm gym mat or grass once the mattress version lands every time, and finish standing tall without a hand touching down.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "firm mat or grass, never bare hardwood" },
-        "pose": "kip-up"
+        "pose": "no-hands-kip-up"
       }
     ],
     "faults": [
@@ -546,9 +546,9 @@
       }
     ],
     "conditioning": [
-      { "name": "V-ups", "dose": "3x8", "muscles": ["abs", "hip-flexors"], "why": "The fold that brings the chest up with no help from the hands.", "pose": "l-to-v" },
+      { "name": "V-ups", "dose": "3x8", "muscles": ["abs", "hip-flexors"], "why": "The fold that brings the chest up with no help from the hands.", "pose": "v-up" },
       { "name": "Hollow body rocks", "dose": "3x15", "muscles": ["abs", "deep-core"], "why": "A tight, rounded body that rolls instead of thudding.", "pose": "hollow-rocks" },
-      { "name": "Reverse crunch", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Lifts the pelvis off the floor for the hip pop.", "pose": "lying-leg-raises" },
+      { "name": "Reverse crunch", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Lifts the pelvis off the floor for the hip pop.", "pose": "reverse-crunch" },
       { "name": "Deep squat hold", "dose": "3x30 s", "muscles": ["quads", "glutes", "adductors", "calves"], "why": "The wide, low landing.", "pose": "squat-hold" }
     ],
     "cues": [
@@ -584,14 +584,14 @@
         "name": "Squat to one-hand bridge",
         "how": "From a low squat, put one hand on the floor behind you with the fingers turned in, push your hips up and sweep the other arm over your head into a bridge. Each session squat a little less and lean back a little more, moving from a sideways path toward the centre.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat, on your stronger side" },
-        "pose": "bridge"
+        "pose": "one-hand-bridge"
       },
       {
         "id": "back-walkover/2",
         "name": "Wall walk-down to a bridge",
         "how": "Stand with your back to a solid wall, a step or two away. Reach up and back, place your hands on the wall and walk them down into a bridge on the floor, then walk them back up to standing.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "solid wall, mat under you" },
-        "pose": "drop-back"
+        "pose": "wall-walk-down"
       },
       {
         "id": "back-walkover/3",
@@ -738,7 +738,7 @@
         "name": "Sideways throw over one hand",
         "how": "Squat, set one hand behind you with the fingers turned in, push off and throw yourself up and over that hand to the side, turning a little further toward straight back and arching more on each rep. If this feels odd, start instead from a back roll over one shoulder with a hand push, or a loose sideways cartwheel, and turn it backward bit by bit.",
         "benchmark": { "kind": "clean", "target": 8, "sets": 1, "from": "calym", "note": "on a mat, more inverted each rep" },
-        "pose": "back-walkover"
+        "pose": "macaco"
       },
       {
         "id": "back-handspring/4",
@@ -983,7 +983,7 @@
       { "name": "Wall handstand shoulder pops", "dose": "3x8", "muscles": ["front-delts", "triceps", "upper-traps", "serratus"], "why": "The block off the hands.", "pose": "wall-shrugs" },
       { "name": "Pike push-up", "dose": "3x8", "muscles": ["front-delts", "triceps"], "why": "Overhead pushing strength.", "pose": "pike-pushup" },
       { "name": "Bridge push-up to standing", "dose": "2x3 per side", "muscles": ["abs", "hip-flexors", "lower-back", "front-delts"], "why": "Core and flexibility to come up out of the arch.", "pose": "drop-back" },
-      { "name": "Seated chest throws", "dose": "3x8", "muscles": ["abs", "hip-flexors"], "why": "Lifts the chest on landing.", "pose": "explosive-pushup" },
+      { "name": "Seated chest throws", "dose": "3x8", "muscles": ["abs", "hip-flexors"], "why": "Lifts the chest on landing.", "pose": "seated-chest-throw" },
       { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A tight body passes the push through.", "pose": "hollow" },
       { "name": "Kneeling palm rocks", "dose": "2x10", "muscles": ["forearms", "wrist-flexors"], "why": "The wrists take the impact of the reach.", "pose": "wrist-rocks" }
     ],

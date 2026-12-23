@@ -20,6 +20,8 @@ type SymPose = {
   hp?: V3;
   kn?: number;
   an?: number;
+  /** foot roll: + = inversion (soles turn toward each other), − = eversion */
+  ev?: number;
   to?: number;
 };
 
@@ -35,6 +37,7 @@ export function sym(p: SymPose): Pose {
   if (p.hp) out.hpL = out.hpR = p.hp;
   if (p.kn !== undefined) out.knL = out.knR = p.kn;
   if (p.an !== undefined) out.anL = out.anR = p.an;
+  if (p.ev !== undefined) out.evL = out.evR = p.ev;
   if (p.to !== undefined) out.toL = out.toR = p.to;
   return out;
 }
@@ -52,6 +55,7 @@ export function mirror(p: Pose): Pose {
     ['hpL', 'hpR'],
     ['knL', 'knR'],
     ['anL', 'anR'],
+    ['evL', 'evR'],
     ['toL', 'toR'],
   ];
   for (const [l, r] of swap) {
@@ -116,11 +120,15 @@ export const PELVIS = {
   halfSquat: 0.74,
   /** feet flat, deep squat, hips just above heels */
   deepSquat: 0.42,
-  /** lying on the back or the belly */
-  lying: 0.11,
-  /** sitting on the floor */
-  sitting: 0.1,
+  /** lying on the back or the belly (measured on the rig: the back's underside sits 0.116 below the hips) */
+  lying: 0.115,
+  /** sitting upright on the floor (the seat's underside sits about 0.14 below the hips when upright, less leaning back) */
+  sitting: 0.13,
 };
 
-/** wrist/ankle heights when flat on the floor (what contacts with y: 'floor' use) */
-export const FLOOR = { hand: 0.03, foot: 0.08 };
+/**
+ * heights of each pinned point resting on the floor (what contacts with y: 'floor' use; y: 'surface' adds the
+ * prop's top): wrist and ankle, knee and elbow joints, the ball of the foot (on: 'toes'), the heel point
+ * (on: 'heel'), the fingertips (on: 'fingers'), the crown of the head and the trunk's underside
+ */
+export const FLOOR = { hand: 0.03, foot: 0.08, knee: 0.055, elbow: 0.04, toes: 0.022, heel: 0.004, fingers: 0.006, head: 0.003, trunk: 0.003 };

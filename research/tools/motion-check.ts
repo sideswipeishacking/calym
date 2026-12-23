@@ -3,7 +3,8 @@
  *   node research/tools/motion-check.ts              every motion
  *   node research/tools/motion-check.ts pushup dip   only these ids (or a prefix ending in *)
  *   node research/tools/motion-check.ts --json ...   machine-readable
- * Flags: sinking into the floor, hands/feet that cannot reach their pins, snaps, loop seams.
+ * Flags: sinking into the floor or a prop (mats give a little), pinned parts that cannot reach their pins,
+ * snaps, loop seams, hands turned a way the forearm cannot follow (twist left at the wrist).
  * Exit code 1 if any motion fails.
  */
 import { MOTIONS } from '../../src/anim/motions/index.ts';
@@ -18,8 +19,8 @@ if (!ids.length) {
   process.exit(1);
 }
 
-// limits: sinking below the floor, IK miss, snap (fast flips are allowed more), loop seam
-const LIMIT = { floor: -0.02, miss: 0.03, pop: 450, popFast: 900, seam: 0.5 };
+// limits: sinking into the floor or a prop, IK miss, snap (fast flips are allowed more), loop seam, wrist twist (degrees)
+const LIMIT = { sink: 0.02, miss: 0.03, pop: 450, popFast: 900, seam: 0.5, wrist: 30 };
 const perf = new Performer();
 const rows: Record<string, unknown>[] = [];
 let failed = 0;
@@ -29,16 +30,17 @@ for (const id of ids) {
   const d = perf.diagnostics();
   const fast = (m.keys.some((k) => k.air) ?? false) || Math.max(...m.keys.map((k) => Math.abs(k.rot?.[1] ?? 0) + Math.abs(k.rot?.[2] ?? 0) + Math.abs(k.rot?.[3] ?? 0))) >= 300;
   const problems: string[] = [];
-  if (d.lowest.y < LIMIT.floor) problems.push(`${d.lowest.part} ${Math.round(-d.lowest.y * 100)} cm into the floor at ${d.lowest.t}s`);
+  if (d.sink.d > LIMIT.sink) problems.push(`${d.sink.part} ${Math.round(d.sink.d * 100)} cm into ${d.sink.into} at ${d.sink.t}s`);
   if (d.miss.d > LIMIT.miss) problems.push(`${d.miss.limb} misses its pin by ${Math.round(d.miss.d * 100)} cm at ${d.miss.t}s`);
   if (d.pop.a > (fast ? LIMIT.popFast : LIMIT.pop)) problems.push(`snap: ${d.pop.part} ${d.pop.a} m/s² at ${d.pop.t}s`);
   if (d.seam > LIMIT.seam) problems.push(`loop seam ${d.seam} (last key should equal the first)`);
+  if (d.wrist.d > LIMIT.wrist) problems.push(`${d.wrist.limb} wrist twisted ${d.wrist.d}° at ${d.wrist.t}s (the hand points a way the forearm cannot turn: change the arm's sh rotation, pr or the pin's turn)`);
   const keysSorted = m.keys.every((k, i) => i === 0 || k.t > m.keys[i - 1].t + (m.keys[i - 1].hold ?? 0) - 1e-9);
   if (!keysSorted) problems.push('keys must be in time order and the next key must come after t + hold');
   if (m.still !== undefined && !m.keys[m.still]) problems.push(`still ${m.still} is not a key index`);
   if (m.placeholder) problems.push('placeholder: still to be written');
   if (problems.length) failed++;
-  rows.push({ id, ok: !problems.length, duration: d.duration, lowest: d.lowest, miss: d.miss, pop: d.pop, seam: d.seam, problems });
+  rows.push({ id, ok: !problems.length, duration: d.duration, lowest: d.lowest, sink: d.sink, miss: d.miss, pop: d.pop, seam: d.seam, wrist: d.wrist, problems });
 }
 
 if (json) console.log(JSON.stringify(rows, null, 1));

@@ -266,7 +266,7 @@
       { "name": "Side-lying external rotation", "dose": "3-5 sets of 12-15 per side, very light", "muscles": ["rotator-cuff"], "why": "Keeps the joint centred under load.", "pose": "side-lying-er" },
       { "name": "Australian row", "dose": "3x12-15", "muscles": ["lats", "rear-delts", "rhomboids"], "why": "Pulling volume that counters push-heavy training.", "pose": "australian-row" },
       { "name": "Scapular push-up", "dose": "2x10", "muscles": ["serratus"], "why": "Shoulder blade control for planche and handstand.", "pose": "scapula-pushup" },
-      { "name": "Prone Y raise", "dose": "2x10", "muscles": ["lower-traps", "rear-delts"], "why": "Strength in the overhead position handstands use.", "pose": "prone-ytw-raise" }
+      { "name": "Prone Y raise", "dose": "2x10", "muscles": ["lower-traps", "rear-delts"], "why": "Strength in the overhead position handstands use.", "pose": "prone-y-raise" }
     ],
     "cues": [
       "Very light weight, slow and pain-free",

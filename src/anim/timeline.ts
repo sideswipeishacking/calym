@@ -38,9 +38,35 @@ export const LAYOUT: Record<Chan, readonly [number, number]> = {
   anR: [45, 1],
   toL: [46, 1],
   toR: [47, 1],
+  evL: [48, 1],
+  evR: [49, 1],
 };
-export const NCH = 48;
+/** channels a motion can set */
+export const NPOSE = 50;
+/**
+ * Hidden channels after the authored ones: each upper arm's and thigh's [elevation, plane] swing as a
+ * 2D vector (elevation·cos plane, elevation·sin plane). Near hanging, the plane angle means little and
+ * interpolating it on its own swings a limb out sideways (standing at plane 90 → a forward kick at plane 0);
+ * the vector moves the limb straight between the keys instead. Large swings (an arm circling overhead,
+ * a sweep from front to side at shoulder height) keep the angle interpolation, which follows the arc.
+ */
+const SWING: [number, number][] = [
+  [LAYOUT.shL[0], 50],
+  [LAYOUT.shR[0], 52],
+  [LAYOUT.hpL[0], 54],
+  [LAYOUT.hpR[0], 56],
+];
+export const NCH = 58;
 const POS_Y = 1;
+const D2R = Math.PI / 180;
+/** below this elevation (degrees) a swing moves straight; above SWING_HI it follows the angles; blended between */
+const SWING_LO = 20;
+const SWING_HI = 40;
+/** 1 for a key near hanging (the swing from or to it moves straight), 0 well away from hanging */
+function straightness(elev: number) {
+  const x = Math.min(Math.max((Math.abs(elev) - SWING_LO) / (SWING_HI - SWING_LO), 0), 1);
+  return 1 - x * x * (3 - 2 * x);
+}
 
 /** relaxed standing pose; every motion starts from here */
 export const REST: Required<Pose> = {
@@ -69,7 +95,19 @@ export const REST: Required<Pose> = {
   anR: 0,
   toL: 0,
   toR: 0,
+  evL: 0,
+  evR: 0,
 };
+
+/** fill the hidden swing-vector channels from a vector's [elevation, plane] values */
+function swingVectors(v: Float64Array) {
+  for (const [c, s] of SWING) {
+    const e = v[c];
+    const p = v[c + 1] * D2R;
+    v[s] = e * Math.cos(p);
+    v[s + 1] = e * Math.sin(p);
+  }
+}
 
 export function poseToVec(p: Pose, base?: Float64Array): Float64Array {
   const v = base ? base.slice() : new Float64Array(NCH);
@@ -81,6 +119,7 @@ export function poseToVec(p: Pose, base?: Float64Array): Float64Array {
     if (typeof val === 'number') v[lay[0]] = val;
     else for (let i = 0; i < lay[1]; i++) v[lay[0] + i] = val[i];
   }
+  swingVectors(v);
   return v;
 }
 
@@ -103,6 +142,9 @@ export interface Timeline {
   flights: Flight[];
   /** per segment: breathing hold */
   hold: boolean[];
+  /** per segment: it ends at a take-off (push-off) or starts at a landing (catch) */
+  launch: boolean[];
+  absorb: boolean[];
   cycle: boolean;
 }
 
@@ -217,7 +259,33 @@ export function compile(m: Motion): Timeline {
       }
     }
   }
-  return { D, T, V, S, flights, hold, cycle };
+  const launch = hold.map((_, i) => flights.some((f) => f.a === i + 1) && !flights.some((f) => f.b === i));
+  const absorb = hold.map((_, i) => flights.some((f) => f.b === i) && !flights.some((f) => f.a === i + 1));
+  return { D, T, V, S, flights, hold, launch, absorb, cycle };
+}
+
+/**
+ * The pelvis on a push-off or catch segment. A cubic that has to end at take-off speed overshoots when the
+ * body rises less than a third of that speed's worth in the segment: the hips dip and the feet sink before
+ * the jump. A power curve starts at the segment's own speed, accelerates into the take-off speed and never
+ * reverses (likewise, mirrored, for the catch after a landing). Returns null to keep the cubic.
+ */
+function powerCurve(p0: number, p1: number, m0: number, m1: number, h: number, u: number, catching: boolean): number | null {
+  const d = p1 - p0;
+  if (Math.abs(d) < 1e-6) return null;
+  if (!catching) {
+    const rest = d - m0 * h;
+    if (rest * d <= 0 || m1 * d <= 0 || m0 * d < 0) return null;
+    const k = (m1 * h - m0 * h) / rest;
+    if (k <= 3 || k > 24) return null;
+    return p0 + m0 * h * u + rest * Math.pow(u, k);
+  }
+  const rest = d - m1 * h;
+  if (rest * d <= 0 || m0 * d <= 0 || m1 * d < 0) return null;
+  const k = (m0 * h - m1 * h) / rest;
+  if (k <= 3 || k > 24) return null;
+  const w = 1 - u;
+  return p1 - m1 * h * w - rest * Math.pow(w, k);
 }
 
 function seg(tl: Timeline, t: number): number {
@@ -255,6 +323,32 @@ export function sample(tl: Timeline, t: number, out: Float64Array): number {
   const h01 = -2 * u3 + 3 * u2;
   const h11 = u3 - u2;
   for (let j = 0; j < NCH; j++) out[j] = h00 * a[j] + h10 * h * S[i][j] + h01 * b[j] + h11 * h * S[i + 1][j];
+  if (tl.launch[i] || tl.absorb[i]) {
+    for (let j = 0; j < 3; j++) {
+      const p = powerCurve(a[j], b[j], S[i][j], S[i + 1][j], h, u, tl.absorb[i]);
+      if (p !== null) out[j] = p;
+    }
+  }
+  // near hanging, swing each upper arm and thigh straight between the keys (see SWING). How straight comes from
+  // the two keys' elevations and eases across the segment in time, so both paths meet at every key and the
+  // blend never jumps between them mid-swing
+  const ease = u2 * (3 - 2 * u);
+  for (const [c, s] of SWING) {
+    const wa = straightness(a[c]);
+    const wb = straightness(b[c]);
+    const w = wa + (wb - wa) * ease;
+    if (w <= 0) continue;
+    const e = out[c];
+    const p = out[c + 1] * D2R;
+    const px = e * Math.cos(p);
+    const pz = e * Math.sin(p);
+    const cx = px + (out[s] - px) * w;
+    const cz = pz + (out[s + 1] - pz) * w;
+    const m = Math.hypot(cx, cz);
+    if (m < 1e-9) continue;
+    out[c] = m;
+    out[c + 1] = Math.atan2(cz, cx) / D2R;
+  }
   for (const f of tl.flights) {
     if (i < f.a || i >= f.b) continue;
     const fu = (tt - T[f.a]) / (T[f.b] - T[f.a]);

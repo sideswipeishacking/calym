@@ -1,6 +1,6 @@
 {
   "wall-spin": {
-    "pose": "cartwheel",
+    "pose": "wall-spin",
     "summary": "Moving toward a wall, you place both hands on it one above the other and swing your body sideways around them in a full turn, landing on your feet facing the wall. It joins the 360 turn with cartwheel hand placement and is the gentlest of the wall tricks.",
     "aka": ["Palm spin"],
     "equipment": ["wall", "floor-mat", "crash-mat"],
@@ -33,21 +33,21 @@
         "name": "Half-turn push off the wall",
         "how": "Now put both hands on the wall, the lower one placed ahead of the upper one. Jump in, push off through a half turn and come back down to the ground. Then go faster with lighter hands: draw your body in toward the wall for an instant, then shove away from it.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "both hands on a solid, dry wall" },
-        "pose": "cartwheel"
+        "pose": "wall-spin"
       },
       {
         "id": "wall-spin/5",
         "name": "Full spin onto a slanted mattress",
         "how": "Lean a mattress at an angle against the base of the wall so the landing slopes away under you and you never drop straight down. Jump high into your hands, pull yourself over them and spin round onto the slope, moving it closer to the wall as you improve.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "slanted mattress at the wall" },
-        "pose": "cartwheel"
+        "pose": "wall-spin"
       },
       {
         "id": "wall-spin/6",
         "name": "Wall spin",
         "how": "From a walk-in or a short run, place the lower hand then the upper hand on the wall, jump high, pull over your hands and spin round to land on your feet facing the wall.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "solid, dry, non-slip wall; shoes with grip" },
-        "pose": "cartwheel"
+        "pose": "wall-spin"
       }
     ],
     "faults": [
@@ -302,7 +302,7 @@
   },
 
   "palm-flip": {
-    "pose": "backflip",
+    "pose": "palm-flip",
     "summary": "A backflip started by pushing off a wall with both hands: you jump at the wall, catch it on your palms with your body leaning in, then shove away and rotate backward to land on your feet facing the wall. It builds on the wall flip and is one of the hardest wall tricks to commit to, so it is learned on soft, raised landings first.",
     "aka": ["Wall palm flip"],
     "equipment": ["wall", "trampoline", "crash-mat", "floor-mat"],
@@ -335,28 +335,28 @@
         "name": "Palm flip on a trampoline",
         "how": "With a trampoline pushed against a solid wall, use the bounce to jump at the wall, push off with both palms and flip backward onto the trampoline. The bounce gives you height and a forgiving landing while the fear wears off.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline against a solid wall; watch for a slippery net or surface" },
-        "pose": "backflip"
+        "pose": "palm-flip"
       },
       {
         "id": "palm-flip/5",
         "name": "Palm flip onto a raised crash pad",
         "how": "Build a landing at the foot of the wall from a crash pad with a second mat laid over it, so you come down higher than the floor. Jump from the floor, catch the wall, push off and land on the stack.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "raised crash pad stack" },
-        "pose": "backflip"
+        "pose": "palm-flip"
       },
       {
         "id": "palm-flip/6",
         "name": "Lower the landing",
         "how": "Take one layer away at a time, and only after five good landings at each height, until you are landing at floor level on a single mat.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "remove one layer after 5 good landings" },
-        "pose": "backflip"
+        "pose": "palm-flip"
       },
       {
         "id": "palm-flip/7",
         "name": "Palm flip on the ground",
         "how": "On firm, dry ground beside a solid wall, jump in, catch the wall on both palms, shove away, tuck and land on your feet facing the wall. Stay aggressive and flowing; a hesitant push is what causes short landings.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "solid, dry wall and dry ground, once the single-mat version is consistent" },
-        "pose": "backflip"
+        "pose": "palm-flip"
       }
     ],
     "faults": [

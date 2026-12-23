@@ -1,5 +1,5 @@
-import { key, pose, STAND, sym, TUCK } from '../kit.ts';
-import type { Motion, Pose, V3 } from '../types';
+import { key, mirror, PALMS, pose, STAND, sym, TUCK } from '../kit.ts';
+import type { Contact, Key, Motion, Pose, V3 } from '../types';
 
 // ---------------------------------------------------------------- shared poses for jumps and flips
 
@@ -171,6 +171,63 @@ export const blockContacts = (from: number, toes: number, to: number) => [
   { limb: 'fR' as const, from, to: toes, at: [-0.11, 0.08, BLOCK_Z] as V3, y: 'floor' as const, flat: true },
   { limb: 'fL' as const, from: toes, to, at: [0.11, 0.022, BLOCK_Z + 0.148] as V3, y: 'floor' as const, on: 'toes' as const },
   { limb: 'fR' as const, from: toes, to, at: [-0.11, 0.022, BLOCK_Z + 0.148] as V3, y: 'floor' as const, on: 'toes' as const },
+];
+
+// ---------------------------------------------------------------- the round-off, for the round-off backflip
+/**
+ * The round-off as in ground.ts (copied, so a change there cannot break the flip built on it): lunge facing the travel
+ * (+x), left hand, right hand on one line (z = 0), the legs join overhead and snap down. Rotation is written as
+ * [0, 0, roll, twist]: roll turns the body in the x-y plane, twist 90 faces +x and −90 faces back toward the start.
+ * Facing −x, a further roll is a backward somersault in the same plane, so the rebound flip keeps counting the roll.
+ */
+const RO_LUNGE: Pose = pose(STAND, PALMS, sym({ sh: [176, 12, 0], el: 0, sc: [12, 0] }), {
+  pos: [0.06, 0.9, 0],
+  rot: [0, 0, 6, 90],
+  hpL: [42, 0, 0],
+  knL: 38,
+  anL: 6,
+  hpR: [-16, 0, -30],
+  knR: 2,
+  anR: 4,
+  sp: [-4, 0, 0],
+  nk: [4, 0, 0],
+});
+export const RO_KEYS: Key[] = [
+  key(0, RO_LUNGE, { hold: 0.3 }),
+  // weight rocks onto the bent front leg, the arms reach long along the line
+  key(0.62, { pos: [0.2, 0.84, 0], rot: [0, 0, 30, 86], hpL: [70.7, 0.6, 0.3], knL: 63, hpR: [0.1, 150, -31.1], knR: 5, sp: [8, 0, 0], ch: [6, 0, 0], nk: [0, 0, 0], shL: [172, 10, 0], shR: [172, 10, 0] }),
+  // first hand down on the line, the hips start to turn, the rear leg swings up
+  key(0.98, {
+    pos: [0.5, 0.841, 0], rot: [0, 0, 100, 60], hpL: [130.8, 27.8, -25.7], knL: 81, anL: 20, toL: 80, hpR: [39.8, 151.9, -20], anR: -35, sp: [16, 9, 0], ch: [14, 8, 0], nk: [-6, 0, 0], knR: 0,
+    shL: [137.4, 37.1, 42.4], elL: 19, prL: 59.4, wrL: [61.4, -30], shR: [169.4, 90.2, -90.4], elR: 0, prR: 119.6, wrR: [102.3, 14.5],
+  }),
+  // the front leg has pushed away, the body turns over the straight left arm
+  key(1.1, {
+    pos: [0.74, 0.993, 0], rot: [0, 0, 126, 40], anL: -30, toL: 50, sp: [6, 10, 0], ch: [6, 10, 0], nk: [-10, 0, 0], hpL: [94.1, 50.7, -27.2], knL: 0, hpR: [43.2, 138.7, -45.1], knR: 0,
+    shL: [133.1, 49.9, 8.2], elL: 18, prL: 96.3, wrL: [65.5, -30], shR: [150.5, 100.7, -90.3], elR: 29, prR: 119.6, wrR: [102.3, 14.5],
+  }),
+  // second hand down on the line, the legs split wide in the plane of the wheel
+  key(1.22, {
+    pos: [1.052, 1.048, 0], rot: [0, 0, 155, 18], sp: [4, 16, 0], ch: [4, 15, 0], toL: 0, nk: [-10, 0, 0], hpL: [86.9, 74, -28.4], knL: 0.1, hpR: [43.7, 106.9, -19.9], knR: 0,
+    shL: [163.5, 87.4, -40.9], elL: 16, prL: 91.7, wrL: [73.3, -24.1], shR: [125.6, 105, -103.3], elR: 18, prR: 119.6, wrR: [102.3, 14.5],
+  }),
+  // legs together overhead, the hips turn over the second hand
+  key(1.36, {
+    pos: [1.4, 1.043, 0], rot: [0, 0, 192, -40], hpL: [8, 10, 0], hpR: [8, 10, 0], knL: 0, knR: 0, anL: -40, anR: -40, toL: 0, toR: 0, sp: [4, -2, 0], ch: [4, -2, 0], nk: [-10, 0, 0],
+    shR: [138, 69.8, -66.6], elR: 47, prR: 109.1, wrR: [58.5, -1.6], shL: [140.9, 104.6, -13.3], elL: 10, prL: 91.7, wrL: [95, -10],
+  }),
+  // the hands leave the floor and the arms stay long as the chest starts to lift
+  key(1.44, sym({ hp: [36, 7, 0], kn: 0, an: -40, sh: [150, 25, 0], el: 25, pr: 20, wr: [85, 0] }), { pos: [1.53, 1.12, 0], rot: [0, 0, 221, -66], sp: [10, -1, 0], ch: [7, -1, 0], nk: [-7, 0, 0] }),
+  // the hands push the floor away, the hips snap the legs down in a pike while the chest starts to lift
+  key(1.52, sym({ hp: [56, 4, 0], kn: 0, an: -25, sh: [168, 15, 0], el: 8, pr: 0, wr: [10, 0] }), { pos: [1.64, 1.1, 0], rot: [0, 0, 252, -88], sp: [14, 0, 0], ch: [10, 0, 0], nk: [-4, 0, 0] }),
+];
+export const RO_CONTACTS: Contact[] = [
+  { limb: 'fR', from: 0, to: 0.62, at: [-0.28, 0.08, 0.07], flat: true, turn: 40 },
+  { limb: 'fL', from: 0, to: 0.86, at: [0.3, 0.08, -0.07], flat: true },
+  // the front foot pushes away through the ball of the foot
+  { limb: 'fL', from: 0.86, to: 1.04, at: [0.448, 0.022, -0.073], on: 'toes', y: 'floor' },
+  { limb: 'hL', from: 0.98, to: 1.32, at: [0.98, 0.03, 0], flat: false },
+  { limb: 'hR', from: 1.22, to: 1.38, at: [1.46, 0.03, 0], flat: false },
 ];
 
 export const FLIPS: Motion[] = [
@@ -461,8 +518,8 @@ export const FLIPS: Motion[] = [
       { limb: 'fR', from: 0, to: 0.18, at: [-0.12, 0.08, -0.62], y: 'floor', flat: true },
       { limb: 'fR', from: 0.46, to: 0.8, at: [-0.11, 0.08, -0.08], y: 'floor', flat: true },
       { limb: 'fR', from: 0.8, to: 0.84, at: [-0.11, 0.022, 0.07], y: 'floor', on: 'toes' },
-      // the jump foot against the wall
-      { limb: 'fL', from: 0.84, to: 0.92, at: [0.1, 0.48, 0.62] },
+      // the jump foot flat against the wall, toes up, a little below hip height
+      { limb: 'fL', from: 0.84, to: 0.92, at: [0.1, 0.52, 0.71], flat: true, face: [0, 0, -1] },
       { limb: 'fL', from: 1.68, to: 2.85, at: [0.12, 0.08, -0.5], y: 'floor', flat: true },
       { limb: 'fR', from: 1.68, to: 2.85, at: [-0.12, 0.08, -0.5], y: 'floor', flat: true },
     ],
@@ -556,23 +613,28 @@ export const FLIPS: Motion[] = [
     tilt: 6,
     speed: 0.5,
     still: 5,
-    props: [{ kind: 'box', z: 0.62 }],
+    // the box's front edge sits about 0.22 m ahead of the toes; the feet land in the middle of its top
+    props: [{ kind: 'box', z: 0.66 }],
     keys: [
       key(0, STAND, { hold: 0.3 }),
       key(0.7, DIP),
       key(0.84, DRIVE),
       key(0.91, PUSH),
-      key(0.95, LIFT, { pos: [0, 1.09, 0.12], air: 0.16 }),
-      key(1.16, sym({ hp: [80, 0, 0], kn: 92, an: -10, to: 0, sh: [110, 6, 0], el: 14, hd: 0.25 }), { rot: [0, 8, 0, 0], sp: [6, 0, 0], ch: [2, 0, 0], nk: [-4, 0, 0] }),
-      key(1.42, shift(CATCH, 0, 0.45, 0.62), { land: true }),
-      key(1.66, shift(ABSORB, 0, 0.45, 0.62)),
-      key(2.4, shift(STAND, 0, 0.45, 0.62), { hold: 0.3 }),
+      key(0.95, LIFT, { pos: [0, 1.09, 0.1], air: 0.14 }),
+      // the heels snap up under the hips straight after take-off, so the toes rise clear of the box edge
+      key(1.05, sym({ hp: [52, 0, 0], kn: 104, an: -26, to: 0, sh: [150, 4, 0], el: 10, hd: 0.2 }), { rot: [0, 2, 0, 0], sp: [4, 0, 0], ch: [0, 0, 0], nk: [-4, 0, 0] }),
+      // knees high over the edge, arms swinging down in front, feet flexing for the landing
+      key(1.2, sym({ hp: [84, 0, 0], kn: 104, an: -4, to: 0, sh: [104, 6, 0], el: 14, hd: 0.25 }), { rot: [0, 8, 0, 0], sp: [8, 0, 0], ch: [2, 0, 0], nk: [-6, 0, 0] }),
+      key(1.34, sym({ hp: [62, 0, 0], kn: 70, an: 4, to: 0, sh: [100, 6, 0], el: 14, hd: 0.25 }), { rot: [0, 8, 0, 0], sp: [6, 0, 0], ch: [2, 0, 0], nk: [-6, 0, 0] }),
+      key(1.44, shift(CATCH, 0, 0.45, 0.56), { land: true }),
+      key(1.68, shift(ABSORB, 0, 0.45, 0.56)),
+      key(2.4, shift(STAND, 0, 0.45, 0.56), { hold: 0.3 }),
     ],
     contacts: [
       ...feetFlat(0, 0.7),
       ...feetToes(0.7, 0.86),
-      { limb: 'fL', from: 1.42, to: 2.7, at: [0.12, 0.53, 0.62], flat: true },
-      { limb: 'fR', from: 1.42, to: 2.7, at: [-0.12, 0.53, 0.62], flat: true },
+      { limb: 'fL', from: 1.44, to: 2.7, at: [0.12, 0, 0.56], y: 'surface', flat: true },
+      { limb: 'fR', from: 1.44, to: 2.7, at: [-0.12, 0, 0.56], y: 'surface', flat: true },
     ],
   },
   {
@@ -681,6 +743,248 @@ export const FLIPS: Motion[] = [
   },
 ];
 
+// round-off, then the rebound punches straight up and back into a tucked backflip, travelling on along +x
+FLIPS.push({
+  id: 'round-off-backflip',
+  name: 'Round-off backflip',
+  view: 'front',
+  tilt: 8,
+  speed: 0.45,
+  still: 12,
+  keys: [
+    ...RO_KEYS,
+    // both feet land together a little ahead of the hips, legs nearly straight, arms by the ears, chest up
+    key(1.62, sym({ hp: [22, 4, 0], kn: 20, an: 6, to: 0, sh: [168, 14, 0], el: 6, pr: 0, wr: [10, 0], hd: 0.15 }), { pos: [1.75, 0.975, 0], rot: [0, 0, 338, -90], sp: [6, 0, 0], ch: [2, 0, 0], nk: [-2, 0, 0] }),
+    // the rebound: a short, stiff block, the body rotating back over the feet
+    key(1.69, sym({ hp: [24, 4, 0], kn: 28, an: 12, to: 10, sh: [172, 12, 0], el: 4 }), { pos: [1.83, 0.945, 0], rot: [0, 0, 350, -90], sp: [2, 0, 0], ch: [-2, 0, 0], nk: [-6, 0, 0] }),
+    // take-off: tall off the toes, arms stopped overhead, chest lifted, already turning backward
+    key(1.77, sym({ hp: [-2, 4, 0], kn: 0, an: -34, to: 20, sh: [174, 8, 0], el: 4 }), { pos: [1.92, 1.1, 0], rot: [0, 0, 366, -90], sp: [0, 0, 0], ch: [-8, 0, 0], nk: [-12, 0, 0], air: 0.55 }),
+    // knees drive up, the rotation builds
+    key(1.92, sym({ hp: [76, 2, 0], kn: 86, an: -30, sh: [150, 10, 0], el: 10, hd: 0.3 }), { rot: [0, 0, 440, -90], sp: [6, 0, 0], ch: [0, 0, 0], nk: [-14, 0, 0] }),
+    // tight tuck through the upside-down point: fastest here
+    key(2.05, BALL, { rot: [0, 0, 548, -90], nk: [-6, 0, 0] }),
+    key(2.18, BALL, { rot: [0, 0, 648, -90], nk: [2, 0, 0] }),
+    // open as the floor comes into view
+    key(2.32, sym({ hp: [64, 2, 0], kn: 72, an: -10, sh: [100, 30, 0], el: 20, hd: 0.3 }), { rot: [0, 0, 700, -90], sp: [8, 0, 0], ch: [4, 0, 0], nk: [-4, 0, 0] }),
+    key(2.46, sym({ hp: [34, 4, 0], kn: 42, an: 12, sh: [84, 22, 0], el: 14 }), { pos: [2.38, 0.88, 0], rot: [0, 0, 713, -90], sp: [4, 0, 0], ch: [0, 0, 0], nk: [-8, 0, 0], land: true }),
+    // absorb, then stand tall
+    key(2.72, sym({ hp: [76, 4, 0], kn: 86, an: 24, sh: [78, 16, 0], el: 14 }), { pos: [2.4, 0.73, 0], rot: [0, 0, 703, -90], sp: [10, 0, 0], nk: [-10, 0, 0] }),
+    key(3.34, STAND, sym({ hp: [2, 4, 0] }), { pos: [2.28, 0.98, 0], rot: [0, 0, 720, -90], hold: 0.3 }),
+  ],
+  contacts: [
+    ...RO_CONTACTS,
+    // the rebound: flat for an instant, then off the balls of the feet
+    { limb: 'fL', from: 1.62, to: 1.66, at: [1.97, 0.08, 0.1], y: 'floor', flat: true },
+    { limb: 'fR', from: 1.62, to: 1.66, at: [1.97, 0.08, -0.1], y: 'floor', flat: true },
+    { limb: 'fL', from: 1.66, to: 1.68, at: [1.822, 0.022, 0.1], y: 'floor', on: 'toes' },
+    { limb: 'fR', from: 1.66, to: 1.68, at: [1.822, 0.022, -0.1], y: 'floor', on: 'toes' },
+    { limb: ['fL', 'fR'], from: 2.46, to: 3.64, y: 'floor', flat: true },
+  ],
+});
+
+/**
+ * hack flip over the left shoulder: a backward somersault about a diagonal axis (45° between the left-right and the
+ * front-back axis). Written as heading −45 with twist +45: at salto 0 that is facing forward again, and the salto
+ * then turns about the diagonal, so the head goes back and to the left and the floor stays in view.
+ */
+const HACK = (s: number): [number, number, number, number] => [-45, s, 0, 45];
+FLIPS.push({
+  id: 'hack-flip',
+  name: 'Hack flip',
+  view: 40,
+  tilt: 8,
+  speed: 0.45,
+  still: 6,
+  keys: [
+    key(0, STAND, { hold: 0.35 }),
+    // dip, arms swung back, chest wound a little to the right against the throw
+    key(0.62, STAND, sym({ hp: [70, 0, 0], kn: 86, an: 22, sh: [-50, 0, 0], el: 12 }), { pos: [0, 0.73, -0.02], rot: [0, 18, 0, 0], sp: [8, 0, -4], ch: [0, 0, -8], nk: [4, 0, 4] }),
+    // drive: heels up, the right arm leads up and across toward the left shoulder
+    key(0.82, STAND, sym({ hp: [30, 0, 0], kn: 34, an: -18, to: 30, el: 12 }), { pos: [0, 0.96, -0.04], rot: HACK(2), shL: [100, 30, 0], shR: [118, -14, 0], sp: [3, 2, 0], ch: [-4, 4, 4], nk: [-6, 0, 8] }),
+    // take-off: tall, the right arm thrown over the left shoulder, the left arm pulled down and back, eyes turning to the floor
+    key(0.95, STAND, sym({ hp: [-4, 0, 0], kn: 0, an: -30, to: 10, el: 8 }), { pos: [0, 1.1, -0.05], rot: HACK(-8), shL: [120, 60, 0], shR: [170, -16, 0], elL: 24, sp: [0, 6, 0], ch: [-6, 8, 6], nk: [-8, 10, 22], air: 0.42 }),
+    // knees snap in, the head looks over the left shoulder for the floor
+    key(1.14, sym({ hp: [76, 4, 0], kn: 86, an: -30, sh: [120, 20, 0], el: 30, hd: 0.4 }), { rot: HACK(-84), sp: [10, 6, 0], ch: [4, 6, 6], nk: [-6, 16, 28] }),
+    // tight tuck, the floor in view the whole way
+    key(1.3, BALL, { rot: HACK(-196), nk: [0, 16, 30] }),
+    key(1.44, BALL, { rot: HACK(-292), nk: [2, 12, 24] }),
+    // open and reach the legs down
+    key(1.56, sym({ hp: [62, 4, 0], kn: 70, an: -10, sh: [96, 34, 0], el: 20, hd: 0.3 }), { rot: HACK(-336), sp: [8, 2, 0], ch: [4, 2, 2], nk: [-4, 6, 10] }),
+    key(1.68, sym({ hp: [34, 4, 0], kn: 40, an: 12, sh: [84, 24, 0], el: 14 }), { pos: [0.2, 0.88, -0.22], rot: HACK(-354), sp: [4, 0, 0], ch: [0, 0, 0], nk: [-6, 0, 0], land: true }),
+    // land with control, chest up
+    key(1.92, sym({ hp: [72, 4, 0], kn: 84, an: 24, sh: [78, 16, 0], el: 14 }), { pos: [0.21, 0.74, -0.2], rot: HACK(-344), sp: [10, 0, 0], ch: [0, 0, 0], nk: [-10, 0, 0] }),
+    key(2.55, STAND, { pos: [0.22, 0.98, -0.1], rot: HACK(-360), hold: 0.3 }),
+  ],
+  contacts: [
+    { limb: ['fL', 'fR'], from: 0, to: 0.66, y: 'floor', flat: true },
+    { limb: ['fL', 'fR'], from: 0.66, to: 0.84, y: 'floor', on: 'toes' },
+    { limb: ['fL', 'fR'], from: 1.68, to: 2.85, y: 'floor', flat: true },
+  ],
+});
+
+// ---------------------------------------------------------------- trampoline front drops
+/** a small bounce on the bed, then the hips lift behind and the body tips forward into a front drop */
+const dropIn = (): Key[] => [
+  key(0, STAND, { hold: 0.3 }),
+  key(0.5, DIP, sym({ hp: [44, 0, 0], kn: 54, an: 14, sh: [-30, 0, 0] }), { pos: [0, 0.85, -0.06], rot: [0, 10, 0, 0] }),
+  key(0.66, PUSH, sym({ sh: [110, 0, 0] }), { pos: [0, 1.04, 0.04] }),
+  // off the bed: the arms reach forward, the hips lift behind, the chest tips toward the bed
+  key(0.72, LIFT, sym({ sh: [120, 0, 0], el: 10 }), { pos: [0, 1.1, 0.06], rot: [0, 4, 0, 0], air: 0.12 }),
+  key(0.92, sym({ hp: [-6, 0, 0], kn: 20, an: -30, to: 0, sh: [140, 20, 0], el: 40, hd: 0.2 }), { rot: [0, 38, 0, 0], sp: [-4, 0, 0], ch: [-4, 0, 0], nk: [-10, 0, 0] }),
+  key(1.12, sym({ hp: [-8, 0, 0], kn: 40, an: -30, sh: [140, 34, 0], el: 80, hd: 0.1 }), { rot: [0, 74, 0, 0], sp: [-6, 0, 0], ch: [-6, 0, 0], nk: [-16, 0, 0] }),
+];
+/** flat on the front: chest, belly and thighs on the bed, shins lifted, forearms flat in front of the face */
+const FRONT_DROP: Pose = pose(PALMS, sym({ hp: [-6, 4, 0], kn: 52, an: -30, to: 0, sh: [128, 34, 0], el: 104, pr: 80, wr: [4, 0] }), {
+  rot: [0, 90, 0, 0],
+  sp: [-6, 0, 0],
+  ch: [-8, 0, 0],
+  nk: [-22, 0, 0],
+});
+/** the front drop's contact: the belly rests on the bed (the forearms are posed flat beside it) */
+const dropContacts = (from: number, to: number): Contact[] => [{ limb: 'trunk', from, to, y: 'floor' }];
+
+FLIPS.push({
+  // bounce, drop flat onto the front, then the bed throws the body back up: push with the forearms, pull the legs
+  // under and land on the feet
+  id: 'stomach-drop',
+  name: 'Stomach drop to feet',
+  view: 84,
+  tilt: 8,
+  speed: 0.5,
+  still: 7,
+  props: [{ kind: 'trampoline' }],
+  keys: [
+    ...dropIn(),
+    key(1.3, FRONT_DROP, { pos: [0, 0.135, 0.14], land: true }),
+    // the bed throws back: forearms push, knees bend, chest lifts
+    key(1.42, FRONT_DROP, sym({ hp: [4, 4, 0], kn: 70, sh: [120, 30, 0], el: 80 }), { pos: [0, 0.16, 0.14], rot: [0, 84, 0, 0], nk: [-26, 0, 0], air: 0.24 }),
+    key(1.62, sym({ hp: [56, 4, 0], kn: 96, an: -20, to: 0, sh: [96, 24, 0], el: 40, hd: 0.25 }), { rot: [0, 50, 0, 0], sp: [6, 0, 0], ch: [0, 0, 0], nk: [-24, 0, 0] }),
+    key(1.84, sym({ hp: [46, 2, 0], kn: 58, an: -16, to: 0, sh: [96, 16, 0], el: 20, hd: 0.25 }), { rot: [0, 16, 0, 0], sp: [4, 0, 0], ch: [0, 0, 0], nk: [-10, 0, 0] }),
+    key(2.12, TOUCH, sym({ sh: [96, 10, 0] }), { pos: [0, 1.0, 0.2], land: true }),
+    key(2.2, CATCH, { pos: [0, 0.86, 0.18] }),
+    key(2.4, ABSORB, sym({ hp: [52, 0, 0], kn: 62, an: 16 }), { pos: [0, 0.82, 0.16], rot: [0, 12, 0, 0] }),
+    key(3.0, STAND, { pos: [0, 0.98, 0.24], hold: 0.3 }),
+  ],
+  contacts: [...feetFlat(0, 0.48), ...feetToes(0.48, 0.64), ...dropContacts(1.3, 1.38), ...feetToes(2.12, 2.2, 0.24), ...feetFlat(2.22, 3.3, 0.24)],
+});
+
+FLIPS.push({
+  // the Cody: front drop, a small flick of the feet as the bed throws back, tuck at once and turn back over
+  // (one and a quarter turns from lying on the front) to land on the feet in the middle of the bed
+  id: 'cody',
+  name: 'Cody',
+  view: 84,
+  tilt: 6,
+  speed: 0.42,
+  still: 11,
+  props: [{ kind: 'trampoline' }],
+  keys: [
+    ...dropIn(),
+    key(1.3, FRONT_DROP, { pos: [0, 0.135, 0.14], land: true }),
+    // the bed throws back: a small flick of the feet down into it starts the backward turn
+    key(1.42, FRONT_DROP, sym({ hp: [-8, 4, 0], kn: 22, an: -36, sh: [120, 30, 0], el: 70 }), { pos: [0, 0.17, 0.12], rot: [0, 80, 0, 0], nk: [-24, 0, 0], air: 0.6 }),
+    // the feet pull in at once, chest lifting: the turn speeds up as the tuck closes
+    key(1.58, sym({ hp: [70, 4, 0], kn: 104, an: -30, to: 0, sh: [110, 20, 0], el: 50, hd: 0.5 }), { rot: [0, 36, 0, 0], sp: [12, 0, 0], ch: [6, 0, 0], nk: [-14, 0, 0] }),
+    key(1.74, BALL, { rot: [0, -46, 0, 0], nk: [-6, 0, 0] }),
+    key(1.9, BALL, { rot: [0, -152, 0, 0] }),
+    key(2.06, BALL, { rot: [0, -256, 0, 0], nk: [2, 0, 0] }),
+    // open as the bed comes into view
+    key(2.2, sym({ hp: [62, 2, 0], kn: 72, an: -10, sh: [100, 30, 0], el: 20, hd: 0.3 }), { rot: [0, -322, 0, 0], sp: [8, 0, 0], ch: [4, 0, 0], nk: [-4, 0, 0] }),
+    key(2.32, sym({ hp: [34, 2, 0], kn: 38, an: 10, sh: [92, 24, 0], el: 14 }), { pos: [0, 0.9, -0.04], rot: [0, -352, 0, 0], sp: [4, 0, 0], ch: [0, 0, 0], nk: [-8, 0, 0], land: true }),
+    key(2.56, sym({ hp: [70, 2, 0], kn: 84, an: 24, sh: [78, 18, 0], el: 14 }), { pos: [0, 0.74, -0.1], rot: [0, -346, 0, 0], sp: [10, 0, 0], nk: [-10, 0, 0] }),
+    key(3.2, STAND, { pos: [0, 0.98, 0.0], rot: [0, -360, 0, 0], hold: 0.3 }),
+  ],
+  contacts: [...feetFlat(0, 0.48), ...feetToes(0.48, 0.64), ...dropContacts(1.3, 1.38), { limb: ['fL', 'fR'], from: 2.32, to: 3.5, y: 'floor', flat: true }],
+});
+
+// ---------------------------------------------------------------- wall tricks with the hands
+/** where the wall's face is for the palm flip (in front of the figure) */
+const PALM_WALL = 0.62;
+FLIPS.push({
+  // hop at the wall, catch it on both palms with the body leaning in, shove it away as the knees drive up,
+  // tuck backward and land facing the wall
+  id: 'palm-flip',
+  name: 'Palm flip',
+  view: 90,
+  tilt: 6,
+  speed: 0.45,
+  still: 7,
+  props: [{ kind: 'wall', z: PALM_WALL }],
+  keys: [
+    key(0, STAND, { pos: [0, 0.98, -0.42], hold: 0.3 }),
+    // dip, arms back
+    key(0.6, DIP, { pos: [0, 0.74, -0.52], rot: [0, 20, 0, 0] }),
+    key(0.74, DRIVE, sym({ sh: [80, 0, 0] }), { pos: [0, 0.91, -0.38] }),
+    // hop in toward the wall, arms reaching for it
+    key(0.8, PUSH, sym({ sh: [110, 0, 0], el: 10 }), { pos: [0, 1.04, -0.32], rot: [0, 8, 0, 0], nk: [-10, 0, 0] }),
+    key(0.84, LIFT, sym({ sh: [128, 0, 0], el: 12 }), { pos: [0, 1.1, -0.28], rot: [0, 12, 0, 0], nk: [-12, 0, 0], air: 0.06 }),
+    // the palms catch the wall at head height, body straight and leaning in, feet off the floor
+    key(1.08, sym({ hp: [6, 0, 0], kn: 10, an: -30, to: 0, sh: [140, 4, 0], el: 26, hd: 0, wr: [70, 0] }), { pos: [0, 1.1, -0.1], rot: [0, 26, 0, 0], sp: [2, 0, 0], ch: [0, 0, 0], nk: [-14, 0, 0], land: true }),
+    // the arms give a little, then shove the wall away while the knees drive up and the chest goes back
+    key(1.16, sym({ hp: [40, 0, 0], kn: 60, an: -30, sh: [132, 4, 0], el: 44, hd: 0, wr: [70, 0] }), { pos: [0, 1.12, -0.04], rot: [0, 22, 0, 0], sp: [4, 0, 0], ch: [-2, 0, 0], nk: [-16, 0, 0] }),
+    key(1.26, sym({ hp: [72, 0, 0], kn: 92, an: -30, sh: [150, 4, 0], el: 6, hd: 0.1, wr: [40, 0] }), { pos: [0, 1.18, -0.14], rot: [0, 4, 0, 0], sp: [6, 0, 0], ch: [-4, 0, 0], nk: [-18, 0, 0], air: 0.42 }),
+    key(1.4, sym({ hp: [100, 0, 0], kn: 116, an: -30, sh: [130, 10, 0], el: 30, hd: 0.4 }), { rot: [0, -82, 0, 0], sp: [14, 0, 0], ch: [6, 0, 0], nk: [-12, 0, 0] }),
+    key(1.54, BALL, { rot: [0, -192, 0, 0], nk: [-4, 0, 0] }),
+    key(1.68, BALL, { rot: [0, -288, 0, 0], nk: [2, 0, 0] }),
+    // open, eyes on the floor
+    key(1.8, sym({ hp: [62, 0, 0], kn: 70, an: -10, sh: [100, 30, 0], el: 20, hd: 0.3 }), { rot: [0, -332, 0, 0], sp: [8, 0, 0], ch: [4, 0, 0], nk: [-4, 0, 0] }),
+    key(1.92, sym({ hp: [34, 0, 0], kn: 40, an: 12, sh: [84, 22, 0], el: 14 }), { pos: [0, 0.88, -0.56], rot: [0, -354, 0, 0], sp: [4, 0, 0], ch: [0, 0, 0], nk: [-8, 0, 0], land: true }),
+    key(2.16, sym({ hp: [72, 0, 0], kn: 84, an: 24, sh: [78, 16, 0], el: 14 }), { pos: [0, 0.74, -0.58], rot: [0, -344, 0, 0], sp: [10, 0, 0], nk: [-10, 0, 0] }),
+    key(2.78, STAND, { pos: [0, 0.98, -0.5], rot: [0, -360, 0, 0], hold: 0.3 }),
+  ],
+  contacts: [
+    ...feetFlat(0, 0.62, -0.42),
+    ...feetToes(0.62, 0.76, -0.42),
+    // both palms on the wall, fingers up
+    { limb: 'hL', from: 1.08, to: 1.22, at: [0.2, 1.62, PALM_WALL - 0.03], flat: true, face: [0, 0, -1] },
+    { limb: 'hR', from: 1.08, to: 1.22, at: [-0.2, 1.62, PALM_WALL - 0.03], flat: true, face: [0, 0, -1] },
+    { limb: ['fL', 'fR'], from: 1.92, to: 3.08, y: 'floor', flat: true },
+  ],
+});
+
+/** where the wall's face is for the wall spin (in front of the figure) */
+const SPIN_WALL = 0.53;
+FLIPS.push({
+  // facing the wall: the left (lower) hand, then the right (upper) hand go on the wall, jump high and swing the
+  // tucked legs up the right side, over the hands and down the left: a full sideways turn about the hands,
+  // landing facing the wall half a metre to the left
+  id: 'wall-spin',
+  name: 'Wall spin',
+  view: 'back',
+  tilt: 8,
+  speed: 0.45,
+  still: 6,
+  props: [{ kind: 'wall', z: SPIN_WALL }],
+  keys: [
+    key(0, STAND, { pos: [0, 0.98, -0.12], hold: 0.3 }),
+    // lean in and set the left hand low on the wall, the right hand above it
+    key(0.55, STAND, sym({ hp: [30, 0, 0], kn: 36, an: 14 }), { pos: [0.02, 0.9, -0.12], wrL: [70, 0], wrR: [70, 0], rot: [0, 14, 10, 0], sp: [4, 4, 0], ch: [2, 4, 0], nk: [-8, 0, 0], shL: [76, -10, 0], shR: [74, -10, 0], elL: 46, elR: 84, hdL: 0, hdR: 0 }),
+    // dip with both hands on the wall
+    key(0.74, STAND, sym({ hp: [62, 0, 0], kn: 82, an: 22 }), { pos: [0.04, 0.78, -0.12], wrL: [70, 0], wrR: [70, 0], rot: [0, 20, 14, 0], sp: [8, 4, 0], ch: [4, 4, 0], nk: [-8, 0, 0], shL: [70, -10, 0], shR: [92, -16, 0], elL: 56, elR: 60 }),
+    // jump off both feet, the hips start up the right side as the head goes left
+    key(0.9, STAND, sym({ hp: [30, 0, 0], kn: 30, an: -30, to: 30 }), { pos: [0.0, 1.04, -0.04], wrL: [70, 0], wrR: [70, 0], rot: [0, 14, 34, 0], sp: [6, 6, 0], ch: [4, 6, 0], nk: [-8, 6, 0], shL: [74, -10, 0], shR: [90, -14, 0], elL: 60, elR: 56 }),
+    // knees tucked, pulled over the hands
+    key(1.02, sym({ hp: [96, 6, 0], kn: 118, an: -30, to: 0 }), { pos: [-0.2, 1.32, -0.08], wrL: [70, 0], wrR: [70, 0], rot: [0, 12, 88, 0], sp: [14, 6, 0], ch: [8, 6, 0], nk: [-10, 8, 0], shL: [80, 0, 0], shR: [30, 60, 0], elL: 44, elR: 110 }),
+    key(1.13, sym({ hp: [104, 6, 0], kn: 124, an: -30 }), { pos: [-0.04, 1.56, -0.04], wrL: [80, 0], wrR: [70, 0], rot: [0, 10, 150, 0], sp: [16, 4, 0], ch: [10, 4, 0], nk: [-10, 6, 0], shL: [80, 10, 0], shR: [70, 70, 0], elL: 70, elR: 80 }),
+    // hips over the hands: the upper hand has let go, the lower hand pushes the wall away
+    key(1.24, sym({ hp: [100, 6, 0], kn: 120, an: -30 }), { pos: [0.18, 1.6, -0.08], wrL: [70, 0], wrR: [70, 0], rot: [0, 8, 206, 0], sp: [14, 0, 0], ch: [8, 0, 0], nk: [-10, 0, 0], shL: [50, 60, 0], shR: [80, 80, 0], elL: 100, elR: 60, air: 0.04 }),
+    // coming round: the legs open toward the floor
+    key(1.4, sym({ hp: [84, 6, 0], kn: 100, an: -24, sh: [100, 96, 0], el: 30 }), { rot: [0, 6, 280, 0], sp: [10, 0, 0], ch: [4, 0, 0], nk: [-8, -6, 0] }),
+    key(1.56, sym({ hp: [54, 6, 0], kn: 62, an: -8, sh: [92, 86, 0], el: 20 }), { rot: [0, 6, 334, 0], sp: [6, 0, 0], ch: [2, 0, 0], nk: [-8, -4, 0] }),
+    key(1.7, sym({ hp: [36, 4, 0], kn: 40, an: 12, to: 0, sh: [84, 70, 0], el: 16, hd: 0.2 }), { pos: [0.5, 0.88, -0.1], rot: [0, 6, 354, 0], sp: [4, 0, 0], ch: [0, 0, 0], nk: [-8, 0, 0], land: true }),
+    key(1.94, sym({ hp: [70, 4, 0], kn: 84, an: 24, sh: [70, 50, 0], el: 14 }), { pos: [0.5, 0.74, -0.16], rot: [0, 14, 360, 0], sp: [10, 0, 0], nk: [-10, 0, 0] }),
+    key(2.6, STAND, { pos: [0.5, 0.98, -0.06], rot: [0, 0, 360, 0], hold: 0.3 }),
+  ],
+  contacts: [
+    ...feetFlat(0, 0.78, -0.08),
+    ...feetToes(0.78, 0.86, -0.08),
+    // the lower hand leads and stays longest, the upper hand guides and lets go as the legs pass over
+    { limb: 'hL', from: 0.56, to: 1.12, at: [0.2, 1.06, SPIN_WALL - 0.03], flat: true, face: [0, 0, -1], turn: -140 },
+    { limb: 'hR', from: 0.62, to: 1.0, at: [-0.02, 1.38, SPIN_WALL - 0.03], flat: true, face: [0, 0, -1] },
+    { limb: ['fL', 'fR'], from: 1.7, to: 2.9, y: 'floor', flat: true },
+  ],
+});
+
 // the same backflip done on a trampoline: the bed gives the height, the body does the same work
 FLIPS.push({ ...FLIPS.find((m) => m.id === 'backflip')!, id: 'trampoline-backflip', name: 'Backflip on a trampoline', props: [{ kind: 'trampoline' }] });
 
@@ -700,4 +1004,168 @@ FLIPS.push({
     .flatMap((i) => feetToes(i * POGO + 0.02, i * POGO + 0.07))
     .concat(feetToes(4 * POGO + 0.01, 4 * POGO + 0.02))
     .filter((c) => c.limb === 'fL'),
+});
+
+// ---------------------------------------------------------------- conditioning drills for the flips and twists
+/** lying on the back: pelvis on the floor, head toward −z */
+const SUP: Pose = pose(STAND, { pos: [0, 0.11, 0], rot: [0, -90, 0, 0], sp: [0, 0, 0], ch: [0, 0, 0], nk: [0, 0, 0] });
+const lyingTrunk = (from: number, to: number, y: 'floor' | 'surface' = 'floor'): Contact[] => [{ limb: 'trunk', from, to, y }];
+
+FLIPS.push(
+  {
+    // lying long with the arms overhead, then knees to the chest and chest to the knees, balanced on the seat,
+    // and long again
+    id: 'lying-tuck-up',
+    name: 'Lying tuck-ups',
+    view: 84,
+    tilt: 14,
+    loop: 'cycle',
+    speed: 0.7,
+    still: 1,
+    keys: [
+      key(0, SUP, sym({ hp: [2, 4, 0], kn: 2, an: -30, sh: [172, 20, 0], el: 6, hd: 0.2 }), { hold: 0.25 }),
+      key(0.7, SUP, sym({ hp: [118, 6, 0], kn: 124, an: -30, sh: [62, 14, 0], el: 30, hd: 0.3 }), { pos: [0, 0.155, 0.04], rot: [0, -36, 0, 0], sp: [22, 0, 0], ch: [16, 0, 0], nk: [12, 0, 0], hold: 0.15 }),
+      key(1.6, SUP, sym({ hp: [2, 4, 0], kn: 2, an: -30, sh: [172, 20, 0], el: 6, hd: 0.2 })),
+    ],
+    contacts: [...lyingTrunk(0, 0.3), ...lyingTrunk(1.45, 1.6)],
+  },
+  {
+    // on the back, arms out in a T, legs straight up: lower both legs to one side with the shoulders flat,
+    // back through the middle and down the other side
+    id: 'lying-windshield-wipers',
+    name: 'Lying windshield wipers',
+    view: 'back',
+    tilt: 30,
+    loop: 'cycle',
+    speed: 0.7,
+    still: 0,
+    keys: [0, 1, 2, 3, 4].map((i) => {
+      const side = [0, 1, 0, -1, 0][i];
+      return key(i * 1.3, SUP, sym({ hp: [90, 4, 0], kn: 4, an: -30, sh: [90, 90, 0], el: 4, pr: 80, hd: 0.1 }), {
+        pos: [0, 0.11 + Math.abs(side) * 0.06, 0],
+        rot: [0, -90, 0, side * 64],
+        sp: [0, 0, -side * 34],
+        ch: [0, 0, -side * 30],
+        nk: [0, 0, 0],
+        hold: 0.3,
+      });
+    }),
+    contacts: [
+      { limb: ['hL', 'hR'], from: 0, to: 5.2, y: 'floor', flat: true },
+    ],
+  },
+);
+
+/** low lunge, left foot in front flat, right foot behind on the ball, arms opposite to the legs */
+const LUNGE_LOW: Pose = pose(STAND, {
+  pos: [0, 0.62, 0.02],
+  rot: [0, 6, 0, 0],
+  hpL: [84, 4, 0],
+  knL: 96,
+  anL: 16,
+  hpR: [-8, 4, 0],
+  knR: 98,
+  anR: -28,
+  toR: 50,
+  shL: [-30, 10, 0],
+  shR: [50, 10, 0],
+  elL: 20,
+  elR: 40,
+  sp: [2, 0, 0],
+  nk: [-4, 0, 0],
+});
+/** legs driving the lunge up, still on the floor */
+const LUNGE_DRIVE: Pose = pose(LUNGE_LOW, { pos: [0, 0.88, 0.02], hpL: [44, 4, 0], knL: 40, anL: -4, hpR: [-6, 4, 0], knR: 34, anR: -36, toR: 40, shL: [-10, 10, 0], shR: [70, 10, 0], elR: 50 });
+/** the last push off both feet */
+const LUNGE_PUSH: Pose = pose(LUNGE_LOW, { pos: [0, 1.0, 0.02], hpL: [30, 4, 0], knL: 10, anL: -30, hpR: [-10, 4, 0], knR: 10, anR: -40, toR: 30, shL: [10, 10, 0], shR: [60, 10, 0], elR: 50 });
+/** in the air with the legs passing each other */
+const LUNGE_SWITCH: Pose = pose(LUNGE_LOW, sym({ hp: [36, 4, 0], kn: 70, an: -24, to: 0, sh: [20, 10, 0], el: 40 }), { rot: [0, 4, 0, 0] });
+/** landing on the other side, legs already split, knees soft */
+const LUNGE_TOUCH: Pose = pose(LUNGE_LOW, { pos: [0, 0.91, 0.02], hpL: [-10, 4, 0], knL: 20, anL: -30, toL: 40, hpR: [50, 4, 0], knR: 46, anR: 0, toR: 0, shL: [40, 10, 0], shR: [-20, 10, 0], elL: 40, elR: 20 });
+
+/** feet of the left-forward lunge: front flat at z 0.38, back on the ball at z −0.4 */
+const lungeFeet = (from: number, to: number, leftFront: boolean): Contact[] => {
+  const f = leftFront ? 'fL' : 'fR';
+  const b = leftFront ? 'fR' : 'fL';
+  const x = leftFront ? 0.12 : -0.12;
+  return [
+    { limb: f, from, to, at: [x, 0.08, 0.36], y: 'floor', flat: true },
+    { limb: b, from, to, at: [-x, 0.022, -0.36], y: 'floor', on: 'toes' },
+  ];
+};
+
+FLIPS.push(
+  {
+    // jumping switch lunges: sink into the lunge, drive up, swap the legs in the air, land soft in the other lunge
+    id: 'jump-switch-lunge',
+    name: 'Jumping switch lunges',
+    view: 70,
+    tilt: 6,
+    loop: 'cycle',
+    speed: 0.6,
+    still: 0,
+    keys: [
+      key(0, LUNGE_LOW),
+      key(0.2, LUNGE_DRIVE),
+      key(0.28, LUNGE_PUSH, { air: 0.19 }),
+      key(0.42, LUNGE_SWITCH),
+      key(0.7, LUNGE_TOUCH, { land: true }),
+      key(0.92, mirror(LUNGE_LOW)),
+      key(1.12, mirror(LUNGE_DRIVE)),
+      key(1.2, mirror(LUNGE_PUSH), { air: 0.19 }),
+      key(1.34, mirror(LUNGE_SWITCH)),
+      key(1.62, mirror(LUNGE_TOUCH), { land: true }),
+      key(1.84, LUNGE_LOW),
+    ],
+    contacts: [...lungeFeet(0, 0.24, true), ...lungeFeet(0.7, 1.16, false), ...lungeFeet(1.62, 1.84, true)],
+  },
+  {
+    // on the back on a thick mat, legs straight up: whip the legs down and brake them hard just above the mat;
+    // the stop throws the back up off the mat, it lands, the legs come back up
+    id: 'leg-swing-back-bounce',
+    name: 'Leg-swing back bounce',
+    view: 84,
+    tilt: 14,
+    loop: 'cycle',
+    speed: 0.6,
+    still: 0,
+    props: [{ kind: 'mat', z: -0.2 }],
+    keys: [
+      key(0, SUP, sym({ hp: [90, 4, 0], kn: 4, an: -30, sh: [-6, 12, 0], el: 10, pr: 80, hd: 0.1 }), { pos: [0, 0.31, 0], hold: 0.3 }),
+      // the legs tip a little past vertical to load the swing
+      key(0.6, SUP, sym({ hp: [104, 4, 0], kn: 4, an: -30, sh: [-6, 12, 0], el: 10, pr: 80, hd: 0.1 }), { pos: [0, 0.31, 0] }),
+      // whip down, brake hard: the body leaves the mat
+      key(0.76, SUP, sym({ hp: [30, 4, 0], kn: 2, an: -36, sh: [-4, 14, 0], el: 10, pr: 80, hd: 0.1 }), { pos: [0, 0.33, 0], rot: [0, -86, 0, 0], sp: [4, 0, 0], ch: [6, 0, 0], nk: [8, 0, 0], air: 0.07 }),
+      key(0.88, SUP, sym({ hp: [26, 4, 0], kn: 4, an: -36, sh: [-2, 16, 0], el: 12, pr: 80, hd: 0.1 }), { rot: [0, -78, 0, 0], sp: [8, 0, 0], ch: [8, 0, 0], nk: [12, 0, 0] }),
+      key(1.0, SUP, sym({ hp: [28, 4, 0], kn: 6, an: -34, sh: [-6, 12, 0], el: 10, pr: 80, hd: 0.1 }), { pos: [0, 0.31, 0], rot: [0, -90, 0, 0], sp: [0, 0, 0], ch: [0, 0, 0], nk: [0, 0, 0], land: true }),
+      // the legs come back up slowly
+      key(1.9, SUP, sym({ hp: [90, 4, 0], kn: 4, an: -30, sh: [-6, 12, 0], el: 10, pr: 80, hd: 0.1 }), { pos: [0, 0.31, 0] }),
+    ],
+    contacts: [...lyingTrunk(0, 0.62, 'surface'), ...lyingTrunk(1.02, 1.9, 'surface')],
+  },
+);
+
+FLIPS.push({
+  // neck isometrics: the palm presses gently on the forehead, then the right side, the left side and the back of the
+  // head while the neck holds the head still against it
+  id: 'neck-isometrics',
+  name: 'Neck isometrics',
+  view: 34,
+  tilt: 4,
+  loop: 'cycle',
+  speed: 0.8,
+  still: 1,
+  keys: [
+    key(0, STAND, { hold: 0.4 }),
+    // right palm on the forehead
+    key(1.0, STAND, { shR: [115, 40, 0], elR: 110, prR: -40, wrR: [0, 0], hdR: 0.1, nk: [-2, 0, 0], hold: 2.0 }),
+    // right palm on the right side of the head
+    key(3.8, STAND, { shR: [115, 40, -30], elR: 125, prR: 80, wrR: [0, 0], hdR: 0.1, nk: [0, -2, 0], hold: 2.0 }),
+    key(6.4, STAND, { nk: [0, 0, 0], hold: 0.2 }),
+    // left palm on the left side of the head
+    key(7.2, STAND, { shL: [115, 40, -30], elL: 125, prL: 80, wrL: [0, 0], hdL: 0.1, nk: [0, 2, 0], hold: 2.0 }),
+    // both hands on the back of the head, elbows out
+    key(10.0, STAND, sym({ sh: [130, 80, -90], el: 125, pr: 80, wr: [0, 0], hd: 0.1 }), { nk: [2, 0, 0], hold: 2.0 }),
+    key(12.8, STAND),
+  ],
 });

@@ -921,8 +921,10 @@ export function applyPose(rig: Rig, v: Float64Array, breath = 0, t = 0) {
     const s = side > 0 ? 'L' : 'R';
     const ch = (c: string) => `${c}${s}` as keyof typeof LAYOUT;
     const elev = at(ch('sh'));
-    // shoulder blades rotate up as the arm rises past shoulder height (natural shoulder rhythm)
-    const rhythm = Math.max(0, Math.min(elev, 180) - 70) * 0.13;
+    // shoulder blades rotate up as the arm rises past shoulder height (natural shoulder rhythm); the
+    // elevation folds into 0–180 first, so arms that circle past overhead (360, −20) still read right
+    const fe = ((elev % 360) + 360) % 360;
+    const rhythm = Math.max(0, (fe > 180 ? 360 - fe : fe) - 70) * 0.13;
     const scE = at(ch('sc')) + rhythm + br * 1.2;
     const scP = at(ch('sc'), 1);
     mulInto(B[`scap${s}` as BoneName].quaternion, q('z', scE * side, qa), q('y', -scP * side, qb));
@@ -932,7 +934,8 @@ export function applyPose(rig: Rig, v: Float64Array, breath = 0, t = 0) {
     q('z', -at(ch('hd')) * 95 * side, B[`fing${s}` as BoneName].quaternion);
     swing(B[`thigh${s}` as BoneName].quaternion, at(ch('hp')), at(ch('hp'), 1), at(ch('hp'), 2), side);
     q('x', at(ch('kn')), B[`shin${s}` as BoneName].quaternion);
-    q('x', -at(ch('an')), B[`foot${s}` as BoneName].quaternion);
+    // ankle pitch, then the foot rolls about its own length (inversion turns the sole in)
+    mulInto(B[`foot${s}` as BoneName].quaternion, q('x', -at(ch('an')), qa), q('z', -at(ch('ev')) * side, qb));
     q('x', -at(ch('to')), B[`toes${s}` as BoneName].quaternion);
   }
   rig.mesh.updateMatrixWorld(true);
@@ -1085,30 +1088,349 @@ export function reachToes(rig: Rig, limb: 'fL' | 'fR', ball: THREE.Vector3, w: n
   return miss;
 }
 
-/** turn a planted hand palm-down or a foot sole-down, fingers/toes along `yawDeg` (0 = +z), blended by w */
-export function flatten(rig: Rig, limb: keyof typeof LIMB_BONES, yawDeg: number, w: number) {
+const vN = new THREE.Vector3();
+const vU = new THREE.Vector3();
+const vX = new THREE.Vector3();
+/**
+ * Turn a planted hand palm-down or a foot sole-down, blended by w.
+ * On the floor (no `face`) the fingers/toes point along `angleDeg` (0 = +z, 90 = +x).
+ * On another surface (`face` = its normal, pointing toward the body: a wall) the palm or sole lies on it and the
+ * fingers/toes point up the surface, turned `angleDeg` about the normal (+ = outward for that side).
+ */
+export function flatten(rig: Rig, limb: keyof typeof LIMB_BONES, angleDeg: number, w: number, face?: THREE.Vector3 | null) {
   if (w <= 0) return;
   const bone = rig.bones[LIMB_BONES[limb][2]];
-  const yaw = yawDeg * D2R;
-  if (limb[0] === 'f') {
-    qDes.setFromAxisAngle(AX.y, yaw);
+  const side = limb === 'hL' || limb === 'fL' ? 1 : -1;
+  const a = angleDeg * D2R;
+  if (!face || face.y > 0.999) {
+    f1.set(Math.sin(a), 0, Math.cos(a));
+    p1.set(0, -1, 0);
   } else {
-    const side = limb === 'hL' ? 1 : -1;
+    vN.copy(face).normalize();
+    p1.copy(vN).negate();
+    // straight up the surface, then turned about its normal
+    vU.set(0, 1, 0).addScaledVector(vN, -vN.y);
+    if (vU.lengthSq() < 1e-6) vU.set(0, 0, 1).addScaledVector(vN, -vN.z);
+    vU.normalize();
+    vX.crossVectors(vN, vU);
+    // + turns toward the limb's own side (the figure's left for left limbs); on side walls, toward the front
+    const out = Math.abs(vX.x) > 0.3 ? Math.sign(vX.x) * side : Math.sign(vX.z) || 1;
+    f1.copy(vU).applyAxisAngle(vN, a * out);
+  }
+  if (limb[0] === 'f') {
+    // rest: toes +z, sole −y
+    f0.set(0, 0, 1);
+    p0.set(0, -1, 0);
+  } else {
     // rest: fingers −y, palm faces the body (−x on the left)
     f0.set(0, -1, 0);
     p0.set(-side, 0, 0);
-    t0.crossVectors(f0, p0);
-    f1.set(Math.sin(yaw), 0, Math.cos(yaw));
-    p1.set(0, -1, 0);
-    t1.crossVectors(f1, p1);
-    mA.makeBasis(f1, p1, t1);
-    mB.makeBasis(f0, p0, t0).transpose();
-    qDes.setFromRotationMatrix(mA.multiply(mB));
   }
+  t0.crossVectors(f0, p0);
+  t1.crossVectors(f1, p1);
+  mA.makeBasis(f1, p1, t1);
+  mB.makeBasis(f0, p0, t0).transpose();
+  qDes.setFromRotationMatrix(mA.multiply(mB));
   (bone.parent as THREE.Object3D).getWorldQuaternion(qp);
   qDes.premultiply(qp.invert());
   bone.quaternion.slerp(qDes, Math.min(w, 1));
   bone.updateMatrixWorld(true);
+}
+
+/** how far a forearm turns from its rest (palm facing the body), degrees: + pronation (palm down/back), − supination */
+export const PRONATION = { min: -90, max: 95 };
+const qT = new THREE.Quaternion();
+const qTi = new THREE.Quaternion();
+const yAxis = new THREE.Vector3(0, 1, 0);
+
+/**
+ * A wrist cannot twist: when a hand has been turned onto a surface, roll the forearm about its own long axis by the
+ * hand's twist (pronation or supination, as far as a forearm goes) and keep only the bend at the wrist. The hand
+ * and the elbow stay where they are. Returns the twist (degrees) left at the wrist past what the forearm can take.
+ */
+export function untwistWrist(rig: Rig, limb: 'hL' | 'hR'): number {
+  const hand = rig.bones[limb === 'hL' ? 'handL' : 'handR'];
+  const fore = rig.bones[limb === 'hL' ? 'foreL' : 'foreR'];
+  const side = limb === 'hL' ? 1 : -1;
+  const h = hand.quaternion;
+  let w = h.w;
+  let y = h.y;
+  if (w < 0) {
+    w = -w;
+    y = -y;
+  }
+  if (w * w + y * y < 1e-8) return 0;
+  const tau = (2 * Math.atan2(y, w)) / D2R;
+  if (Math.abs(tau) < 0.01) return 0;
+  // the forearm's present roll in pronation degrees: its local turn about y is −pr·side
+  const f = fore.quaternion;
+  let fw = f.w;
+  let fy = f.y;
+  if (fw < 0) {
+    fw = -fw;
+    fy = -fy;
+  }
+  const pr = (-(2 * Math.atan2(fy, fw)) / D2R) * side;
+  // moving the turn τ into the forearm changes its pronation by −τ·side; a whole turn either way ends the same, so
+  // take whichever way lands nearer what a forearm can do
+  const lo = Math.min(pr, PRONATION.min);
+  const hi = Math.max(pr, PRONATION.max);
+  const short = (x: number) => Math.max(lo - x, x - hi, 0);
+  let want = pr - tau * side;
+  if (short(want - 360) < short(want)) want -= 360;
+  else if (short(want + 360) < short(want)) want += 360;
+  const got = Math.min(Math.max(want, lo), hi);
+  const move = (pr - got) * side;
+  qT.setFromAxisAngle(yAxis, move * D2R);
+  fore.quaternion.multiply(qT);
+  qTi.copy(qT).invert();
+  hand.quaternion.premultiply(qTi);
+  fore.updateMatrixWorld(true);
+  return ((((tau - move + 180) % 360) + 360) % 360) - 180;
+}
+
+// ---------------------------------------------------------------- contact points and single-joint pins
+
+/** local offsets of the contact points (metres, in the bone's frame) */
+const PT = {
+  /** fingertips of the middle finger (fingers straight) */
+  tips: new THREE.Vector3(0, -0.095, 0),
+  /** underside of the heel */
+  heel: new THREE.Vector3(0, -0.075, -0.05),
+  /** the crown of the head, toward the hairline: where a headstand rests (its place on the floor; the height comes from the head's underside) */
+  crown: new THREE.Vector3(0, 0.2, 0.035),
+};
+/** fingertip world position */
+export function tipPoint(rig: Rig, limb: 'hL' | 'hR', out = new THREE.Vector3()) {
+  return out.copy(PT.tips).applyMatrix4(rig.bones[limb === 'hL' ? 'fingL' : 'fingR'].matrixWorld);
+}
+/** heel world position */
+export function heelPoint(rig: Rig, limb: 'fL' | 'fR', out = new THREE.Vector3()) {
+  return out.copy(PT.heel).applyMatrix4(rig.bones[limb === 'fL' ? 'footL' : 'footR'].matrixWorld);
+}
+/** crown-of-the-head world position */
+export function crownPoint(rig: Rig, out = new THREE.Vector3()) {
+  return out.copy(PT.crown).applyMatrix4(rig.bones.head.matrixWorld);
+}
+/** where the wrist/ankle must go for `point` (a point of the posed hand/foot) to sit at `target` */
+export function effectorFor(rig: Rig, limb: keyof typeof LIMB_BONES, point: THREE.Vector3, target: THREE.Vector3, out: THREE.Vector3) {
+  effector(rig, limb, vA2);
+  return out.copy(target).sub(point).add(vA2);
+}
+
+/**
+ * Single-joint pin: turn the thigh (knee pin) or upper arm (elbow pin) so the knee or elbow joint points at
+ * `target`, blended by w. The limb below follows. Returns the miss (target closer or farther than the bone).
+ */
+export function aimJoint(rig: Rig, limb: 'kL' | 'kR' | 'eL' | 'eR', target: THREE.Vector3, w: number): number {
+  if (w <= 0) return 0;
+  const [uName, mName] = limb[0] === 'k' ? (limb === 'kL' ? ['thighL', 'shinL'] : ['thighR', 'shinR']) : limb === 'eL' ? ['armL', 'foreL'] : ['armR', 'foreR'];
+  const u = rig.bones[uName as BoneName];
+  const m = rig.bones[mName as BoneName];
+  u.getWorldPosition(vS);
+  m.getWorldPosition(vE);
+  const len = vE.distanceTo(vS);
+  qU0.copy(u.quaternion);
+  aim(u, vA.subVectors(vE, vS), vB.subVectors(target, vS));
+  if (w < 1) {
+    u.quaternion.copy(qU0.slerp(u.quaternion, w));
+    u.updateMatrixWorld(true);
+    return 0;
+  }
+  return Math.abs(vB.copy(target).sub(vS).length() - len);
+}
+
+/**
+ * Turn the shin or forearm so the ankle or wrist points at `target` (used when the knee or elbow above it is
+ * pinned), blended by w. Returns the miss.
+ */
+export function aimEnd(rig: Rig, limb: keyof typeof LIMB_BONES, target: THREE.Vector3, w: number): number {
+  if (w <= 0) return 0;
+  const [, mName, eName] = LIMB_BONES[limb];
+  const m = rig.bones[mName];
+  const e = rig.bones[eName];
+  m.getWorldPosition(vE);
+  e.getWorldPosition(vW);
+  const len = vW.distanceTo(vE);
+  qM0.copy(m.quaternion);
+  aim(m, vA.subVectors(vW, vE), vB.subVectors(target, vE));
+  if (w < 1) {
+    m.quaternion.copy(qM0.slerp(m.quaternion, w));
+    m.updateMatrixWorld(true);
+    return 0;
+  }
+  return Math.abs(vB.copy(target).sub(vE).length() - len);
+}
+
+/**
+ * The two toe bends (degrees) that lay the toes level for the foot as it is posed now: bent up under the foot
+ * (standing on the balls of the feet, a push-up: 0 flat to about 90) and curled the other way, onto the tops of
+ * the toes (a planche lean with pointed feet). Null when the foot lies on its side.
+ */
+export function levelToes(rig: Rig, limb: 'fL' | 'fR', face?: THREE.Vector3 | null): [number, number] | null {
+  rig.bones[limb === 'fL' ? 'footL' : 'footR'].getWorldQuaternion(qw);
+  // the foot's toe direction and top against the surface's normal (up, or a wall's `face`): the bend that lays
+  // the toes on it is atan2(−toe·n, top·n)
+  vX.set(0, 0, 1).applyQuaternion(qw);
+  vU.set(0, 1, 0).applyQuaternion(qw);
+  const tn = face ? vX.dot(face) : vX.y;
+  const un = face ? vU.dot(face) : vU.y;
+  if (Math.abs(tn) + Math.abs(un) < 1e-3) return null;
+  let up = Math.atan2(-tn, un) / D2R;
+  if (up <= -90) up += 360;
+  return [up, up - 180];
+}
+
+/** bend the toes at the toe joint (degrees, + = up toward the top of the foot, within what toes can do), blended by w */
+export function bendToes(rig: Rig, limb: 'fL' | 'fR', bend: number, w: number) {
+  if (w <= 0) return;
+  const toes = rig.bones[limb === 'fL' ? 'toesL' : 'toesR'];
+  toes.quaternion.slerp(q('x', -Math.min(Math.max(bend, -50), 110), qDes), Math.min(w, 1));
+  toes.updateMatrixWorld(true);
+}
+
+// ---------------------------------------------------------------- trunk surface (rolls, lying, sitting)
+
+/**
+ * The torso and head surface as a thinned set of the mesh's own vertices (one per 3 cm cell), skinned exactly
+ * like the drawn figure: what touches the floor when the body lies, sits, rolls or stands on its head.
+ */
+interface Skin {
+  n: number;
+  /** points from this index on belong to the head */
+  head: number;
+  p: Float32Array;
+  i: Uint8Array;
+  w: Float32Array;
+  y: Float64Array;
+  m: Float64Array;
+}
+const SKIN = new WeakMap<THREE.SkinnedMesh, Skin>();
+const TRUNK_BONES = new Set(['hips', 'spine', 'chest', 'neck', 'head', 'scapL', 'scapR'].map((b) => BI[b as BoneName]));
+function trunkSkin(rig: Rig): Skin {
+  const have = SKIN.get(rig.mesh);
+  if (have) return have;
+  const g = rig.mesh.geometry;
+  const pos = g.getAttribute('position');
+  const si = g.getAttribute('skinIndex');
+  const sw = g.getAttribute('skinWeight');
+  const cells = new Set<string>();
+  const body: number[] = [];
+  const head: number[] = [];
+  const C = 0.03;
+  for (let v = 0; v < pos.count; v++) {
+    let best = 0;
+    for (let k = 1; k < 4; k++) if (sw.getComponent(v, k) > sw.getComponent(v, best)) best = k;
+    const bone = si.getComponent(v, best);
+    if (!TRUNK_BONES.has(bone)) continue;
+    const isHead = bone === BI.head;
+    const cell = `${isHead ? 'h' : 't'}${Math.round(pos.getX(v) / C)},${Math.round(pos.getY(v) / C)},${Math.round(pos.getZ(v) / C)}`;
+    if (cells.has(cell)) continue;
+    cells.add(cell);
+    (isHead ? head : body).push(v);
+  }
+  const all = [...body, ...head];
+  const n = all.length;
+  const s: Skin = { n, head: body.length, p: new Float32Array(n * 3), i: new Uint8Array(n * 4), w: new Float32Array(n * 4), y: new Float64Array(n), m: new Float64Array(BONES.length * 16) };
+  all.forEach((v, j) => {
+    s.p.set([pos.getX(v), pos.getY(v), pos.getZ(v)], j * 3);
+    for (let k = 0; k < 4; k++) {
+      s.i[j * 4 + k] = si.getComponent(v, k);
+      s.w[j * 4 + k] = sw.getComponent(v, k);
+    }
+  });
+  SKIN.set(rig.mesh, s);
+  return s;
+}
+
+const _sm = new THREE.Matrix4();
+/** skin the trunk points; fills skin.y with heights and, when given, `out` with positions */
+function skinTrunk(rig: Rig, out?: THREE.Vector3[]): Skin {
+  const s = trunkSkin(rig);
+  const inv = rig.mesh.skeleton.boneInverses;
+  const bones = rig.mesh.skeleton.bones;
+  for (let b = 0; b < bones.length; b++) s.m.set(_sm.multiplyMatrices(bones[b].matrixWorld, inv[b]).elements, b * 16);
+  const { p, i, w, m } = s;
+  for (let j = 0; j < s.n; j++) {
+    const px = p[j * 3];
+    const py = p[j * 3 + 1];
+    const pz = p[j * 3 + 2];
+    let x = 0;
+    let y = 0;
+    let z = 0;
+    for (let k = 0; k < 4; k++) {
+      const wt = w[j * 4 + k];
+      if (wt === 0) continue;
+      const o = i[j * 4 + k] * 16;
+      x += wt * (m[o] * px + m[o + 4] * py + m[o + 8] * pz + m[o + 12]);
+      y += wt * (m[o + 1] * px + m[o + 5] * py + m[o + 9] * pz + m[o + 13]);
+      z += wt * (m[o + 2] * px + m[o + 6] * py + m[o + 10] * pz + m[o + 14]);
+    }
+    s.y[j] = y;
+    if (out) (out[j] ??= new THREE.Vector3()).set(x, y, z);
+  }
+  if (out) out.length = s.n;
+  return s;
+}
+
+/** world positions of the trunk and head surface points */
+export function trunkPoints(rig: Rig, out: THREE.Vector3[] = []): THREE.Vector3[] {
+  skinTrunk(rig, out);
+  return out;
+}
+
+/** a soft minimum of heights a..b: the body rolls smoothly from one point to the next instead of rocking on corners */
+function softLow(y: Float64Array, a: number, b: number) {
+  let m = Infinity;
+  for (let j = a; j < b; j++) m = Math.min(m, y[j]);
+  const k = 0.006;
+  let sw = 0;
+  let sy = 0;
+  for (let j = a; j < b; j++) {
+    const e = Math.exp(-(y[j] - m) / k);
+    sw += e;
+    sy += e * y[j];
+  }
+  return sy / sw;
+}
+
+/** height of the underside of the trunk and head (within a few millimetres of the lowest point) */
+export function trunkFloor(rig: Rig): number {
+  const s = skinTrunk(rig);
+  return softLow(s.y, 0, s.n);
+}
+
+/** height of the underside of the head */
+export function headFloor(rig: Rig): number {
+  const s = skinTrunk(rig);
+  return softLow(s.y, s.head, s.n);
+}
+
+// ---------------------------------------------------------------- attach points for props
+
+const ATTACH: Record<string, [BoneName, V3]> = {
+  hL: ['handL', [0, -0.068, 0]],
+  hR: ['handR', [0, -0.068, 0]],
+  fL: ['footL', [0, -0.07, 0.06]],
+  fR: ['footR', [0, -0.07, 0.06]],
+  kL: ['shinL', [0, 0, 0]],
+  kR: ['shinR', [0, 0, 0]],
+  hips: ['hips', [0, -0.05, 0]],
+  chest: ['chest', [0, 0.12, 0.11]],
+  back: ['chest', [0, 0.1, -0.12]],
+  head: ['head', [0, 0.11, 0]],
+};
+const _ap = new THREE.Vector3();
+/** world position of an attach point (see Attach in types.ts) */
+export function attachPoint(rig: Rig, name: string, out = new THREE.Vector3()): THREE.Vector3 {
+  if (name === 'hands' || name === 'feet') {
+    const [a, b] = name === 'hands' ? ['hL', 'hR'] : ['fL', 'fR'];
+    attachPoint(rig, a, out);
+    attachPoint(rig, b, _ap);
+    return out.add(_ap).multiplyScalar(0.5);
+  }
+  const [bone, off] = ATTACH[name] ?? ATTACH.hips;
+  return out.set(...off).applyMatrix4(rig.bones[bone].matrixWorld);
 }
 
 /** a few surface points (world) for framing, ground checks and diagnostics */

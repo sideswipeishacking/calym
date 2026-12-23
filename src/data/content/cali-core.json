@@ -725,7 +725,7 @@
       { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "The base shape of the whole movement.", "pose": "hollow" },
       { "name": "Ab-wheel rollout from the knees", "dose": "3x8", "muscles": ["abs", "lats", "deep-core"], "why": "Anti-extension strength with the arms overhead.", "pose": "ab-wheel" },
       { "name": "Hanging leg raises", "dose": "3x8", "muscles": ["abs", "hip-flexors", "forearms"], "why": "Teaches controlling the pelvis while the legs move, without the lower back arching.", "pose": "hanging-leg-raise" },
-      { "name": "Straight-arm band pulldown", "dose": "3x12", "muscles": ["lats", "triceps"], "why": "Lat strength to pin you to the anchor.", "pose": "prone-ytw-raise" },
+      { "name": "Straight-arm band pulldown", "dose": "3x12", "muscles": ["lats", "triceps"], "why": "Lat strength to pin you to the anchor.", "pose": "straight-arm-band-pulldown" },
       { "name": "Glute bridge hold", "dose": "3x30 s", "muscles": ["glutes", "hamstrings"], "why": "Glutes that keep the hips straight under load.", "pose": "glute-bridge" }
     ],
     "cues": [

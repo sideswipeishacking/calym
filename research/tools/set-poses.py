@@ -47,10 +47,25 @@ def skill_span(text, sid):
     return m.start(), end
 
 
-def set_step(text, step_id, motion):
-    m = re.search(r'^(\s*)"id": ' + re.escape(json.dumps(step_id)) + r',\n', text, re.M)
+def set_step_line(text, step_id, motion):
+    """a step written on one line: { "id": "...", ..., "pose": "..." }"""
+    m = re.search(r'^[ \t]*\{ ?"id": ' + re.escape(json.dumps(step_id)) + r',[^\r\n]*', text, re.M)
     if not m:
         raise SystemExit(f'step {step_id} not found')
+    line = m.group(0)
+    if '"pose": ' in line:
+        line = re.sub(r'"pose": "[^"]*"', lambda x: '"pose": ' + json.dumps(motion), line, count=1)
+    else:
+        line, k = re.subn(r' ?\}(,?)$', lambda x: ', "pose": ' + json.dumps(motion) + ' }' + x.group(1), line)
+        if not k:
+            raise SystemExit(f'step {step_id}: one-line step does not end in }}; edit by hand')
+    return text[:m.start()] + line + text[m.end():]
+
+
+def set_step(text, step_id, motion):
+    m = re.search(r'^(\s*)"id": ' + re.escape(json.dumps(step_id)) + r',\r?\n', text, re.M)
+    if not m:
+        return set_step_line(text, step_id, motion)
     indent = m.group(1)
     close = re.compile(r'^' + indent[:-2] + r'\}', re.M).search(text, m.end())
     body = text[m.end():close.start()]

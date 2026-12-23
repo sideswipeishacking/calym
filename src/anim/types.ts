@@ -57,6 +57,9 @@ export interface Pose {
   /** toes: + = bent up, as when standing on the balls of the feet */
   toL?: number;
   toR?: number;
+  /** foot roll: + = inversion (the sole turns in, weight on the outer edge), − = eversion (onto the inner edge) */
+  evL?: number;
+  evR?: number;
 }
 
 export interface Key extends Pose {
@@ -76,31 +79,74 @@ export interface Key extends Pose {
   breathe?: boolean;
 }
 
-export type Limb = 'hL' | 'hR' | 'fL' | 'fR';
+/**
+ * What a contact holds in place:
+ * - hands and feet (hL, hR, fL, fR): two-bone IK through the arm or leg;
+ * - knees (kL, kR) and elbows (eL, eR): the thigh or upper arm turns so the joint stays put (kneeling,
+ *   forearm stands); a hand or foot pinned at the same time then turns the shin or forearm onto its own pin;
+ * - head: the crown of the head stays put and the whole body moves with it (headstands, headsprings);
+ * - trunk: the back, belly, side or seat rests on the floor; only the height is held (rolls, lying, sitting).
+ */
+export type Limb = 'hL' | 'hR' | 'fL' | 'fR' | 'kL' | 'kR' | 'eL' | 'eR' | 'head' | 'trunk';
 
-/** A hand or foot pinned in place (two-bone IK) while the rest of the body moves. */
+/** A body point that a prop can hang from or follow: hands (palm centre), feet (mid-sole), knees, hips, chest, upper back, head, or the midpoint of both hands/feet. */
+export type Attach = 'hL' | 'hR' | 'fL' | 'fR' | 'kL' | 'kR' | 'hips' | 'chest' | 'back' | 'head' | 'hands' | 'feet';
+
+/** A body part pinned in place while the rest of the body moves (see Limb for what each kind does). */
 export interface Contact {
   limb: Limb | Limb[];
   /** seconds; the pin blends in over a short moment before `from` and out after `to` */
   from: number;
   to: number;
-  /** wrist or ankle position; leave out to pin the limb where it is at `from` */
+  /**
+   * pin position: the wrist, ankle, knee joint or elbow joint (or the ball of the foot, fingertips or heel with
+   * `on`). For the head: the crown's place on the floor in x and z, and the height of the head's underside in y.
+   * For the trunk only the height counts: the lowest point of the back, belly, side or seat. Leave out to pin the
+   * part where the pose puts it at `from`.
+   */
   at?: V3;
-  /** snap the pin height: 'floor' = hand flat / foot flat on the floor, or a wrist/ankle height in metres */
-  y?: 'floor' | number;
-  /** keep the palm or sole flat on the floor */
+  /**
+   * a moving pin: [time, position] waypoints (sliding hands and feet, an ab wheel rolling out, split slides).
+   * The pin follows a smooth path through them, resting at each end; before the first waypoint it sits at the
+   * first, after the last at the last. Overrides `at`.
+   */
+  moves?: [number, V3][];
+  /**
+   * snap the pin height: 'floor' = resting on the floor (hand, foot, knee, elbow, head or trunk), 'surface' = on
+   * whatever prop is under it (mat, box, bench, wedge, bosu) or else the floor, or a height in metres
+   */
+  y?: 'floor' | 'surface' | number;
+  /** keep the palm or sole flat on the surface (default on for hands and feet with y: 'floor' or 'surface') */
   flat?: boolean;
   /**
    * for flat hands/feet: extra turn of the fingers/toes in degrees, + = outward (left limb turns left).
-   * By default fingers point toward the head (push-up) or the chest side (handstand), toes the way the knee points.
+   * By default the direction is set when the hand or foot is planted and then stays put: fingers toward the head
+   * in a push-up, toward the feet lying face up (bridge, crab), forward sitting upright, toward the back side
+   * upside down (handstand); toes the way the knee points.
    */
   turn?: number;
+  /** for flat hands/feet: the fingers'/toes' direction in degrees, 0 = +z, 90 = +x (overrides the default and `turn`) */
+  yaw?: number;
+  /** for flat hands/feet: keep turning with the body while planted (pivoting on a foot) instead of staying put */
+  pivot?: boolean;
   /**
-   * feet only: 'toes' pins the ball of the foot instead of the ankle, so the heel can rise
-   * (push-off before a jump, calf raise, back foot of a lunge). With y: 'floor' the ball sits on the floor.
+   * the surface's normal, pointing out of it toward the body: [0, 1, 0] floor (default), [0, 0, -1] a wall in
+   * front of the figure, [0, 0, 1] a wall behind it, [-1, 0, 0] a wall on its left. With `flat`, the palm or sole
+   * lies on that surface, fingers or toes pointing up the wall (rotate them with `turn`).
    */
-  on?: 'toes';
+  face?: V3;
+  /**
+   * 'toes' (feet): pin the ball of the foot instead of the ankle, so the heel can rise (push-off, calf raise,
+   * back foot of a lunge); the toes bend flat onto the floor by themselves.
+   * 'heel' (feet): pin the heel, toes free (heel taps, heels on the floor with the toes pulled up).
+   * 'fingers' (hands): pin the fingertips with the palm lifted (fingertip push-ups and handstands).
+   * With y: 'floor' the point sits on the floor.
+   */
+  on?: 'toes' | 'heel' | 'fingers';
 }
+
+/** a fixed point, or a body point the prop end follows */
+export type Anchor = V3 | Attach;
 
 export type PropSpec =
   /** horizontal bar along x at height h */
@@ -110,13 +156,37 @@ export type PropSpec =
   | { kind: 'parallettes'; z?: number; gap?: number; h?: number }
   /** two parallel bars along z at ±gap/2, height h */
   | { kind: 'dipbars'; h: number; gap?: number; z?: number }
-  /** wall facing the figure, at z (negative = behind the figure) */
-  | { kind: 'wall'; z: number }
+  /** a wall: give z for one across the figure's path (negative = behind it), or x for one beside it (positive = on its left) */
+  | { kind: 'wall'; z?: number; x?: number }
   | { kind: 'mat'; x?: number; z?: number; w?: number; d?: number; h?: number }
+  /** incline (wedge) mat: h high at the back edge (−z side), sloping down to the floor at the front edge */
+  | { kind: 'wedge'; x?: number; z?: number; w?: number; d?: number; h?: number }
   | { kind: 'trampoline'; z?: number; x?: number }
   | { kind: 'box'; x?: number; z?: number; w?: number; d?: number; h?: number }
+  /** padded bench on legs, long along z (or x with along: 'x'); default h 0.45, w 0.3, d 1.2 */
+  | { kind: 'bench'; x?: number; z?: number; w?: number; d?: number; h?: number; along?: 'x' | 'z' }
+  /** half ball trainer: dome up (default) or flat side up with `flip` */
+  | { kind: 'bosu'; x?: number; z?: number; flip?: boolean }
+  /** rice bucket for grip work */
+  | { kind: 'bucket'; x?: number; z?: number }
   | { kind: 'pole'; x?: number; z?: number }
-  | { kind: 'band'; from: V3; to: V3 };
+  /** a glowing line on the floor, along x (default) or z */
+  | { kind: 'line'; x?: number; z?: number; along?: 'x' | 'z'; len?: number }
+  /** resistance band between two anchors; it stretches when an end follows the body. `loop` draws a doubled loop */
+  | { kind: 'band'; from: Anchor; to: Anchor; loop?: boolean }
+  /** towel or sheet between two anchors (towel hangs, door rows) */
+  | { kind: 'towel'; from: Anchor; to: Anchor }
+  /** weight that moves with the body: a dipping-belt plate hanging from the hips, a backpack, a dumbbell in a hand, an ankle weight */
+  | { kind: 'weight'; type: 'belt' | 'backpack' | 'dumbbell' | 'ankle'; on?: Attach }
+  /** stick or pipe held in both hands (wrist roller, dowel); `rope` hangs a cord with a small weight from its middle */
+  | { kind: 'stick'; w?: number; rope?: number }
+  /** ab wheel rolling under both hands */
+  | { kind: 'wheel' }
+  /**
+   * medicine ball: sits at `at`, or follows `on` (held), or flies through `moves` [time, position] waypoints (a
+   * throw). With both `on` and `moves` it stays with `on` until the first waypoint's time, then flies.
+   */
+  | { kind: 'ball'; at?: V3; on?: Attach; moves?: [number, V3][]; r?: number };
 
 export interface Motion {
   id: string;

@@ -62,7 +62,7 @@ const threadBody = (f: number): Pose => {
     rot: [0, s, 0, 0],
     sp: [l(4, 18), 0, l(6, 16)],
     ch: [l(6, 20), 0, l(14, 40)],
-    nk: [l(6, 10), 0, l(10, 34)],
+    nk: [l(6, 3), l(0, 8), l(10, 34)],
     hpL: [s, 0, 0],
     hpR: [s, 0, 0],
     shL: [l(86, 117), l(0, -38), l(14, 20)],
@@ -76,8 +76,8 @@ const THREAD_LIFT: Pose = pose(threadBody(0), { shR: [50.8, -10, -20], elR: 116,
 const THREAD_MID: Pose = pose(threadBody(0.4), { shR: [80.7, -40, 12], elR: 100.5, prR: -2, wrR: [-24, 0], hdR: 0.3 });
 const THREAD_REACH: Pose = pose(threadBody(0.6), { shR: [72.1, -40, 15.5], elR: 83, prR: 30, wrR: [-20, -5], hdR: 0.3 });
 const THREAD_NEAR: Pose = pose(threadBody(0.8), { shR: [106.9, -30, -46], elR: 11.5, prR: 0, wrR: [10, -10], hdR: 0.28 });
-const THREAD: Pose = pose(threadBody(1), { shR: [111, -19, -47], elR: 6, prR: 13, wrR: [16, -16], hdR: 0.25 });
-const THREAD_DEEP: Pose = pose(THREAD, { sp: [19, 0, 18], ch: [21, 0, 43], nk: [10, 0, 36], elL: 76 });
+const THREAD: Pose = pose(threadBody(1), { shR: [111, -19, -47], elR: 6, prR: -90, wrR: [30, 0], hdR: 0.25 });
+const THREAD_DEEP: Pose = pose(THREAD, { sp: [19, 0, 18], ch: [21, 0, 43], nk: [2, 12, 36], elL: 76 });
 
 // child's pose: from a long all-fours (hands a hand's length ahead), sit the hips back toward the heels
 const HANDS_FWD = 0.19;
@@ -98,7 +98,7 @@ const LONG_QUAD: Pose = pose(QUAD, kneelBack(6, 84.2), sym({ sh: [105, 0, 10] })
 const CHILD_MID: Pose = pose(QUAD, kneelBack(30, 77), sym({ sh: [128, 0, 10], sc: [8, 6] }), { sp: [12, 0, 0], ch: [8, 0, 0], nk: [8, 0, 0] });
 /** thighs pivot 56 degrees back on the knees, chest down on the thighs, arms long overhead, forehead down */
 const CHILD: Pose = pose(QUAD, kneelBack(56, 75), sym({ sh: [160, 0, 10], sc: [16, 6] }), { sp: [24, 0, 0], ch: [16, 0, 0], nk: [18, 0, 0] });
-const CHILD_DEEP: Pose = pose(CHILD, kneelBack(59, 75), sym({ sh: [166, 0, 10], sc: [18, 6] }), { sp: [26, 0, 0], ch: [17, 0, 0], nk: [10, 0, 0] });
+const CHILD_DEEP: Pose = pose(CHILD, kneelBack(59, 75), sym({ sh: [166, 0, 10], sc: [18, 6] }), { sp: [24, 0, 0], ch: [16, 0, 0], nk: [10, 0, 0] });
 
 // kneeling wrist stretches: the shoulders ease back behind the hands, thighs pivot back on the knees
 /** palms flat, fingers turned back toward the knees: forearms supinated, elbow creases forward */
@@ -110,7 +110,8 @@ const quadBack = (back: number, s = 80): Pose => {
   const arm = (Math.asin(back / 0.54) * 180) / Math.PI;
   const thigh = (Math.asin(back / 0.43) * 180) / Math.PI;
   const drop = 0.43 * (1 - Math.cos(rad(thigh)));
-  return pose(sym({ sh: [s + arm, 0, 0], hp: [s + thigh, 0, 0] }), { pos: quadPelvis(s, -back, -drop), rot: [0, s, 0, 0] });
+  // the knee bends by as much as the thigh tips back, so the shin and the top of the foot stay flat on the floor
+  return pose(sym({ sh: [s + arm, 0, 0], hp: [s + thigh, 0, 0], kn: 90 + thigh }), { pos: quadPelvis(s, -back, -drop), rot: [0, s, 0, 0] });
 };
 const FLEX_START: Pose = pose(QUAD, FLEXOR_ARMS, quadBack(0.02));
 const FLEX_LEAN: Pose = pose(QUAD, FLEXOR_ARMS, quadBack(0.09), { nk: [-4, 0, 0] });
@@ -285,12 +286,26 @@ const SQC_RAISE: Pose = pose(SQC_STAND, sym({ an: -38, to: 36, kn: 12 }), { pos:
  * side-on to a wall on the right: the straight right arm reaches back at shoulder height, palm flat on the wall,
  * fingers up; then the chest turns slowly away from the wall
  */
-const CHEST_HAND: V3 = [-0.172, 1.43, 0.698];
+const CHEST_HAND: V3 = [-0.172, 1.43, 0.695];
 const CHEST_WALL = 0.725;
 const CHEST_BASE: Pose = pose(TALL, { rot: [90, 0, 0, 0] });
 const CHEST_ARM: Pose = pose(CHEST_BASE, { shR: [87.6, 105.8, 0], elR: 12, prR: 0, wrR: [86, 0], hdR: 0.05, scR: [0, -6], shL: [12, 40, 0], elL: 30, hdL: 0.3 });
 const CHEST_TURN: Pose = pose(CHEST_ARM, { sp: [0, 0, 5], ch: [0, 0, 9], nk: [0, 0, 8], scR: [0, -10], shR: [89.3, 119.5, 0], elR: 13.4 });
 const CHEST_DEEP: Pose = pose(CHEST_TURN, { sp: [0, 0, 7], ch: [0, 0, 13], nk: [0, 0, 11], shR: [88.3, 124.4, 0], elR: 6.5 });
+
+// ---------------------------------------------------------------- prone Y raise
+/** face down on a mat, legs long, tops of the feet down, forehead just off the mat */
+const PRONE: Pose = pose(sym({ hp: [6, 0, 0], kn: 0, an: -65, to: -40, el: 2, hd: 0.25, sc: [0, 0] }), {
+  pos: [0, 0.12, 0],
+  rot: [0, 90, 0, 0],
+  sp: [0, 0, 0],
+  ch: [0, 0, 0],
+  nk: [-6, 0, 0],
+});
+/** arms long overhead in a Y on the mat, thumbs up */
+const PRONE_Y: Pose = pose(PRONE, sym({ sh: [146, 82, 0], pr: -40 }));
+/** shoulder blades down and back lift the straight arms off the mat; chest and forehead stay down */
+const PRONE_Y_UP: Pose = pose(PRONE, sym({ sh: [146, 86.5, 0], sc: [-4, -10], pr: -50 }), { ch: [-4, 0, 0] });
 
 // ---------------------------------------------------------------- scap push-ups
 /** high plank, arms locked, hands under the shoulders, on the balls of the feet */
@@ -311,8 +326,11 @@ const HANDS_QUAD = [
   { limb: 'hR' as const, at: [-0.2, 0.03, 0] as V3, flat: true, turn: 6 },
 ];
 
-/** hands flat and both feet pinned for a whole all-fours clip */
-const quadContacts = (to: number) => [...HANDS_QUAD.map((h) => ({ ...h, from: 0, to })), { limb: ['fL', 'fR'] as ('fL' | 'fR')[], from: 0, to }];
+/** both knees planted on the floor where the pose puts them, for a whole kneeling clip */
+const kneesDown = (to: number): Contact => ({ limb: ['kL', 'kR'], from: 0, to, y: 'floor' });
+
+/** hands flat, knees planted and both feet pinned for a whole all-fours clip */
+const quadContacts = (to: number): Contact[] => [...HANDS_QUAD.map((h) => ({ ...h, from: 0, to })), kneesDown(to), { limb: ['fL', 'fR'], from: 0, to }];
 
 /** warm-up moves and stretches */
 export const MOBILITY: Motion[] = [
@@ -368,6 +386,7 @@ export const MOBILITY: Motion[] = [
       { ...HANDS_QUAD[1], from: 0, to: 0.45 },
       { limb: 'hR', from: 2.3, to: 4.65, y: 0.035 },
       { ...HANDS_QUAD[1], from: 6.3, to: 6.4 },
+      kneesDown(6.4),
       { limb: ['fL', 'fR'], from: 0, to: 6.4 },
     ],
   },
@@ -391,6 +410,7 @@ export const MOBILITY: Motion[] = [
     contacts: [
       { limb: 'hL', from: 0, to: 6.2, at: [0.21, 0.03, HANDS_FWD], flat: true, turn: 6 },
       { limb: 'hR', from: 0, to: 6.2, at: [-0.21, 0.03, HANDS_FWD], flat: true, turn: 6 },
+      kneesDown(6.2),
       { limb: ['fL', 'fR'], from: 0, to: 6.2 },
     ],
   },
@@ -407,6 +427,7 @@ export const MOBILITY: Motion[] = [
     contacts: [
       { limb: 'hL', from: 0, to: 5.2, at: [0.2, 0.03, 0], flat: true, turn: 165 },
       { limb: 'hR', from: 0, to: 5.2, at: [-0.2, 0.03, 0], flat: true, turn: 165 },
+      kneesDown(5.2),
       { limb: ['fL', 'fR'], from: 0, to: 5.2 },
     ],
   },
@@ -423,6 +444,7 @@ export const MOBILITY: Motion[] = [
     contacts: [
       { limb: 'hL', from: 0, to: 5.2, at: [0.19, 0.032, 0] },
       { limb: 'hR', from: 0, to: 5.2, at: [-0.19, 0.032, 0] },
+      kneesDown(5.2),
       { limb: ['fL', 'fR'], from: 0, to: 5.2 },
     ],
   },
@@ -628,6 +650,19 @@ export const MOBILITY: Motion[] = [
     ],
   },
   {
+    // face down, arms in a Y: lift the thumbs off the mat with the shoulder blades, hold, lower
+    id: 'prone-y-raise',
+    name: 'Prone Y raise',
+    view: 30,
+    tilt: 30,
+    loop: 'cycle',
+    speed: 0.7,
+    still: 1,
+    props: [{ kind: 'mat', z: 0, w: 1.0, d: 2.5, h: 0.01 }],
+    keys: [key(0, PRONE_Y, { hold: 0.4 }), key(1.2, PRONE_Y_UP, { hold: 1.2 }), key(3.6, PRONE_Y)],
+    contacts: [{ limb: 'trunk', from: 0, to: 3.6, y: 'surface' }],
+  },
+  {
     // right palm on the wall behind the shoulder, arm long; the chest turns away until the front of the shoulder opens
     id: 'chest-wall-stretch',
     name: 'Wall chest stretch',
@@ -643,6 +678,6 @@ export const MOBILITY: Motion[] = [
       key(3.6, CHEST_DEEP, { hold: 0.7 }),
       key(5.6, CHEST_ARM),
     ],
-    contacts: [feetFlat(5.6), { limb: 'hR', from: 0, to: 5.6, at: CHEST_HAND }],
+    contacts: [feetFlat(5.6), { limb: 'hR', from: 0, to: 5.6, at: CHEST_HAND, flat: true, face: [0, 0, -1] }],
   },
 ];

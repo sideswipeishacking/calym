@@ -136,7 +136,7 @@
         "name": "Alternating push-up",
         "how": "Start in a full push-up and lower slowly to the floor as one plank. Drop your knees at the bottom, press up from the knees, then straighten the legs at the top for the next rep.",
         "benchmark": { "kind": "reps", "target": 8, "sets": 3, "from": "calym" },
-        "pose": "negative-pushup"
+        "pose": "negative-knee-pushup"
       },
       {
         "id": "pushup/2",
@@ -364,7 +364,7 @@
     ],
     "conditioning": [
       { "name": "Bodyweight triceps extension on a table or low bar", "dose": "3 x 8-10", "muscles": ["triceps"], "why": "Isolates the triceps the dip relies on; keep the hips up and the elbows high.", "pose": "triceps-extension" },
-      { "name": "Close-grip incline push-up", "dose": "3 x 10", "muscles": ["triceps", "pecs"], "why": "More triceps pressing in a shoulder-friendly position.", "pose": "incline-pushup" },
+      { "name": "Close-grip incline push-up", "dose": "3 x 10", "muscles": ["triceps", "pecs"], "why": "More triceps pressing in a shoulder-friendly position.", "pose": "close-grip-incline-pushup" },
       { "name": "Straight-arm support hold between two chairs", "dose": "3 x 20 s", "muscles": ["triceps", "lower-traps", "serratus"], "why": "Prepares you for the top position of a bar dip.", "pose": "support-hold" },
       { "name": "Plank hold", "dose": "3 x 30 s", "muscles": ["abs", "deep-core"], "why": "Keeps the trunk strong for the harder pushing skills.", "pose": "plank" },
       { "name": "Weighted bench dip", "dose": "3 x 8-12 with a weight plate or loaded backpack on your lap", "muscles": ["triceps", "front-delts", "pecs"], "why": "Once feet-elevated dips are easy, a little load keeps the triceps progressing.", "pose": "bench-dip" }
@@ -538,7 +538,7 @@
         "name": "Assisted dip",
         "how": "Do full dips with a resistance band looped under your knees, or with your feet lightly on the floor, a box or a chair. Use only as much help as you need to keep each rep slow and full: first both feet, then one foot, then none.",
         "benchmark": { "kind": "reps", "target": 8, "sets": 3, "from": "creator", "note": "working range is 3-5 sets of 8-12, close to failure" },
-        "pose": "dip"
+        "pose": "band-dip"
       },
       {
         "id": "dip/4",
@@ -614,7 +614,7 @@
       { "name": "Bench dip", "dose": "3 x 12-15", "muscles": ["triceps", "front-delts"], "why": "Builds the same elbow-back pattern with less load.", "pose": "bench-dip" },
       { "name": "Support shrug", "dose": "3x10", "muscles": ["lower-traps", "serratus", "pecs"], "why": "Shoulder control at the top of the dip.", "pose": "support-shrug" },
       { "name": "Diamond push-up", "dose": "3 x 8-10", "muscles": ["triceps", "pecs"], "why": "Extra triceps pressing on the floor.", "pose": "diamond-pushup" },
-      { "name": "Weighted dip (once 10 clean reps are easy)", "dose": "3 x 3-5, start with +2.5 kg", "muscles": ["triceps", "pecs", "front-delts"], "why": "Builds the base for muscle-ups, planche and handstand push-ups; a strong long-term marker is several strict reps with about half your bodyweight added.", "pose": "dip" }
+      { "name": "Weighted dip (once 10 clean reps are easy)", "dose": "3 x 3-5, start with +2.5 kg", "muscles": ["triceps", "pecs", "front-delts"], "why": "Builds the base for muscle-ups, planche and handstand push-ups; a strong long-term marker is several strict reps with about half your bodyweight added.", "pose": "weighted-dip" }
     ],
     "cues": [
       "Push the bars away; shoulders far from your ears.",
@@ -962,7 +962,7 @@
       }
     ],
     "conditioning": [
-      { "name": "Slide push-up", "dose": "3 x 10, 90 s rest, every other day", "muscles": ["pecs", "triceps", "front-delts"], "why": "Slide one hand out and back, shifting load onto the other arm; knees down or a slider are fine.", "pose": "archer-pushup" },
+      { "name": "Slide push-up", "dose": "3 x 10, 90 s rest, every other day", "muscles": ["pecs", "triceps", "front-delts"], "why": "Slide one hand out and back, shifting load onto the other arm; knees down or a slider are fine.", "pose": "slide-pushup" },
       { "name": "Diamond push-up", "dose": "3 x 10", "muscles": ["triceps", "pecs"], "why": "Hands near the centre, like the one-arm hand position.", "pose": "diamond-pushup" },
       { "name": "Deep push-up on parallettes", "dose": "3 x 6-8", "muscles": ["pecs", "front-delts", "triceps"], "why": "Strength at the very bottom of the rep.", "pose": "deep-pushup" },
       { "name": "Staggered-hand push-up", "dose": "8 per side", "muscles": ["pecs", "triceps"], "why": "Uneven loading that bridges two arms and one.", "pose": "staggered-pushup" },
@@ -1013,7 +1013,7 @@
         "name": "360 turn-through",
         "how": "At the top of a push-up, lift one hand and the same-side leg, swing that leg over your body and place the turning hand down, then bring the other hand over to finish a full turn back to the push-up position. Go slowly and learn the path in both directions.",
         "benchmark": { "kind": "clean", "target": 3, "sets": 1, "perSide": true, "from": "calym", "note": "each direction" },
-        "pose": "plank-shoulder-taps"
+        "pose": "pushup-turn-through"
       },
       {
         "id": "superman-pushup/2",

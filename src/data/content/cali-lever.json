@@ -99,7 +99,7 @@
       }
     ],
     "conditioning": [
-      { "name": "Bench shoulder stretch", "dose": "3x30 s", "muscles": ["front-delts", "pecs", "biceps"], "why": "Opens the shoulder range the German hang needs.", "pose": "child-pose" },
+      { "name": "Bench shoulder stretch", "dose": "3x30 s", "muscles": ["front-delts", "pecs", "biceps"], "why": "Opens the shoulder range the German hang needs.", "pose": "bench-shoulder-stretch" },
       { "name": "Hanging knee raise", "dose": "3x10", "muscles": ["abs", "hip-flexors", "lats"], "why": "Gets the hips over the head to start the roll.", "pose": "hanging-knee-raise" },
       { "name": "Scapular pull-up", "dose": "3x10", "muscles": ["lats", "lower-traps"], "why": "Active, stable shoulders in the hang.", "pose": "scapular-pullup" },
       { "name": "Pull-up", "dose": "3 sets, build to 10 in one set", "muscles": ["lats", "biceps"], "why": "A base of 10 pull-ups is suggested before the back lever ladder.", "pose": "pullup" },
@@ -349,7 +349,7 @@
       { "name": "Arch hold", "dose": "3x20 s", "muscles": ["lower-back", "glutes"], "why": "Holds the hips in line.", "pose": "arch-hold" },
       { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "Keeps the line from arching.", "pose": "hollow" },
       { "name": "Advanced tuck back lever", "dose": "3x10 s", "muscles": ["lats", "lower-back", "biceps"], "why": "Keeps the stage below strong.", "pose": "adv-tuck-back-lever" },
-      { "name": "Band row, band under the feet", "dose": "3x12, elbows close", "muscles": ["rhomboids", "rear-delts", "lats"], "why": "General back strength.", "pose": "bent-over-row" },
+      { "name": "Band row, band under the feet", "dose": "3x12, elbows close", "muscles": ["rhomboids", "rear-delts", "lats"], "why": "General back strength.", "pose": "band-row" },
       { "name": "Chin-up", "dose": "3x8", "muscles": ["lats", "biceps"], "why": "Strong biceps and lats support the straight-arm work.", "pose": "chinup" }
     ],
     "cues": [
@@ -487,7 +487,7 @@
     ],
     "conditioning": [
       { "name": "Tucked hang hold", "dose": "3x15 s", "muscles": ["abs", "hip-flexors", "lats", "forearms"], "why": "Knees up at about 45 degrees with the shoulders set; the core and grip base you pull into the tuck lever from.", "pose": "tucked-hang" },
-      { "name": "Band row", "dose": "3x12-15", "muscles": ["rhomboids", "rear-delts", "lats"], "why": "Hinge and pull the elbows to the hips.", "pose": "bent-over-row" },
+      { "name": "Band row", "dose": "3x12-15", "muscles": ["rhomboids", "rear-delts", "lats"], "why": "Hinge and pull the elbows to the hips.", "pose": "band-row" },
       { "name": "Australian row", "dose": "3x10", "muscles": ["lats", "rhomboids", "biceps"], "why": "Back strength for the level line.", "pose": "australian-row" },
       { "name": "Scapular pull-up", "dose": "3x10", "muscles": ["lats", "lower-traps"], "why": "Shoulders down and stable.", "pose": "scapular-pullup" },
       { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "Keeps ribs down in the hold.", "pose": "hollow" },
@@ -612,7 +612,7 @@
       { "name": "Tuck front lever raise", "dose": "3x5", "muscles": ["lats", "abs", "rear-delts"], "why": "Strength through the whole range.", "pose": "tuck-front-lever-raise" },
       { "name": "Advanced tuck negative", "dose": "3x3, 5 s each", "muscles": ["lats", "biceps"], "why": "Slow lowering builds the hold.", "pose": "adv-tuck-front-lever-negative" },
       { "name": "Australian row", "dose": "3x10", "muscles": ["rhomboids", "lats", "rear-delts"], "why": "Back strength for the level line.", "pose": "australian-row" },
-      { "name": "Band row", "dose": "3x12-15", "muscles": ["rhomboids", "rear-delts"], "why": "Upper-back endurance.", "pose": "bent-over-row" },
+      { "name": "Band row", "dose": "3x12-15", "muscles": ["rhomboids", "rear-delts"], "why": "Upper-back endurance.", "pose": "band-row" },
       { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "Ribs down and a stiff trunk.", "pose": "hollow" }
     ],
     "cues": [
@@ -733,7 +733,7 @@
       { "name": "Australian row", "dose": "3x10", "muscles": ["lats", "rhomboids", "rear-delts"], "why": "Back strength to hold the line.", "pose": "australian-row" },
       { "name": "Pancake stretch", "dose": "3x45 s", "muscles": ["adductors", "hamstrings"], "why": "A wider straddle means a shorter lever.", "pose": "pancake" },
       { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "Stops the arch.", "pose": "hollow" },
-      { "name": "Band row", "dose": "3x12-15", "muscles": ["rhomboids", "rear-delts"], "why": "Upper-back endurance.", "pose": "bent-over-row" }
+      { "name": "Band row", "dose": "3x12-15", "muscles": ["rhomboids", "rear-delts"], "why": "Upper-back endurance.", "pose": "band-row" }
     ],
     "cues": [
       "Judge the hips, not the legs",
@@ -859,7 +859,7 @@
       { "name": "Front lever raise", "dose": "3x3, partial range is fine, no kipping", "muscles": ["lats", "abs", "rear-delts"], "why": "Turns a hold into strength you own.", "pose": "front-lever-raise" },
       { "name": "Front lever negative", "dose": "3x3, 5 s or slower", "muscles": ["lats", "biceps"], "why": "Slow lowering is the cheapest strength.", "pose": "front-lever-negative" },
       { "name": "Australian row", "dose": "3x10", "muscles": ["lats", "rhomboids", "rear-delts"], "why": "Back strength to hold the line.", "pose": "australian-row" },
-      { "name": "Weighted pull-up", "dose": "3x3-5, add load in small steps", "muscles": ["lats", "biceps"], "why": "A pull-up with about half your bodyweight added is a solid base, though it carries over only partly.", "pose": "pullup" },
+      { "name": "Weighted pull-up", "dose": "3x3-5, add load in small steps", "muscles": ["lats", "biceps"], "why": "A pull-up with about half your bodyweight added is a solid base, though it carries over only partly.", "pose": "weighted-pullup" },
       { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "Keeps the line from arching.", "pose": "hollow" },
       { "name": "Scapular pull-up", "dose": "3x10", "muscles": ["lats", "lower-traps"], "why": "Shoulders down in the hold.", "pose": "scapular-pullup" }
     ],

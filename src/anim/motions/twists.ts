@@ -4,7 +4,7 @@
  */
 import { key, mirror, pose, STAND, sym } from '../kit.ts';
 import type { Contact, Key, Motion, Pose, V3 } from '../types';
-import { ABSORB, BALL, CATCH, DIP, DRIVE, LIFT, PUSH, TOUCH, feetFlat, feetToes, hurdle, hurdleContacts, blockContacts, BLOCK_Z } from './flips.ts';
+import { ABSORB, BALL, CATCH, DIP, DRIVE, LIFT, PUSH, TOUCH, feetFlat, feetToes, hurdle, hurdleContacts, blockContacts, BLOCK_Z, RO_CONTACTS, RO_KEYS, STAND_STEP } from './flips.ts';
 
 /** rotate a point about the vertical axis through the origin (heading + turns left) */
 const turnPt = (p: V3, deg: number): V3 => {
@@ -339,3 +339,212 @@ export const TWISTS: Motion[] = [
   },
 ];
 
+
+// ---------------------------------------------------------------- twisting tricks
+/** the aerial with a full twist added in the inverted middle of the flight: `D` more seconds in the air */
+function aTwist(): Motion {
+  const D = 0.16;
+  const base = aerialKeys();
+  const tk = base.findIndex((k) => k.air);
+  const keys: Key[] = base.filter((k) => k.t <= 0.86).map((k, i) => (i === tk ? { ...k, air: 0.5 } : k));
+  keys.push(
+    // legs close, arms wrap: the twist starts while upside down
+    key(0.97, TWIST_BODY, { rot: [0, 0, 162, -64], shL: [70, 50, 20], shR: [70, 50, 20], elL: 80, elR: 80, sp: [8, 0, 0], ch: [6, 0, 0], nk: [-10, 0, 0] }),
+    key(1.1, TWIST_BODY, { rot: [0, 0, 196, -250] }),
+  );
+  for (const k of base) {
+    if (k.t <= AER_MID + 0.01) continue;
+    const [h, s2, r, tw] = k.rot ?? [0, 0, 0, 0];
+    keys.push({ ...k, t: k.t + D, rot: [h, s2, r, tw - 360] });
+  }
+  const contacts = aerialContacts().map((c) => (c.from > AER_MID ? { ...c, from: c.from + D, to: c.to + D } : c));
+  return { id: 'a-twist', name: 'A-twist', view: 'front', tilt: 8, speed: 0.42, still: 4, keys, contacts };
+}
+
+TWISTS.push(
+  aTwist(),
+  {
+    // standing full: arms up, a big swing down and back into the dip, then up; rise first with the body long and
+    // only then pull the arms in and twist, open to stop it and land facing the front again
+    id: 'standing-full',
+    name: 'Standing full',
+    view: 90,
+    tilt: 6,
+    speed: 0.42,
+    still: 5,
+    keys: [
+      key(0, STAND, { hold: 0.15 }),
+      // arms swing up to start the rhythm, onto the toes
+      key(0.52, STAND, sym({ sh: [172, 4, 0], el: 4 }), { ch: [-4, 0, 0], nk: [-4, 0, 0] }),
+      // the arms whip down and back into the dip
+      key(0.9, STAND, sym({ hp: [74, 0, 0], kn: 90, an: 22, sh: [-56, 0, 0], el: 10 }), { pos: [0, 0.71, -0.02], rot: [0, 18, 0, 0], sp: [8, 0, 0], nk: [4, 0, 0] }),
+      key(1.08, STAND, sym({ hp: [30, 0, 0], kn: 34, an: -18, to: 30, sh: [124, 0, 0], el: 8 }), { pos: [0, 0.96, -0.04], rot: [0, 2, 0, 0], sp: [3, 0, 0], ch: [-4, 0, 0], nk: [-6, 0, 0] }),
+      key(1.18, STAND, sym({ hp: [-4, 0, 0], kn: 0, an: -32, to: 10, sh: [174, 0, 0], el: 4 }), { pos: [0, 1.12, -0.06], rot: [0, -8, 0, 0], sp: [0, 0, 0], ch: [-8, 0, 0], nk: [-12, 0, 0], air: 0.62 }),
+      // up first: long body, arms still high, only a little rotation
+      key(1.34, STAND, sym({ hp: [-2, 0, 0], kn: 2, an: -36, to: 0, sh: [170, 4, 0], el: 6 }), { rot: [0, -58, 0, 0], sp: [-2, 0, 0], ch: [-8, 0, 0], nk: [-12, 0, 0] }),
+      // then the arms come in and the twist goes
+      key(1.46, TWIST_BODY, { rot: [0, -124, 0, 70], sp: [-2, 0, 0], ch: [-6, 0, 0], nk: [-10, 0, 0] }),
+      key(1.58, TWIST_BODY, { rot: [0, -204, 0, 214] }),
+      key(1.7, TWIST_BODY, { rot: [0, -276, 0, 330] }),
+      // arms open, the twist stops, the feet come under
+      key(1.82, sym({ hp: [40, 0, 0], kn: 46, an: -14, sh: [96, 34, 0], el: 20, hd: 0.3 }), { rot: [0, -326, 0, 358], sp: [8, 0, 0], ch: [4, 0, 0], nk: [-6, 0, 0] }),
+      key(1.95, sym({ hp: [42, 0, 0], kn: 42, an: 12, to: 0, sh: [84, 22, 0], el: 14 }), { pos: [0, 0.87, -0.4], rot: [0, -354, 0, 360], sp: [4, 0, 0], ch: [0, 0, 0], nk: [-8, 0, 0], land: true }),
+      key(2.2, sym({ hp: [78, 0, 0], kn: 88, an: 26, sh: [78, 16, 0] }), { pos: [0, 0.72, -0.42], rot: [0, -342, 0, 360], sp: [10, 0, 0], nk: [-10, 0, 0] }),
+      key(2.82, STAND, { pos: [0, 0.97, -0.4], rot: [0, -360, 0, 360], hold: 0.3 }),
+    ],
+    contacts: [
+      { limb: ['fL', 'fR'], from: 0, to: 0.94, y: 'floor', flat: true },
+      { limb: ['fL', 'fR'], from: 0.94, to: 1.12, y: 'floor', on: 'toes' },
+      { limb: 'fL', from: 1.95, to: 3.12, at: [0.12, 0.08, -0.4], y: 'floor', flat: true },
+      { limb: 'fR', from: 1.95, to: 3.12, at: [-0.12, 0.08, -0.4], y: 'floor', flat: true },
+    ],
+  },
+  {
+    // corkscrew: the gainer off one leg, but the right leg kicks up across toward the left shoulder, the body
+    // lays out flat and twists a full turn on the way round; the jump (left) foot lands first
+    id: 'corkscrew',
+    name: 'Corkscrew',
+    view: 90,
+    tilt: 6,
+    speed: 0.42,
+    still: 5,
+    keys: [
+      key(0, STAND_STEP, { pos: [0, 0.98, -0.3], hold: 0.25 }),
+      key(0.5, STAND, { pos: [0.01, 0.94, -0.12], rot: [0, 4, 0, 0], hpL: [24, 0, 0], knL: 8, anL: 6, hpR: [-2, 0, 0], knR: 50, anR: -16, toR: 56, shL: [-40, 0, 0], shR: [-40, 0, 0], elL: 10, elR: 10 }),
+      key(0.66, STAND, { pos: [0.0, 0.9, 0.04], rot: [0, -2, 0, 0], hpL: [20, 0, 0], knL: 40, anL: 18, toL: 0, hpR: [46, 0, 0], knR: 90, anR: 0, toR: 0, shL: [60, 0, 0], shR: [60, 0, 0], elL: 10, elR: 10, sp: [2, 0, 0], ch: [0, 0, 0], nk: [0, 0, 0] }),
+      key(0.74, STAND, { pos: [0.0, 0.94, 0.06], rot: [0, -10, 0, 0], hpL: [20, 0, 0], knL: 48, anL: -6, toL: 26, hpR: [80, -10, 0], knR: 40, anR: -20, toR: 0, shL: [130, 10, 0], shR: [130, -10, 0], elL: 8, elR: 8, sp: [0, 0, 0], ch: [-6, 0, 0], nk: [-8, 0, 0] }),
+      // take-off: the right leg kicks up across the body, arms drive up and over to the left
+      key(0.8, STAND, { pos: [0.0, 1.0, 0.06], rot: [0, -16, 0, 4], hpL: [4, 0, 0], knL: 22, anL: -32, toL: 30, hpR: [110, -16, 0], knR: 6, anR: -30, shL: [170, 20, 0], shR: [160, -20, 0], elL: 6, elR: 10, sp: [0, 0, 0], ch: [-10, 0, 6], nk: [-14, 0, 6], air: 0.5 }),
+      // laid out flat on the way round, the twist starting
+      key(0.95, sym({ sh: [140, 20, 0], el: 12, hd: 0.3 }), { rot: [0, -84, -16, 50], hpR: [100, -10, 0], knR: 8, anR: -36, hpL: [30, 0, 0], knL: 20, anL: -30, sp: [2, 0, 0], ch: [-4, 0, 0], nk: [-12, 0, 0] }),
+      key(1.08, TWIST_BODY, { rot: [0, -160, -20, 170], sp: [0, 0, 0], ch: [-2, 0, 0] }),
+      key(1.2, TWIST_BODY, { rot: [0, -234, -16, 290] }),
+      // opening: the left leg reaches for the floor
+      key(1.32, sym({ sh: [100, 30, 0], el: 20, hd: 0.3 }), { rot: [0, -302, -6, 348], hpL: [56, 0, 0], knL: 24, anL: -10, hpR: [40, 0, 0], knR: 70, anR: -20, sp: [8, 0, 0], ch: [4, 0, 0], nk: [-4, 0, 0] }),
+      key(1.46, STAND, { pos: [0, 0.9, -0.24], rot: [0, -344, 0, 360], hpL: [30, 0, 0], knL: 34, anL: 10, toL: 0, hpR: [70, 0, 0], knR: 96, anR: 12, shL: [86, 24, 0], shR: [86, 24, 0], elL: 14, elR: 14, sp: [4, 0, 0], ch: [0, 0, 0], nk: [-8, 0, 0], land: true }),
+      key(1.54, STAND, { pos: [0, 0.83, -0.28], rot: [0, -349, 0, 360], hpL: [46, 0, 0], knL: 56, anL: 18, hpR: [44, 0, 0], knR: 56, anR: 14, toR: 0, shL: [80, 18, 0], shR: [80, 18, 0], elL: 14, elR: 14, sp: [8, 0, 0], nk: [-8, 0, 0] }),
+      key(1.9, sym({ hp: [70, 0, 0], kn: 84, an: 24, to: 0, sh: [76, 14, 0], el: 14 }), { pos: [0, 0.73, -0.36], rot: [0, -344, 0, 360], sp: [10, 0, 0], ch: [0, 0, 0], nk: [-10, 0, 0] }),
+      key(2.55, STAND, { pos: [0, 0.98, -0.3], rot: [0, -360, 0, 360], hold: 0.3 }),
+    ],
+    contacts: [
+      { limb: 'fL', from: 0, to: 0.24, at: [0.12, 0.08, -0.3], y: 'floor', flat: true },
+      { limb: 'fR', from: 0, to: 0.34, at: [-0.12, 0.08, -0.3], y: 'floor', flat: true },
+      { limb: 'fR', from: 0.34, to: 0.45, at: [-0.12, 0.022, -0.15], y: 'floor', on: 'toes' },
+      { limb: 'fL', from: 0.5, to: 0.66, at: [0.1, 0.08, 0.1], y: 'floor', flat: true },
+      { limb: 'fL', from: 0.66, to: 0.79, at: [0.1, 0.022, 0.25], y: 'floor', on: 'toes' },
+      { limb: 'fL', from: 1.46, to: 2.85, y: 'floor', flat: true },
+      { limb: 'fR', from: 1.54, to: 2.85, y: 'floor', flat: true },
+    ],
+  },
+  {
+    // b-twist: wind the arms to the right, pivot on the left foot as the chest dips down to horizontal, the right
+    // leg kicks up behind and the left leg follows off the floor; the flat body sweeps round like a butterfly kick
+    // and turns over once along its length, landing on the right foot and then the left, facing the front again
+    id: 'b-twist',
+    name: 'B-twist',
+    view: 30,
+    tilt: 14,
+    speed: 0.42,
+    still: 5,
+    keys: [
+      key(0, STAND, { pos: [0, 0.98, 0], hold: 0.3 }),
+      // wind up: arms to the right, shoulders turned, knees soft, weight going onto the left foot
+      key(0.42, STAND, { pos: [0.08, 0.92, 0], rot: [-36, 8, 0, 0], hpL: [24, 0, 0], knL: 30, anL: 10, hpR: [16, 0, 0], knR: 24, anR: 6, sp: [2, 0, -8], ch: [0, 0, -14], shL: [90, 60, 0], shR: [70, 120, 0], elL: 30, elR: 20 }),
+      // pivot on the left foot: the chest drops toward the floor, arms sweep down and round to the left
+      key(0.66, STAND, { pos: [0.14, 0.86, 0.06], rot: [50, 52, 0, 0], hpL: [86, 0, 0], knL: 64, anL: 18, hpR: [10, 0, 0], knR: 40, anR: -20, toR: 30, sp: [8, 0, 0], ch: [6, 0, 0], nk: [-20, 0, 0], shL: [60, 60, 0], shR: [70, 30, 0], elL: 20, elR: 20 }),
+      // take-off off the left foot, the right leg already kicking up behind, chest down
+      key(0.8, STAND, { pos: [0.2, 1.08, 0.1], rot: [96, 78, 0, 0], hpL: [72, 0, 0], knL: 10, anL: -34, toL: 30, hpR: [-20, 0, 0], knR: 4, anR: -36, sp: [0, 0, 0], ch: [-4, 0, 0], nk: [-26, 0, 0], shL: [70, 70, 0], shR: [80, 60, 0], elL: 16, elR: 16, air: 0.38 }),
+      // scissor through: the left leg rises to join the right, the body sweeps round flat
+      key(0.92, sym({ sh: [50, 40, 30], el: 70, hd: 0.4 }), { rot: [148, 86, 0, 40], hpL: [30, 0, 0], knL: 10, anL: -36, hpR: [-6, 0, 0], knR: 4, anR: -36, sp: [2, 0, 0], ch: [0, 0, 0], nk: [-20, 0, 0] }),
+      // legs together, arms in: once over along the body's length
+      key(1.03, TWIST_BODY, { rot: [196, 88, 0, 150], nk: [-10, 0, 0] }),
+      key(1.14, TWIST_BODY, { rot: [244, 86, 0, 280] }),
+      // open: the right leg reaches down for the floor as the chest comes up
+      key(1.26, sym({ sh: [96, 50, 0], el: 20, hd: 0.3 }), { rot: [292, 56, 0, 348], hpR: [70, 0, 0], knR: 10, anR: -20, hpL: [10, 0, 0], knL: 20, anL: -30, sp: [6, 0, 0], ch: [2, 0, 0], nk: [-12, 0, 0] }),
+      key(1.4, STAND, { pos: [0.5, 0.88, 0.02], rot: [334, 14, 0, 360], hpR: [30, 0, 0], knR: 36, anR: 12, toR: 0, hpL: [70, 0, 0], knL: 100, anL: 10, toL: 0, shL: [90, 50, 0], shR: [90, 50, 0], elL: 14, elR: 14, sp: [6, 0, 0], ch: [0, 0, 0], nk: [-10, 0, 0], land: true }),
+      // the left foot comes down beside it
+      key(1.52, STAND, { pos: [0.5, 0.82, 0.0], rot: [346, 14, 0, 360], hpR: [50, 0, 0], knR: 62, anR: 20, hpL: [44, 0, 0], knL: 56, anL: 14, toL: 0, shL: [84, 30, 0], shR: [84, 30, 0], elL: 14, elR: 14, sp: [8, 0, 0], nk: [-8, 0, 0] }),
+      key(1.84, sym({ hp: [70, 0, 0], kn: 84, an: 24, to: 0, sh: [76, 14, 0], el: 14 }), { pos: [0.5, 0.73, -0.06], rot: [356, 14, 0, 360], sp: [10, 0, 0], ch: [0, 0, 0], nk: [-10, 0, 0] }),
+      key(2.5, STAND, { pos: [0.5, 0.98, 0.0], rot: [360, 0, 0, 360], hold: 0.3 }),
+    ],
+    contacts: [
+      { limb: 'fR', from: 0, to: 0.5, at: [-0.12, 0.08, 0], y: 'floor', flat: true },
+      { limb: 'fR', from: 0.5, to: 0.62, y: 'floor', on: 'toes' },
+      { limb: 'fL', from: 0, to: 0.62, at: [0.12, 0.08, 0], y: 'floor', flat: true, pivot: true },
+      { limb: 'fL', from: 0.62, to: 0.74, y: 'floor', on: 'toes' },
+      { limb: 'fR', from: 1.4, to: 2.8, y: 'floor', flat: true },
+      { limb: 'fL', from: 1.52, to: 2.8, y: 'floor', flat: true },
+    ],
+  },
+  {
+    // h-twist: from a lunge, lean out over the front (left) leg and jump off it as the back leg kicks up, no
+    // dip; the body tips well over toward the floor and twists one and a half times along its length,
+    // landing on the kicking leg facing the other way
+    id: 'h-twist',
+    name: 'H-twist',
+    view: 70,
+    tilt: 10,
+    speed: 0.42,
+    still: 5,
+    keys: [
+      key(0, STAND, { pos: [0, 0.94, -0.1], hpL: [30, 0, 0], knL: 30, anL: 10, hpR: [-14, 0, 0], knR: 10, anR: -6, toR: 30, shL: [20, 10, 0], shR: [20, 10, 0], hold: 0.3 }),
+      // lean out over the front leg, arms swing down and back, the back leg loads
+      key(0.5, STAND, { pos: [0.0, 0.86, 0.02], rot: [0, 26, 0, 0], hpL: [64, 0, 0], knL: 56, anL: 20, hpR: [-10, 0, 0], knR: 30, anR: -24, toR: 40, sp: [6, 0, 0], ch: [4, 0, 0], nk: [-14, 0, 0], shL: [-40, 10, 0], shR: [-40, 10, 0], elL: 12, elR: 12 }),
+      // jump and kick at once: the right leg sweeps up behind, arms drive up and round to the left
+      key(0.68, STAND, { pos: [0.02, 1.1, 0.12], rot: [0, 38, 0, 30], hpL: [40, 0, 0], knL: 10, anL: -34, toL: 30, hpR: [-24, 10, 0], knR: 6, anR: -36, sp: [0, 0, 0], ch: [-4, 0, 10], nk: [-14, 0, 10], shL: [150, 30, 0], shR: [120, 60, 0], elL: 14, elR: 30, air: 0.5 }),
+      // tipped over, legs coming together, arms pulling in
+      key(0.8, TWIST_BODY, { rot: [0, 58, 0, 150], hpL: [20, 0, 0], hpR: [0, 0, 0], shL: [80, 40, 20], shR: [80, 40, 20], elL: 90, elR: 90, nk: [-10, 0, 0] }),
+      key(0.92, TWIST_BODY, { rot: [0, 66, 0, 290] }),
+      key(1.04, TWIST_BODY, { rot: [0, 60, 0, 420] }),
+      // open: the right leg reaches for the floor, the body rights itself
+      key(1.16, sym({ sh: [96, 50, 0], el: 20, hd: 0.3 }), { rot: [0, 40, 0, 506], hpR: [60, 0, 0], knR: 14, anR: -20, hpL: [30, 0, 0], knL: 50, anL: -10, sp: [6, 0, 0], ch: [2, 0, 0], nk: [-10, 0, 0] }),
+      key(1.3, STAND, { pos: [0.02, 0.88, 0.49], rot: [0, 14, 0, 534], hpR: [30, 0, 0], knR: 36, anR: 12, toR: 0, hpL: [50, 0, 0], knL: 90, anL: 10, toL: 0, shL: [90, 50, 0], shR: [90, 50, 0], elL: 14, elR: 14, sp: [6, 0, 0], ch: [0, 0, 0], nk: [-10, 0, 0], land: true }),
+      key(1.42, STAND, { pos: [0.02, 0.82, 0.5], rot: [0, 14, 0, 540], hpR: [50, 0, 0], knR: 62, anR: 20, hpL: [44, 0, 0], knL: 56, anL: 14, toL: 0, shL: [84, 30, 0], shR: [84, 30, 0], elL: 14, elR: 14, sp: [8, 0, 0], nk: [-8, 0, 0] }),
+      key(1.74, sym({ hp: [70, 0, 0], kn: 84, an: 24, to: 0, sh: [76, 14, 0], el: 14 }), { pos: [0.02, 0.73, 0.53], rot: [0, 14, 0, 540], sp: [10, 0, 0], ch: [0, 0, 0], nk: [-10, 0, 0] }),
+      key(2.4, STAND, { pos: [0.02, 0.98, 0.47], rot: [0, 0, 0, 540], hold: 0.3 }),
+    ],
+    contacts: [
+      { limb: 'fL', from: 0, to: 0.56, at: [0.12, 0.08, 0.16], y: 'floor', flat: true },
+      { limb: 'fL', from: 0.54, to: 0.64, y: 'floor', on: 'toes' },
+      { limb: 'fR', from: 0, to: 0.36, at: [-0.12, 0.08, -0.36], y: 'floor', flat: true },
+      { limb: 'fR', from: 0.36, to: 0.6, y: 'floor', on: 'toes' },
+      { limb: 'fR', from: 1.3, to: 2.7, at: [0.14, 0.08, 0.47], y: 'floor', flat: true },
+      { limb: 'fL', from: 1.42, to: 2.7, at: [-0.1, 0.08, 0.47], y: 'floor', flat: true },
+    ],
+  },
+  {
+    // cart full: a cartwheel coming in at an angle, both feet land together off the hands, jump straight up,
+    // reach the right arm up and across, the hips lift sideways and the body wraps a full turn tucked
+    id: 'cart-full',
+    name: 'Cart full',
+    view: 'front',
+    tilt: 8,
+    speed: 0.42,
+    still: 12,
+    keys: [
+      ...RO_KEYS.filter((k) => k.t <= 1.45),
+      // both feet land together, knees bent, arms high
+      key(1.6, sym({ hp: [30, 4, 0], kn: 38, an: 10, sh: [160, 20, 0], el: 14, pr: 0, wr: [0, 0] }), { pos: [1.76, 0.94, 0], rot: [0, 0, 338, -58], sp: [4, 0, 0], ch: [2, 0, 0], nk: [-6, 0, 0], land: true }),
+      key(1.67, sym({ hp: [44, 4, 0], kn: 56, an: 18, sh: [150, 20, 0], el: 14 }), { pos: [1.82, 0.92, 0], rot: [0, 0, 348, -58], sp: [6, 0, 0], ch: [2, 0, 0], nk: [-6, 0, 0] }),
+      key(1.73, sym({ hp: [24, 4, 0], kn: 30, an: -10, to: 10, sh: [150, 20, 0], el: 12 }), { pos: [1.86, 0.99, 0], rot: [0, 0, 356, -58], sp: [4, 0, 0], ch: [0, 0, 4], nk: [-6, 0, 4] }),
+      // jump up off both feet, the right arm reaching up and across
+      key(1.8, sym({ hp: [0, 4, 0], kn: 0, an: -34, to: 20, el: 10 }), { pos: [1.9, 1.11, 0], rot: [0, 0, 362, -62], shL: [150, 30, 0], shR: [170, -10, 30], sp: [0, 0, 0], ch: [-4, 0, 8], nk: [-8, 0, 8], air: 0.52 }),
+      // hips lift sideways, knees in, arms wrap
+      key(1.91, sym({ hp: [80, 6, 0], kn: 90, an: -30 }), WRAP, { rot: [0, 0, 412, -120], sp: [12, 0, 0], ch: [8, 0, 0], nk: [4, 0, 0] }),
+      key(2.03, BALL, WRAP, { rot: [0, 0, 494, -228] }),
+      key(2.15, BALL, WRAP, { rot: [0, 0, 582, -330] }),
+      // open, spot the floor
+      key(2.27, sym({ hp: [70, 6, 0], kn: 72, an: -10, sh: [90, 40, 0], el: 24, hd: 0.3 }), { rot: [0, 0, 660, -392], sp: [10, 0, 0], ch: [4, 0, 0], nk: [-8, 0, 0] }),
+      key(2.4, sym({ hp: [40, 8, -4], kn: 42, an: 10, sh: [86, 40, 0], el: 16 }), { pos: [2.24, 0.88, 0], rot: [0, 0, 710, -408], sp: [6, 0, 0], ch: [2, 0, 0], nk: [-10, 0, 0], land: true }),
+      key(2.64, sym({ hp: [76, 8, -6], kn: 88, an: 24, sh: [80, 36, 0], el: 14 }), { pos: [2.26, 0.72, 0], rot: [0, 0, 714, -410], sp: [10, 0, 0], ch: [2, 0, 0], nk: [-12, 0, 0] }),
+      key(3.28, STAND, { pos: [2.24, 0.98, 0], rot: [0, 0, 720, -410], hold: 0.3 }),
+    ],
+    contacts: [
+      ...RO_CONTACTS,
+      { limb: ['fL', 'fR'], from: 1.6, to: 1.66, y: 'floor', flat: true },
+      { limb: ['fL', 'fR'], from: 1.66, to: 1.73, y: 'floor', on: 'toes' },
+      { limb: 'fL', from: 2.4, to: 3.58, at: [2.317, 0.08, 0.092], y: 'floor', flat: true },
+      { limb: 'fR', from: 2.4, to: 3.58, at: [2.163, 0.08, -0.092], y: 'floor', flat: true },
+    ],
+  },
+);

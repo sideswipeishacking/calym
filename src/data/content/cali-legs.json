@@ -486,7 +486,7 @@
         "name": "Band-assisted Nordic negative",
         "how": "Anchor a band high behind you and loop it around your waist. Lower as slowly as you can in one straight line, catch yourself with your hands, and come back up with the band's help.",
         "benchmark": { "kind": "reps", "target": 5, "sets": 3, "from": "calym", "note": "3-5 s down" },
-        "pose": "nordic-negative"
+        "pose": "band-nordic-negative"
       },
       {
         "id": "nordic-curl/5",

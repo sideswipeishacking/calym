@@ -108,8 +108,8 @@
     ],
     "conditioning": [
       { "name": "Towel hang", "dose": "1-2 sets to failure after your workout", "muscles": ["forearms", "wrist-flexors"], "why": "Holding a towel looped over the bar trains a neutral, crushing grip that carries into hangs and pull-ups.", "pose": "towel-hang" },
-      { "name": "Fingertip push-up", "dose": "3 x 5, on your knees if needed", "muscles": ["forearms", "wrist-flexors", "pecs"], "why": "Builds finger strength and hand control.", "pose": "pushup" },
-      { "name": "Rice bucket drills", "dose": "2-3 min of digging, opening and squeezing", "muscles": ["forearms", "wrist-flexors"], "why": "Works the small hand stabilisers that a bar alone does not reach.", "pose": "wrist-circles" },
+      { "name": "Fingertip push-up", "dose": "3 x 5, on your knees if needed", "muscles": ["forearms", "wrist-flexors", "pecs"], "why": "Builds finger strength and hand control.", "pose": "fingertip-pushup" },
+      { "name": "Rice bucket drills", "dose": "2-3 min of digging, opening and squeezing", "muscles": ["forearms", "wrist-flexors"], "why": "Works the small hand stabilisers that a bar alone does not reach.", "pose": "rice-bucket" },
       { "name": "Hollow body hold", "dose": "3 x 30 s", "muscles": ["abs", "deep-core"], "why": "Teaches the tight core that keeps the active hang still.", "pose": "hollow" },
       { "name": "Mixed-grip hangs", "dose": "2 x 20 s each overhand, underhand and neutral", "muscles": ["forearms", "lats"], "why": "Changing the grip trains the hand from several angles and spreads the load.", "pose": "mixed-grip-hang" }
     ],
@@ -247,7 +247,7 @@
       { "name": "Superman hold", "dose": "3 x 20 s", "muscles": ["lower-back", "glutes"], "why": "Builds the back of the body that keeps your line straight under the bar.", "pose": "arch-hold" },
       { "name": "Backpack one-arm row", "dose": "3 x 10-12 per side, near failure", "muscles": ["lats", "rhomboids", "biceps", "rear-delts"], "why": "A loaded bag braced on a bench or chair gives heavy pulling work without a bar.", "pose": "one-arm-row" },
       { "name": "Hollow body hold", "dose": "3 x 30 s", "muscles": ["abs", "deep-core"], "why": "Keeps the hips from sagging during rows.", "pose": "hollow" },
-      { "name": "Bed-sheet door row", "dose": "3 x 10, walk the feet forward to make it harder", "muscles": ["lats", "rhomboids", "biceps"], "why": "A knotted sheet shut in a door gives a home row with adjustable difficulty.", "pose": "incline-row" }
+      { "name": "Bed-sheet door row", "dose": "3 x 10, walk the feet forward to make it harder", "muscles": ["lats", "rhomboids", "biceps"], "why": "A knotted sheet shut in a door gives a home row with adjustable difficulty.", "pose": "sheet-door-row" }
     ],
     "cues": [
       "One straight line from heels to head",
@@ -435,7 +435,7 @@
         "name": "Band-assisted pull-up",
         "how": "Start with the band doubled over the bar and both feet in it for the most help, then move to a single loop under one foot or knee, then to lighter bands. Set the shoulder blades first, pull until your chin clears the bar and lower to straight arms. Once five reps are clean with the lightest band, drop it.",
         "benchmark": { "kind": "reps", "target": 5, "sets": 1, "from": "creator", "note": "full range, blades first, no collapse at the top" },
-        "pose": "pullup"
+        "pose": "band-pullup"
       }
     ],
     "faults": [
@@ -679,7 +679,7 @@
       }
     ],
     "conditioning": [
-      { "name": "Weighted pull-up", "dose": "3 x 5, starting with 2.5 kg once you have 8-10 clean reps", "muscles": ["lats", "biceps", "forearms"], "why": "Small, steady load increases are the next step once bodyweight reps get high.", "pose": "pullup" },
+      { "name": "Weighted pull-up", "dose": "3 x 5, starting with 2.5 kg once you have 8-10 clean reps", "muscles": ["lats", "biceps", "forearms"], "why": "Small, steady load increases are the next step once bodyweight reps get high.", "pose": "weighted-pullup" },
       { "name": "Chin-up", "dose": "3 sets twice a week, stopping 1-2 reps short of failure", "muscles": ["biceps", "lats"], "why": "Palms toward you shifts more work to the biceps; a close grip, the chest pulled high and a slow, squeezed top add to that. Once reps come easily, add weight.", "pose": "chinup" },
       { "name": "Australian row", "dose": "3 x 12 with a pause at the top", "muscles": ["rhomboids", "rear-delts", "lats"], "why": "Balances vertical pulling with horizontal work for the mid back.", "pose": "australian-row" },
       { "name": "Push-up", "dose": "3 x 10-15", "muscles": ["serratus", "pecs", "triceps"], "why": "Strengthens the serratus and shoulder stability that support the pull.", "pose": "pushup" },
@@ -834,7 +834,7 @@
       }
     ],
     "conditioning": [
-      { "name": "Weighted pull-up", "dose": "3 x 5, adding 2.5 kg at a time", "muscles": ["lats", "biceps", "forearms"], "why": "Weighted pulling is the strength base that gives you the power to get high on the bar.", "pose": "pullup" },
+      { "name": "Weighted pull-up", "dose": "3 x 5, adding 2.5 kg at a time", "muscles": ["lats", "biceps", "forearms"], "why": "Weighted pulling is the strength base that gives you the power to get high on the bar.", "pose": "weighted-pullup" },
       { "name": "Hollow body hold", "dose": "3 x 30 s", "muscles": ["abs", "deep-core"], "why": "The hollow shape keeps the pull strict and leads into the muscle-up.", "pose": "hollow" },
       { "name": "Hanging leg raise", "dose": "3 x 10", "muscles": ["abs", "hip-flexors"], "why": "Core control in the hang stops the body swinging when you pull fast.", "pose": "hanging-leg-raise" },
       { "name": "Paused Australian row", "dose": "3 x 12", "muscles": ["rhomboids", "rear-delts", "lats"], "why": "Strengthens the shoulder-blade squeeze that finishes each rep.", "pose": "australian-row" },
@@ -963,7 +963,7 @@
       }
     ],
     "conditioning": [
-      { "name": "Weighted pull-up", "dose": "3 x 5, adding 2.5 kg at a time", "muscles": ["lats", "biceps", "forearms"], "why": "A stronger two-arm pull makes each one-sided rep easier.", "pose": "pullup" },
+      { "name": "Weighted pull-up", "dose": "3 x 5, adding 2.5 kg at a time", "muscles": ["lats", "biceps", "forearms"], "why": "A stronger two-arm pull makes each one-sided rep easier.", "pose": "weighted-pullup" },
       { "name": "Archer row", "dose": "3 x 8 per side on a low bar", "muscles": ["lats", "rhomboids", "rear-delts"], "why": "Builds the one-sided pattern at a lighter load.", "pose": "archer-row" },
       { "name": "Backpack one-arm row", "dose": "3 x 10-12 per side", "muscles": ["lats", "rhomboids", "biceps"], "why": "Heavy single-arm pulling without a bar.", "pose": "one-arm-row" },
       { "name": "Hollow body hold", "dose": "3 x 30 s", "muscles": ["abs", "obliques", "deep-core"], "why": "Stops the body rotating under an uneven pull.", "pose": "hollow" },
@@ -1034,7 +1034,7 @@
         "name": "Band-assisted muscle-up",
         "how": "Loop a band over the bar and under your knees or feet and put the whole rep together: swing, pull, turn over, press. Use the lightest band that still lets you finish, and keep hold of the band's loose end so it cannot snap up toward your face.",
         "benchmark": { "kind": "reps", "target": 3, "sets": 3, "from": "calym" },
-        "pose": "muscle-up"
+        "pose": "band-muscle-up"
       },
       {
         "id": "muscle-up/6",
@@ -1131,8 +1131,8 @@
       }
     ],
     "conditioning": [
-      { "name": "Weighted pull-up", "dose": "3 x 3-5, building slowly toward about half your body weight added", "muscles": ["lats", "biceps", "forearms"], "why": "The strength base that drives you high enough to turn over the bar.", "pose": "pullup" },
-      { "name": "Straight bar dip", "dose": "3 x 8", "muscles": ["triceps", "pecs", "front-delts"], "why": "Press-out strength on top of the bar.", "pose": "dip" },
+      { "name": "Weighted pull-up", "dose": "3 x 3-5, building slowly toward about half your body weight added", "muscles": ["lats", "biceps", "forearms"], "why": "The strength base that drives you high enough to turn over the bar.", "pose": "weighted-pullup" },
+      { "name": "Straight bar dip", "dose": "3 x 8", "muscles": ["triceps", "pecs", "front-delts"], "why": "Press-out strength on top of the bar.", "pose": "straight-bar-dip" },
       { "name": "Hanging leg raise", "dose": "3 x 10", "muscles": ["abs", "hip-flexors"], "why": "Active core control while hanging.", "pose": "hanging-leg-raise" },
       { "name": "Hollow body hold", "dose": "3 x 30 s", "muscles": ["abs", "deep-core"], "why": "The hollow shape you pull from.", "pose": "hollow" },
       { "name": "False grip hang", "dose": "3 x 15 s on rings", "muscles": ["wrist-flexors", "forearms"], "why": "Strengthens the wrist position for turning over, and prepares you for ring muscle-ups.", "pose": "false-grip-hang" },
@@ -1264,7 +1264,7 @@
       }
     ],
     "conditioning": [
-      { "name": "Weighted pull-up", "dose": "3 x 3-5, 3-5 min rest", "muscles": ["lats", "biceps", "forearms"], "why": "Heavy two-arm pulling raises the strength ceiling the one-arm rep draws on.", "pose": "pullup" },
+      { "name": "Weighted pull-up", "dose": "3 x 3-5, 3-5 min rest", "muscles": ["lats", "biceps", "forearms"], "why": "Heavy two-arm pulling raises the strength ceiling the one-arm rep draws on.", "pose": "weighted-pullup" },
       { "name": "Archer pull-up", "dose": "3 x 5 per side", "muscles": ["lats", "biceps", "rear-delts"], "why": "The closest two-arm version of the one-arm pull.", "pose": "archer-pullup" },
       { "name": "One-arm dead hang", "dose": "3 x 20 s per side", "muscles": ["forearms", "wrist-flexors"], "why": "Your grip has to hold your whole weight on one hand.", "pose": "one-arm-hang" },
       { "name": "Backpack one-arm row", "dose": "3 x 10-12 per side", "muscles": ["lats", "rhomboids", "biceps"], "why": "Heavy single-arm pulling volume.", "pose": "one-arm-row" },

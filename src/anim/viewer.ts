@@ -143,7 +143,7 @@ export class Viewer {
     this.rate = m.speed ?? 0.5;
     this.props?.dispose();
     if (this.props) this.scene.remove(this.props.group);
-    this.props = buildProps(m.props ?? [], this.accent);
+    this.props = buildProps(m.props ?? [], this.accent, m.keys.reduce((a, k) => Math.min(a, k.t), Infinity));
     this.scene.add(this.props.group);
     this.perf.load(m, this.props.frame);
     this.layout();
@@ -211,6 +211,8 @@ export class Viewer {
   renderAt(t: number) {
     this.t = t;
     this.perf.pose(t);
+    // bands, weights, a held stick or ball follow the posed body
+    this.props?.update(this.rig, t);
     this.placeCamera();
     this.renderer.render(this.scene, this.camera);
   }
