@@ -1,17 +1,18 @@
 {
   "headstand": {
+    "pose": "headstand",
     "summary": "Balancing upside down on a wide base: first a tripod headstand on the head and hands, then a forearm stand with the head off the floor. It gets you used to being inverted and teaches you to stack the hips over the shoulders and correct with the fingers before your hands carry all the load.",
     "aka": ["Tripod headstand", "Forearm stand", "Elbow stand"],
     "equipment": ["floor-mat", "wall"],
     "muscles": { "primary": ["front-delts", "abs"], "secondary": ["triceps", "upper-traps", "rotator-cuff", "forearms", "neck", "deep-core"] },
     "risk": "low",
     "steps": [
-      { "id": "headstand/1", "name": "Forearm pike walk-in", "how": "Kneel and set your forearms on the mat shoulder width apart, palms flat and fingers spread, then curl the fingertips into the floor. Lift the knees and walk the feet toward the elbows until the hips sit over the shoulders, then walk back out.", "benchmark": { "kind": "reps", "target": 6, "sets": 1, "from": "creator", "note": "one walk in and out per rep" }, "pose": "pike-pushup" },
+      { "id": "headstand/1", "name": "Forearm pike walk-in", "how": "Kneel and set your forearms on the mat shoulder width apart, palms flat and fingers spread, then curl the fingertips into the floor. Lift the knees and walk the feet toward the elbows until the hips sit over the shoulders, then walk back out.", "benchmark": { "kind": "reps", "target": 6, "sets": 1, "from": "creator", "note": "one walk in and out per rep" }, "pose": "dolphin-pushup" },
       { "id": "headstand/2", "name": "Tripod headstand on a cushion", "how": "Put your hands down shoulder width or a little wider and place the top of the head in front of them so head and hands make a triangle. Walk the feet in, rest the knees on the elbows, then raise the legs so they stay over the base instead of drifting behind you.", "benchmark": { "kind": "hold", "target": 20, "sets": 3, "from": "creator", "note": "start at 5 s and build up" }, "pose": "headstand" },
-      { "id": "headstand/3", "name": "Wall forearm stand kick-up", "how": "Face the wall and set up in the forearm pike with your fingertips close to it and your head off the floor. Lift one leg high, give a small kick with the other and let the heels land softly on the wall while the forearms press down and the shoulders stay tall.", "benchmark": { "kind": "clean", "target": 4, "sets": 1, "from": "creator", "note": "kick-ups that land softly on the wall" }, "pose": "headstand" },
-      { "id": "headstand/4", "name": "Float off the wall", "how": "From the wall forearm stand, press the fingers and forearms into the floor and shift slightly until first one heel, then both, leave the wall for a moment. Come down one leg at a time.", "benchmark": { "kind": "clean", "target": 3, "sets": 1, "from": "creator", "note": "each rep: kick up, float both heels, step down" }, "pose": "headstand" },
-      { "id": "headstand/5", "name": "Free forearm stand, legs split", "how": "Away from the wall, lift one leg high and kick lightly with the other, keeping the second leg low so you can always step back down. Lean a little toward your hands and use finger pressure to stay up; practise tucking the chin and rolling out onto the mat before you go higher.", "benchmark": { "kind": "hold", "target": 5, "sets": 3, "from": "calym" }, "pose": "headstand" },
-      { "id": "headstand/6", "name": "Free forearm stand", "how": "Kick up as in the last step, then bring the legs together over the hips. Keep the head off the floor, the shoulders pushed tall and the ribs pulled in, and correct with the fingers rather than the legs.", "benchmark": { "kind": "hold", "target": 15, "sets": 3, "from": "calym" }, "pose": "headstand" }
+      { "id": "headstand/3", "name": "Wall forearm stand kick-up", "how": "Face the wall and set up in the forearm pike with your fingertips close to it and your head off the floor. Lift one leg high, give a small kick with the other and let the heels land softly on the wall while the forearms press down and the shoulders stay tall.", "benchmark": { "kind": "clean", "target": 4, "sets": 1, "from": "creator", "note": "kick-ups that land softly on the wall" }, "pose": "wall-forearm-stand" },
+      { "id": "headstand/4", "name": "Float off the wall", "how": "From the wall forearm stand, press the fingers and forearms into the floor and shift slightly until first one heel, then both, leave the wall for a moment. Come down one leg at a time.", "benchmark": { "kind": "clean", "target": 3, "sets": 1, "from": "creator", "note": "each rep: kick up, float both heels, step down" }, "pose": "wall-forearm-stand" },
+      { "id": "headstand/5", "name": "Free forearm stand, legs split", "how": "Away from the wall, lift one leg high and kick lightly with the other, keeping the second leg low so you can always step back down. Lean a little toward your hands and use finger pressure to stay up; practise tucking the chin and rolling out onto the mat before you go higher.", "benchmark": { "kind": "hold", "target": 5, "sets": 3, "from": "calym" }, "pose": "forearm-stand-split" },
+      { "id": "headstand/6", "name": "Free forearm stand", "how": "Kick up as in the last step, then bring the legs together over the hips. Keep the head off the floor, the shoulders pushed tall and the ribs pulled in, and correct with the fingers rather than the legs.", "benchmark": { "kind": "hold", "target": 15, "sets": 3, "from": "calym" }, "pose": "forearm-stand" }
     ],
     "faults": [
       { "problem": "Most of my weight ends up on my head", "cause": "Resting on the head is the instinct, so the hands or forearms stop pressing and the neck takes the load.", "step": "headstand/2", "fixes": [
@@ -45,10 +46,10 @@
       ] }
     ],
     "conditioning": [
-      { "name": "Hollow body hold", "dose": "3x20-30 s", "muscles": ["abs", "deep-core"], "why": "Builds the tight, straight line you hold when inverted." },
-      { "name": "Dolphin push-up", "dose": "3x8", "muscles": ["front-delts", "serratus", "triceps"], "why": "Lowering and pressing on the forearms strengthens the shoulders for the forearm stand." },
-      { "name": "Forearm plank", "dose": "3x30 s", "muscles": ["abs", "deep-core", "front-delts"], "why": "Gets you used to pushing through the forearms with a braced trunk." },
-      { "name": "Arch hold", "dose": "3x20 s", "muscles": ["lower-back", "glutes"], "why": "Balances the core work so you control the back instead of collapsing into it." }
+      { "name": "Hollow body hold", "dose": "3x20-30 s", "muscles": ["abs", "deep-core"], "why": "Builds the tight, straight line you hold when inverted.", "pose": "hollow" },
+      { "name": "Dolphin push-up", "dose": "3x8", "muscles": ["front-delts", "serratus", "triceps"], "why": "Lowering and pressing on the forearms strengthens the shoulders for the forearm stand.", "pose": "dolphin-pushup" },
+      { "name": "Forearm plank", "dose": "3x30 s", "muscles": ["abs", "deep-core", "front-delts"], "why": "Gets you used to pushing through the forearms with a braced trunk.", "pose": "plank" },
+      { "name": "Arch hold", "dose": "3x20 s", "muscles": ["lower-back", "glutes"], "why": "Balances the core work so you control the back instead of collapsing into it.", "pose": "arch-hold" }
     ],
     "cues": [
       "Grip the floor with your fingers like toes",
@@ -76,15 +77,16 @@
   },
 
   "pike-pushup": {
+    "pose": "pike-pushup",
     "summary": "A push-up with the hips high in an upside-down V, so the shoulders press most of your weight at an angle close to a handstand. It builds the overhead pressing strength and body position for wall and freestanding handstand push-ups.",
     "equipment": ["none", "chair", "box"],
     "muscles": { "primary": ["front-delts", "triceps"], "secondary": ["upper-traps", "pecs", "serratus", "abs"] },
     "risk": "low",
     "steps": [
-      { "id": "pike-pushup/1", "name": "Pike hold", "how": "Start in a push-up, then walk the feet in until the hips are the highest point, legs straight and heels reaching toward the floor. Push the floor away to lengthen your back and keep breathing normally.", "benchmark": { "kind": "hold", "target": 30, "sets": 3, "from": "creator", "note": "breathing calmly the whole time" }, "pose": "pike-pushup" },
-      { "id": "pike-pushup/2", "name": "Pike negative", "how": "From the pike, bend the elbows and lower your head slowly toward the floor, then drop to your knees and reset instead of pressing up. Keep the feet the same number of foot lengths from the hands on every rep.", "benchmark": { "kind": "reps", "target": 8, "sets": 1, "from": "creator", "note": "about 3 s down, reset on the knees" }, "pose": "pike-pushup" },
+      { "id": "pike-pushup/1", "name": "Pike hold", "how": "Start in a push-up, then walk the feet in until the hips are the highest point, legs straight and heels reaching toward the floor. Push the floor away to lengthen your back and keep breathing normally.", "benchmark": { "kind": "hold", "target": 30, "sets": 3, "from": "creator", "note": "breathing calmly the whole time" }, "pose": "pike-hold" },
+      { "id": "pike-pushup/2", "name": "Pike negative", "how": "From the pike, bend the elbows and lower your head slowly toward the floor, then drop to your knees and reset instead of pressing up. Keep the feet the same number of foot lengths from the hands on every rep.", "benchmark": { "kind": "reps", "target": 8, "sets": 1, "from": "creator", "note": "about 3 s down, reset on the knees" }, "pose": "pike-negative" },
       { "id": "pike-pushup/3", "name": "Pike push-up", "how": "Lower the head to a point slightly in front of the hands, so head and hands make a triangle, and stop a couple of centimetres above the floor. Press back up along the same diagonal with the elbows at about 45 degrees and the hips staying high.", "benchmark": { "kind": "reps", "target": 8, "sets": 3, "from": "creator", "note": "elbows in, hips high" }, "pose": "pike-pushup" },
-      { "id": "pike-pushup/4", "name": "Feet-elevated pike push-up", "how": "Put your feet on a chair or box and walk the hands back until the hips stack over them, which makes the V steeper. Use the same technique and the same height for every set; if you wobble, use a lower surface.", "benchmark": { "kind": "reps", "target": 6, "sets": 3, "from": "creator", "note": "same box height for all sets" }, "pose": "pike-pushup" }
+      { "id": "pike-pushup/4", "name": "Feet-elevated pike push-up", "how": "Put your feet on a chair or box and walk the hands back until the hips stack over them, which makes the V steeper. Use the same technique and the same height for every set; if you wobble, use a lower surface.", "benchmark": { "kind": "reps", "target": 6, "sets": 3, "from": "creator", "note": "same box height for all sets" }, "pose": "elevated-pike-pushup" }
     ],
     "faults": [
       { "problem": "My hips drop and it turns into a normal push-up", "cause": "The trunk cannot hold the V while the arms bend, so the load slides back onto the chest; it feels easier but stops training the shoulders.", "step": "pike-pushup/3", "fixes": [
@@ -117,11 +119,11 @@
       ] }
     ],
     "conditioning": [
-      { "name": "Tucked-elbow push-up", "dose": "3x8", "muscles": ["triceps", "pecs", "front-delts"], "why": "The base pressing pattern; about eight clean reps is a good sign you are ready for pikes." },
-      { "name": "Plank shoulder taps", "dose": "3x10 per side", "muscles": ["front-delts", "abs", "obliques"], "why": "Loads one shoulder at a time while the trunk stays still." },
-      { "name": "Band lateral raise", "dose": "3x12, 1 s pause at the top", "muscles": ["side-delts"], "why": "Strengthens the side of the shoulder through full range with a light band." },
-      { "name": "Support hold on parallel bars", "dose": "3x20 s", "muscles": ["triceps", "lower-traps", "front-delts"], "why": "Teaches you to push the shoulders down and lock the arms under bodyweight." },
-      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "The pike is as much a trunk problem as a shoulder one; this keeps the hips up." }
+      { "name": "Tucked-elbow push-up", "dose": "3x8", "muscles": ["triceps", "pecs", "front-delts"], "why": "The base pressing pattern; about eight clean reps is a good sign you are ready for pikes.", "pose": "close-grip-pushup" },
+      { "name": "Plank shoulder taps", "dose": "3x10 per side", "muscles": ["front-delts", "abs", "obliques"], "why": "Loads one shoulder at a time while the trunk stays still.", "pose": "plank-shoulder-taps" },
+      { "name": "Band lateral raise", "dose": "3x12, 1 s pause at the top", "muscles": ["side-delts"], "why": "Strengthens the side of the shoulder through full range with a light band.", "pose": "arm-circles" },
+      { "name": "Support hold on parallel bars", "dose": "3x20 s", "muscles": ["triceps", "lower-traps", "front-delts"], "why": "Teaches you to push the shoulders down and lock the arms under bodyweight.", "pose": "support-hold" },
+      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "The pike is as much a trunk problem as a shoulder one; this keeps the hips up.", "pose": "hollow" }
     ],
     "cues": [
       "Hips stay the highest point; the press happens inside the V",
@@ -148,17 +150,18 @@
   },
 
   "wall-handstand": {
+    "pose": "wall-handstand",
     "summary": "Holding a straight handstand with the wall as a safety net, first walking up chest-to-wall and then kicking up with your back to the wall. It gets you used to being upside down and builds the stacked line, locked arms and shoulder push that every freestanding handstand needs.",
     "aka": ["Chest-to-wall handstand"],
     "equipment": ["wall", "floor-mat"],
     "muscles": { "primary": ["front-delts", "upper-traps", "triceps"], "secondary": ["wrist-flexors", "forearms", "serratus", "abs", "glutes"] },
     "risk": "low",
     "steps": [
-      { "id": "wall-handstand/1", "name": "Elevated pike hold with handstand hands", "how": "Put your feet on a box or chair and walk the hands back until the hips stack over the shoulders. Spread the fingers wide, claw them into the floor, lock the elbows and push the floor away so the shoulders rise toward the ears.", "benchmark": { "kind": "hold", "target": 20, "sets": 3, "from": "creator" }, "pose": "pike-pushup" },
+      { "id": "wall-handstand/1", "name": "Elevated pike hold with handstand hands", "how": "Put your feet on a box or chair and walk the hands back until the hips stack over the shoulders. Spread the fingers wide, claw them into the floor, lock the elbows and push the floor away so the shoulders rise toward the ears.", "benchmark": { "kind": "hold", "target": 20, "sets": 3, "from": "creator" }, "pose": "elevated-pike-hold" },
       { "id": "wall-handstand/2", "name": "Chest-to-wall walk-up", "how": "Start in a push-up with the feet against the wall. Walk the feet up the wall while walking the hands back toward it, as close as you can manage, then walk back down the same way with the arms straight.", "benchmark": { "kind": "reps", "target": 10, "sets": 1, "from": "creator", "note": "full walks up and back down" }, "pose": "wall-handstand" },
       { "id": "wall-handstand/3", "name": "Chest-to-wall hold", "how": "Walk up until the chest and toes are close to the wall and hold one straight line: hands shoulder width, arms locked, shoulders pushed tall, ribs in, glutes and abs on at moderate effort. Keep your eyes on the floor between the hands.", "benchmark": { "kind": "hold", "target": 30, "sets": 3, "from": "creator", "note": "build from 5 s to 10 s to 30 s" }, "pose": "wall-handstand" },
-      { "id": "wall-handstand/4", "name": "Kick-up to the wall", "how": "Face the wall with the hands close to it and the shoulders directly over the hands. From a high-hip pike, lift one leg, kick the hips up with the other and let both heels land softly on the wall.", "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "creator", "note": "in a row, each landing quietly" }, "pose": "handstand" },
-      { "id": "wall-handstand/5", "name": "Kick-up and hold", "how": "Kick up to the wall, then keep only a light heel touch and work toward the same stacked line as the chest-to-wall hold: arms locked, shoulders up, no arch. Come down one leg at a time.", "benchmark": { "kind": "hold", "target": 30, "sets": 3, "from": "creator", "note": "stop at about 30 s even when you could go longer" }, "pose": "wall-handstand" }
+      { "id": "wall-handstand/4", "name": "Kick-up to the wall", "how": "Face the wall with the hands close to it and the shoulders directly over the hands. From a high-hip pike, lift one leg, kick the hips up with the other and let both heels land softly on the wall.", "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "creator", "note": "in a row, each landing quietly" }, "pose": "wall-kickup" },
+      { "id": "wall-handstand/5", "name": "Kick-up and hold", "how": "Kick up to the wall, then keep only a light heel touch and work toward the same stacked line as the chest-to-wall hold: arms locked, shoulders up, no arch. Come down one leg at a time.", "benchmark": { "kind": "hold", "target": 30, "sets": 3, "from": "creator", "note": "stop at about 30 s even when you could go longer" }, "pose": "wall-kickup" }
     ],
     "faults": [
       { "problem": "My elbows bend in the wall walk", "cause": "The shoulders and triceps are not yet strong enough overhead, or you walk the hands in faster than you can keep the arms locked.", "step": "wall-handstand/2", "fixes": [
@@ -195,11 +198,11 @@
       ] }
     ],
     "conditioning": [
-      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "Learn the handstand line lying on the floor." },
-      { "name": "Hollow plank", "dose": "3x30 s", "muscles": ["abs", "serratus", "front-delts"], "why": "A push-up position in a hollow shape with the shoulders over the wrists and the floor pushed away." },
-      { "name": "Wall handstand shrugs", "dose": "3x10", "muscles": ["upper-traps", "serratus"], "why": "Builds the shoulder elevation that keeps you tall." },
-      { "name": "Support hold on dip bars", "dose": "3x20 s", "muscles": ["triceps", "lower-traps", "front-delts"], "why": "Arm lockout and shoulder control under bodyweight." },
-      { "name": "Frog stand", "dose": "5-10 s holds for about 1 min", "muscles": ["wrist-flexors", "forearms", "front-delts"], "why": "Builds wrist and finger control over the hands with little risk." }
+      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "Learn the handstand line lying on the floor.", "pose": "hollow" },
+      { "name": "Hollow plank", "dose": "3x30 s", "muscles": ["abs", "serratus", "front-delts"], "why": "A push-up position in a hollow shape with the shoulders over the wrists and the floor pushed away.", "pose": "hollow-plank" },
+      { "name": "Wall handstand shrugs", "dose": "3x10", "muscles": ["upper-traps", "serratus"], "why": "Builds the shoulder elevation that keeps you tall.", "pose": "wall-shrugs" },
+      { "name": "Support hold on dip bars", "dose": "3x20 s", "muscles": ["triceps", "lower-traps", "front-delts"], "why": "Arm lockout and shoulder control under bodyweight.", "pose": "support-hold" },
+      { "name": "Frog stand", "dose": "5-10 s holds for about 1 min", "muscles": ["wrist-flexors", "forearms", "front-delts"], "why": "Builds wrist and finger control over the hands with little risk.", "pose": "crow" }
     ],
     "cues": [
       "Spread the fingers wide and claw the floor",
@@ -229,16 +232,17 @@
   },
 
   "freestanding-handstand": {
+    "pose": "handstand",
     "summary": "Balancing on your hands with no support, legs together in a straight, stacked line. It is the base of the whole handstand branch and comes down to finger pressure, a repeatable kick-up and a practised way out.",
     "aka": ["Free handstand"],
     "equipment": ["floor-mat", "wall"],
     "muscles": { "primary": ["front-delts", "wrist-flexors", "forearms"], "secondary": ["upper-traps", "triceps", "serratus", "abs", "glutes"] },
     "risk": "low",
     "steps": [
-      { "id": "freestanding-handstand/1", "name": "Chest-to-wall toe taps", "how": "In a chest-to-wall handstand, shift slightly onto the fingers and lift the toes off the wall for a moment, then let them touch back. Each lift should come from the hands, not from a push of the feet; quality matters more than count.", "benchmark": { "kind": "reps", "target": 10, "sets": 1, "from": "creator" }, "pose": "wall-handstand" },
-      { "id": "freestanding-handstand/2", "name": "Back-to-wall push-offs", "how": "Kick up with your back to the wall and the hands about 15 cm from it, let a heel touch, then press the fingers into the floor to peel the feet off and balance for a moment before the wall catches you.", "benchmark": { "kind": "hold", "target": 5, "sets": 3, "from": "calym", "note": "both feet off the wall" }, "pose": "handstand" },
+      { "id": "freestanding-handstand/1", "name": "Chest-to-wall toe taps", "how": "In a chest-to-wall handstand, shift slightly onto the fingers and lift the toes off the wall for a moment, then let them touch back. Each lift should come from the hands, not from a push of the feet; quality matters more than count.", "benchmark": { "kind": "reps", "target": 10, "sets": 1, "from": "creator" }, "pose": "wall-toe-taps" },
+      { "id": "freestanding-handstand/2", "name": "Back-to-wall push-offs", "how": "Kick up with your back to the wall and the hands about 15 cm from it, let a heel touch, then press the fingers into the floor to peel the feet off and balance for a moment before the wall catches you.", "benchmark": { "kind": "hold", "target": 5, "sets": 3, "from": "calym", "note": "both feet off the wall" }, "pose": "wall-push-off" },
       { "id": "freestanding-handstand/3", "name": "Bail-out practice", "how": "Kick up only halfway, where falling over is no risk. With the feet in the air, step one hand forward and turn the body out to the side so you land on your feet, and raise the kick a little each session until you can bail from full height.", "benchmark": { "kind": "clean", "target": 10, "sets": 1, "from": "creator", "note": "from full handstand height" }, "pose": "cartwheel" },
-      { "id": "freestanding-handstand/4", "name": "Split-leg balance", "how": "Away from the wall, kick up into a split with the front leg pointing down toward the floor as a safety. Lean very slightly toward the fingers and use finger pressure to find the point where you stay up.", "benchmark": { "kind": "hold", "target": 5, "sets": 3, "from": "creator" }, "pose": "handstand" },
+      { "id": "freestanding-handstand/4", "name": "Split-leg balance", "how": "Away from the wall, kick up into a split with the front leg pointing down toward the floor as a safety. Lean very slightly toward the fingers and use finger pressure to find the point where you stay up.", "benchmark": { "kind": "hold", "target": 5, "sets": 3, "from": "creator" }, "pose": "handstand-split" },
       { "id": "freestanding-handstand/5", "name": "Legs together, 10 seconds", "how": "Once the split holds, bring the legs together over the hips to cut the wobble. Keep the arms locked, look between the hands, and correct a fall toward your back with the fingertips and a fall back toward your feet with the heel of the hand.", "benchmark": { "kind": "hold", "target": 10, "sets": 3, "from": "creator", "note": "consistent, not a lucky one" }, "pose": "handstand" },
       { "id": "freestanding-handstand/6", "name": "Freestanding handstand, 30 seconds", "how": "Build the hold a second or two at a time from 10 s toward 30 s, kicking up to the same clean line each time. Keep attempts short and fresh and spread them through the day rather than doing one long, tired session.", "benchmark": { "kind": "hold", "target": 30, "sets": 1, "from": "creator" }, "pose": "handstand" }
     ],
@@ -285,11 +289,11 @@
       ] }
     ],
     "conditioning": [
-      { "name": "Frog stand", "dose": "5-10 s holds for about 1 min", "muscles": ["wrist-flexors", "forearms", "front-delts"], "why": "Trains finger-balance control at low height." },
-      { "name": "Wall walk", "dose": "3x5", "muscles": ["front-delts", "upper-traps", "triceps"], "why": "Shoulder strength and endurance for longer inversions." },
-      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "The braced line you hold upside down." },
-      { "name": "Chest-to-wall shrugs", "dose": "3x10", "muscles": ["upper-traps", "serratus"], "why": "Keeps the shoulders pushed tall when you tire." },
-      { "name": "Fingertip push-backs at the wall", "dose": "about 1 min", "muscles": ["forearms", "wrist-flexors"], "why": "Overshoot the wall slightly and push back with the fingers; builds the finger strength that holds you." }
+      { "name": "Frog stand", "dose": "5-10 s holds for about 1 min", "muscles": ["wrist-flexors", "forearms", "front-delts"], "why": "Trains finger-balance control at low height.", "pose": "crow" },
+      { "name": "Wall walk", "dose": "3x5", "muscles": ["front-delts", "upper-traps", "triceps"], "why": "Shoulder strength and endurance for longer inversions.", "pose": "wall-handstand" },
+      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "The braced line you hold upside down.", "pose": "hollow" },
+      { "name": "Chest-to-wall shrugs", "dose": "3x10", "muscles": ["upper-traps", "serratus"], "why": "Keeps the shoulders pushed tall when you tire.", "pose": "wall-shrugs" },
+      { "name": "Fingertip push-backs at the wall", "dose": "about 1 min", "muscles": ["forearms", "wrist-flexors"], "why": "Overshoot the wall slightly and push back with the fingers; builds the finger strength that holds you.", "pose": "wall-toe-taps" }
     ],
     "cues": [
       "Lean very slightly toward your fingers and let them hold you",
@@ -332,15 +336,16 @@
   },
 
   "wall-hspu": {
+    "pose": "hspu",
     "summary": "A full handstand push-up with the heels on the wall for balance: lower until the head lightly touches the floor, then press back to straight arms. It builds the overhead pressing strength for the freestanding handstand push-up and the 90-degree push-up.",
     "equipment": ["wall", "floor-mat", "box"],
     "muscles": { "primary": ["front-delts", "triceps"], "secondary": ["upper-traps", "pecs", "serratus", "abs"] },
     "risk": "medium",
     "steps": [
-      { "id": "wall-hspu/1", "name": "Steep pike push-up", "how": "Put the feet on a higher box than before so the torso is close to vertical, hips stacked over the hands. Lower the head to the apex of a triangle in front of the hands and press back up with the elbows tucked.", "benchmark": { "kind": "reps", "target": 4, "sets": 1, "from": "creator", "note": "gate before going upside down" }, "pose": "pike-pushup" },
-      { "id": "wall-hspu/2", "name": "Wall negative", "how": "Kick up to the wall and lower yourself as slowly as you can, the head moving slightly forward of the hands, until it touches a folded mat. Pause there, then bring the legs down and reset; skip the press for now.", "benchmark": { "kind": "reps", "target": 8, "sets": 1, "from": "creator", "note": "slow, with a pause at the bottom" }, "pose": "hspu" },
-      { "id": "wall-hspu/3", "name": "Bottom-position hold", "how": "Kick up and bend the arms until the head is a few centimetres off the floor, elbows bent to about 90 degrees and tucked, and hold there. This is the exact spot where the press is hardest.", "benchmark": { "kind": "hold", "target": 6, "sets": 3, "from": "creator" }, "pose": "hspu" },
-      { "id": "wall-hspu/4", "name": "Mini-range reps", "how": "Lower only as far as you can still press back up, for example onto a stack of books or folded mats, and press to straight arms. Take a layer away as soon as the reps feel solid, and keep the sets short and well short of failure.", "benchmark": { "kind": "reps", "target": 5, "sets": 3, "from": "calym", "note": "write down the stack height" }, "pose": "hspu" },
+      { "id": "wall-hspu/1", "name": "Steep pike push-up", "how": "Put the feet on a higher box than before so the torso is close to vertical, hips stacked over the hands. Lower the head to the apex of a triangle in front of the hands and press back up with the elbows tucked.", "benchmark": { "kind": "reps", "target": 4, "sets": 1, "from": "creator", "note": "gate before going upside down" }, "pose": "elevated-pike-pushup" },
+      { "id": "wall-hspu/2", "name": "Wall negative", "how": "Kick up to the wall and lower yourself as slowly as you can, the head moving slightly forward of the hands, until it touches a folded mat. Pause there, then bring the legs down and reset; skip the press for now.", "benchmark": { "kind": "reps", "target": 8, "sets": 1, "from": "creator", "note": "slow, with a pause at the bottom" }, "pose": "hspu-negative" },
+      { "id": "wall-hspu/3", "name": "Bottom-position hold", "how": "Kick up and bend the arms until the head is a few centimetres off the floor, elbows bent to about 90 degrees and tucked, and hold there. This is the exact spot where the press is hardest.", "benchmark": { "kind": "hold", "target": 6, "sets": 3, "from": "creator" }, "pose": "hspu-bottom-hold" },
+      { "id": "wall-hspu/4", "name": "Mini-range reps", "how": "Lower only as far as you can still press back up, for example onto a stack of books or folded mats, and press to straight arms. Take a layer away as soon as the reps feel solid, and keep the sets short and well short of failure.", "benchmark": { "kind": "reps", "target": 5, "sets": 3, "from": "calym", "note": "write down the stack height" }, "pose": "hspu-partial" },
       { "id": "wall-hspu/5", "name": "Strict wall handstand push-up", "how": "Full range: lower until the head lightly touches, then press back along the same path to locked arms without the back peeling off the wall. Once a single rep is reliable, link two, three, four in a row; later you can add depth by standing the hands on solid blocks or plates, but that is optional.", "benchmark": { "kind": "reps", "target": 5, "sets": 1, "from": "creator", "note": "keep building toward 5-10 in a row" }, "pose": "hspu" }
     ],
     "faults": [
@@ -377,11 +382,11 @@
       ] }
     ],
     "conditioning": [
-      { "name": "Weighted dip", "dose": "3x5", "muscles": ["triceps", "front-delts", "pecs"], "why": "A strong dip base supports the handstand push-up and later explosive work." },
-      { "name": "Feet-elevated pike push-up", "dose": "3x6", "muscles": ["front-delts", "triceps"], "why": "Keeps the pressing pattern strong at a load you control." },
-      { "name": "Band lateral raise", "dose": "3x12", "muscles": ["side-delts"], "why": "Balances the shoulder and helps it stay stable overhead." },
-      { "name": "Wall handstand shrugs", "dose": "3x10", "muscles": ["upper-traps", "serratus"], "why": "Strengthens the tall top position you press into." },
-      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "Stops the banana back that leaks force." }
+      { "name": "Weighted dip", "dose": "3x5", "muscles": ["triceps", "front-delts", "pecs"], "why": "A strong dip base supports the handstand push-up and later explosive work.", "pose": "dip" },
+      { "name": "Feet-elevated pike push-up", "dose": "3x6", "muscles": ["front-delts", "triceps"], "why": "Keeps the pressing pattern strong at a load you control.", "pose": "elevated-pike-pushup" },
+      { "name": "Band lateral raise", "dose": "3x12", "muscles": ["side-delts"], "why": "Balances the shoulder and helps it stay stable overhead.", "pose": "arm-circles" },
+      { "name": "Wall handstand shrugs", "dose": "3x10", "muscles": ["upper-traps", "serratus"], "why": "Strengthens the tall top position you press into.", "pose": "wall-shrugs" },
+      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "Stops the banana back that leaks force.", "pose": "hollow" }
     ],
     "cues": [
       "Head and hands form a triangle at the bottom",
@@ -408,14 +413,15 @@
   },
 
   "handstand-walk": {
+    "pose": "handstand",
     "summary": "Moving on your hands: walking with small, controlled steps, and hopping on both hands with a pop from the hips. Walking teaches you to steer the balance with the fingers and shoulders, and hops are a step toward one-arm work.",
     "aka": ["Hand walking", "Hand hops", "Handstand skip"],
     "equipment": ["none", "floor-mat"],
     "muscles": { "primary": ["front-delts", "triceps", "forearms"], "secondary": ["wrist-flexors", "upper-traps", "abs", "hip-flexors", "obliques"] },
     "risk": "low",
     "steps": [
-      { "id": "handstand-walk/1", "name": "Wheelbarrow skip walk", "how": "From a push-up position, lift one leg and skip forward on your hands as if someone were holding your legs. Gradually hop the hips higher, keeping one foot pointed at the floor as a safety.", "benchmark": { "kind": "hold", "target": 30, "sets": 3, "from": "creator", "note": "continuous skipping, timed" }, "pose": "pushup" },
-      { "id": "handstand-walk/2", "name": "Walk-ready kick-ups", "how": "Kick up to a freestanding handstand and hold the line before you think about walking. You are ready when free kick-ups land in balance almost every time.", "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "creator", "note": "free kick-ups that hold the line" }, "pose": "handstand" },
+      { "id": "handstand-walk/1", "name": "Wheelbarrow skip walk", "how": "From a push-up position, lift one leg and skip forward on your hands as if someone were holding your legs. Gradually hop the hips higher, keeping one foot pointed at the floor as a safety.", "benchmark": { "kind": "hold", "target": 30, "sets": 3, "from": "creator", "note": "continuous skipping, timed" }, "pose": "plank-shoulder-taps" },
+      { "id": "handstand-walk/2", "name": "Walk-ready kick-ups", "how": "Kick up to a freestanding handstand and hold the line before you think about walking. You are ready when free kick-ups land in balance almost every time.", "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "creator", "note": "free kick-ups that hold the line" }, "pose": "handstand-kickup" },
       { "id": "handstand-walk/3", "name": "First steps", "how": "Kick up, let the weight drift very slightly toward the fingers, and take small shoulder-width steps to keep the hands under you, pushing back with the fingers so you do not run away. Take three to five steps, then come down with control.", "benchmark": { "kind": "reps", "target": 5, "sets": 3, "from": "calym", "note": "hand steps per set" }, "pose": "handstand" },
       { "id": "handstand-walk/4", "name": "Handstand walk", "how": "Walk in a straight line with small, even steps, legs together and body tight, then add side-to-side steps, leaning a little toward the side you step to. If you like the style, a skip, lifting the back hand first and stepping the front hand forward, covers ground faster.", "benchmark": { "kind": "reps", "target": 10, "sets": 3, "from": "calym", "note": "hand steps in a line" }, "pose": "handstand" },
       { "id": "handstand-walk/5", "name": "Two-hand hops", "how": "In a handstand, tighten the legs and hips, then pop from the hips while pushing hard through the shoulders so both hands leave the floor. Catch with straight arms and tight legs, re-centre and go straight into the next hop; continuous hops are easier than stop-start ones.", "benchmark": { "kind": "clean", "target": 5, "sets": 3, "from": "calym", "note": "in a row" }, "pose": "handstand" }
@@ -452,10 +458,10 @@
       ] }
     ],
     "conditioning": [
-      { "name": "Plank shoulder taps", "dose": "3x10 per side", "muscles": ["front-delts", "obliques", "abs"], "why": "Trains one-hand support with a still trunk, like each walking step." },
-      { "name": "Wall handstand shrugs", "dose": "3x10", "muscles": ["upper-traps", "serratus"], "why": "Keeps the shoulders pushed tall through every step and hop." },
-      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "Holds the line while the hands move." },
-      { "name": "Frog stand with finger presses", "dose": "3x20 s", "muscles": ["wrist-flexors", "forearms"], "why": "Builds the finger control you use to brake." }
+      { "name": "Plank shoulder taps", "dose": "3x10 per side", "muscles": ["front-delts", "obliques", "abs"], "why": "Trains one-hand support with a still trunk, like each walking step.", "pose": "plank-shoulder-taps" },
+      { "name": "Wall handstand shrugs", "dose": "3x10", "muscles": ["upper-traps", "serratus"], "why": "Keeps the shoulders pushed tall through every step and hop.", "pose": "wall-shrugs" },
+      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "Holds the line while the hands move.", "pose": "hollow" },
+      { "name": "Frog stand with finger presses", "dose": "3x20 s", "muscles": ["wrist-flexors", "forearms"], "why": "Builds the finger control you use to brake.", "pose": "crow" }
     ],
     "cues": [
       "Lean just past balance and let the hands follow",
@@ -483,15 +489,16 @@
   },
 
   "handstand-shapes": {
+    "pose": "straddle-handstand",
     "summary": "Variations of the freestanding handstand that change the leg shape, hand width, arm bend or surface, from the straddle up to a handstand on a wobbling Bosu ball. Each one moves the balance point, so they sharpen control and feed into presses, one-arm work and bent-arm strength.",
     "aka": ["Handstand variations"],
     "equipment": ["floor-mat", "parallettes", "wall"],
     "muscles": { "primary": ["front-delts", "wrist-flexors", "forearms"], "secondary": ["triceps", "upper-traps", "abs", "lower-back", "adductors", "obliques"] },
     "risk": "low",
     "steps": [
-      { "id": "handstand-shapes/1", "name": "Straddle handstand", "how": "From a steady freestanding handstand with the fingers clawed, open the legs slowly into a wide straddle and let the hips settle a little to balance the change. Close them just as slowly before you come down.", "benchmark": { "kind": "hold", "target": 10, "sets": 3, "from": "calym" }, "pose": "handstand" },
+      { "id": "handstand-shapes/1", "name": "Straddle handstand", "how": "From a steady freestanding handstand with the fingers clawed, open the legs slowly into a wide straddle and let the hips settle a little to balance the change. Close them just as slowly before you come down.", "benchmark": { "kind": "hold", "target": 10, "sets": 3, "from": "calym" }, "pose": "straddle-handstand" },
       { "id": "handstand-shapes/2", "name": "Diamond and wide hands", "how": "Kick up with the hands close together in a diamond, arms straight, push high and keep the legs together. Then go the other way: practise wide planks with the wrists turned forward, then a wide-hand handstand with the hips kept over the hands.", "benchmark": { "kind": "hold", "target": 5, "sets": 2, "from": "calym", "note": "each hand width" }, "pose": "handstand" },
-      { "id": "handstand-shapes/3", "name": "Bent-arm handstand", "how": "From a pike, bend the arms forward and lean until the hips float over the hands, then raise the legs to vertical with the elbows bent to about 90 degrees and the head a few centimetres off the floor. Use the wall at first; freestanding is the goal.", "benchmark": { "kind": "hold", "target": 6, "sets": 3, "from": "creator" }, "pose": "hspu" },
+      { "id": "handstand-shapes/3", "name": "Bent-arm handstand", "how": "From a pike, bend the arms forward and lean until the hips float over the hands, then raise the legs to vertical with the elbows bent to about 90 degrees and the head a few centimetres off the floor. Use the wall at first; freestanding is the goal.", "benchmark": { "kind": "hold", "target": 6, "sets": 3, "from": "creator" }, "pose": "hspu-bottom-hold" },
       { "id": "handstand-shapes/4", "name": "Parallette handstand", "how": "Learn the higher, grip-based balance in a crow on the parallettes first. Then keep the hips as high as possible, lift one leg, give a small kick and bring the legs together over the bars.", "benchmark": { "kind": "hold", "target": 10, "sets": 3, "from": "calym", "note": "after a 20 s crow on the bars" }, "pose": "handstand" },
       { "id": "handstand-shapes/5", "name": "Fingertip handstand", "how": "Build finger strength with fingertip push-ups and a crow on the fingertips, then kick up onto spread, firm fingertips and keep each attempt short.", "benchmark": { "kind": "hold", "target": 3, "sets": 3, "from": "calym", "note": "after a 15 s fingertip crow" }, "pose": "handstand" },
       { "id": "handstand-shapes/6", "name": "Scorpion handstand", "how": "Open the back with bridges first. In a handstand, bend the knees and let the feet travel toward the head while you ease off the abs and let the back arch, opening the shoulders to counterbalance.", "benchmark": { "kind": "hold", "target": 3, "sets": 3, "from": "calym" }, "pose": "handstand" },
@@ -528,11 +535,11 @@
       ] }
     ],
     "conditioning": [
-      { "name": "Fingertip push-ups", "dose": "3x5", "muscles": ["forearms", "wrist-flexors", "triceps"], "why": "Finger strength for fingertip and Bosu balance." },
-      { "name": "Bridge hold", "dose": "3x20 s", "muscles": ["lower-back", "glutes", "triceps"], "why": "Back and shoulder opening for the scorpion." },
-      { "name": "Crow on parallettes", "dose": "3x20 s", "muscles": ["wrist-flexors", "forearms", "front-delts", "abs"], "why": "Grip-based balance for bar and raised handstands." },
-      { "name": "Wide plank, wrists forward", "dose": "3x20 s", "muscles": ["front-delts", "wrist-flexors", "pecs"], "why": "Prepares the joints for wide hand positions." },
-      { "name": "Straddle stretch", "dose": "3x30 s", "muscles": ["adductors", "hamstrings"], "why": "A wider, easier straddle in the air." }
+      { "name": "Fingertip push-ups", "dose": "3x5", "muscles": ["forearms", "wrist-flexors", "triceps"], "why": "Finger strength for fingertip and Bosu balance.", "pose": "pushup" },
+      { "name": "Bridge hold", "dose": "3x20 s", "muscles": ["lower-back", "glutes", "triceps"], "why": "Back and shoulder opening for the scorpion.", "pose": "bridge" },
+      { "name": "Crow on parallettes", "dose": "3x20 s", "muscles": ["wrist-flexors", "forearms", "front-delts", "abs"], "why": "Grip-based balance for bar and raised handstands.", "pose": "crow" },
+      { "name": "Wide plank, wrists forward", "dose": "3x20 s", "muscles": ["front-delts", "wrist-flexors", "pecs"], "why": "Prepares the joints for wide hand positions.", "pose": "high-plank" },
+      { "name": "Straddle stretch", "dose": "3x30 s", "muscles": ["adductors", "hamstrings"], "why": "A wider, easier straddle in the air.", "pose": "straddle-reach" }
     ],
     "cues": [
       "Change one thing at a time: legs, hands, arms or surface",
@@ -560,14 +567,15 @@
   },
 
   "elbow-lever-to-handstand": {
+    "pose": "elbow-lever",
     "summary": "A transition from a bent-arm position into a handstand, either from a forearm stand by pushing off the elbows onto straight arms, or from an elbow lever by swinging the legs up and pressing. It builds pushing power, timing and trunk control between bent-arm and straight-arm balance.",
     "aka": ["Elbow stand to handstand"],
     "equipment": ["floor-mat"],
     "muscles": { "primary": ["triceps", "front-delts", "abs"], "secondary": ["wrist-flexors", "forearms", "upper-traps", "deep-core"] },
     "risk": "low",
     "steps": [
-      { "id": "elbow-lever-to-handstand/1", "name": "Raised forearm stand push", "how": "With a steady forearm stand of about 3 s and a handstand of about 3 s, rest your elbows on a folded towel or mat stack so you start higher. Kick with the hips and legs while pushing from the elbows, and at the moment you feel weightless press through the triceps to straight arms; take away a fold as it gets easier.", "benchmark": { "kind": "clean", "target": 3, "sets": 1, "from": "calym", "note": "start with about eight folds" }, "pose": "handstand" },
-      { "id": "elbow-lever-to-handstand/2", "name": "Forearm stand to handstand", "how": "Same movement with the elbows on the floor: kick, wait for the light moment at the top, then push off the elbows and lock the arms in a handstand.", "benchmark": { "kind": "clean", "target": 3, "sets": 1, "from": "calym" }, "pose": "handstand" },
+      { "id": "elbow-lever-to-handstand/1", "name": "Raised forearm stand push", "how": "With a steady forearm stand of about 3 s and a handstand of about 3 s, rest your elbows on a folded towel or mat stack so you start higher. Kick with the hips and legs while pushing from the elbows, and at the moment you feel weightless press through the triceps to straight arms; take away a fold as it gets easier.", "benchmark": { "kind": "clean", "target": 3, "sets": 1, "from": "calym", "note": "start with about eight folds" }, "pose": "forearm-stand" },
+      { "id": "elbow-lever-to-handstand/2", "name": "Forearm stand to handstand", "how": "Same movement with the elbows on the floor: kick, wait for the light moment at the top, then push off the elbows and lock the arms in a handstand.", "benchmark": { "kind": "clean", "target": 3, "sets": 1, "from": "calym" }, "pose": "forearm-stand" },
       { "id": "elbow-lever-to-handstand/3", "name": "Lever swings", "how": "Set one hand turned out about 90 degrees with its elbow in your belly and, at first, the other hand on the floor beside it. Brace the abs, lift into the lever and swing the legs back and forth in a small, controlled arc without letting the belly soften onto the elbows.", "benchmark": { "kind": "reps", "target": 8, "sets": 3, "from": "calym", "note": "one swing forward and back per rep" }, "pose": "elbow-lever" },
       { "id": "elbow-lever-to-handstand/4", "name": "Punch and push, back to the lever", "how": "From the swing, punch the legs upward and push out through the hands as if going to handstand, then return to the lever instead of finishing. This rehearses the timing without the risk of going over.", "benchmark": { "kind": "reps", "target": 5, "sets": 3, "from": "calym" }, "pose": "elbow-lever" },
       { "id": "elbow-lever-to-handstand/5", "name": "Handstand to elbow lever negative", "how": "Kick up to a handstand and lower under control into the elbow lever, keeping the abs tight. It is the same path you will push up.", "benchmark": { "kind": "reps", "target": 3, "sets": 3, "from": "calym" }, "pose": "elbow-lever" },
@@ -596,10 +604,10 @@
       ] }
     ],
     "conditioning": [
-      { "name": "Elbow lever hold", "dose": "3x10 s", "muscles": ["abs", "front-delts", "wrist-flexors", "triceps"], "why": "The start position, held with the abs braced." },
-      { "name": "Dip", "dose": "3x8", "muscles": ["triceps", "pecs", "front-delts"], "why": "Pressing strength from bent to straight arms." },
-      { "name": "Forearm stand hold", "dose": "3x15 s", "muscles": ["front-delts", "abs", "upper-traps"], "why": "A steady forearm stand makes the push to handstand far easier." },
-      { "name": "Pike push-up", "dose": "3x8", "muscles": ["front-delts", "triceps"], "why": "Overhead pressing strength for the finish." }
+      { "name": "Elbow lever hold", "dose": "3x10 s", "muscles": ["abs", "front-delts", "wrist-flexors", "triceps"], "why": "The start position, held with the abs braced.", "pose": "elbow-lever" },
+      { "name": "Dip", "dose": "3x8", "muscles": ["triceps", "pecs", "front-delts"], "why": "Pressing strength from bent to straight arms.", "pose": "dip" },
+      { "name": "Forearm stand hold", "dose": "3x15 s", "muscles": ["front-delts", "abs", "upper-traps"], "why": "A steady forearm stand makes the push to handstand far easier.", "pose": "forearm-stand" },
+      { "name": "Pike push-up", "dose": "3x8", "muscles": ["front-delts", "triceps"], "why": "Overhead pressing strength for the finish.", "pose": "pike-pushup" }
     ],
     "cues": [
       "Never let the abs relax in the lever",
@@ -620,6 +628,7 @@
   },
 
   "crow-to-handstand": {
+    "pose": "tuck-press",
     "summary": "Pressing up from a crow or frog stand, knees resting on the arms, into a handstand by lifting the hips over the hands and straightening the legs overhead. It links the low arm balances to the handstand and builds the forward lean and compression used in every press.",
     "aka": ["Frog to handstand", "Crow press"],
     "equipment": ["floor-mat", "wall"],
@@ -627,10 +636,10 @@
     "risk": "low",
     "steps": [
       { "id": "crow-to-handstand/1", "name": "Frog stand lean and float", "how": "From a squat, place the hands, rest the knees high on the upper arms and lean forward until the feet float off the floor. Hold the float briefly, set the feet down, and lean a little further each rep.", "benchmark": { "kind": "reps", "target": 6, "sets": 1, "from": "creator", "note": "feet fully off on every rep" }, "pose": "crow" },
-      { "id": "crow-to-handstand/2", "name": "Frog to tuck lift", "how": "From the float, keep leaning so the hips rise above the shoulders and the knees lift off the arms into a tuck over the hands. Lower back to the frog with control.", "benchmark": { "kind": "reps", "target": 3, "sets": 1, "from": "creator" }, "pose": "press-handstand" },
-      { "id": "crow-to-handstand/3", "name": "Frog to handstand attempts", "how": "Carry the tuck higher until the hips are stacked over the hands, then start to straighten the legs overhead. Set up with your back to a wall a short distance away so an overshoot ends with the feet on the wall.", "benchmark": { "kind": "reps", "target": 2, "sets": 1, "from": "creator" }, "pose": "press-handstand" },
-      { "id": "crow-to-handstand/4", "name": "Squat-entry frog to handstand", "how": "Start in a low squat with loose arms, place the hands, shift forward, bring the knees to the arms and use that flow to lift the legs up and over into a straight handstand.", "benchmark": { "kind": "clean", "target": 3, "sets": 1, "from": "calym" }, "pose": "press-handstand" },
-      { "id": "crow-to-handstand/5", "name": "Crow to handstand", "how": "Hold a still crow for a moment, then lift into the tuck and press to a straight handstand with no swing, finishing with locked arms.", "benchmark": { "kind": "clean", "target": 3, "sets": 1, "from": "calym" }, "pose": "handstand" }
+      { "id": "crow-to-handstand/2", "name": "Frog to tuck lift", "how": "From the float, keep leaning so the hips rise above the shoulders and the knees lift off the arms into a tuck over the hands. Lower back to the frog with control.", "benchmark": { "kind": "reps", "target": 3, "sets": 1, "from": "creator" }, "pose": "tuck-press" },
+      { "id": "crow-to-handstand/3", "name": "Frog to handstand attempts", "how": "Carry the tuck higher until the hips are stacked over the hands, then start to straighten the legs overhead. Set up with your back to a wall a short distance away so an overshoot ends with the feet on the wall.", "benchmark": { "kind": "reps", "target": 2, "sets": 1, "from": "creator" }, "pose": "tuck-press" },
+      { "id": "crow-to-handstand/4", "name": "Squat-entry frog to handstand", "how": "Start in a low squat with loose arms, place the hands, shift forward, bring the knees to the arms and use that flow to lift the legs up and over into a straight handstand.", "benchmark": { "kind": "clean", "target": 3, "sets": 1, "from": "calym" }, "pose": "tuck-press" },
+      { "id": "crow-to-handstand/5", "name": "Crow to handstand", "how": "Hold a still crow for a moment, then lift into the tuck and press to a straight handstand with no swing, finishing with locked arms.", "benchmark": { "kind": "clean", "target": 3, "sets": 1, "from": "calym" }, "pose": "tuck-press" }
     ],
     "faults": [
       { "problem": "My hips will not rise above my shoulders", "cause": "You are not leaning far enough over the hands, or the trunk cannot keep the knees tucked as the hips lift.", "step": "crow-to-handstand/2", "fixes": [
@@ -654,10 +663,10 @@
       ] }
     ],
     "conditioning": [
-      { "name": "Frog stand hold", "dose": "3x20 s", "muscles": ["wrist-flexors", "forearms", "front-delts"], "why": "Balance and wrist strength in the start position." },
-      { "name": "Seated tuck knee pulls", "dose": "3x10", "muscles": ["hip-flexors", "abs"], "why": "Compression to keep the tuck tight as the hips rise." },
-      { "name": "Planche lean", "dose": "3x15 s", "muscles": ["front-delts", "wrist-flexors", "serratus"], "why": "Trains the forward shoulder lean the lift depends on." },
-      { "name": "Pike push-up", "dose": "3x8", "muscles": ["front-delts", "triceps"], "why": "Pressing strength to finish on straight arms." }
+      { "name": "Frog stand hold", "dose": "3x20 s", "muscles": ["wrist-flexors", "forearms", "front-delts"], "why": "Balance and wrist strength in the start position.", "pose": "crow" },
+      { "name": "Seated tuck knee pulls", "dose": "3x10", "muscles": ["hip-flexors", "abs"], "why": "Compression to keep the tuck tight as the hips rise.", "pose": "seated-knee-tucks" },
+      { "name": "Planche lean", "dose": "3x15 s", "muscles": ["front-delts", "wrist-flexors", "serratus"], "why": "Trains the forward shoulder lean the lift depends on.", "pose": "planche-lean" },
+      { "name": "Pike push-up", "dose": "3x8", "muscles": ["front-delts", "triceps"], "why": "Pressing strength to finish on straight arms.", "pose": "pike-pushup" }
     ],
     "cues": [
       "Lean forward onto the hands before you lift the legs",
@@ -679,17 +688,18 @@
   },
 
   "tuck-press": {
+    "pose": "tuck-press",
     "summary": "Lifting into a handstand with straight arms by pulling the knees tight to the chest and rolling the hips up over the hands. It is the first true press and builds the forward lean and compression that the straddle and pike press need.",
     "aka": ["Tuck press"],
     "equipment": ["floor-mat", "parallettes", "box"],
     "muscles": { "primary": ["front-delts", "abs", "hip-flexors"], "secondary": ["triceps", "wrist-flexors", "serratus", "upper-traps", "forearms"] },
     "risk": "low",
     "steps": [
-      { "id": "tuck-press/1", "name": "Tuck float on straight arms", "how": "Squat with the hands on the floor or on parallettes just in front of the feet, arms straight. Lean the shoulders ahead of the hands and pull the knees to the chest until the feet float.", "benchmark": { "kind": "hold", "target": 3, "sets": 3, "from": "calym" }, "pose": "crow" },
-      { "id": "tuck-press/2", "name": "Handstand to tuck negative", "how": "Kick up to a handstand, pull the knees to the chest and lower slowly with the hips staying high over the hands until the toes touch down. This is the press path in reverse.", "benchmark": { "kind": "reps", "target": 3, "sets": 3, "from": "calym", "note": "3-5 s each" }, "pose": "press-handstand" },
-      { "id": "tuck-press/3", "name": "Tuck jump to handstand", "how": "From a squat, take a small hop, pulling the knees in and the hips up over the hands, and catch a tuck handstand. Use a little less jump each session.", "benchmark": { "kind": "reps", "target": 5, "sets": 1, "from": "calym" }, "pose": "press-handstand" },
-      { "id": "tuck-press/4", "name": "Tuck press from a box", "how": "Stand on a low box with the hands on the floor, so the hips start higher, and lift into the tuck handstand with no jump at all.", "benchmark": { "kind": "reps", "target": 3, "sets": 1, "from": "calym" }, "pose": "press-handstand" },
-      { "id": "tuck-press/5", "name": "Tuck press from the floor", "how": "Lean, float the feet, roll the hips up over the hands in a tight tuck, then open into a straight handstand. Practise the tuck transitions, float to tuck handstand and back down, before you move to the open press.", "benchmark": { "kind": "clean", "target": 3, "sets": 1, "from": "creator", "note": "tuck transitions without a jump" }, "pose": "press-handstand" }
+      { "id": "tuck-press/1", "name": "Tuck float on straight arms", "how": "Squat with the hands on the floor or on parallettes just in front of the feet, arms straight. Lean the shoulders ahead of the hands and pull the knees to the chest until the feet float.", "benchmark": { "kind": "hold", "target": 3, "sets": 3, "from": "calym" }, "pose": "tuck-float" },
+      { "id": "tuck-press/2", "name": "Handstand to tuck negative", "how": "Kick up to a handstand, pull the knees to the chest and lower slowly with the hips staying high over the hands until the toes touch down. This is the press path in reverse.", "benchmark": { "kind": "reps", "target": 3, "sets": 3, "from": "calym", "note": "3-5 s each" }, "pose": "tuck-negative" },
+      { "id": "tuck-press/3", "name": "Tuck jump to handstand", "how": "From a squat, take a small hop, pulling the knees in and the hips up over the hands, and catch a tuck handstand. Use a little less jump each session.", "benchmark": { "kind": "reps", "target": 5, "sets": 1, "from": "calym" }, "pose": "tuck-press" },
+      { "id": "tuck-press/4", "name": "Tuck press from a box", "how": "Stand on a low box with the hands on the floor, so the hips start higher, and lift into the tuck handstand with no jump at all.", "benchmark": { "kind": "reps", "target": 3, "sets": 1, "from": "calym" }, "pose": "tuck-press" },
+      { "id": "tuck-press/5", "name": "Tuck press from the floor", "how": "Lean, float the feet, roll the hips up over the hands in a tight tuck, then open into a straight handstand. Practise the tuck transitions, float to tuck handstand and back down, before you move to the open press.", "benchmark": { "kind": "clean", "target": 3, "sets": 1, "from": "creator", "note": "tuck transitions without a jump" }, "pose": "tuck-press" }
     ],
     "faults": [
       { "problem": "My feet will not leave the floor", "cause": "The shoulders stay over or behind the hands instead of leaning ahead of them, so the hips cannot rise.", "step": "tuck-press/1", "fixes": [
@@ -713,10 +723,10 @@
       ] }
     ],
     "conditioning": [
-      { "name": "Planche lean", "dose": "3x15 s", "muscles": ["front-delts", "wrist-flexors", "serratus"], "why": "Forward lean strength that lets the hips rise." },
-      { "name": "Tuck L-sit", "dose": "3x10 s", "muscles": ["abs", "hip-flexors", "triceps"], "why": "Compression and locked arms together." },
-      { "name": "Seated knee pulls", "dose": "3x10", "muscles": ["hip-flexors", "abs"], "why": "Keeps the knees tight to the chest." },
-      { "name": "Pike push-up", "dose": "3x8", "muscles": ["front-delts", "triceps"], "why": "General shoulder strength for the press." }
+      { "name": "Planche lean", "dose": "3x15 s", "muscles": ["front-delts", "wrist-flexors", "serratus"], "why": "Forward lean strength that lets the hips rise.", "pose": "planche-lean" },
+      { "name": "Tuck L-sit", "dose": "3x10 s", "muscles": ["abs", "hip-flexors", "triceps"], "why": "Compression and locked arms together.", "pose": "tuck-lsit" },
+      { "name": "Seated knee pulls", "dose": "3x10", "muscles": ["hip-flexors", "abs"], "why": "Keeps the knees tight to the chest.", "pose": "seated-knee-tucks" },
+      { "name": "Pike push-up", "dose": "3x8", "muscles": ["front-delts", "triceps"], "why": "General shoulder strength for the press.", "pose": "pike-pushup" }
     ],
     "cues": [
       "Lean the shoulders ahead of the hands",
@@ -738,16 +748,17 @@
   },
 
   "press-handstand": {
+    "pose": "press-handstand",
     "summary": "Lifting into a handstand with straight arms and straight legs, first through a straddle and later in a pike or from an L-sit, with lean and compression instead of a jump. It tests shoulder strength, hip compression and handstand balance all at once.",
     "aka": ["Straddle press", "L-sit to handstand"],
     "equipment": ["floor-mat", "parallettes", "box"],
     "muscles": { "primary": ["front-delts", "hip-flexors", "abs"], "secondary": ["triceps", "wrist-flexors", "serratus", "upper-traps", "adductors", "hamstrings"] },
     "risk": "low",
     "steps": [
-      { "id": "press-handstand/1", "name": "Compression leg lifts", "how": "Sit with straight legs and the hands on the floor beside the hips, then lift both legs off the floor and lower them slowly. Do a straddle version too, with the hands on the floor between the legs.", "benchmark": { "kind": "reps", "target": 10, "sets": 3, "from": "calym" }, "pose": "l-sit" },
-      { "id": "press-handstand/2", "name": "Straddle lean", "how": "Stand in a wide straddle, fold forward and put the hands down shoulder width close to the feet, arms straight. Shift the shoulders forward over and past the hands until the hips rise and the feet go light.", "benchmark": { "kind": "hold", "target": 3, "sets": 3, "from": "calym", "note": "feet light or just off the floor" }, "pose": "press-handstand" },
+      { "id": "press-handstand/1", "name": "Compression leg lifts", "how": "Sit with straight legs and the hands on the floor beside the hips, then lift both legs off the floor and lower them slowly. Do a straddle version too, with the hands on the floor between the legs.", "benchmark": { "kind": "reps", "target": 10, "sets": 3, "from": "calym" }, "pose": "seated-leg-lifts" },
+      { "id": "press-handstand/2", "name": "Straddle lean", "how": "Stand in a wide straddle, fold forward and put the hands down shoulder width close to the feet, arms straight. Shift the shoulders forward over and past the hands until the hips rise and the feet go light.", "benchmark": { "kind": "hold", "target": 3, "sets": 3, "from": "calym", "note": "feet light or just off the floor" }, "pose": "straddle-lean" },
       { "id": "press-handstand/3", "name": "Momentum press", "how": "From the straddle lean, use a small jump or a fast leg swing to carry the hips up over the hands and find the handstand line. Once you reach the line reliably, cut the momentum a little each session.", "benchmark": { "kind": "reps", "target": 5, "sets": 1, "from": "calym" }, "pose": "press-handstand" },
-      { "id": "press-handstand/4", "name": "Press negative", "how": "From a handstand, open into a straddle and lower slowly, keeping the hips over the hands and the shoulders leaning forward, until the feet touch down. This is the press path in reverse.", "benchmark": { "kind": "reps", "target": 3, "sets": 3, "from": "calym", "note": "3-5 s each" }, "pose": "press-handstand" },
+      { "id": "press-handstand/4", "name": "Press negative", "how": "From a handstand, open into a straddle and lower slowly, keeping the hips over the hands and the shoulders leaning forward, until the feet touch down. This is the press path in reverse.", "benchmark": { "kind": "reps", "target": 3, "sets": 3, "from": "calym", "note": "3-5 s each" }, "pose": "press-negative" },
       { "id": "press-handstand/5", "name": "Straddle press to handstand", "how": "No jump: lean, let the hips rise over the hands, lift the legs up through the straddle and close them in a handstand with locked arms.", "benchmark": { "kind": "clean", "target": 3, "sets": 1, "from": "calym" }, "pose": "press-handstand" },
       { "id": "press-handstand/6", "name": "Pike press and L-sit to handstand", "how": "Press with the legs together from a standing pike, or from an L-sit held for about 5 s, lean forward, lift the hips behind the hands and press up. Mix in tuck transitions on the way to the full version.", "benchmark": { "kind": "clean", "target": 1, "sets": 3, "from": "calym" }, "pose": "press-handstand" }
     ],
@@ -782,11 +793,11 @@
       ] }
     ],
     "conditioning": [
-      { "name": "Seated leg lift", "dose": "3x10", "muscles": ["hip-flexors", "abs"], "why": "Compression strength to lift the legs past the hands." },
-      { "name": "Pike push-up", "dose": "3x8", "muscles": ["front-delts", "triceps"], "why": "Shoulder strength for the press." },
-      { "name": "Planche lean", "dose": "3x20 s", "muscles": ["front-delts", "wrist-flexors", "serratus"], "why": "Lets you lean far enough for the hips to rise." },
-      { "name": "Straddle stretch", "dose": "3x30 s", "muscles": ["adductors", "hamstrings"], "why": "A wider, deeper fold makes the straddle press easier." },
-      { "name": "Supported handstand hold", "dose": "3x30 s", "muscles": ["front-delts", "upper-traps", "abs"], "why": "Comfort and balance in the position the press ends in." }
+      { "name": "Seated leg lift", "dose": "3x10", "muscles": ["hip-flexors", "abs"], "why": "Compression strength to lift the legs past the hands.", "pose": "seated-leg-lifts" },
+      { "name": "Pike push-up", "dose": "3x8", "muscles": ["front-delts", "triceps"], "why": "Shoulder strength for the press.", "pose": "pike-pushup" },
+      { "name": "Planche lean", "dose": "3x20 s", "muscles": ["front-delts", "wrist-flexors", "serratus"], "why": "Lets you lean far enough for the hips to rise.", "pose": "planche-lean" },
+      { "name": "Straddle stretch", "dose": "3x30 s", "muscles": ["adductors", "hamstrings"], "why": "A wider, deeper fold makes the straddle press easier.", "pose": "straddle-reach" },
+      { "name": "Supported handstand hold", "dose": "3x30 s", "muscles": ["front-delts", "upper-traps", "abs"], "why": "Comfort and balance in the position the press ends in.", "pose": "wall-handstand" }
     ],
     "cues": [
       "Shoulders forward over the hands before anything lifts",
@@ -813,6 +824,7 @@
   },
 
   "freestanding-hspu": {
+    "pose": "freestanding-hspu",
     "summary": "A handstand push-up with no wall: lower from a freestanding handstand until the head nearly touches the floor and press back up while keeping your balance. It combines full overhead pressing strength with handstand control, and the clapping version adds explosive power.",
     "aka": ["Clapping handstand push-up"],
     "equipment": ["floor-mat"],
@@ -820,11 +832,11 @@
     "risk": "medium",
     "steps": [
       { "id": "freestanding-hspu/1", "name": "Pike lift-off", "how": "From the bottom of a steep pike push-up, shift your weight forward until the feet leave the floor, hold the float for a moment, then lower the feet. Start with only the toes clearing the floor.", "benchmark": { "kind": "reps", "target": 6, "sets": 1, "from": "creator" }, "pose": "pike-pushup" },
-      { "id": "freestanding-hspu/2", "name": "Free negative with a bottom hold", "how": "From a freestanding handstand, lower slowly with the elbows tucked, letting the legs tilt slightly back as the head moves forward so you stay balanced. Hold the bottom with the head just off a folded mat, then come down.", "benchmark": { "kind": "hold", "target": 5, "sets": 3, "from": "creator", "note": "hold at the bottom after a slow lowering" }, "pose": "hspu" },
+      { "id": "freestanding-hspu/2", "name": "Free negative with a bottom hold", "how": "From a freestanding handstand, lower slowly with the elbows tucked, letting the legs tilt slightly back as the head moves forward so you stay balanced. Hold the bottom with the head just off a folded mat, then come down.", "benchmark": { "kind": "hold", "target": 5, "sets": 3, "from": "creator", "note": "hold at the bottom after a slow lowering" }, "pose": "freestanding-hspu" },
       { "id": "freestanding-hspu/3", "name": "Bent-arm press to handstand", "how": "From the bottom of a pike push-up, turn the elbows back, lean forward until the feet float, then press all the way up into a handstand.", "benchmark": { "kind": "reps", "target": 4, "sets": 2, "from": "creator" }, "pose": "press-handstand" },
-      { "id": "freestanding-hspu/4", "name": "Freestanding handstand push-up", "how": "Lower under control to a light head touch, then press straight up, not forward, back to locked arms without stepping. End each set while the reps are still clean, and expect it to take months: in one creator's training log, max reps went from zero to four clean ones over about three months.", "benchmark": { "kind": "reps", "target": 5, "sets": 1, "from": "creator" }, "pose": "hspu" },
-      { "id": "freestanding-hspu/5", "name": "Ten in a row", "how": "Build the set one rep at a time until you can do ten freestanding reps at full depth. Spread practice volume over several sets rather than one long grind, and do not count shallow reps.", "benchmark": { "kind": "reps", "target": 10, "sets": 1, "from": "creator", "note": "the gate for the clapping version" }, "pose": "hspu" },
-      { "id": "freestanding-hspu/6", "name": "Clapping handstand push-up", "how": "From the bottom, press explosively so the hands leave the floor, clap, and catch with slightly bent arms. Work on explosive presses and fast hands first, and expect failed attempts before the first clean clap.", "benchmark": { "kind": "clean", "target": 1, "sets": 3, "from": "calym" }, "pose": "hspu" }
+      { "id": "freestanding-hspu/4", "name": "Freestanding handstand push-up", "how": "Lower under control to a light head touch, then press straight up, not forward, back to locked arms without stepping. End each set while the reps are still clean, and expect it to take months: in one creator's training log, max reps went from zero to four clean ones over about three months.", "benchmark": { "kind": "reps", "target": 5, "sets": 1, "from": "creator" }, "pose": "freestanding-hspu" },
+      { "id": "freestanding-hspu/5", "name": "Ten in a row", "how": "Build the set one rep at a time until you can do ten freestanding reps at full depth. Spread practice volume over several sets rather than one long grind, and do not count shallow reps.", "benchmark": { "kind": "reps", "target": 10, "sets": 1, "from": "creator", "note": "the gate for the clapping version" }, "pose": "freestanding-hspu" },
+      { "id": "freestanding-hspu/6", "name": "Clapping handstand push-up", "how": "From the bottom, press explosively so the hands leave the floor, clap, and catch with slightly bent arms. Work on explosive presses and fast hands first, and expect failed attempts before the first clean clap.", "benchmark": { "kind": "clean", "target": 1, "sets": 3, "from": "calym" }, "pose": "freestanding-hspu" }
     ],
     "faults": [
       { "problem": "I lose balance at the bottom and topple over", "cause": "As the head goes forward the legs have to tilt back to keep the hips over the hands; if the legs stay put, you overbalance.", "step": "freestanding-hspu/2", "fixes": [
@@ -856,10 +868,10 @@
       ] }
     ],
     "conditioning": [
-      { "name": "Wall handstand push-up", "dose": "3x5", "muscles": ["front-delts", "triceps", "upper-traps"], "why": "Pressing volume without the balance demand." },
-      { "name": "Weighted dip", "dose": "3x5", "muscles": ["triceps", "pecs", "front-delts"], "why": "A strong dip base supports the handstand push-up and explosive work." },
-      { "name": "Decline push-up", "dose": "3x10", "muscles": ["pecs", "front-delts", "triceps"], "why": "Builds the upper chest and shoulders at an easier angle." },
-      { "name": "Freestanding handstand hold", "dose": "5x30 s", "muscles": ["front-delts", "wrist-flexors", "forearms"], "why": "A steady hold is the platform every rep starts and ends on." }
+      { "name": "Wall handstand push-up", "dose": "3x5", "muscles": ["front-delts", "triceps", "upper-traps"], "why": "Pressing volume without the balance demand.", "pose": "hspu" },
+      { "name": "Weighted dip", "dose": "3x5", "muscles": ["triceps", "pecs", "front-delts"], "why": "A strong dip base supports the handstand push-up and explosive work.", "pose": "dip" },
+      { "name": "Decline push-up", "dose": "3x10", "muscles": ["pecs", "front-delts", "triceps"], "why": "Builds the upper chest and shoulders at an easier angle.", "pose": "pushup" },
+      { "name": "Freestanding handstand hold", "dose": "5x30 s", "muscles": ["front-delts", "wrist-flexors", "forearms"], "why": "A steady hold is the platform every rep starts and ends on.", "pose": "handstand" }
     ],
     "cues": [
       "Head and hands form a triangle at the bottom",
@@ -890,6 +902,7 @@
   },
 
   "one-arm-handstand": {
+    "pose": "one-arm-handstand",
     "summary": "Balancing on one hand with the other off the floor, first with the legs straddled and later with the legs together in a candlestick. It is mostly a skill of frequent practice and fine control through the fingers, wrist and side of the trunk.",
     "aka": ["Candlestick one-arm handstand"],
     "equipment": ["floor-mat", "bar"],
@@ -897,10 +910,10 @@
     "risk": "low",
     "steps": [
       { "id": "one-arm-handstand/1", "name": "A one-minute two-arm handstand", "how": "Before one-arm work, own a calm two-arm freestanding handstand with the shoulders over the hands and the fingers spread. Kick up from high hips so the entry is quiet and repeatable.", "benchmark": { "kind": "hold", "target": 60, "sets": 1, "from": "creator" }, "pose": "handstand" },
-      { "id": "one-arm-handstand/2", "name": "Straddle weight shifts", "how": "Kick up, bring the legs together, then open a straddle. Shift your weight slowly from side to side while pushing hard into the floor, pausing over each hand for a moment.", "benchmark": { "kind": "hold", "target": 15, "sets": 3, "from": "creator", "note": "shifting the whole time" }, "pose": "handstand" },
-      { "id": "one-arm-handstand/3", "name": "Offset hold on the fingertips", "how": "In the straddle, lean toward the working hand and put the other hand on its fingertips so most of your weight sits on one arm. Keep the working arm straight and the shoulder pushed up.", "benchmark": { "kind": "hold", "target": 8, "sets": 2, "perSide": true, "from": "creator", "note": "build from 5 s" }, "pose": "one-arm-handstand" },
-      { "id": "one-arm-handstand/4", "name": "Three fingers, then one", "how": "Reduce the helper hand to three fingers and then to a single fingertip that barely touches the floor.", "benchmark": { "kind": "hold", "target": 6, "sets": 2, "perSide": true, "from": "creator", "note": "build from 4 s" }, "pose": "one-arm-handstand" },
-      { "id": "one-arm-handstand/5", "name": "Finger taps", "how": "With the helper finger down, lift it off the floor for a moment and set it back, small and quick, while the body stays still over the working hand.", "benchmark": { "kind": "clean", "target": 10, "sets": 1, "perSide": true, "from": "creator" }, "pose": "one-arm-handstand" },
+      { "id": "one-arm-handstand/2", "name": "Straddle weight shifts", "how": "Kick up, bring the legs together, then open a straddle. Shift your weight slowly from side to side while pushing hard into the floor, pausing over each hand for a moment.", "benchmark": { "kind": "hold", "target": 15, "sets": 3, "from": "creator", "note": "shifting the whole time" }, "pose": "straddle-weight-shifts" },
+      { "id": "one-arm-handstand/3", "name": "Offset hold on the fingertips", "how": "In the straddle, lean toward the working hand and put the other hand on its fingertips so most of your weight sits on one arm. Keep the working arm straight and the shoulder pushed up.", "benchmark": { "kind": "hold", "target": 8, "sets": 2, "perSide": true, "from": "creator", "note": "build from 5 s" }, "pose": "offset-handstand" },
+      { "id": "one-arm-handstand/4", "name": "Three fingers, then one", "how": "Reduce the helper hand to three fingers and then to a single fingertip that barely touches the floor.", "benchmark": { "kind": "hold", "target": 6, "sets": 2, "perSide": true, "from": "creator", "note": "build from 4 s" }, "pose": "offset-handstand" },
+      { "id": "one-arm-handstand/5", "name": "Finger taps", "how": "With the helper finger down, lift it off the floor for a moment and set it back, small and quick, while the body stays still over the working hand.", "benchmark": { "kind": "clean", "target": 10, "sets": 1, "perSide": true, "from": "creator" }, "pose": "offset-handstand" },
       { "id": "one-arm-handstand/6", "name": "Straddle one-arm handstand", "how": "Take the helper hand away completely and hold, legs straddled and hips square, correcting through the fingers and wrist of the working hand.", "benchmark": { "kind": "hold", "target": 5, "sets": 3, "from": "creator", "note": "consistent holds, stronger side first" }, "pose": "one-arm-handstand" },
       { "id": "one-arm-handstand/7", "name": "Candlestick one-arm handstand", "how": "From the straddle one-arm hold, close the legs slowly together overhead while keeping the weight on the working hand, and bring the free hand to your hip.", "benchmark": { "kind": "hold", "target": 3, "sets": 3, "from": "calym" }, "pose": "one-arm-handstand" }
     ],
@@ -932,10 +945,10 @@
       ] }
     ],
     "conditioning": [
-      { "name": "Side plank", "dose": "3x30 s per side", "muscles": ["obliques", "deep-core", "side-delts"], "why": "Keeps the hips square over one hand." },
-      { "name": "Chest-to-wall shoulder taps", "dose": "3x5 per side", "muscles": ["front-delts", "side-delts", "obliques"], "why": "Single-arm support strength while the wall handles balance." },
-      { "name": "Straddle handstand hold", "dose": "3x30 s", "muscles": ["front-delts", "adductors", "wrist-flexors"], "why": "The base shape every one-arm attempt starts from." },
-      { "name": "One-arm plank", "dose": "3x20 s per side", "muscles": ["obliques", "front-delts", "deep-core"], "why": "Trains the trunk to resist rotation over one hand." }
+      { "name": "Side plank", "dose": "3x30 s per side", "muscles": ["obliques", "deep-core", "side-delts"], "why": "Keeps the hips square over one hand.", "pose": "side-plank" },
+      { "name": "Chest-to-wall shoulder taps", "dose": "3x5 per side", "muscles": ["front-delts", "side-delts", "obliques"], "why": "Single-arm support strength while the wall handles balance.", "pose": "wall-shoulder-taps" },
+      { "name": "Straddle handstand hold", "dose": "3x30 s", "muscles": ["front-delts", "adductors", "wrist-flexors"], "why": "The base shape every one-arm attempt starts from.", "pose": "straddle-handstand" },
+      { "name": "One-arm plank", "dose": "3x20 s per side", "muscles": ["obliques", "front-delts", "deep-core"], "why": "Trains the trunk to resist rotation over one hand.", "pose": "one-arm-plank" }
     ],
     "cues": [
       "Hips high before the kick",

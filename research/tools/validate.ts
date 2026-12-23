@@ -5,7 +5,7 @@
  */
 import { readFileSync } from 'node:fs';
 import { TREE } from '../../src/data/tree.ts';
-import { POSES } from '../../src/data/poses.ts';
+import { MOTIONS } from '../../src/anim/motions/index.ts';
 import { MUSCLES } from '../../src/data/muscles.ts';
 
 const EQUIP = new Set(['none', 'floor-mat', 'wall', 'bar', 'low-bar', 'rings', 'parallettes', 'dip-bars', 'chair', 'box', 'band', 'trampoline', 'crash-mat', 'air-track', 'partner']);
@@ -49,7 +49,7 @@ for (const file of process.argv.slice(2)) {
         if (!(Number.isInteger(b.sets) && b.sets >= 1)) bad(file, id, `step ${i + 1} benchmark.sets must be an integer ≥ 1`);
         if (!['creator', 'calym'].includes(b.from)) bad(file, id, `step ${i + 1} benchmark.from must be creator|calym`);
       }
-      if (s.pose !== undefined && !(s.pose in POSES)) bad(file, id, `step ${i + 1} unknown pose "${s.pose}"`);
+      if (s.pose !== undefined && !(s.pose in MOTIONS)) bad(file, id, `step ${i + 1} unknown motion "${s.pose}" (see src/anim/motions)`);
     });
     for (const f of c.faults ?? []) {
       if (!isStr(f.problem) || !isStr(f.cause) || !Array.isArray(f.fixes) || !f.fixes.length) bad(file, id, `fault "${f.problem}" needs problem, cause and fixes`);
@@ -59,6 +59,7 @@ for (const file of process.argv.slice(2)) {
     for (const d of c.conditioning ?? []) {
       if (!isStr(d.name) || !isStr(d.dose)) bad(file, id, `drill "${d.name}" needs name and dose`);
       for (const m of d.muscles ?? []) if (!(m in MUSCLES)) bad(file, id, `drill "${d.name}" unknown muscle "${m}"`);
+      if (d.pose !== undefined && !(d.pose in MOTIONS)) bad(file, id, `drill "${d.name}" unknown motion "${d.pose}"`);
     }
     for (const s of c.sources ?? []) {
       if (!CREATORS.has(s.creator)) bad(file, id, `source creator "${s.creator}"`);
@@ -66,6 +67,7 @@ for (const file of process.argv.slice(2)) {
       if (!isStr(s.id) || !isStr(s.title)) bad(file, id, 'source needs id and title');
       if (s.t !== undefined && s.t !== null && !/^\d{1,3}:\d\d$/.test(s.t)) bad(file, id, `source time "${s.t}" must be mm:ss`);
     }
+    if (c.pose !== undefined && !(c.pose in MOTIONS)) bad(file, id, `full-skill motion "${c.pose}" unknown`);
     if (c.risk !== undefined && !['low', 'medium', 'high'].includes(c.risk)) bad(file, id, `risk "${c.risk}"`);
     for (const k of ['cues', 'safety']) if (c[k] !== undefined && !Array.isArray(c[k])) bad(file, id, `${k} must be an array`);
   }

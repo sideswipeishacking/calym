@@ -1,5 +1,6 @@
 {
   "incline-pushup": {
+    "pose": "incline-pushup",
     "summary": "Push-ups with your hands raised on a wall, rail or bench, or with your knees on the floor, so you press only part of your body weight. This is where you build the chest, shoulder and triceps strength and the straight body line that a floor push-up needs.",
     "aka": ["Hands-elevated push-up", "Kneeling push-up"],
     "equipment": ["wall", "chair", "box", "floor-mat"],
@@ -10,35 +11,36 @@
         "id": "incline-pushup/1",
         "name": "Wall push-up",
         "how": "Stand about an arm's length from a wall with your hands on it at shoulder height and shoulder width. Keep one line from heels to head, bend the elbows until your nose nearly touches the wall, then press back to straight arms. Use it to learn the movement and notice which muscles do the work.",
-        "benchmark": { "kind": "reps", "target": 12, "sets": 3, "from": "creator", "note": "clean reps in all three sets before you move on" }
+        "benchmark": { "kind": "reps", "target": 12, "sets": 3, "from": "creator", "note": "clean reps in all three sets before you move on" },
+        "pose": "wall-pushup"
       },
       {
         "id": "incline-pushup/2",
         "name": "Chest-height incline push-up",
         "how": "Put your hands on a kitchen counter, high table or fixed rail at about chest height and walk your feet back until your body is a straight slanted line. Lower until your chest touches the edge, then press away.",
         "benchmark": { "kind": "reps", "target": 12, "sets": 3, "from": "creator" },
-        "pose": "pushup"
+        "pose": "incline-pushup"
       },
       {
         "id": "incline-pushup/3",
         "name": "Hip-height incline push-up",
         "how": "Move to a desk, bench or sturdy table at about hip height. Tilt your pelvis back so the abs and glutes switch on, keep the legs straight and together, and touch your chest to the edge on every rep. Film one set from the side to check your line.",
         "benchmark": { "kind": "reps", "target": 12, "sets": 3, "from": "creator" },
-        "pose": "pushup"
+        "pose": "incline-pushup"
       },
       {
         "id": "incline-pushup/4",
         "name": "Low incline push-up",
         "how": "Use a low bench, step or stair at about knee height; a staircase lets you walk down one step at a time. The lower your hands, the more of your weight you press, so only drop a level once the higher one is easy at full range.",
         "benchmark": { "kind": "reps", "target": 12, "sets": 3, "from": "creator" },
-        "pose": "pushup"
+        "pose": "incline-pushup"
       },
       {
         "id": "incline-pushup/5",
         "name": "Knee push-up",
         "how": "Knees on a mat, hands shoulder width and directly below the shoulders, hands turned very slightly in or straight. Keep a straight line from knees to head with the pelvis tucked and abs tight, lower your chest to the floor and press back to straight arms.",
         "benchmark": { "kind": "reps", "target": 12, "sets": 3, "from": "creator" },
-        "pose": "pushup"
+        "pose": "knee-pushup"
       }
     ],
     "faults": [
@@ -88,10 +90,10 @@
       }
     ],
     "conditioning": [
-      { "name": "Plank hold", "dose": "3 x 20-30 s", "muscles": ["abs", "deep-core", "glutes"], "why": "Teaches you to hold the straight line you press in." },
-      { "name": "Scapula push-up", "dose": "3x12", "muscles": ["serratus", "rhomboids"], "why": "Trains the shoulder blades to move and stay controlled under load." },
-      { "name": "Shoulder taps", "dose": "3 x 15 taps, on the knees if needed", "muscles": ["abs", "obliques", "deep-core", "front-delts"], "why": "Builds shoulder stability and a trunk that does not twist." },
-      { "name": "Wrist circles and palm rocks", "dose": "1-2 min before every session", "muscles": ["wrist-flexors", "forearms"], "why": "Gets the wrists ready for bearing weight." }
+      { "name": "Plank hold", "dose": "3 x 20-30 s", "muscles": ["abs", "deep-core", "glutes"], "why": "Teaches you to hold the straight line you press in.", "pose": "plank" },
+      { "name": "Scapula push-up", "dose": "3x12", "muscles": ["serratus", "rhomboids"], "why": "Trains the shoulder blades to move and stay controlled under load.", "pose": "scapula-pushup" },
+      { "name": "Shoulder taps", "dose": "3 x 15 taps, on the knees if needed", "muscles": ["abs", "obliques", "deep-core", "front-delts"], "why": "Builds shoulder stability and a trunk that does not twist.", "pose": "plank-shoulder-taps" },
+      { "name": "Wrist circles and palm rocks", "dose": "1-2 min before every session", "muscles": ["wrist-flexors", "forearms"], "why": "Gets the wrists ready for bearing weight.", "pose": "wrist-circles" }
     ],
     "cues": [
       "Hands under the shoulders, fingers spread.",
@@ -122,6 +124,7 @@
   },
 
   "pushup": {
+    "pose": "pushup",
     "summary": "A strict push-up from the floor: one straight line from head to heels, chest to the floor and arms locked at the top. It builds the chest, front shoulders, triceps and a stiff trunk, and every other pushing skill on the tree starts here.",
     "aka": ["Press-up"],
     "equipment": ["none"],
@@ -133,14 +136,14 @@
         "name": "Alternating push-up",
         "how": "Start in a full push-up and lower slowly to the floor as one plank. Drop your knees at the bottom, press up from the knees, then straighten the legs at the top for the next rep.",
         "benchmark": { "kind": "reps", "target": 8, "sets": 3, "from": "calym" },
-        "pose": "pushup"
+        "pose": "negative-pushup"
       },
       {
         "id": "pushup/2",
         "name": "Negative push-up",
         "how": "From the top of a full push-up, lower yourself over 3-4 seconds with the elbows tucked until your chest touches the floor. Put your knees down to get back up and reset for the next rep.",
         "benchmark": { "kind": "reps", "target": 8, "sets": 1, "from": "creator", "note": "3-4 s lowering" },
-        "pose": "pushup"
+        "pose": "negative-pushup"
       },
       {
         "id": "pushup/3",
@@ -241,12 +244,12 @@
       }
     ],
     "conditioning": [
-      { "name": "Plank hold", "dose": "3 x 30-60 s", "muscles": ["abs", "deep-core", "glutes"], "why": "Holds the head-to-heel line the push-up depends on." },
-      { "name": "Scapular push-up", "dose": "3 x 10 slow", "muscles": ["serratus", "rhomboids"], "why": "Shoulder-blade control for healthy pressing." },
-      { "name": "Push-up plus", "dose": "2-3 x 10-15", "muscles": ["serratus", "pecs"], "why": "Strengthens the serratus so the shoulders stop shrugging." },
-      { "name": "Hollow body hold", "dose": "3 x 30 s", "muscles": ["abs", "deep-core", "hip-flexors"], "why": "Builds the braced, tucked trunk." },
-      { "name": "Body row", "dose": "3 x 7-14", "muscles": ["lats", "rhomboids", "rear-delts", "biceps"], "why": "Balances all the pushing with pulling." },
-      { "name": "Push-ups plus negatives", "dose": "3 rounds: 8 push-ups, then a few slow negatives straight away; about 2-3 min rest", "muscles": ["pecs", "triceps", "front-delts"], "why": "When full reps run out, slow lowering keeps working the range you are still strong in." }
+      { "name": "Plank hold", "dose": "3 x 30-60 s", "muscles": ["abs", "deep-core", "glutes"], "why": "Holds the head-to-heel line the push-up depends on.", "pose": "plank" },
+      { "name": "Scapular push-up", "dose": "3 x 10 slow", "muscles": ["serratus", "rhomboids"], "why": "Shoulder-blade control for healthy pressing.", "pose": "scapula-pushup" },
+      { "name": "Push-up plus", "dose": "2-3 x 10-15", "muscles": ["serratus", "pecs"], "why": "Strengthens the serratus so the shoulders stop shrugging.", "pose": "pushup-plus" },
+      { "name": "Hollow body hold", "dose": "3 x 30 s", "muscles": ["abs", "deep-core", "hip-flexors"], "why": "Builds the braced, tucked trunk.", "pose": "hollow" },
+      { "name": "Body row", "dose": "3 x 7-14", "muscles": ["lats", "rhomboids", "rear-delts", "biceps"], "why": "Balances all the pushing with pulling.", "pose": "australian-row" },
+      { "name": "Push-ups plus negatives", "dose": "3 rounds: 8 push-ups, then a few slow negatives straight away; about 2-3 min rest", "muscles": ["pecs", "triceps", "front-delts"], "why": "When full reps run out, slow lowering keeps working the range you are still strong in.", "pose": "negative-pushup" }
     ],
     "cues": [
       "Feet together, hands under the shoulders, fingers spread.",
@@ -295,6 +298,7 @@
   },
 
   "bench-dip": {
+    "pose": "bench-dip",
     "summary": "A dip with your hands on a bench or chair behind you and your feet on the floor, so your legs take part of the load. It builds the triceps and front shoulders and teaches the elbows-back dip pattern before you take your feet off the ground on bars.",
     "aka": ["Triceps dip"],
     "equipment": ["chair", "box"],
@@ -306,21 +310,21 @@
         "name": "Bent-knee bench dip",
         "how": "Sit on the edge of a sturdy bench or chair, hands beside your hips with fingers pointing forward, and slide your hips off with knees bent and feet flat. Keep your back straight, lower straight down until your upper arms are about level with the floor, then press back to straight arms.",
         "benchmark": { "kind": "reps", "target": 12, "sets": 3, "from": "creator", "note": "work in the 8-12 range; move on at 12" },
-        "pose": "dip"
+        "pose": "bench-dip"
       },
       {
         "id": "bench-dip/2",
         "name": "Straight-leg bench dip",
         "how": "Same movement with your legs straight and only the heels on the floor, so your arms carry more of your weight. Keep your back close to the bench all the way down and bend the elbows to about 90 degrees.",
         "benchmark": { "kind": "reps", "target": 12, "sets": 3, "from": "creator", "note": "work in the 8-12 range; move on at 12" },
-        "pose": "dip"
+        "pose": "straight-leg-bench-dip"
       },
       {
         "id": "bench-dip/3",
         "name": "Feet-elevated bench dip",
         "how": "Rest your heels on a second chair or box at about bench height, the hardest version without added weight. Lower for 2 seconds, pause briefly at the bottom and press to a full lockout.",
         "benchmark": { "kind": "reps", "target": 12, "sets": 3, "from": "creator", "note": "2 s down, short pause; 8-12 range" },
-        "pose": "dip"
+        "pose": "feet-elevated-bench-dip"
       }
     ],
     "faults": [
@@ -359,11 +363,11 @@
       }
     ],
     "conditioning": [
-      { "name": "Bodyweight triceps extension on a table or low bar", "dose": "3 x 8-10", "muscles": ["triceps"], "why": "Isolates the triceps the dip relies on; keep the hips up and the elbows high." },
-      { "name": "Close-grip incline push-up", "dose": "3 x 10", "muscles": ["triceps", "pecs"], "why": "More triceps pressing in a shoulder-friendly position." },
-      { "name": "Straight-arm support hold between two chairs", "dose": "3 x 20 s", "muscles": ["triceps", "lower-traps", "serratus"], "why": "Prepares you for the top position of a bar dip." },
-      { "name": "Plank hold", "dose": "3 x 30 s", "muscles": ["abs", "deep-core"], "why": "Keeps the trunk strong for the harder pushing skills." },
-      { "name": "Weighted bench dip", "dose": "3 x 8-12 with a weight plate or loaded backpack on your lap", "muscles": ["triceps", "front-delts", "pecs"], "why": "Once feet-elevated dips are easy, a little load keeps the triceps progressing." }
+      { "name": "Bodyweight triceps extension on a table or low bar", "dose": "3 x 8-10", "muscles": ["triceps"], "why": "Isolates the triceps the dip relies on; keep the hips up and the elbows high.", "pose": "triceps-extension" },
+      { "name": "Close-grip incline push-up", "dose": "3 x 10", "muscles": ["triceps", "pecs"], "why": "More triceps pressing in a shoulder-friendly position.", "pose": "incline-pushup" },
+      { "name": "Straight-arm support hold between two chairs", "dose": "3 x 20 s", "muscles": ["triceps", "lower-traps", "serratus"], "why": "Prepares you for the top position of a bar dip.", "pose": "support-hold" },
+      { "name": "Plank hold", "dose": "3 x 30 s", "muscles": ["abs", "deep-core"], "why": "Keeps the trunk strong for the harder pushing skills.", "pose": "plank" },
+      { "name": "Weighted bench dip", "dose": "3 x 8-12 with a weight plate or loaded backpack on your lap", "muscles": ["triceps", "front-delts", "pecs"], "why": "Once feet-elevated dips are easy, a little load keeps the triceps progressing.", "pose": "bench-dip" }
     ],
     "cues": [
       "Fingers forward, hands beside your hips.",
@@ -388,6 +392,7 @@
   },
 
   "diamond-pushup": {
+    "pose": "diamond-pushup",
     "summary": "A push-up with your hands together under your chest, thumbs and index fingers forming a diamond. It moves the load toward the triceps and inner chest and gets you used to pressing with the hand near the middle of the body, as in archer and one-arm push-ups.",
     "aka": ["Triangle push-up"],
     "equipment": ["none"],
@@ -399,35 +404,35 @@
         "name": "Close-grip push-up",
         "how": "Set your hands just inside shoulder width and keep your elbows brushing your ribs all the way down, so your shoulders move slightly ahead of your hands at the bottom.",
         "benchmark": { "kind": "reps", "target": 10, "sets": 3, "from": "calym" },
-        "pose": "pushup"
+        "pose": "close-grip-pushup"
       },
       {
         "id": "diamond-pushup/2",
         "name": "Incline diamond push-up",
         "how": "Make a diamond with your hands on a bench or sturdy table edge and walk your feet back into a straight line. Lower until your chest touches your hands, elbows tight to your sides.",
         "benchmark": { "kind": "reps", "target": 10, "sets": 3, "from": "calym" },
-        "pose": "pushup"
+        "pose": "incline-diamond-pushup"
       },
       {
         "id": "diamond-pushup/3",
         "name": "Diamond push-up",
         "how": "Move to the floor with your hands together under the lower chest and your body in one line. Lower until your chest touches the backs of your hands, then press to a full lockout.",
         "benchmark": { "kind": "reps", "target": 5, "sets": 1, "from": "creator" },
-        "pose": "pushup"
+        "pose": "diamond-pushup"
       },
       {
         "id": "diamond-pushup/4",
         "name": "Tempo diamond push-up",
         "how": "Build to ten clean reps, lowering for 2 seconds and pressing up in 1, with the elbows tight and a full lockout every time.",
         "benchmark": { "kind": "reps", "target": 10, "sets": 1, "from": "creator", "note": "2 s down, 1 s up" },
-        "pose": "pushup"
+        "pose": "diamond-pushup"
       },
       {
         "id": "diamond-pushup/5",
         "name": "Diamond push-up sets",
         "how": "Once ten tempo reps are clean, build volume: three sets of 15 with the chest touching your hands, elbows tight and a full lockout, resting about 2 minutes between sets.",
         "benchmark": { "kind": "reps", "target": 15, "sets": 3, "from": "creator", "note": "about 2 min rest between sets" },
-        "pose": "pushup"
+        "pose": "diamond-pushup"
       }
     ],
     "faults": [
@@ -474,10 +479,10 @@
       }
     ],
     "conditioning": [
-      { "name": "Diamond and wide push-up superset", "dose": "5 diamond + 5 wide, 3-4 rounds", "muscles": ["triceps", "pecs"], "why": "Builds volume across triceps and chest in one block." },
-      { "name": "Bodyweight triceps extension", "dose": "3 x 8-10", "muscles": ["triceps"], "why": "Isolates the triceps for lockout strength." },
-      { "name": "Bench dip", "dose": "3 x 12", "muscles": ["triceps", "front-delts"], "why": "More triceps pressing at a different angle." },
-      { "name": "Plank hold", "dose": "3 x 30-60 s", "muscles": ["abs", "deep-core"], "why": "Keeps the body line solid on narrow pressing." }
+      { "name": "Diamond and wide push-up superset", "dose": "5 diamond + 5 wide, 3-4 rounds", "muscles": ["triceps", "pecs"], "why": "Builds volume across triceps and chest in one block.", "pose": "diamond-pushup" },
+      { "name": "Bodyweight triceps extension", "dose": "3 x 8-10", "muscles": ["triceps"], "why": "Isolates the triceps for lockout strength.", "pose": "triceps-extension" },
+      { "name": "Bench dip", "dose": "3 x 12", "muscles": ["triceps", "front-delts"], "why": "More triceps pressing at a different angle.", "pose": "bench-dip" },
+      { "name": "Plank hold", "dose": "3 x 30-60 s", "muscles": ["abs", "deep-core"], "why": "Keeps the body line solid on narrow pressing.", "pose": "plank" }
     ],
     "cues": [
       "Thumbs and index fingers touch under the lower chest.",
@@ -507,6 +512,7 @@
   },
 
   "dip": {
+    "pose": "dip",
     "summary": "Lowering your whole body between parallel bars until your upper arms are at least level with the floor, then pressing back to locked arms. It is a key strength base: the muscle-up needs it, and with added weight it supports planche and handstand push-up work.",
     "aka": ["Parallel bar dip"],
     "equipment": ["dip-bars", "chair", "band"],
@@ -518,7 +524,7 @@
         "name": "Support hold",
         "how": "Jump or step up to straight arms on parallel bars or two sturdy chairs. Push the bars down so your shoulders sit far from your ears, keep the legs still and hold.",
         "benchmark": { "kind": "hold", "target": 30, "sets": 3, "from": "calym" },
-        "pose": "dip"
+        "pose": "support-hold"
       },
       {
         "id": "dip/2",
@@ -605,10 +611,10 @@
       }
     ],
     "conditioning": [
-      { "name": "Bench dip", "dose": "3 x 12-15", "muscles": ["triceps", "front-delts"], "why": "Builds the same elbow-back pattern with less load." },
-      { "name": "Support shrug", "dose": "3x10", "muscles": ["lower-traps", "serratus", "pecs"], "why": "Shoulder control at the top of the dip." },
-      { "name": "Diamond push-up", "dose": "3 x 8-10", "muscles": ["triceps", "pecs"], "why": "Extra triceps pressing on the floor." },
-      { "name": "Weighted dip (once 10 clean reps are easy)", "dose": "3 x 3-5, start with +2.5 kg", "muscles": ["triceps", "pecs", "front-delts"], "why": "Builds the base for muscle-ups, planche and handstand push-ups; a strong long-term marker is several strict reps with about half your bodyweight added." }
+      { "name": "Bench dip", "dose": "3 x 12-15", "muscles": ["triceps", "front-delts"], "why": "Builds the same elbow-back pattern with less load.", "pose": "bench-dip" },
+      { "name": "Support shrug", "dose": "3x10", "muscles": ["lower-traps", "serratus", "pecs"], "why": "Shoulder control at the top of the dip.", "pose": "support-shrug" },
+      { "name": "Diamond push-up", "dose": "3 x 8-10", "muscles": ["triceps", "pecs"], "why": "Extra triceps pressing on the floor.", "pose": "diamond-pushup" },
+      { "name": "Weighted dip (once 10 clean reps are easy)", "dose": "3 x 3-5, start with +2.5 kg", "muscles": ["triceps", "pecs", "front-delts"], "why": "Builds the base for muscle-ups, planche and handstand push-ups; a strong long-term marker is several strict reps with about half your bodyweight added.", "pose": "dip" }
     ],
     "cues": [
       "Push the bars away; shoulders far from your ears.",
@@ -642,6 +648,7 @@
   },
 
   "archer-pushup": {
+    "pose": "archer-pushup",
     "summary": "A wide push-up where you lower toward one hand while the other arm stays straight out to the side. Most of your weight goes through the bent arm, which builds the single-arm pressing strength and shoulder control the one-arm push-up needs.",
     "equipment": ["none"],
     "muscles": { "primary": ["pecs", "triceps", "front-delts"], "secondary": ["obliques", "serratus", "abs"] },
@@ -652,28 +659,28 @@
         "name": "Wide push-up",
         "how": "Hands well outside shoulder width with the fingers turned outward so the elbows stay in line, chest to the floor and a full lockout. Measure your hand position in palm widths so you set up the same way every time.",
         "benchmark": { "kind": "reps", "target": 10, "sets": 1, "from": "creator" },
-        "pose": "pushup"
+        "pose": "wide-pushup"
       },
       {
         "id": "archer-pushup/2",
         "name": "Staggered-hand push-up",
         "how": "Place one hand forward near your head and the other back by your ribs, then do push-ups. The back hand takes more of the load; switch sides each set.",
         "benchmark": { "kind": "reps", "target": 8, "sets": 1, "perSide": true, "from": "creator" },
-        "pose": "pushup"
+        "pose": "staggered-pushup"
       },
       {
         "id": "archer-pushup/3",
         "name": "Half archer push-up",
         "how": "Set up wide and lower toward one hand while the other arm only partly straightens, or use a shorter range. If that is still too hard, do it from the knees.",
         "benchmark": { "kind": "reps", "target": 4, "sets": 1, "perSide": true, "from": "creator" },
-        "pose": "pushup"
+        "pose": "archer-pushup"
       },
       {
         "id": "archer-pushup/4",
         "name": "Archer push-up",
         "how": "Hands wide with the palms turned about 45 degrees out. Bend one elbow and lower your chest toward that hand while the other arm stays fully straight and only steadies you, then press up with the bent arm, 2 seconds down and 1 second up.",
         "benchmark": { "kind": "reps", "target": 6, "sets": 1, "perSide": true, "from": "creator", "note": "straight arm stays locked" },
-        "pose": "pushup"
+        "pose": "archer-pushup"
       }
     ],
     "faults": [
@@ -722,10 +729,10 @@
       }
     ],
     "conditioning": [
-      { "name": "Archer and normal push-up superset", "dose": "4 archers per side, then 6 normal push-ups, 3-4 rounds", "muscles": ["pecs", "triceps", "front-delts"], "why": "Builds one-arm volume with a two-arm finisher." },
-      { "name": "Diamond push-up", "dose": "3 x 8", "muscles": ["triceps", "pecs"], "why": "Pressing strength with the hand near the midline." },
-      { "name": "Shoulder taps", "dose": "3 x 15 taps", "muscles": ["abs", "obliques", "deep-core", "front-delts"], "why": "Anti-rotation strength for the weight shift." },
-      { "name": "Side plank", "dose": "3 x 30 s per side", "muscles": ["obliques", "deep-core"], "why": "Keeps the hips level as you shift side to side." }
+      { "name": "Archer and normal push-up superset", "dose": "4 archers per side, then 6 normal push-ups, 3-4 rounds", "muscles": ["pecs", "triceps", "front-delts"], "why": "Builds one-arm volume with a two-arm finisher.", "pose": "archer-pushup" },
+      { "name": "Diamond push-up", "dose": "3 x 8", "muscles": ["triceps", "pecs"], "why": "Pressing strength with the hand near the midline.", "pose": "diamond-pushup" },
+      { "name": "Shoulder taps", "dose": "3 x 15 taps", "muscles": ["abs", "obliques", "deep-core", "front-delts"], "why": "Anti-rotation strength for the weight shift.", "pose": "plank-shoulder-taps" },
+      { "name": "Side plank", "dose": "3 x 30 s per side", "muscles": ["obliques", "deep-core"], "why": "Keeps the hips level as you shift side to side.", "pose": "side-plank" }
     ],
     "cues": [
       "Hands wide, palms turned out about 45 degrees.",
@@ -756,6 +763,7 @@
   },
 
   "clap-pushup": {
+    "pose": "clap-pushup",
     "summary": "An explosive push-up that drives your hands off the floor long enough to clap before you land. It builds pressing power and quick, springy arms, and is the base for the behind-the-back clap, superman and 360 push-ups.",
     "aka": ["Plyometric push-up"],
     "equipment": ["floor-mat"],
@@ -767,21 +775,21 @@
         "name": "Knee clap push-up",
         "how": "From the knees, lower smoothly and push the floor away hard enough that your hands leave it. Make a small, quick clap close to your chest and land with soft elbows.",
         "benchmark": { "kind": "reps", "target": 5, "sets": 3, "from": "calym" },
-        "pose": "pushup"
+        "pose": "knee-clap-pushup"
       },
       {
         "id": "clap-pushup/2",
         "name": "Explosive push-up",
         "how": "From your toes, push so hard that your hands leave the floor, catch yourself with bent elbows and sink straight into the next rep. Start with small hops and keep the body in one line.",
         "benchmark": { "kind": "reps", "target": 6, "sets": 2, "from": "creator", "note": "about 1 s lowering" },
-        "pose": "pushup"
+        "pose": "explosive-pushup"
       },
       {
         "id": "clap-pushup/3",
         "name": "Clap push-up",
         "how": "Use the same launch and let your hips rise with your chest for more airtime. Clap fast and get the hands back under your shoulders before you land.",
         "benchmark": { "kind": "reps", "target": 5, "sets": 1, "from": "creator" },
-        "pose": "pushup"
+        "pose": "clap-pushup"
       }
     ],
     "faults": [
@@ -829,10 +837,10 @@
       }
     ],
     "conditioning": [
-      { "name": "Explosive incline push-up", "dose": "3 x 6", "muscles": ["pecs", "triceps", "front-delts"], "why": "Speed practice with less load." },
-      { "name": "Strict push-up sets", "dose": "3 x 12", "muscles": ["pecs", "triceps", "front-delts"], "why": "Power is built on a solid strength base." },
-      { "name": "Hollow body hold", "dose": "3 x 20-30 s", "muscles": ["abs", "deep-core"], "why": "Keeps the body rigid in the air and on landing." },
-      { "name": "Wrist circles and palm rocks", "dose": "1-2 min before each session", "muscles": ["wrist-flexors", "forearms"], "why": "Prepares the wrists for repeated landings." }
+      { "name": "Explosive incline push-up", "dose": "3 x 6", "muscles": ["pecs", "triceps", "front-delts"], "why": "Speed practice with less load.", "pose": "explosive-incline-pushup" },
+      { "name": "Strict push-up sets", "dose": "3 x 12", "muscles": ["pecs", "triceps", "front-delts"], "why": "Power is built on a solid strength base.", "pose": "pushup" },
+      { "name": "Hollow body hold", "dose": "3 x 20-30 s", "muscles": ["abs", "deep-core"], "why": "Keeps the body rigid in the air and on landing.", "pose": "hollow" },
+      { "name": "Wrist circles and palm rocks", "dose": "1-2 min before each session", "muscles": ["wrist-flexors", "forearms"], "why": "Prepares the wrists for repeated landings.", "pose": "wrist-circles" }
     ],
     "cues": [
       "Brace first, lower smoothly, then push the floor away hard.",
@@ -859,6 +867,7 @@
   },
 
   "one-arm-pushup": {
+    "pose": "one-arm-pushup",
     "summary": "A full push-up on one hand: feet wide, chest to the floor and back up to a locked arm. It takes single-arm pressing strength and a trunk that does not twist, and is a common marker of intermediate pushing strength.",
     "aka": ["One-hand push-up", "Single-arm push-up"],
     "equipment": ["none", "chair", "wall"],
@@ -870,28 +879,28 @@
         "name": "Incline one-arm push-up",
         "how": "Put one hand on a stable surface at about chest height, such as a chair back pushed against a wall or a counter, and spread your legs wide. With the hand under your chest and the elbow tucked, lower until your chest nears the hand and press back up.",
         "benchmark": { "kind": "reps", "target": 10, "sets": 3, "perSide": true, "from": "creator" },
-        "pose": "pushup"
+        "pose": "incline-one-arm-pushup"
       },
       {
         "id": "one-arm-pushup/2",
         "name": "Assisted one-arm push-up",
         "how": "On the floor with your feet wide, put almost all your weight on the working hand and let the other hand rest lightly on its fingertips out to the side, only for balance. Lower with the elbow tucked and press up.",
         "benchmark": { "kind": "reps", "target": 4, "sets": 1, "perSide": true, "from": "creator" },
-        "pose": "pushup"
+        "pose": "assisted-one-arm-pushup"
       },
       {
         "id": "one-arm-pushup/3",
         "name": "Wide-stance one-arm push-up",
         "how": "Take the free hand off the floor and rest it on your lower back. Use a very wide stance and accept a little twist at first, but take the chest close to the floor on every rep.",
         "benchmark": { "kind": "reps", "target": 4, "sets": 1, "perSide": true, "from": "creator", "note": "a slight tilt is allowed" },
-        "pose": "pushup"
+        "pose": "one-arm-pushup"
       },
       {
         "id": "one-arm-pushup/4",
         "name": "Strict one-arm push-up",
         "how": "Feet only as wide as you need, legs, glutes and core squeezed, working hand under the chest with fingers spread and gripping the floor. Shift your chest over the hand, lower until it nearly touches the floor with the elbow tucked and press back to a locked arm; a slight shoulder tilt is fine but the hips stay level.",
         "benchmark": { "kind": "reps", "target": 1, "sets": 1, "perSide": true, "from": "creator", "note": "free hand off the floor, both arms" },
-        "pose": "pushup"
+        "pose": "one-arm-pushup"
       }
     ],
     "faults": [
@@ -953,11 +962,11 @@
       }
     ],
     "conditioning": [
-      { "name": "Slide push-up", "dose": "3 x 10, 90 s rest, every other day", "muscles": ["pecs", "triceps", "front-delts"], "why": "Slide one hand out and back, shifting load onto the other arm; knees down or a slider are fine." },
-      { "name": "Diamond push-up", "dose": "3 x 10", "muscles": ["triceps", "pecs"], "why": "Hands near the centre, like the one-arm hand position." },
-      { "name": "Deep push-up on parallettes", "dose": "3 x 6-8", "muscles": ["pecs", "front-delts", "triceps"], "why": "Strength at the very bottom of the rep." },
-      { "name": "Staggered-hand push-up", "dose": "8 per side", "muscles": ["pecs", "triceps"], "why": "Uneven loading that bridges two arms and one." },
-      { "name": "Side plank", "dose": "3 x 30 s per side", "muscles": ["obliques", "deep-core"], "why": "Anti-rotation strength for staying square." }
+      { "name": "Slide push-up", "dose": "3 x 10, 90 s rest, every other day", "muscles": ["pecs", "triceps", "front-delts"], "why": "Slide one hand out and back, shifting load onto the other arm; knees down or a slider are fine.", "pose": "archer-pushup" },
+      { "name": "Diamond push-up", "dose": "3 x 10", "muscles": ["triceps", "pecs"], "why": "Hands near the centre, like the one-arm hand position.", "pose": "diamond-pushup" },
+      { "name": "Deep push-up on parallettes", "dose": "3 x 6-8", "muscles": ["pecs", "front-delts", "triceps"], "why": "Strength at the very bottom of the rep.", "pose": "deep-pushup" },
+      { "name": "Staggered-hand push-up", "dose": "8 per side", "muscles": ["pecs", "triceps"], "why": "Uneven loading that bridges two arms and one.", "pose": "staggered-pushup" },
+      { "name": "Side plank", "dose": "3 x 30 s per side", "muscles": ["obliques", "deep-core"], "why": "Anti-rotation strength for staying square.", "pose": "side-plank" }
     ],
     "cues": [
       "Feet wide, legs and glutes squeezed.",
@@ -993,6 +1002,7 @@
   },
 
   "superman-pushup": {
+    "pose": "superman-pushup",
     "summary": "Two advanced explosive push-ups: in the superman you launch hands and feet off the floor together and reach your arms forward in the air, and in the 360 you turn your body a full circle between push-ups until it becomes one continuous spin. They build peak pushing power, airtime and body control.",
     "equipment": ["floor-mat"],
     "muscles": { "primary": ["pecs", "triceps", "front-delts"], "secondary": ["abs", "deep-core", "obliques", "glutes", "lower-back"] },
@@ -1003,49 +1013,49 @@
         "name": "360 turn-through",
         "how": "At the top of a push-up, lift one hand and the same-side leg, swing that leg over your body and place the turning hand down, then bring the other hand over to finish a full turn back to the push-up position. Go slowly and learn the path in both directions.",
         "benchmark": { "kind": "clean", "target": 3, "sets": 1, "perSide": true, "from": "calym", "note": "each direction" },
-        "pose": "pushup"
+        "pose": "plank-shoulder-taps"
       },
       {
         "id": "superman-pushup/2",
         "name": "Chest-tap push-up",
         "how": "Explode up from a push-up and tap your chest with both hands before they come back down under your shoulders.",
         "benchmark": { "kind": "reps", "target": 6, "sets": 1, "from": "creator" },
-        "pose": "pushup"
+        "pose": "chest-tap-pushup"
       },
       {
         "id": "superman-pushup/3",
         "name": "Hands-to-hips push-up",
         "how": "Drive higher, letting your hips rise with your chest, and touch your hips with both hands before landing.",
         "benchmark": { "kind": "reps", "target": 8, "sets": 1, "from": "creator" },
-        "pose": "pushup"
+        "pose": "hip-tap-pushup"
       },
       {
         "id": "superman-pushup/4",
         "name": "Behind-the-back clap push-up",
         "how": "Launch high enough to clap behind your back, then get the hands back under the shoulders with soft elbows.",
         "benchmark": { "kind": "reps", "target": 8, "sets": 1, "from": "creator" },
-        "pose": "pushup"
+        "pose": "back-clap-pushup"
       },
       {
         "id": "superman-pushup/5",
         "name": "Full-body explosive push-up",
         "how": "Push from your arms and toes at the same moment so hands and feet leave the floor together, then land hands first with soft elbows.",
         "benchmark": { "kind": "reps", "target": 5, "sets": 3, "from": "calym" },
-        "pose": "pushup"
+        "pose": "full-body-pushup"
       },
       {
         "id": "superman-pushup/6",
         "name": "Superman push-up",
         "how": "From a full-body launch, shoot both arms forward past your head for an instant, then pull them back under your shoulders before you land. Start with a short reach and lengthen it only as your height allows.",
         "benchmark": { "kind": "clean", "target": 3, "sets": 1, "from": "calym", "note": "on a thick mat" },
-        "pose": "pushup"
+        "pose": "superman-pushup"
       },
       {
         "id": "superman-pushup/7",
         "name": "360 push-up",
         "how": "Push off explosively at the top of a push-up and run the turn as one quick, continuous spin back to the push-up position.",
         "benchmark": { "kind": "clean", "target": 3, "sets": 1, "perSide": true, "from": "calym", "note": "on a mat with clear space around you" },
-        "pose": "pushup"
+        "pose": "360-pushup"
       }
     ],
     "faults": [
@@ -1103,10 +1113,10 @@
       }
     ],
     "conditioning": [
-      { "name": "Clap push-up", "dose": "3 x 5", "muscles": ["pecs", "triceps", "front-delts"], "why": "Keeps the basic power pattern sharp." },
-      { "name": "Hollow body hold", "dose": "3 x 30 s", "muscles": ["abs", "deep-core", "hip-flexors"], "why": "A rigid body in the air and on landing." },
-      { "name": "Side plank", "dose": "3 x 30 s per side", "muscles": ["obliques", "deep-core"], "why": "Control for the side-on part of the 360 turn." },
-      { "name": "Wrist circles and palm rocks", "dose": "1-2 min before each session", "muscles": ["wrist-flexors", "forearms"], "why": "Prepares the wrists for repeated landings." }
+      { "name": "Clap push-up", "dose": "3 x 5", "muscles": ["pecs", "triceps", "front-delts"], "why": "Keeps the basic power pattern sharp.", "pose": "clap-pushup" },
+      { "name": "Hollow body hold", "dose": "3 x 30 s", "muscles": ["abs", "deep-core", "hip-flexors"], "why": "A rigid body in the air and on landing.", "pose": "hollow" },
+      { "name": "Side plank", "dose": "3 x 30 s per side", "muscles": ["obliques", "deep-core"], "why": "Control for the side-on part of the 360 turn.", "pose": "side-plank" },
+      { "name": "Wrist circles and palm rocks", "dose": "1-2 min before each session", "muscles": ["wrist-flexors", "forearms"], "why": "Prepares the wrists for repeated landings.", "pose": "wrist-circles" }
     ],
     "cues": [
       "Brace hollow before every launch.",

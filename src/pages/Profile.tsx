@@ -5,6 +5,8 @@ import { SKILLS, skillById } from '../data/skills';
 import type { PathId } from '../data/types';
 import { levelFromXp, pathXp, rankFor, skillState } from '../lib/progression';
 import { exportProgress, useProgress } from '../store/progress';
+import { cloudEnabled, useCloudStatus } from '../lib/cloud';
+import { Account } from '../components/Account';
 import './Profile.css';
 
 function streak(dates: string[]) {
@@ -25,6 +27,7 @@ export function Profile() {
   const [msg, setMsg] = useState<string | null>(null);
   const [confirmReset, setConfirmReset] = useState(false);
   const file = useRef<HTMLInputElement>(null);
+  const account = useCloudStatus((c) => c.user);
 
   useEffect(() => {
     document.title = 'Profile · Calym';
@@ -186,11 +189,14 @@ export function Profile() {
         </section>
       )}
 
+      {cloudEnabled && <Account />}
+
       <section className="profile__data" aria-labelledby="data-title">
-        <h2 id="data-title">Your data</h2>
+        <h2 id="data-title">{cloudEnabled ? 'This device' : 'Your data'}</h2>
         <p>
-          Calym has no accounts. Your progress lives only in this browser's storage on this device. Save it to a file to back it up or to
-          move it to another phone or computer.
+          {cloudEnabled
+            ? 'This browser keeps its own copy of your progress, so the site works offline and without an account. Save it to a file to back it up or move it without signing in.'
+            : "Calym has no accounts. Your progress lives only in this browser's storage on this device. Save it to a file to back it up or to move it to another phone or computer."}
         </p>
         <div className="profile__actions">
           <button type="button" className="btn btn--solid" onClick={download}>
@@ -216,7 +222,7 @@ export function Profile() {
             </button>
           ) : (
             <span className="profile__confirm">
-              Erase everything on this device? This cannot be undone.
+              {account ? 'Erase your progress on this device and in your account?' : 'Erase everything on this device?'} This cannot be undone.
               <button
                 type="button"
                 className="btn btn--solid profile__danger-solid"

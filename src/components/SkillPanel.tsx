@@ -2,7 +2,6 @@ import { useMemo, useState, useId, type FormEvent } from 'react';
 import { Link } from 'react-router-dom';
 import { AnimatePresence, motion } from 'motion/react';
 import { branchById, TIERS } from '../data/paths';
-import { POSES } from '../data/poses';
 import { MUSCLES } from '../data/muscles';
 import { CREATORS, sourceUrl } from '../data/creators';
 import { skillById, SKILLS } from '../data/skills';
@@ -45,7 +44,7 @@ export function SkillPanel({ skill, onClose, onSelect }: Props) {
   const [celebrate, setCelebrate] = useState<null | { unlocked: Skill[] }>(null);
   const formId = useId();
 
-  const pose = cur?.pose && POSES[cur.pose] ? cur.pose : skill.pose && POSES[skill.pose] ? skill.pose : 'stand';
+  const motionId = cur?.pose ?? skill.pose ?? 'stand';
   const branch = branchById(skill.branch);
   const missing = skill.prereqs.map((id) => skillById(id)).filter((s): s is Skill => !!s && !isMastered(s, progress));
   const unlocks = unlocksOf(skill.id);
@@ -107,7 +106,7 @@ export function SkillPanel({ skill, onClose, onSelect }: Props) {
 
       <div className="panel__viz">
         <div className="panel__figure">
-          <Mannequin pose={pose} size={210} label={cur ? `Step ${skill.steps.indexOf(cur) + 1}: ${cur.name}` : skill.name} />
+          <Mannequin motion={motionId} muscles={skill.muscles} size={270} label={cur ? `Step ${skill.steps.indexOf(cur) + 1}: ${cur.name}` : skill.name} />
           <span className="panel__figure-cap mono">{cur ? `Step ${skill.steps.indexOf(cur) + 1} of ${skill.steps.length}` : 'Full skill'}</span>
         </div>
         <div className="panel__body">

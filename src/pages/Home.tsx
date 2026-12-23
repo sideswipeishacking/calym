@@ -14,7 +14,7 @@ import './Home.css';
 
 const STEPS = [
   { title: 'Take the level test', text: 'Ten minutes of questions and simple tests. Skills you already have are marked done.', to: '/test' },
-  { title: 'Warm up for five minutes', text: 'The same routine before every session, for both paths.', to: '/warmup' },
+  { title: 'Warm up for five minutes', text: 'The same routine before every session, or build a whole workout for your time and goal.', to: '/train' },
   { title: 'Pick a skill that glows amber', text: 'Amber stars are open to you. Each one has a step-by-step progression.', to: '/cali' },
   { title: 'Log your benchmark', text: 'Every step has a clear target. Hit it and the step is passed.', to: '/cali' },
   { title: 'Unlock the next star', text: 'Master a skill and the skills that build on it open up.', to: '/gym' },
@@ -41,7 +41,7 @@ function Portal({ path, pose, delay }: { path: PathId; pose: string; delay: numb
     >
       <div className="portal__stage" aria-hidden="true">
         <div className="portal__orbit" />
-        <Mannequin pose={pose} size={300} />
+        <Mannequin motion={pose} size={300} controls={false} />
       </div>
       <div className="portal__text">
         <h2 className="portal__name">{info.name}</h2>
@@ -96,8 +96,8 @@ export function Home() {
             <Link to="/test" className="btn btn--solid">
               Take the level test
             </Link>
-            <Link to="/warmup" className="btn btn--ghost">
-              Do the 5-minute warm-up
+            <Link to="/train" className="btn btn--ghost">
+              Build a workout
             </Link>
           </div>
         </motion.div>
@@ -139,7 +139,7 @@ export function Home() {
           </div>
           <div className="inside__demo hud" data-path="cali">
             <div className="inside__fig">
-              <Mannequin pose="tuck-planche" size={220} />
+              <Mannequin motion="tuck-planche" muscles={sample.muscles} size={240} />
             </div>
             <div className="inside__body">
               <BodyMap primary={sample.muscles.primary.length ? sample.muscles.primary : ['front-delts', 'serratus']} secondary={sample.muscles.secondary} compact />

@@ -30,6 +30,8 @@ interface ProgressState {
   credited: string[];
   test: TestResult | null;
   warmups: string[];
+  /** finished stretching routines (ISO dates) */
+  stretches: string[];
   /** last skill unlocked — drives the unlock celebration once */
   lastUnlock: string | null;
 
@@ -38,6 +40,7 @@ interface ProgressState {
   uncredit: (skillId: string) => void;
   setTest: (t: TestResult) => void;
   logWarmup: () => void;
+  logStretch: () => void;
   setLastUnlock: (id: string | null) => void;
   importData: (json: string) => boolean;
   reset: () => void;
@@ -52,6 +55,7 @@ const empty = {
   credited: [],
   test: null,
   warmups: [],
+  stretches: [],
   lastUnlock: null,
 };
 
@@ -72,6 +76,7 @@ export const useProgress = create<ProgressState>()(
       uncredit: (id) => set((s) => ({ credited: s.credited.filter((c) => c !== id) })),
       setTest: (t) => set((s) => ({ test: t, credited: [...new Set([...s.credited, ...t.credited])] })),
       logWarmup: () => set((s) => ({ warmups: [...s.warmups, new Date().toISOString()].slice(-500) })),
+      logStretch: () => set((s) => ({ stretches: [...(s.stretches ?? []), new Date().toISOString()].slice(-500) })),
       setLastUnlock: (id) => set({ lastUnlock: id }),
       importData: (json) => {
         try {
@@ -83,6 +88,7 @@ export const useProgress = create<ProgressState>()(
             credited: Array.isArray(d.credited) ? d.credited : [],
             test: d.test ?? null,
             warmups: Array.isArray(d.warmups) ? d.warmups : [],
+            stretches: Array.isArray(d.stretches) ? d.stretches : [],
           });
           return true;
         } catch {
@@ -95,11 +101,22 @@ export const useProgress = create<ProgressState>()(
   ),
 );
 
-export function exportProgress(): string {
+/** the saved part of the store: what a progress file and the account copy hold */
+export interface ProgressData {
+  version: 1;
+  attempts: Attempt[];
+  passed: Record<string, string>;
+  credited: string[];
+  test: TestResult | null;
+  warmups: string[];
+  stretches: string[];
+}
+
+export function progressData(): ProgressData {
   const s = useProgress.getState();
-  return JSON.stringify(
-    { version: 1, exportedAt: new Date().toISOString(), attempts: s.attempts, passed: s.passed, credited: s.credited, test: s.test, warmups: s.warmups },
-    null,
-    1,
-  );
+  return { version: 1, attempts: s.attempts, passed: s.passed, credited: s.credited, test: s.test, warmups: s.warmups, stretches: s.stretches ?? [] };
+}
+
+export function exportProgress(): string {
+  return JSON.stringify({ ...progressData(), exportedAt: new Date().toISOString() }, null, 1);
 }

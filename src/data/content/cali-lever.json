@@ -1,5 +1,6 @@
 {
   "skin-the-cat": {
+    "pose": "skin-the-cat",
     "summary": "From a hang you tuck, roll backwards through your arms into a German hang with the arms behind you, and roll back out. It opens the shoulders and teaches straight-arm control upside down, the way into the back lever.",
     "equipment": ["bar", "rings", "low-bar", "floor-mat"],
     "muscles": { "primary": ["lats", "abs", "rear-delts"], "secondary": ["biceps", "front-delts", "pecs", "forearms", "hip-flexors"] },
@@ -10,28 +11,28 @@
         "name": "Inverted tuck raise",
         "how": "From an active hang, pull your knees to your chest and roll back until your hips are above your head, arms straight. Pause, then lower your legs slowly to the hang.",
         "benchmark": { "kind": "reps", "target": 6, "sets": 3, "from": "calym" },
-        "pose": "skin-the-cat"
+        "pose": "inverted-tuck-raise"
       },
       {
         "id": "skin-the-cat/2",
         "name": "Feet-supported German hang",
         "how": "On rings or a low bar, hold on and walk your feet under and through until your arms are behind you and part of your weight stays on your feet. Sink only into a mild shoulder stretch and hold.",
         "benchmark": { "kind": "hold", "target": 20, "sets": 3, "from": "calym", "note": "feet stay on the floor" },
-        "pose": "skin-the-cat"
+        "pose": "feet-supported-german-hang"
       },
       {
         "id": "skin-the-cat/3",
         "name": "Partial skin the cat",
         "how": "Tuck and roll back past the inverted hang only as far as your shoulders are comfortable, then pull back out the same way. Partial range is real progress; go a little further each week.",
         "benchmark": { "kind": "reps", "target": 5, "sets": 3, "from": "calym", "note": "arms straight, no swing" },
-        "pose": "skin-the-cat"
+        "pose": "partial-skin-the-cat"
       },
       {
         "id": "skin-the-cat/4",
         "name": "German hang hold",
         "how": "Roll all the way through into the German hang and stay tucked, hold while the stretch feels mild, then roll back out with control.",
         "benchmark": { "kind": "hold", "target": 10, "sets": 3, "from": "calym", "note": "come out the way you went in" },
-        "pose": "skin-the-cat"
+        "pose": "german-hang"
       },
       {
         "id": "skin-the-cat/5",
@@ -98,11 +99,11 @@
       }
     ],
     "conditioning": [
-      { "name": "Bench shoulder stretch", "dose": "3x30 s", "muscles": ["front-delts", "pecs", "biceps"], "why": "Opens the shoulder range the German hang needs." },
-      { "name": "Hanging knee raise", "dose": "3x10", "muscles": ["abs", "hip-flexors", "lats"], "why": "Gets the hips over the head to start the roll." },
-      { "name": "Scapular pull-up", "dose": "3x10", "muscles": ["lats", "lower-traps"], "why": "Active, stable shoulders in the hang." },
-      { "name": "Pull-up", "dose": "3 sets, build to 10 in one set", "muscles": ["lats", "biceps"], "why": "A base of 10 pull-ups is suggested before the back lever ladder." },
-      { "name": "Dead hang", "dose": "3x30 s", "muscles": ["forearms", "lats"], "why": "Grip that lasts through slow reps." }
+      { "name": "Bench shoulder stretch", "dose": "3x30 s", "muscles": ["front-delts", "pecs", "biceps"], "why": "Opens the shoulder range the German hang needs.", "pose": "child-pose" },
+      { "name": "Hanging knee raise", "dose": "3x10", "muscles": ["abs", "hip-flexors", "lats"], "why": "Gets the hips over the head to start the roll.", "pose": "hanging-knee-raise" },
+      { "name": "Scapular pull-up", "dose": "3x10", "muscles": ["lats", "lower-traps"], "why": "Active, stable shoulders in the hang.", "pose": "scapular-pullup" },
+      { "name": "Pull-up", "dose": "3 sets, build to 10 in one set", "muscles": ["lats", "biceps"], "why": "A base of 10 pull-ups is suggested before the back lever ladder.", "pose": "pullup" },
+      { "name": "Dead hang", "dose": "3x30 s", "muscles": ["forearms", "lats"], "why": "Grip that lasts through slow reps.", "pose": "dead-hang" }
     ],
     "cues": [
       "Arms stay straight the whole way",
@@ -123,6 +124,7 @@
   },
 
   "tuck-back-lever": {
+    "pose": "tuck-back-lever",
     "summary": "A horizontal hold facing the floor under the bar, arms straight behind you and knees tucked to the chest. It builds the straight-arm strength for the back lever; the advanced tuck opens the hips to a flat back.",
     "equipment": ["bar", "rings", "floor-mat"],
     "muscles": { "primary": ["lats", "biceps", "abs"], "secondary": ["rear-delts", "front-delts", "pecs", "lower-back", "forearms"] },
@@ -133,35 +135,35 @@
         "name": "Tuck back lever negative",
         "how": "From an inverted tuck hang, lower your hips slowly backwards through horizontal toward the German hang with straight arms, then roll back up. Spend most of the time near horizontal.",
         "benchmark": { "kind": "reps", "target": 5, "sets": 3, "from": "calym", "note": "about 3 s per lowering" },
-        "pose": "back-lever"
+        "pose": "tuck-back-lever-negative"
       },
       {
         "id": "tuck-back-lever/2",
         "name": "Short tuck back lever holds",
         "how": "Stop the lowering when your back is horizontal and facing the floor, knees at the chest, arms locked. Hold briefly with the hips level with the shoulders, then roll out.",
         "benchmark": { "kind": "hold", "target": 8, "sets": 3, "from": "calym" },
-        "pose": "back-lever"
+        "pose": "tuck-back-lever"
       },
       {
         "id": "tuck-back-lever/3",
         "name": "Tuck back lever",
         "how": "The same position as a tight ball, core locked so the hips stay up. Build to one long clean hold.",
         "benchmark": { "kind": "hold", "target": 15, "sets": 1, "from": "creator", "note": "range given: 15-20 s" },
-        "pose": "back-lever"
+        "pose": "tuck-back-lever"
       },
       {
         "id": "tuck-back-lever/4",
         "name": "Straddle open-close",
         "how": "From the tuck hold, slowly open your legs into a wide straddle and bring them back in while the body stays horizontal.",
         "benchmark": { "kind": "reps", "target": 8, "sets": 1, "from": "creator", "note": "slow transitions" },
-        "pose": "back-lever"
+        "pose": "tuck-back-lever-straddle"
       },
       {
         "id": "tuck-back-lever/5",
         "name": "Advanced tuck back lever",
         "how": "Push your hips back until your knees are at about 90 degrees and your back is flat instead of rounded. Core braced, arms locked.",
         "benchmark": { "kind": "hold", "target": 10, "sets": 1, "from": "creator", "note": "range given: 10-15 s" },
-        "pose": "back-lever"
+        "pose": "adv-tuck-back-lever"
       }
     ],
     "faults": [
@@ -220,11 +222,11 @@
       }
     ],
     "conditioning": [
-      { "name": "German hang hold", "dose": "3x15 s", "muscles": ["front-delts", "biceps", "pecs"], "why": "Straight-arm strength at the bottom of the lever." },
-      { "name": "Skin the cat", "dose": "3x5, slow", "muscles": ["lats", "abs", "rear-delts"], "why": "Keeps the entry smooth and the shoulders warm." },
-      { "name": "Arch hold", "dose": "3x20 s", "muscles": ["lower-back", "glutes"], "why": "The flat back of the advanced tuck." },
-      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "A core that keeps the hips up." },
-      { "name": "Pull-up", "dose": "3x8", "muscles": ["lats", "biceps"], "why": "General pulling strength for the ladder." }
+      { "name": "German hang hold", "dose": "3x15 s", "muscles": ["front-delts", "biceps", "pecs"], "why": "Straight-arm strength at the bottom of the lever.", "pose": "german-hang" },
+      { "name": "Skin the cat", "dose": "3x5, slow", "muscles": ["lats", "abs", "rear-delts"], "why": "Keeps the entry smooth and the shoulders warm.", "pose": "skin-the-cat" },
+      { "name": "Arch hold", "dose": "3x20 s", "muscles": ["lower-back", "glutes"], "why": "The flat back of the advanced tuck.", "pose": "arch-hold" },
+      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "A core that keeps the hips up.", "pose": "hollow" },
+      { "name": "Pull-up", "dose": "3x8", "muscles": ["lats", "biceps"], "why": "General pulling strength for the ladder.", "pose": "pullup" }
     ],
     "cues": [
       "Squeeze into a tight ball",
@@ -244,6 +246,7 @@
   },
 
   "back-lever": {
+    "pose": "back-lever",
     "summary": "A horizontal hold facing the floor with the body straight and the arms locked behind you on a bar or rings. It is the end of the back-lever ladder and builds strong shoulders, lats and elbows.",
     "aka": ["Straddle back lever"],
     "equipment": ["bar", "rings", "floor-mat"],
@@ -255,21 +258,21 @@
         "name": "Straddle back lever negative",
         "how": "From the tuck, extend your legs into a wide straddle and lower as slowly as you can into a horizontal straddle. When you can't hold it any more, tuck back up or come down.",
         "benchmark": { "kind": "reps", "target": 6, "sets": 1, "from": "creator", "note": "5 s or slower each" },
-        "pose": "back-lever"
+        "pose": "straddle-back-lever-negative"
       },
       {
         "id": "back-lever/2",
         "name": "Straddle back lever",
         "how": "Spread the legs wide and lock the arms, with the body flat and parallel to the floor. The hips stay in line and the shoulders do not roll forward.",
         "benchmark": { "kind": "hold", "target": 10, "sets": 1, "from": "creator" },
-        "pose": "back-lever"
+        "pose": "straddle-back-lever"
       },
       {
         "id": "back-lever/3",
         "name": "Full back lever negative",
         "how": "From the straddle, bring your legs together into one straight line and lower slowly through the full position.",
         "benchmark": { "kind": "reps", "target": 5, "sets": 1, "from": "creator", "note": "controlled all the way" },
-        "pose": "back-lever"
+        "pose": "back-lever-negative"
       },
       {
         "id": "back-lever/4",
@@ -342,12 +345,12 @@
       }
     ],
     "conditioning": [
-      { "name": "German hang hold", "dose": "3x20 s", "muscles": ["front-delts", "biceps", "pecs"], "why": "Shoulder strength at the stretched end." },
-      { "name": "Arch hold", "dose": "3x20 s", "muscles": ["lower-back", "glutes"], "why": "Holds the hips in line." },
-      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "Keeps the line from arching." },
-      { "name": "Advanced tuck back lever", "dose": "3x10 s", "muscles": ["lats", "lower-back", "biceps"], "why": "Keeps the stage below strong." },
-      { "name": "Band row, band under the feet", "dose": "3x12, elbows close", "muscles": ["rhomboids", "rear-delts", "lats"], "why": "General back strength." },
-      { "name": "Chin-up", "dose": "3x8", "muscles": ["lats", "biceps"], "why": "Strong biceps and lats support the straight-arm work." }
+      { "name": "German hang hold", "dose": "3x20 s", "muscles": ["front-delts", "biceps", "pecs"], "why": "Shoulder strength at the stretched end.", "pose": "german-hang" },
+      { "name": "Arch hold", "dose": "3x20 s", "muscles": ["lower-back", "glutes"], "why": "Holds the hips in line.", "pose": "arch-hold" },
+      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "Keeps the line from arching.", "pose": "hollow" },
+      { "name": "Advanced tuck back lever", "dose": "3x10 s", "muscles": ["lats", "lower-back", "biceps"], "why": "Keeps the stage below strong.", "pose": "adv-tuck-back-lever" },
+      { "name": "Band row, band under the feet", "dose": "3x12, elbows close", "muscles": ["rhomboids", "rear-delts", "lats"], "why": "General back strength.", "pose": "bent-over-row" },
+      { "name": "Chin-up", "dose": "3x8", "muscles": ["lats", "biceps"], "why": "Strong biceps and lats support the straight-arm work.", "pose": "chinup" }
     ],
     "cues": [
       "One straight line from shoulders to toes",
@@ -368,6 +371,7 @@
   },
 
   "tuck-front-lever": {
+    "pose": "tuck-front-lever",
     "summary": "A horizontal hold facing up under the bar, arms straight and knees tucked to the chest. It is the first real front lever position and builds straight-arm lat strength.",
     "equipment": ["bar", "band"],
     "muscles": { "primary": ["lats", "abs", "rear-delts"], "secondary": ["biceps", "lower-traps", "rhomboids", "forearms", "deep-core", "serratus", "pecs"] },
@@ -378,21 +382,21 @@
         "name": "Active hang",
         "how": "Hang with straight arms and pull your shoulders down away from your ears without bending the elbows. Together with five clean pull-ups this is the entry check.",
         "benchmark": { "kind": "hold", "target": 30, "sets": 1, "from": "creator", "note": "plus 5 clean pull-ups" },
-        "pose": "dead-hang"
+        "pose": "active-hang"
       },
       {
         "id": "tuck-front-lever/2",
         "name": "Toes to bar",
         "how": "From a still hang, bring your toes slowly up to the bar with no swing. It teaches the hips to fold and gets you used to your head going below your hips.",
         "benchmark": { "kind": "reps", "target": 10, "sets": 1, "from": "creator", "note": "controlled, no swing" },
-        "pose": "dead-hang"
+        "pose": "toes-to-bar"
       },
       {
         "id": "tuck-front-lever/3",
         "name": "Tuck front lever negative",
         "how": "Pull into an inverted tuck hang, then lower slowly through the tuck lever position and down to the hang, arms straight.",
         "benchmark": { "kind": "reps", "target": 3, "sets": 1, "from": "creator", "note": "5 s or slower each" },
-        "pose": "tuck-front-lever"
+        "pose": "tuck-front-lever-negative"
       },
       {
         "id": "tuck-front-lever/4",
@@ -482,12 +486,12 @@
       }
     ],
     "conditioning": [
-      { "name": "Tucked hang hold", "dose": "3x15 s", "muscles": ["abs", "hip-flexors", "lats", "forearms"], "why": "Knees up at about 45 degrees with the shoulders set; the core and grip base you pull into the tuck lever from." },
-      { "name": "Band row", "dose": "3x12-15", "muscles": ["rhomboids", "rear-delts", "lats"], "why": "Hinge and pull the elbows to the hips." },
-      { "name": "Australian row", "dose": "3x10", "muscles": ["lats", "rhomboids", "biceps"], "why": "Back strength for the level line." },
-      { "name": "Scapular pull-up", "dose": "3x10", "muscles": ["lats", "lower-traps"], "why": "Shoulders down and stable." },
-      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "Keeps ribs down in the hold." },
-      { "name": "Toes to bar", "dose": "3x8", "muscles": ["abs", "hip-flexors", "lats"], "why": "Hip fold and straight-arm control." }
+      { "name": "Tucked hang hold", "dose": "3x15 s", "muscles": ["abs", "hip-flexors", "lats", "forearms"], "why": "Knees up at about 45 degrees with the shoulders set; the core and grip base you pull into the tuck lever from.", "pose": "tucked-hang" },
+      { "name": "Band row", "dose": "3x12-15", "muscles": ["rhomboids", "rear-delts", "lats"], "why": "Hinge and pull the elbows to the hips.", "pose": "bent-over-row" },
+      { "name": "Australian row", "dose": "3x10", "muscles": ["lats", "rhomboids", "biceps"], "why": "Back strength for the level line.", "pose": "australian-row" },
+      { "name": "Scapular pull-up", "dose": "3x10", "muscles": ["lats", "lower-traps"], "why": "Shoulders down and stable.", "pose": "scapular-pullup" },
+      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "Keeps ribs down in the hold.", "pose": "hollow" },
+      { "name": "Toes to bar", "dose": "3x8", "muscles": ["abs", "hip-flexors", "lats"], "why": "Hip fold and straight-arm control.", "pose": "toes-to-bar" }
     ],
     "cues": [
       "Arms straight; bent arms turn it into a row",
@@ -510,6 +514,7 @@
   },
 
   "adv-tuck-front-lever": {
+    "pose": "adv-tuck-front-lever",
     "summary": "The tuck front lever with the hips opened so thighs and torso form a right angle and the back is flat. It is the same shape as the tuck with more of your weight further from the bar.",
     "equipment": ["bar", "band"],
     "muscles": { "primary": ["lats", "abs"], "secondary": ["rear-delts", "biceps", "lower-traps", "rhomboids", "deep-core"] },
@@ -520,21 +525,21 @@
         "name": "Tuck front lever raise",
         "how": "From a still hang, raise slowly into the tuck front lever with straight arms, pause for a second, and lower. Partial raises are fine; no kipping.",
         "benchmark": { "kind": "reps", "target": 5, "sets": 3, "from": "calym" },
-        "pose": "tuck-front-lever"
+        "pose": "tuck-front-lever-raise"
       },
       {
         "id": "adv-tuck-front-lever/2",
         "name": "Half-open tuck",
         "how": "From the tuck, move your knees halfway away from your chest while the back stays flat and the hips stay level with the shoulders.",
         "benchmark": { "kind": "hold", "target": 10, "sets": 3, "from": "calym" },
-        "pose": "tuck-front-lever"
+        "pose": "half-open-tuck-front-lever"
       },
       {
         "id": "adv-tuck-front-lever/3",
         "name": "Advanced tuck negative",
         "how": "From an inverted hang, lower slowly in the advanced tuck shape through horizontal and down to the hang.",
         "benchmark": { "kind": "reps", "target": 3, "sets": 1, "from": "creator", "note": "5 s or slower each" },
-        "pose": "adv-tuck-front-lever"
+        "pose": "adv-tuck-front-lever-negative"
       },
       {
         "id": "adv-tuck-front-lever/4",
@@ -604,11 +609,11 @@
       }
     ],
     "conditioning": [
-      { "name": "Tuck front lever raise", "dose": "3x5", "muscles": ["lats", "abs", "rear-delts"], "why": "Strength through the whole range." },
-      { "name": "Advanced tuck negative", "dose": "3x3, 5 s each", "muscles": ["lats", "biceps"], "why": "Slow lowering builds the hold." },
-      { "name": "Australian row", "dose": "3x10", "muscles": ["rhomboids", "lats", "rear-delts"], "why": "Back strength for the level line." },
-      { "name": "Band row", "dose": "3x12-15", "muscles": ["rhomboids", "rear-delts"], "why": "Upper-back endurance." },
-      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "Ribs down and a stiff trunk." }
+      { "name": "Tuck front lever raise", "dose": "3x5", "muscles": ["lats", "abs", "rear-delts"], "why": "Strength through the whole range.", "pose": "tuck-front-lever-raise" },
+      { "name": "Advanced tuck negative", "dose": "3x3, 5 s each", "muscles": ["lats", "biceps"], "why": "Slow lowering builds the hold.", "pose": "adv-tuck-front-lever-negative" },
+      { "name": "Australian row", "dose": "3x10", "muscles": ["rhomboids", "lats", "rear-delts"], "why": "Back strength for the level line.", "pose": "australian-row" },
+      { "name": "Band row", "dose": "3x12-15", "muscles": ["rhomboids", "rear-delts"], "why": "Upper-back endurance.", "pose": "bent-over-row" },
+      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "Ribs down and a stiff trunk.", "pose": "hollow" }
     ],
     "cues": [
       "Same shape as the tuck, knees further from the chest",
@@ -629,6 +634,7 @@
   },
 
   "straddle-front-lever": {
+    "pose": "straddle-front-lever",
     "summary": "The front lever with the legs straight and spread wide, body horizontal and face up. The wide legs shorten the lever, making it the last stage before the full front lever.",
     "equipment": ["bar", "band"],
     "muscles": { "primary": ["lats", "abs"], "secondary": ["rear-delts", "lower-back", "glutes", "biceps", "lower-traps", "adductors"] },
@@ -639,35 +645,35 @@
         "name": "One-leg extensions",
         "how": "From the advanced tuck, slowly straighten one leg out in line with your body and bring it back in, then switch. Hips stay level with your shoulders.",
         "benchmark": { "kind": "reps", "target": 4, "sets": 3, "perSide": true, "from": "calym" },
-        "pose": "adv-tuck-front-lever"
+        "pose": "front-lever-leg-extension"
       },
       {
         "id": "straddle-front-lever/2",
         "name": "One-leg front lever",
         "how": "Hold with one leg straight and the other knee tucked, hips level with the shoulders. Judge the hips, not how good the leg looks.",
         "benchmark": { "kind": "hold", "target": 10, "sets": 1, "perSide": true, "from": "creator" },
-        "pose": "front-lever"
+        "pose": "one-leg-front-lever"
       },
       {
         "id": "straddle-front-lever/3",
         "name": "Band-assisted straddle",
         "how": "Loop a band over the bar and around your waist, not your feet, so it helps without taking load off the part you are training. Hold the straddle with straight arms.",
         "benchmark": { "kind": "hold", "target": 8, "sets": 3, "from": "calym" },
-        "pose": "front-lever"
+        "pose": "band-straddle-front-lever"
       },
       {
         "id": "straddle-front-lever/4",
         "name": "Straddle negative",
         "how": "From an inverted hang, open into a wide straddle and lower slowly through horizontal and down to the hang.",
         "benchmark": { "kind": "reps", "target": 3, "sets": 1, "from": "creator", "note": "5 s or slower each" },
-        "pose": "front-lever"
+        "pose": "straddle-front-lever-negative"
       },
       {
         "id": "straddle-front-lever/5",
         "name": "Straddle front lever",
         "how": "Both legs straight and as wide as you can, body horizontal, hips level with the shoulders, breathing steadily.",
         "benchmark": { "kind": "hold", "target": 8, "sets": 1, "from": "creator" },
-        "pose": "front-lever"
+        "pose": "straddle-front-lever"
       }
     ],
     "faults": [
@@ -723,11 +729,11 @@
       }
     ],
     "conditioning": [
-      { "name": "Straddle front lever raise, partial range", "dose": "3x3", "muscles": ["lats", "abs"], "why": "Strength through the range, not just at one angle." },
-      { "name": "Australian row", "dose": "3x10", "muscles": ["lats", "rhomboids", "rear-delts"], "why": "Back strength to hold the line." },
-      { "name": "Pancake stretch", "dose": "3x45 s", "muscles": ["adductors", "hamstrings"], "why": "A wider straddle means a shorter lever." },
-      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "Stops the arch." },
-      { "name": "Band row", "dose": "3x12-15", "muscles": ["rhomboids", "rear-delts"], "why": "Upper-back endurance." }
+      { "name": "Straddle front lever raise, partial range", "dose": "3x3", "muscles": ["lats", "abs"], "why": "Strength through the range, not just at one angle.", "pose": "straddle-front-lever-raise" },
+      { "name": "Australian row", "dose": "3x10", "muscles": ["lats", "rhomboids", "rear-delts"], "why": "Back strength to hold the line.", "pose": "australian-row" },
+      { "name": "Pancake stretch", "dose": "3x45 s", "muscles": ["adductors", "hamstrings"], "why": "A wider straddle means a shorter lever.", "pose": "pancake" },
+      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "Stops the arch.", "pose": "hollow" },
+      { "name": "Band row", "dose": "3x12-15", "muscles": ["rhomboids", "rear-delts"], "why": "Upper-back endurance.", "pose": "bent-over-row" }
     ],
     "cues": [
       "Judge the hips, not the legs",
@@ -748,6 +754,7 @@
   },
 
   "front-lever": {
+    "pose": "front-lever",
     "summary": "A horizontal hold facing up under the bar with the body in one straight line and the arms locked. It is the top of the lever branch and a classic test of straight-arm pulling strength.",
     "equipment": ["bar", "rings", "band"],
     "muscles": { "primary": ["lats", "abs", "rear-delts"], "secondary": ["lower-back", "glutes", "biceps", "lower-traps", "rhomboids", "forearms"] },
@@ -758,21 +765,21 @@
         "name": "Band-assisted front lever",
         "how": "Loop a band over the bar and around your waist, not your feet, and hold the full straight-body lever. Move to a lighter band as you get stronger.",
         "benchmark": { "kind": "hold", "target": 8, "sets": 3, "from": "calym" },
-        "pose": "front-lever"
+        "pose": "band-front-lever"
       },
       {
         "id": "front-lever/2",
         "name": "Front lever negative",
         "how": "From an inverted hang with legs together, lower slowly in one straight line through horizontal and down to the hang.",
         "benchmark": { "kind": "reps", "target": 3, "sets": 1, "from": "creator", "note": "5 s or slower each" },
-        "pose": "front-lever"
+        "pose": "front-lever-negative"
       },
       {
         "id": "front-lever/3",
         "name": "Straddle-to-full closes",
         "how": "Hold the straddle front lever, slowly bring the legs together for a moment while the hips stay level, then open again.",
         "benchmark": { "kind": "reps", "target": 3, "sets": 3, "from": "calym", "note": "1 s with legs together" },
-        "pose": "front-lever"
+        "pose": "straddle-to-full-front-lever"
       },
       {
         "id": "front-lever/4",
@@ -849,12 +856,12 @@
       }
     ],
     "conditioning": [
-      { "name": "Front lever raise", "dose": "3x3, partial range is fine, no kipping", "muscles": ["lats", "abs", "rear-delts"], "why": "Turns a hold into strength you own." },
-      { "name": "Front lever negative", "dose": "3x3, 5 s or slower", "muscles": ["lats", "biceps"], "why": "Slow lowering is the cheapest strength." },
-      { "name": "Australian row", "dose": "3x10", "muscles": ["lats", "rhomboids", "rear-delts"], "why": "Back strength to hold the line." },
-      { "name": "Weighted pull-up", "dose": "3x3-5, add load in small steps", "muscles": ["lats", "biceps"], "why": "A pull-up with about half your bodyweight added is a solid base, though it carries over only partly." },
-      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "Keeps the line from arching." },
-      { "name": "Scapular pull-up", "dose": "3x10", "muscles": ["lats", "lower-traps"], "why": "Shoulders down in the hold." }
+      { "name": "Front lever raise", "dose": "3x3, partial range is fine, no kipping", "muscles": ["lats", "abs", "rear-delts"], "why": "Turns a hold into strength you own.", "pose": "front-lever-raise" },
+      { "name": "Front lever negative", "dose": "3x3, 5 s or slower", "muscles": ["lats", "biceps"], "why": "Slow lowering is the cheapest strength.", "pose": "front-lever-negative" },
+      { "name": "Australian row", "dose": "3x10", "muscles": ["lats", "rhomboids", "rear-delts"], "why": "Back strength to hold the line.", "pose": "australian-row" },
+      { "name": "Weighted pull-up", "dose": "3x3-5, add load in small steps", "muscles": ["lats", "biceps"], "why": "A pull-up with about half your bodyweight added is a solid base, though it carries over only partly.", "pose": "pullup" },
+      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "Keeps the line from arching.", "pose": "hollow" },
+      { "name": "Scapular pull-up", "dose": "3x10", "muscles": ["lats", "lower-traps"], "why": "Shoulders down in the hold.", "pose": "scapular-pullup" }
     ],
     "cues": [
       "One straight line from shoulders to toes",

@@ -1,0 +1,51 @@
+/* shared by the training pages: workouts, warm-up, stretching */
+.train {
+  display: grid;
+  gap: var(--s-6);
+}
+.train__head {
+  display: grid;
+  gap: var(--s-3);
+}
+.train__head h1 {
+  font-size: var(--t-3xl);
+}
+.train__head p {
+  color: var(--ink-2);
+  max-width: 68ch;
+}
+.train__go {
+  display: flex;
+  gap: var(--s-3);
+  flex-wrap: wrap;
+}
+.train__gym {
+  --btn-c: var(--gym);
+}
+.train__cali {
+  --btn-c: var(--cali);
+}
+.train__note {
+  font-size: var(--t-sm);
+  color: var(--pass);
+}
+.train__src {
+  display: grid;
+  gap: var(--s-3);
+}
+.train__src h2 {
+  font-size: var(--t-xl);
+}
+.train__src p {
+  color: var(--ink-3);
+  font-size: var(--t-sm);
+  max-width: 68ch;
+}
+.train__src ul {
+  margin: 0;
+  padding-left: 1.1em;
+  display: grid;
+  gap: 4px;
+  font-size: var(--t-sm);
+  color: var(--ink-2);
+}

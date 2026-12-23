@@ -1,5 +1,6 @@
-// Cloudflare Workers static-assets deploy for Calym (not deployed yet: needs the owner's OK and `npx wrangler login`).
-// Build first with `npm run build`, then `npx wrangler deploy`.
+// Cloudflare Workers static-assets deploy for Calym.
+// Build against the live Convex database first (VITE_CONVEX_URL set to the production URL, because
+// .env.local points at a local backend), then `npx wrangler deploy`.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "calym",

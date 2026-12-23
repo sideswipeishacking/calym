@@ -2,7 +2,7 @@ import { TREE, type TreeNode } from './tree';
 import type { PathId, Skill } from './types';
 
 /** Teaching content per skill id, merged from the creator videos (see research/extract). */
-export type SkillContent = Partial<Omit<Skill, 'id' | 'path' | 'branch' | 'tier' | 'name' | 'prereqs' | 'pose'>>;
+export type SkillContent = Partial<Omit<Skill, 'id' | 'path' | 'branch' | 'tier' | 'name' | 'prereqs'>>;
 
 const files = import.meta.glob<Record<string, SkillContent>>('./content/*.json', { eager: true, import: 'default' });
 const CONTENT: Record<string, SkillContent> = Object.assign({}, ...Object.values(files));
@@ -37,7 +37,8 @@ function build(node: TreeNode): Skill {
     safety: c.safety ?? [],
     conditioning: c.conditioning ?? [],
     sources: c.sources ?? [],
-    pose: node.pose,
+    // the content file's full-skill motion wins over the tree's
+    pose: c.pose ?? node.pose,
     risk: c.risk ?? node.risk ?? 'low',
   };
 }

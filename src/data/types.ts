@@ -65,7 +65,7 @@ export interface Step {
   /** how to do it, in our own words */
   how: string;
   benchmark: Benchmark;
-  /** key into the pose library for the explainer animation */
+  /** motion id (src/anim/motions) for the explainer animation */
   pose?: string;
 }
 
@@ -89,6 +89,8 @@ export interface Drill {
   dose: string;
   muscles: MuscleId[];
   why?: string;
+  /** motion id (src/anim/motions) shown when the drill plays in a workout */
+  pose?: string;
 }
 
 export interface SourceRef {

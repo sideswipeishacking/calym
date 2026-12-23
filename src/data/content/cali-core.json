@@ -1,5 +1,6 @@
 {
   "plank": {
+    "pose": "plank",
     "summary": "A straight-body hold on the forearms, plus its sideways version on one forearm. It teaches you to brace the trunk as one rigid piece, the same tension push-ups, handstands and levers need.",
     "aka": ["Front plank", "Side bridge"],
     "equipment": ["none", "floor-mat"],
@@ -11,7 +12,7 @@
         "name": "Knee forearm plank",
         "how": "Forearms on the floor with the elbows under the shoulders, knees down, hips in line between knees and shoulders. Squeeze the glutes, pull the ribs down and press the floor away.",
         "benchmark": { "kind": "hold", "target": 30, "sets": 3, "from": "calym" },
-        "pose": "plank"
+        "pose": "knee-plank"
       },
       {
         "id": "plank/2",
@@ -25,28 +26,28 @@
         "name": "Hollow plank",
         "how": "Tuck the tailbone under so the lower back flattens, keep the ribs pulled down and the glutes hard. If a partner lays two fingers on your lower back, they should not sink into a dip.",
         "benchmark": { "kind": "hold", "target": 30, "sets": 3, "from": "creator" },
-        "pose": "plank"
+        "pose": "hollow-plank"
       },
       {
         "id": "plank/4",
         "name": "Side plank",
         "how": "Lie on one side with the elbow under the shoulder and the feet stacked, then lift the hips until ankles, hips and shoulders form one line. Keep the top hip stacked over the bottom one; stagger the feet if you wobble.",
         "benchmark": { "kind": "hold", "target": 30, "sets": 1, "perSide": true, "from": "creator" },
-        "pose": "plank"
+        "pose": "side-plank"
       },
       {
         "id": "plank/5",
         "name": "Side plank hip dips",
         "how": "From the side plank, lower the hip a few centimetres and lift it back to the line, slowly and without jerking, for the whole set.",
         "benchmark": { "kind": "hold", "target": 45, "sets": 1, "perSide": true, "from": "creator", "note": "slow dips for the whole time" },
-        "pose": "plank"
+        "pose": "side-plank-dips"
       },
       {
         "id": "plank/6",
         "name": "Plank benchmark: one-minute hollow plank",
         "how": "Hold the hollow plank for a full minute without the hips sagging or piking. Once that is easy, make it harder by lifting one foot or putting a plate on your back rather than holding longer.",
         "benchmark": { "kind": "hold", "target": 60, "sets": 1, "from": "creator" },
-        "pose": "plank"
+        "pose": "hollow-plank"
       }
     ],
     "faults": [
@@ -118,12 +119,12 @@
       }
     ],
     "conditioning": [
-      { "name": "Dead bug", "dose": "3x8 per side", "muscles": ["abs", "deep-core"], "why": "Trains the flat-back pelvis position while the arms and legs move." },
-      { "name": "Glute bridge hold", "dose": "3x30 s", "muscles": ["glutes", "hamstrings"], "why": "Strong glutes keep the tailbone tucked in the hollow plank." },
-      { "name": "Scapular push-up", "dose": "3x10", "muscles": ["serratus", "front-delts"], "why": "Builds the push-away that keeps the upper back full." },
-      { "name": "Superman hold", "dose": "3x20 s", "muscles": ["lower-back", "glutes"], "why": "Balances all the front-of-body work with the back of the trunk." },
-      { "name": "Ab-wheel rollout from the knees", "dose": "3x8", "muscles": ["abs", "lats", "deep-core"], "why": "One of the strongest anti-extension drills once planks get easy." },
-      { "name": "Reach plank with elbow-to-knee", "dose": "3x10 per side", "muscles": ["abs", "obliques", "deep-core", "glutes"], "why": "From a forearm plank, lift the opposite arm and leg, then draw that elbow to that knee and reach out again without the hips rocking." }
+      { "name": "Dead bug", "dose": "3x8 per side", "muscles": ["abs", "deep-core"], "why": "Trains the flat-back pelvis position while the arms and legs move.", "pose": "dead-bug" },
+      { "name": "Glute bridge hold", "dose": "3x30 s", "muscles": ["glutes", "hamstrings"], "why": "Strong glutes keep the tailbone tucked in the hollow plank.", "pose": "glute-bridge" },
+      { "name": "Scapular push-up", "dose": "3x10", "muscles": ["serratus", "front-delts"], "why": "Builds the push-away that keeps the upper back full.", "pose": "scapula-pushup" },
+      { "name": "Superman hold", "dose": "3x20 s", "muscles": ["lower-back", "glutes"], "why": "Balances all the front-of-body work with the back of the trunk.", "pose": "arch-hold" },
+      { "name": "Ab-wheel rollout from the knees", "dose": "3x8", "muscles": ["abs", "lats", "deep-core"], "why": "One of the strongest anti-extension drills once planks get easy.", "pose": "ab-wheel" },
+      { "name": "Reach plank with elbow-to-knee", "dose": "3x10 per side", "muscles": ["abs", "obliques", "deep-core", "glutes"], "why": "From a forearm plank, lift the opposite arm and leg, then draw that elbow to that knee and reach out again without the hips rocking.", "pose": "plank-reach" }
     ],
     "cues": [
       "One straight line from head to heels",
@@ -150,6 +151,7 @@
   },
 
   "hollow-body": {
+    "pose": "hollow",
     "summary": "On your back with the lower back pressed flat and shoulders and legs lifted (hollow), and the mirror shape face down (arch). Together they build the midline control that handstands, levers, L-sits and flips all rely on.",
     "aka": ["Hollow hold", "Superman hold"],
     "equipment": ["floor-mat"],
@@ -161,27 +163,28 @@
         "name": "Tuck hollow",
         "how": "Lie on your back, tilt the pelvis so the lower back presses into the floor, and lift the shoulder blades a few centimetres. Bend the knees and lift the feet so the shins float.",
         "benchmark": { "kind": "hold", "target": 20, "sets": 3, "from": "creator", "note": "lower back stays flat the whole time" },
-        "pose": "hollow"
+        "pose": "tuck-hollow"
       },
       {
         "id": "hollow-body/2",
         "name": "Lying leg hold",
         "how": "Hands flat under the hips, legs straight and together, toes pointed. Lift the heels just off the floor and keep them there without letting them touch down.",
         "benchmark": { "kind": "hold", "target": 30, "sets": 3, "from": "creator" },
-        "pose": "hollow"
+        "pose": "lying-leg-hold"
       },
       {
         "id": "hollow-body/3",
         "name": "Arch hold",
         "how": "Lie face down with arms and legs straight. Lift the chest, arms and thighs together, squeeze the glutes, and keep the neck long with your eyes on the floor.",
-        "benchmark": { "kind": "hold", "target": 30, "sets": 3, "from": "creator" }
+        "benchmark": { "kind": "hold", "target": 30, "sets": 3, "from": "creator" },
+        "pose": "arch-hold"
       },
       {
         "id": "hollow-body/4",
         "name": "Straight-leg hollow",
         "how": "From the tuck hollow, straighten the legs to about 45 degrees with the arms reaching toward the feet. Over the weeks lower the legs toward the floor, only as far as the back stays flat.",
         "benchmark": { "kind": "hold", "target": 30, "sets": 3, "from": "creator" },
-        "pose": "hollow"
+        "pose": "straight-leg-hollow"
       },
       {
         "id": "hollow-body/5",
@@ -195,7 +198,7 @@
         "name": "Hollow rocks and log rolls",
         "how": "Once a 30 s full hollow is easy, rock forward and back without the shape changing; the whole body is the rocker. Add log rolls: roll from the hollow onto your stomach into the arch, and back again.",
         "benchmark": { "kind": "reps", "target": 20, "sets": 2, "from": "calym", "note": "20 rocks, then 2 log rolls each way" },
-        "pose": "hollow"
+        "pose": "hollow-rocks"
       }
     ],
     "faults": [
@@ -272,10 +275,10 @@
       }
     ],
     "conditioning": [
-      { "name": "Dead bug", "dose": "3x8 per side", "muscles": ["abs", "deep-core"], "why": "Pelvis control while the arms and legs move." },
-      { "name": "Crucifix crunch", "dose": "3x10-15", "muscles": ["abs", "obliques"], "why": "Hits upper and lower abs with the head held off the floor." },
-      { "name": "Leg flutters", "dose": "3x30 s", "muscles": ["abs", "hip-flexors"], "why": "Endurance with the legs held low." },
-      { "name": "Glute bridge hold", "dose": "3x30 s", "muscles": ["glutes", "hamstrings"], "why": "Glutes help hold the tilt in the hollow and protect the back in the arch." }
+      { "name": "Dead bug", "dose": "3x8 per side", "muscles": ["abs", "deep-core"], "why": "Pelvis control while the arms and legs move.", "pose": "dead-bug" },
+      { "name": "Crucifix crunch", "dose": "3x10-15", "muscles": ["abs", "obliques"], "why": "Hits upper and lower abs with the head held off the floor.", "pose": "crucifix-crunch" },
+      { "name": "Leg flutters", "dose": "3x30 s", "muscles": ["abs", "hip-flexors"], "why": "Endurance with the legs held low.", "pose": "leg-flutters" },
+      { "name": "Glute bridge hold", "dose": "3x30 s", "muscles": ["glutes", "hamstrings"], "why": "Glutes help hold the tilt in the hollow and protect the back in the arch.", "pose": "glute-bridge" }
     ],
     "cues": [
       "Glue the lower back to the floor",
@@ -302,6 +305,7 @@
   },
 
   "tuck-lsit": {
+    "pose": "tuck-lsit",
     "summary": "A hold on straight arms with the hips off the floor and the knees pulled to the chest. It builds the press-down shoulder strength and compression that the full L-sit, V-sit and presses to handstand grow from.",
     "equipment": ["floor-mat", "parallettes"],
     "muscles": { "primary": ["abs", "hip-flexors", "triceps"], "secondary": ["lats", "lower-traps", "front-delts", "serratus", "wrist-flexors"] },
@@ -311,35 +315,36 @@
         "id": "tuck-lsit/1",
         "name": "Seated knee tucks",
         "how": "Sit with the hands flat beside the hips. Lean back a little, pull both knees toward the chest so the feet leave the floor, pause, then set them down softly.",
-        "benchmark": { "kind": "reps", "target": 10, "sets": 3, "from": "creator" }
+        "benchmark": { "kind": "reps", "target": 10, "sets": 3, "from": "creator" },
+        "pose": "seated-knee-tucks"
       },
       {
         "id": "tuck-lsit/2",
         "name": "Support lift-offs",
         "how": "Hands on two stacks of books or on parallettes beside the hips. Lock the elbows and push the floor away so the hips rise while the heels stay down, hold briefly, then lower.",
         "benchmark": { "kind": "reps", "target": 10, "sets": 3, "from": "creator", "note": "2 s pause at the top" },
-        "pose": "l-sit"
+        "pose": "support-lift-off"
       },
       {
         "id": "tuck-lsit/3",
         "name": "One-foot tuck",
         "how": "From the lifted support, pull one knee to the chest so that foot leaves the floor, hold, set it down and switch. Keep pushing down the whole time.",
         "benchmark": { "kind": "hold", "target": 5, "sets": 3, "perSide": true, "from": "calym" },
-        "pose": "l-sit"
+        "pose": "one-foot-tuck"
       },
       {
         "id": "tuck-lsit/4",
         "name": "Tuck L-sit on raised hands",
         "how": "On books or parallettes, lift both knees together and hold with the hips off the floor. Start with 5 s holds and build to 15 s before you try straightening the legs.",
         "benchmark": { "kind": "hold", "target": 15, "sets": 3, "from": "creator", "note": "on books or parallettes" },
-        "pose": "l-sit"
+        "pose": "tuck-lsit"
       },
       {
         "id": "tuck-lsit/5",
         "name": "Floor tuck L-sit",
         "how": "Hands flat on the floor beside the hips, fingers forward or turned slightly out. Press down hard, lean the shoulders just ahead of the hands and lift the hips and feet together with the knees tight to the chest.",
         "benchmark": { "kind": "hold", "target": 10, "sets": 3, "from": "creator", "note": "build toward 20 s" },
-        "pose": "l-sit"
+        "pose": "floor-tuck-lsit"
       }
     ],
     "faults": [
@@ -411,11 +416,11 @@
       }
     ],
     "conditioning": [
-      { "name": "Hanging knee raises", "dose": "3x8", "muscles": ["abs", "hip-flexors", "forearms"], "why": "The same knee-to-chest pull with no floor to help." },
-      { "name": "Straight-arm support hold", "dose": "3x20 s", "muscles": ["triceps", "lower-traps", "lats"], "why": "Builds the press-down that lifts the hips." },
-      { "name": "Scapula push-up", "dose": "2x10", "muscles": ["serratus", "front-delts"], "why": "Shoulder blade control before every support hold." },
-      { "name": "Lying leg raises", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Hip flexor and lower ab strength for a higher tuck." },
-      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "The trunk tension that keeps the tuck tight." }
+      { "name": "Hanging knee raises", "dose": "3x8", "muscles": ["abs", "hip-flexors", "forearms"], "why": "The same knee-to-chest pull with no floor to help.", "pose": "hanging-knee-raise" },
+      { "name": "Straight-arm support hold", "dose": "3x20 s", "muscles": ["triceps", "lower-traps", "lats"], "why": "Builds the press-down that lifts the hips.", "pose": "support-hold" },
+      { "name": "Scapula push-up", "dose": "2x10", "muscles": ["serratus", "front-delts"], "why": "Shoulder blade control before every support hold.", "pose": "scapula-pushup" },
+      { "name": "Lying leg raises", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Hip flexor and lower ab strength for a higher tuck.", "pose": "lying-leg-raises" },
+      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "The trunk tension that keeps the tuck tight.", "pose": "hollow" }
     ],
     "cues": [
       "Push the floor away with locked arms",
@@ -446,6 +451,7 @@
   },
 
   "lsit": {
+    "pose": "l-sit",
     "summary": "Supported on locked arms with straight legs held level in front of you. Often listed among the first skills to learn, it still takes most people weeks of steady work, and it builds the compression and press-down strength behind the V-sit, dragon flag and press to handstand.",
     "aka": ["L-hold"],
     "equipment": ["parallettes", "floor-mat"],
@@ -456,14 +462,15 @@
         "id": "lsit/1",
         "name": "Seated straight-leg lifts",
         "how": "Sit with the legs straight and together and the hands pressed into the floor beside the hips. Lift both legs a few centimetres without bending the knees, hold a moment and lower.",
-        "benchmark": { "kind": "reps", "target": 8, "sets": 3, "from": "creator" }
+        "benchmark": { "kind": "reps", "target": 8, "sets": 3, "from": "creator" },
+        "pose": "seated-leg-lifts"
       },
       {
         "id": "lsit/2",
         "name": "One-leg L-sit",
         "how": "On books or parallettes, lift into a tuck L-sit, then straighten one leg forward while the other stays tucked. Switch legs within the set.",
         "benchmark": { "kind": "hold", "target": 10, "sets": 3, "perSide": true, "from": "calym" },
-        "pose": "l-sit"
+        "pose": "one-leg-lsit"
       },
       {
         "id": "lsit/3",
@@ -491,7 +498,7 @@
         "name": "Floor L-sit",
         "how": "Hands flat on the floor beside the hips. Press down hard, lean the shoulders just ahead of the hands and lift the hips and straight legs together; expect it to be shaky at first.",
         "benchmark": { "kind": "hold", "target": 10, "sets": 1, "from": "creator" },
-        "pose": "l-sit"
+        "pose": "floor-lsit"
       }
     ],
     "faults": [
@@ -571,12 +578,12 @@
       }
     ],
     "conditioning": [
-      { "name": "Hanging leg raises", "dose": "3x8", "muscles": ["abs", "hip-flexors", "forearms"], "why": "Lifting the legs with no floor support." },
-      { "name": "Straight-arm support hold", "dose": "3x20 s", "muscles": ["triceps", "lower-traps", "lats"], "why": "Locked arms and depressed shoulders for longer holds." },
-      { "name": "Scapula push-up", "dose": "2x10", "muscles": ["serratus", "front-delts"], "why": "Shoulder blade warm-up before support work." },
-      { "name": "Mountain climbers", "dose": "30 s fast", "muscles": ["abs", "hip-flexors"], "why": "Quick knee drive as a finisher after the holds." },
-      { "name": "Elbow plank", "dose": "30-60 s", "muscles": ["abs", "deep-core"], "why": "Trunk stability in the same superset." },
-      { "name": "Dead hang", "dose": "30 s after the session", "muscles": ["forearms", "lats"], "why": "Decompresses the spine after compression work." }
+      { "name": "Hanging leg raises", "dose": "3x8", "muscles": ["abs", "hip-flexors", "forearms"], "why": "Lifting the legs with no floor support.", "pose": "hanging-leg-raise" },
+      { "name": "Straight-arm support hold", "dose": "3x20 s", "muscles": ["triceps", "lower-traps", "lats"], "why": "Locked arms and depressed shoulders for longer holds.", "pose": "support-hold" },
+      { "name": "Scapula push-up", "dose": "2x10", "muscles": ["serratus", "front-delts"], "why": "Shoulder blade warm-up before support work.", "pose": "scapula-pushup" },
+      { "name": "Mountain climbers", "dose": "30 s fast", "muscles": ["abs", "hip-flexors"], "why": "Quick knee drive as a finisher after the holds.", "pose": "mountain-climbers" },
+      { "name": "Elbow plank", "dose": "30-60 s", "muscles": ["abs", "deep-core"], "why": "Trunk stability in the same superset.", "pose": "plank" },
+      { "name": "Dead hang", "dose": "30 s after the session", "muscles": ["forearms", "lats"], "why": "Decompresses the spine after compression work.", "pose": "dead-hang" }
     ],
     "cues": [
       "Push down like you want to snap the parallettes",
@@ -608,6 +615,7 @@
   },
 
   "dragon-flag": {
+    "pose": "dragon-flag",
     "summary": "Lying on a bench and gripping an anchor behind your head, you hold the body straight from shoulders to toes and lower it slowly toward the bench. It is one of the hardest anti-extension core exercises and teaches the abs, lats and glutes to work as one piece.",
     "equipment": ["floor-mat", "low-bar"],
     "muscles": { "primary": ["abs", "deep-core", "lats"], "secondary": ["glutes", "obliques", "hip-flexors", "triceps", "forearms"] },
@@ -618,41 +626,42 @@
         "name": "Anchored leg raises",
         "how": "Lie on a bench or mat and grip something solid behind your head: a heavy bench, a post or a low bar. Raise straight legs to vertical and lower them slowly, keeping the lower back down the whole way.",
         "benchmark": { "kind": "reps", "target": 10, "sets": 3, "from": "calym" },
-        "pose": "hollow"
+        "pose": "anchored-leg-raises"
       },
       {
         "id": "dragon-flag/2",
         "name": "Candlestick hold",
         "how": "Pull on the anchor and roll up until the hips stack over the shoulders and the body points straight up. The weight rests on the upper back and shoulder blades, never on the neck.",
-        "benchmark": { "kind": "hold", "target": 15, "sets": 3, "from": "calym" }
+        "benchmark": { "kind": "hold", "target": 15, "sets": 3, "from": "calym" },
+        "pose": "candlestick-hold"
       },
       {
         "id": "dragon-flag/3",
         "name": "Tuck dragon flag negatives",
         "how": "From the candlestick, bend the knees but keep the hips open so the thighs stay in line with the trunk. Lower the whole piece in about five seconds until it is just above the bench.",
         "benchmark": { "kind": "reps", "target": 5, "sets": 3, "from": "calym", "note": "5 s lowering" },
-        "pose": "hollow"
+        "pose": "tuck-dragon-flag"
       },
       {
         "id": "dragon-flag/4",
         "name": "One-leg or straddle negatives",
         "how": "Lower the same way with one leg straight and one tucked, or with both legs straight and spread wide. Each lengthens the lever one step at a time.",
         "benchmark": { "kind": "reps", "target": 5, "sets": 3, "from": "calym", "note": "5 s lowering" },
-        "pose": "hollow"
+        "pose": "one-leg-dragon-flag"
       },
       {
         "id": "dragon-flag/5",
         "name": "Full dragon flag negatives",
         "how": "Legs straight and together, glutes and legs squeezed, lower from vertical to just above the bench in about five seconds without bending at the hips.",
         "benchmark": { "kind": "reps", "target": 5, "sets": 3, "from": "calym", "note": "5 s lowering" },
-        "pose": "hollow"
+        "pose": "dragon-flag-negative"
       },
       {
         "id": "dragon-flag/6",
         "name": "Dragon flag",
         "how": "Lower under control, stop just above the bench, and lift back up to vertical with the body still straight from shoulders to toes.",
         "benchmark": { "kind": "reps", "target": 5, "sets": 2, "from": "calym" },
-        "pose": "hollow"
+        "pose": "dragon-flag"
       }
     ],
     "faults": [
@@ -713,11 +722,11 @@
       }
     ],
     "conditioning": [
-      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "The base shape of the whole movement." },
-      { "name": "Ab-wheel rollout from the knees", "dose": "3x8", "muscles": ["abs", "lats", "deep-core"], "why": "Anti-extension strength with the arms overhead." },
-      { "name": "Hanging leg raises", "dose": "3x8", "muscles": ["abs", "hip-flexors", "forearms"], "why": "Teaches controlling the pelvis while the legs move, without the lower back arching." },
-      { "name": "Straight-arm band pulldown", "dose": "3x12", "muscles": ["lats", "triceps"], "why": "Lat strength to pin you to the anchor." },
-      { "name": "Glute bridge hold", "dose": "3x30 s", "muscles": ["glutes", "hamstrings"], "why": "Glutes that keep the hips straight under load." }
+      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "The base shape of the whole movement.", "pose": "hollow" },
+      { "name": "Ab-wheel rollout from the knees", "dose": "3x8", "muscles": ["abs", "lats", "deep-core"], "why": "Anti-extension strength with the arms overhead.", "pose": "ab-wheel" },
+      { "name": "Hanging leg raises", "dose": "3x8", "muscles": ["abs", "hip-flexors", "forearms"], "why": "Teaches controlling the pelvis while the legs move, without the lower back arching.", "pose": "hanging-leg-raise" },
+      { "name": "Straight-arm band pulldown", "dose": "3x12", "muscles": ["lats", "triceps"], "why": "Lat strength to pin you to the anchor.", "pose": "prone-ytw-raise" },
+      { "name": "Glute bridge hold", "dose": "3x30 s", "muscles": ["glutes", "hamstrings"], "why": "Glutes that keep the hips straight under load.", "pose": "glute-bridge" }
     ],
     "cues": [
       "Weight on the upper back, never the neck",
@@ -739,6 +748,7 @@
   },
 
   "vsit": {
+    "pose": "v-sit",
     "summary": "A support hold with the hips off the floor and straight legs raised well above horizontal, so the body forms a V. It needs deep compression, strong hip flexors and shoulders that push you up while leaning back, and it is ranked among the most advanced static core skills.",
     "equipment": ["parallettes", "chair", "floor-mat"],
     "muscles": { "primary": ["hip-flexors", "abs", "triceps"], "secondary": ["quads", "lats", "lower-traps", "rear-delts", "wrist-flexors"] },
@@ -749,14 +759,14 @@
         "name": "Feet-supported V-sit",
         "how": "Hands on books or parallettes about shoulder-width apart, fingers spread. Rest the heels on a stool or chair seat so the legs point upward, then push down hard and lift the hips.",
         "benchmark": { "kind": "hold", "target": 15, "sets": 3, "from": "calym" },
-        "pose": "v-sit"
+        "pose": "supported-vsit"
       },
       {
         "id": "vsit/2",
         "name": "One foot off the support",
         "how": "In the supported position, lift one heel off the stool and hold that leg up on its own, then switch.",
         "benchmark": { "kind": "hold", "target": 5, "sets": 3, "perSide": true, "from": "calym" },
-        "pose": "v-sit"
+        "pose": "supported-vsit"
       },
       {
         "id": "vsit/3",
@@ -770,7 +780,7 @@
         "name": "L-to-V raises",
         "how": "From an L-sit on parallettes, pull the straight legs up as high as they go, pause, and lower back to the L without touching down.",
         "benchmark": { "kind": "reps", "target": 5, "sets": 3, "from": "calym" },
-        "pose": "v-sit"
+        "pose": "l-to-v"
       },
       {
         "id": "vsit/5",
@@ -837,10 +847,10 @@
       }
     ],
     "conditioning": [
-      { "name": "Seated pike lifts", "dose": "3x10", "muscles": ["hip-flexors", "abs"], "why": "Compression strength at short range." },
-      { "name": "Hanging leg raises to the bar", "dose": "3x6", "muscles": ["abs", "hip-flexors", "lats"], "why": "Compression with the legs travelling all the way up." },
-      { "name": "Rear support hold", "dose": "3x20 s", "muscles": ["triceps", "rear-delts", "glutes"], "why": "Pushing strength with the hands behind the hips." },
-      { "name": "Pike fold", "dose": "2x30 s", "muscles": ["hamstrings"], "why": "Hamstring length for straight legs high up." }
+      { "name": "Seated pike lifts", "dose": "3x10", "muscles": ["hip-flexors", "abs"], "why": "Compression strength at short range.", "pose": "seated-pike-lift" },
+      { "name": "Hanging leg raises to the bar", "dose": "3x6", "muscles": ["abs", "hip-flexors", "lats"], "why": "Compression with the legs travelling all the way up.", "pose": "toes-to-bar" },
+      { "name": "Rear support hold", "dose": "3x20 s", "muscles": ["triceps", "rear-delts", "glutes"], "why": "Pushing strength with the hands behind the hips.", "pose": "rear-support" },
+      { "name": "Pike fold", "dose": "2x30 s", "muscles": ["hamstrings"], "why": "Hamstring length for straight legs high up.", "pose": "pike-fold" }
     ],
     "cues": [
       "Spread the fingers and push the floor away",

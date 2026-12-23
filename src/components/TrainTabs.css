@@ -1,0 +1,32 @@
+.train-tabs {
+  display: flex;
+  gap: var(--s-1);
+  border-bottom: 1px solid var(--line);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.train-tabs__link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 var(--s-4);
+  margin-bottom: -1px;
+  border-bottom: 2px solid transparent;
+  color: var(--ink-3);
+  font-family: var(--font-display);
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color var(--dur-fast) var(--ease-out);
+}
+.train-tabs__link:hover {
+  color: var(--ink);
+}
+.train-tabs__link.active {
+  color: var(--ready);
+  border-bottom-color: var(--ready);
+}
+.train-tabs__link:focus-visible {
+  outline: 2px solid var(--ready);
+  outline-offset: -2px;
+}

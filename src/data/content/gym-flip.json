@@ -1,5 +1,6 @@
 {
   "tuck-jump": {
+    "pose": "tuck-jump",
     "summary": "Jumping straight up and snapping your knees to your chest, then landing soft and balanced. It is the conditioning base for every flip on this branch: it trains the arm swing, the explosive take-off, a fast tight tuck and the landing mechanics that protect your knees and back.",
     "aka": ["Flip conditioning", "Flip prep"],
     "equipment": ["none", "floor-mat", "box"],
@@ -11,21 +12,21 @@
         "name": "Deep squat hold",
         "how": "Sit into a deep squat with your feet a little wider than your hips, heels down, chest up and lower back neutral, and rock gently forward and back. Early flips often land low, and this is the position that keeps a low landing safe.",
         "benchmark": { "kind": "hold", "target": 60, "sets": 1, "from": "creator", "note": "rocking gently, back stays neutral at the bottom" },
-        "pose": "squat"
+        "pose": "squat-hold"
       },
       {
         "id": "tuck-jump/2",
         "name": "Jump and stick",
         "how": "Do small two-foot jumps and land on the balls of your feet, sinking into a quarter squat with the knees pointing over the toes, then freeze for two seconds. Film a few jump squats from the front and side first: knees falling in, feet rolling inward or a tense lower back need fixing before you flip.",
         "benchmark": { "kind": "clean", "target": 10, "sets": 2, "from": "calym", "note": "quiet landings, knees over toes" },
-        "pose": "squat"
+        "pose": "jump-stick"
       },
       {
         "id": "tuck-jump/3",
         "name": "Arm-swing power jumps",
         "how": "Start with the arms behind you and the knees bent. Swing the arms down, forward and up past your ears, leave the floor as they rise and stop them sharply overhead so their momentum carries you up, with ankles, knees and hips pushing together.",
         "benchmark": { "kind": "hold", "target": 15, "sets": 1, "from": "creator", "note": "continuous jumps, full arm swing every rep" },
-        "pose": "tuck-jump"
+        "pose": "arm-swing-jump"
       },
       {
         "id": "tuck-jump/4",
@@ -38,14 +39,15 @@
         "id": "tuck-jump/5",
         "name": "Leg-swing back bounce",
         "how": "Lie on your back on a bed or thick mat, legs pointing up. Whip the legs and brake them hard, with no help from your hands, so the sudden stop lifts your back off the surface. Only fast, precise swings do anything; lazy ones leave you flat. This trains the momentum control that turns a floppy flip into a snappy one.",
-        "benchmark": { "kind": "reps", "target": 10, "sets": 1, "from": "creator", "note": "on a bed or thick mat, each bounce a little higher" }
+        "benchmark": { "kind": "reps", "target": 10, "sets": 1, "from": "creator", "note": "on a bed or thick mat, each bounce a little higher" },
+        "pose": "lying-leg-raises"
       },
       {
         "id": "tuck-jump/6",
         "name": "Blocking jumps",
         "how": "Walk or jog in and plant both feet slightly ahead of your hips, so your forward speed is stopped and turned into height, then jump straight up with the arm swing and land close to where you took off. Every running flip starts with this block, so build lots of these before adding any rotation.",
         "benchmark": { "kind": "clean", "target": 10, "sets": 1, "from": "calym", "note": "grass or mat, landing near the take-off spot" },
-        "pose": "jog"
+        "pose": "block-jump"
       },
       {
         "id": "tuck-jump/7",
@@ -132,12 +134,12 @@
       }
     ],
     "conditioning": [
-      { "name": "Jump squats", "dose": "3x10", "muscles": ["quads", "glutes", "calves"], "why": "Explosive two-foot power for every take-off." },
-      { "name": "Box jumps", "dose": "3x8, step down", "muscles": ["quads", "glutes", "hamstrings", "calves"], "why": "Height with a soft landing on top; stepping down spares the knees." },
-      { "name": "Wall-sit calf raises", "dose": "3x15", "muscles": ["calves", "quads"], "why": "Strong calves and ankles finish the jump and absorb the landing." },
-      { "name": "Jumping switch lunges", "dose": "3x30 s", "muscles": ["quads", "glutes", "hip-flexors"], "why": "Single-leg power and knee control for one-foot take-offs." },
-      { "name": "Lying tuck-ups", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Speed of the tuck itself." },
-      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A braced trunk links arms and legs so jump and tuck happen as one." }
+      { "name": "Jump squats", "dose": "3x10", "muscles": ["quads", "glutes", "calves"], "why": "Explosive two-foot power for every take-off.", "pose": "jump-squat" },
+      { "name": "Box jumps", "dose": "3x8, step down", "muscles": ["quads", "glutes", "hamstrings", "calves"], "why": "Height with a soft landing on top; stepping down spares the knees.", "pose": "box-jump" },
+      { "name": "Wall-sit calf raises", "dose": "3x15", "muscles": ["calves", "quads"], "why": "Strong calves and ankles finish the jump and absorb the landing.", "pose": "wall-sit-calf-raise" },
+      { "name": "Jumping switch lunges", "dose": "3x30 s", "muscles": ["quads", "glutes", "hip-flexors"], "why": "Single-leg power and knee control for one-foot take-offs.", "pose": "split-squat" },
+      { "name": "Lying tuck-ups", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Speed of the tuck itself.", "pose": "tuck-hollow" },
+      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A braced trunk links arms and legs so jump and tuck happen as one.", "pose": "hollow" }
     ],
     "cues": [
       "Arms back, then swing them up past your ears",
@@ -173,6 +175,7 @@
   },
 
   "backflip": {
+    "pose": "backflip",
     "summary": "Jumping straight up off two feet, tucking and rotating backward one full turn to land on your feet. It is the signature flip of the branch and the gateway to the round-off backflip, the gainers, the backward twists and the double.",
     "aka": ["Back tuck", "Standing backflip"],
     "equipment": ["floor-mat", "crash-mat", "trampoline", "partner"],
@@ -191,7 +194,7 @@
         "name": "Macaco onto a soft surface",
         "how": "Squat with your back to the mattress, set the hand of your chosen side behind you with the fingers turned inward, drive the hips up and kick the opposite leg over so you turn over that hand. Make it more upside down each rep, then start from standing with a small hop. A soft, gentle slope works as well as a mattress.",
         "benchmark": { "kind": "clean", "target": 8, "sets": 1, "from": "calym", "note": "mattress, crash mat or soft slope, hand turned in" },
-        "pose": "back-walkover"
+        "pose": "macaco"
       },
       {
         "id": "backflip/3",
@@ -205,7 +208,7 @@
         "name": "Backflip with help",
         "how": "Learn the straight version where something helps you round. On a trampoline with a net, jump almost straight up, lean back only slightly, bring the knees in and look for the bed as your head passes over. Without a trampoline, work with a trained spotter who stands on the side away from your turn, one hand on your lower back to lift and the other ready to turn you over.",
         "benchmark": { "kind": "clean", "target": 10, "sets": 1, "from": "calym", "note": "trampoline with a net, or a trained spotter on a mat" },
-        "pose": "backflip"
+        "pose": "trampoline-backflip"
       },
       {
         "id": "backflip/5",
@@ -312,12 +315,12 @@
       }
     ],
     "conditioning": [
-      { "name": "Arm-swing power jumps", "dose": "3x15 s", "muscles": ["quads", "glutes", "calves", "front-delts"], "why": "Height is the first ingredient of a safe backflip." },
-      { "name": "Lying tuck-ups", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "A fast, tight tuck turns you over sooner." },
-      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "Keeps the body tight and round in the air." },
-      { "name": "Bridge hold", "dose": "3x20 s", "muscles": ["lower-back", "front-delts", "glutes"], "why": "Back and shoulder mobility for the macaco drills and for falling backward." },
-      { "name": "Power back rolls", "dose": "30 s", "muscles": ["abs", "hip-flexors", "triceps"], "why": "Keeps the back roll, your exit when a flip goes wrong, automatic." },
-      { "name": "Neck isometrics", "dose": "3x10 s each direction, hand pressing gently", "muscles": ["neck"], "why": "A conditioned neck copes better with the odd bad landing." }
+      { "name": "Arm-swing power jumps", "dose": "3x15 s", "muscles": ["quads", "glutes", "calves", "front-delts"], "why": "Height is the first ingredient of a safe backflip.", "pose": "arm-swing-jump" },
+      { "name": "Lying tuck-ups", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "A fast, tight tuck turns you over sooner.", "pose": "tuck-hollow" },
+      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "Keeps the body tight and round in the air.", "pose": "hollow" },
+      { "name": "Bridge hold", "dose": "3x20 s", "muscles": ["lower-back", "front-delts", "glutes"], "why": "Back and shoulder mobility for the macaco drills and for falling backward.", "pose": "bridge" },
+      { "name": "Power back rolls", "dose": "30 s", "muscles": ["abs", "hip-flexors", "triceps"], "why": "Keeps the back roll, your exit when a flip goes wrong, automatic.", "pose": "backward-roll" },
+      { "name": "Neck isometrics", "dose": "3x10 s each direction, hand pressing gently", "muscles": ["neck"], "why": "A conditioned neck copes better with the odd bad landing.", "pose": "neck-side-stretch" }
     ],
     "cues": [
       "Arms back, then swing up past your ears",
@@ -364,6 +367,7 @@
   },
 
   "side-flip": {
+    "pose": "side-flip",
     "summary": "A flip that turns sideways, like a shoulder roll done in the air: you block off the lead foot, throw one arm down and the other up, tuck and land facing your direction of travel. Many people find it the least frightening first flip, and it leads to the cart full and other sideways twists.",
     "aka": ["Side somersault"],
     "equipment": ["floor-mat", "crash-mat", "trampoline"],
@@ -382,7 +386,7 @@
         "name": "Angled block and arm throw",
         "how": "Walk or jog in and plant the lead foot ahead of you at about 45 degrees instead of stepping flat to the side. Punch the back arm up, pull the lead arm down and turn the shoulders while you jump straight up off the toes, then land on both feet without flipping.",
         "benchmark": { "kind": "hold", "target": 60, "sets": 1, "from": "creator", "note": "a minute of continuous block jumps on grass or a mat" },
-        "pose": "jog"
+        "pose": "block-jump"
       },
       {
         "id": "side-flip/3",
@@ -396,7 +400,7 @@
         "name": "Two-hand assisted side flip",
         "how": "Throw the lead hand down to the mat with the fingers turned in and keep the other hand by your hip as a catch, both elbows slightly bent. Jump high first, then throw the arm down and pop the hips over the hand. Use less hand each rep until it only brushes the mat.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat, arms never locked" },
-        "pose": "cartwheel"
+        "pose": "side-flip"
       },
       {
         "id": "side-flip/5",
@@ -494,11 +498,11 @@
       }
     ],
     "conditioning": [
-      { "name": "Side plank with hip lifts", "dose": "3x10 per side", "muscles": ["obliques", "glutes"], "why": "Sideways trunk power for the shoulder drive." },
-      { "name": "Jumping switch lunges", "dose": "3x30 s", "muscles": ["quads", "glutes", "calves"], "why": "Leg power from a split stance like the block." },
-      { "name": "Lying tuck-ups", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "A fast, tight tuck." },
-      { "name": "Single-leg calf raises", "dose": "3x12 per side", "muscles": ["calves"], "why": "The toe push at take-off." },
-      { "name": "Blocking jumps", "dose": "3x5", "muscles": ["quads", "glutes", "calves"], "why": "Turns run-up speed into height." }
+      { "name": "Side plank with hip lifts", "dose": "3x10 per side", "muscles": ["obliques", "glutes"], "why": "Sideways trunk power for the shoulder drive.", "pose": "side-plank-dips" },
+      { "name": "Jumping switch lunges", "dose": "3x30 s", "muscles": ["quads", "glutes", "calves"], "why": "Leg power from a split stance like the block.", "pose": "split-squat" },
+      { "name": "Lying tuck-ups", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "A fast, tight tuck.", "pose": "tuck-hollow" },
+      { "name": "Single-leg calf raises", "dose": "3x12 per side", "muscles": ["calves"], "why": "The toe push at take-off.", "pose": "calf-raise-step" },
+      { "name": "Blocking jumps", "dose": "3x5", "muscles": ["quads", "glutes", "calves"], "why": "Turns run-up speed into height.", "pose": "block-jump" }
     ],
     "cues": [
       "Lead foot out at 45 degrees",
@@ -533,6 +537,7 @@
   },
 
   "front-flip": {
+    "pose": "front-flip",
     "summary": "A forward flip from a running block: you jump up, throw the arms down while the hips pop up, tuck and land on your feet facing forward. The rotation is hard to feel and the landing comes in hard, so many people find it tougher to land than the backflip; it leads to the Webster and the forward twisting flips.",
     "aka": ["Front tuck"],
     "equipment": ["floor-mat", "crash-mat", "box", "trampoline"],
@@ -544,13 +549,14 @@
         "name": "Block jumps with an arm throw",
         "how": "Run in a few steps and plant both feet ahead of you at about 45 degrees, then jump off the toes with the arms going up overhead and land. Go gently on grass at first. The block turns your run into height instead of carrying you far forward.",
         "benchmark": { "kind": "hold", "target": 30, "sets": 1, "from": "creator", "note": "30 s of block jumps on grass or a mat" },
-        "pose": "jog"
+        "pose": "block-jump"
       },
       {
         "id": "front-flip/2",
         "name": "Hip pop",
         "how": "Hands on a stable waist-high box, jump so that the hips lift while your chest and arms stay where they are. Then do it with no box: jump, drive the arms down and send the hips toward the sky, so the effort goes up and around rather than into the floor.",
-        "benchmark": { "kind": "hold", "target": 45, "sets": 1, "from": "creator", "note": "start with hands on a waist-high box" }
+        "benchmark": { "kind": "hold", "target": 45, "sets": 1, "from": "creator", "note": "start with hands on a waist-high box" },
+        "pose": "hip-pop"
       },
       {
         "id": "front-flip/3",
@@ -662,11 +668,11 @@
       }
     ],
     "conditioning": [
-      { "name": "Deep squat hold", "dose": "about 1 min, rocking", "muscles": ["quads", "glutes", "adductors"], "why": "The landing position of every early front flip." },
-      { "name": "Block jumps", "dose": "3x5", "muscles": ["quads", "glutes", "calves"], "why": "Turns the run into height." },
-      { "name": "Hanging knee raises", "dose": "3x10", "muscles": ["abs", "hip-flexors", "forearms"], "why": "Speed and strength of the tuck." },
-      { "name": "Hollow rocks", "dose": "3x15", "muscles": ["abs", "deep-core"], "why": "A tight, round trunk in the air." },
-      { "name": "Slow-lowering push-up", "dose": "3x5, 3 s down", "muscles": ["triceps", "pecs", "front-delts"], "why": "Soft, strong arms for the hand drills." }
+      { "name": "Deep squat hold", "dose": "about 1 min, rocking", "muscles": ["quads", "glutes", "adductors"], "why": "The landing position of every early front flip.", "pose": "squat-hold" },
+      { "name": "Block jumps", "dose": "3x5", "muscles": ["quads", "glutes", "calves"], "why": "Turns the run into height.", "pose": "block-jump" },
+      { "name": "Hanging knee raises", "dose": "3x10", "muscles": ["abs", "hip-flexors", "forearms"], "why": "Speed and strength of the tuck.", "pose": "hanging-knee-raise" },
+      { "name": "Hollow rocks", "dose": "3x15", "muscles": ["abs", "deep-core"], "why": "A tight, round trunk in the air.", "pose": "hollow-rocks" },
+      { "name": "Slow-lowering push-up", "dose": "3x5, 3 s down", "muscles": ["triceps", "pecs", "front-delts"], "why": "Soft, strong arms for the hand drills.", "pose": "negative-pushup" }
     ],
     "cues": [
       "Short run, hop, block",
@@ -699,6 +705,7 @@
   },
 
   "flash-kick": {
+    "pose": "flash-kick",
     "summary": "A backflip in which the legs split on the way down: the kicking leg comes over and lands first while the other trails behind. It keeps the backflip's rotation, adds a kick shape, and teaches you to open part of the body while the rest stays tight; it is one of the first variations worth adding once the backflip is solid.",
     "equipment": ["floor-mat", "crash-mat", "trampoline"],
     "muscles": { "primary": ["quads", "hip-flexors", "abs", "glutes"], "secondary": ["hamstrings", "obliques", "calves", "adductors"] },
@@ -709,42 +716,42 @@
         "name": "Kicking-foot macaco",
         "how": "Decide which leg kicks; it is usually the leg that goes over first in your macaco or the kicking leg of a cheat gainer. Do a macaco with the hand down and land on that kicking foot first, like a cartwheel over the hand.",
         "benchmark": { "kind": "hold", "target": 60, "sets": 1, "from": "creator", "note": "a minute of reps on a mat" },
-        "pose": "back-walkover"
+        "pose": "macaco"
       },
       {
         "id": "flash-kick/2",
         "name": "Two-foot macaco",
         "how": "From the same set-up throw both feet over together and land on both, the shape of the macaco you used on the way to your first backflip.",
         "benchmark": { "kind": "hold", "target": 60, "sets": 1, "from": "creator", "note": "a minute of reps on a mat" },
-        "pose": "back-walkover"
+        "pose": "macaco"
       },
       {
         "id": "flash-kick/3",
         "name": "Split-leg macaco",
         "how": "Now touch down on the kicking foot while the other leg stays behind, so the legs are apart in the air while the hand is still on the floor. Make the macaco higher and the hand lighter each rep.",
         "benchmark": { "kind": "hold", "target": 60, "sets": 1, "from": "creator", "note": "a minute of reps on a mat, hand lighter each rep" },
-        "pose": "back-walkover"
+        "pose": "macaco"
       },
       {
         "id": "flash-kick/4",
         "name": "Small split in a backflip, soft landing",
         "how": "On a trampoline with a net, or flipping onto a crash mat, do backflips with the upper body tight and let only the legs separate a little on the way down; the kicking foot touches first and the other one follows.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a net or onto a crash mat" },
-        "pose": "backflip"
+        "pose": "flash-kick"
       },
       {
         "id": "flash-kick/5",
         "name": "Flash kick on soft ground",
         "how": "Move to soft grass or a thick mat and bring the front leg a little further forward each attempt, keeping the split late and the top half tight.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "soft dry grass or a thick mat" },
-        "pose": "backflip"
+        "pose": "flash-kick"
       },
       {
         "id": "flash-kick/6",
         "name": "Flash kick on flat ground",
         "how": "Full backflip height first, then the split on the way down: the kicking foot lands first and the trailing foot follows under your hips.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat grass or sprung floor" },
-        "pose": "backflip"
+        "pose": "flash-kick"
       }
     ],
     "faults": [
@@ -800,11 +807,11 @@
       }
     ],
     "conditioning": [
-      { "name": "Standing leg swings", "dose": "2x10 per leg, front to back", "muscles": ["hip-flexors", "hamstrings", "glutes"], "why": "A free, high kicking leg." },
-      { "name": "Front split stretch", "dose": "2x30 s per side", "muscles": ["hamstrings", "hip-flexors", "adductors"], "why": "Room for the split." },
-      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A tight upper body while the legs open." },
-      { "name": "Jump squats", "dose": "3x10", "muscles": ["quads", "glutes", "calves"], "why": "Extra height to pay for the slower, open shape." },
-      { "name": "Hanging knee raises", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "A fast tuck before the legs open." }
+      { "name": "Standing leg swings", "dose": "2x10 per leg, front to back", "muscles": ["hip-flexors", "hamstrings", "glutes"], "why": "A free, high kicking leg.", "pose": "kick" },
+      { "name": "Front split stretch", "dose": "2x30 s per side", "muscles": ["hamstrings", "hip-flexors", "adductors"], "why": "Room for the split.", "pose": "split" },
+      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A tight upper body while the legs open.", "pose": "hollow" },
+      { "name": "Jump squats", "dose": "3x10", "muscles": ["quads", "glutes", "calves"], "why": "Extra height to pay for the slower, open shape.", "pose": "jump-squat" },
+      { "name": "Hanging knee raises", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "A fast tuck before the legs open.", "pose": "hanging-knee-raise" }
     ],
     "cues": [
       "Full backflip height before anything opens",
@@ -826,6 +833,7 @@
   },
 
   "round-off-backflip": {
+    "pose": "backflip",
     "summary": "A round-off whose rebound flows straight into a backflip, so the speed of the run powers the rotation. It is the classic tumbling pass and the entry to the round-off double backflip and the back full.",
     "aka": ["Round-off back tuck"],
     "equipment": ["floor-mat", "crash-mat", "partner"],
@@ -844,7 +852,7 @@
         "name": "Round-off into a macaco",
         "how": "Cartwheel or round-off to two feet and go straight into a macaco on your flip side, keeping the backward momentum moving instead of stopping between the two.",
         "benchmark": { "kind": "hold", "target": 30, "sets": 1, "from": "creator", "note": "30 s of reps on a mat" },
-        "pose": "back-walkover"
+        "pose": "round-off"
       },
       {
         "id": "round-off-backflip/3",
@@ -924,10 +932,10 @@
       }
     ],
     "conditioning": [
-      { "name": "Handstand snap-downs", "dose": "3x5", "muscles": ["front-delts", "triceps", "abs"], "why": "The shoulder push and feet snap of the round-off." },
-      { "name": "Pogo jumps", "dose": "3x15", "muscles": ["calves", "quads"], "why": "Springy ankles for a sharp rebound." },
-      { "name": "Lying tuck-ups", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "A fast tuck off the rebound." },
-      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "Passes the round-off power through a tight body." }
+      { "name": "Handstand snap-downs", "dose": "3x5", "muscles": ["front-delts", "triceps", "abs"], "why": "The shoulder push and feet snap of the round-off.", "pose": "handstand" },
+      { "name": "Pogo jumps", "dose": "3x15", "muscles": ["calves", "quads"], "why": "Springy ankles for a sharp rebound.", "pose": "pogo-jump" },
+      { "name": "Lying tuck-ups", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "A fast tuck off the rebound.", "pose": "tuck-hollow" },
+      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "Passes the round-off power through a tight body.", "pose": "hollow" }
     ],
     "cues": [
       "Same side for the round-off and the flip",
@@ -952,6 +960,7 @@
   },
 
   "cheat-gainer": {
+    "pose": "cheat-gainer",
     "summary": "A backward flip taken off one leg from a stepping entry: the free leg kicks up over the opposite shoulder, the body turns over on a slanted axis and you land facing the way you came. It is a core tricking flip and the base for the corkscrew and other gainer-style tricks.",
     "equipment": ["floor-mat", "crash-mat", "trampoline"],
     "muscles": { "primary": ["quads", "hip-flexors", "glutes", "obliques"], "secondary": ["calves", "abs", "hamstrings", "adductors"] },
@@ -962,7 +971,7 @@
         "name": "Jump, kick and arms together",
         "how": "Choose which leg jumps and which kicks. Standing still, push off the jumping leg while the kicking leg swings up and both arms lift, so all three rise at the same moment.",
         "benchmark": { "kind": "hold", "target": 60, "sets": 1, "from": "creator", "note": "a minute of reps on flat ground" },
-        "pose": "kick"
+        "pose": "jump-kick"
       },
       {
         "id": "cheat-gainer/2",
@@ -983,21 +992,21 @@
         "name": "Hand-down cheat gainer onto a mattress",
         "how": "With your back to a mattress, do the same step-in and kick, plant the take-off side's hand behind you, fingers pointing in as in a macaco, and turn over onto the mattress. Lighten the hand each rep.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "onto a mattress or crash mat" },
-        "pose": "back-walkover"
+        "pose": "macaco"
       },
       {
         "id": "cheat-gainer/5",
         "name": "Cheat gainer onto a soft landing",
         "how": "Take the hand away and lean back further until you turn all the way over, spotting the landing and coming down on the kicking foot. Do it on a trampoline with a net, or onto a crash mat.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a net or onto a crash mat" },
-        "pose": "backflip"
+        "pose": "cheat-gainer"
       },
       {
         "id": "cheat-gainer/6",
         "name": "Cheat gainer on flat ground",
         "how": "Step, plant, swing and kick over the shoulder with the chest up and the hips back, abs tight in the air; the kicking foot touches down first and the other follows.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat grass or sprung floor" },
-        "pose": "backflip"
+        "pose": "cheat-gainer"
       }
     ],
     "faults": [
@@ -1073,11 +1082,11 @@
       }
     ],
     "conditioning": [
-      { "name": "Active kicks to the opposite hand", "dose": "2x10 per leg", "muscles": ["hip-flexors", "hamstrings", "obliques"], "why": "The swing that drives the flip." },
-      { "name": "Wide-leg stretch", "dose": "3x10-20 s", "muscles": ["adductors", "hamstrings"], "why": "Range for the kick." },
-      { "name": "Single-leg bounds", "dose": "3x6 per leg", "muscles": ["quads", "glutes", "calves"], "why": "One-leg take-off power." },
-      { "name": "Single-leg calf raises", "dose": "2x12 per side", "muscles": ["calves"], "why": "The take-off calf and Achilles take a lot of force." },
-      { "name": "Side plank with top-leg lift", "dose": "3x10 per side", "muscles": ["obliques", "glutes"], "why": "Control on the slanted axis." }
+      { "name": "Active kicks to the opposite hand", "dose": "2x10 per leg", "muscles": ["hip-flexors", "hamstrings", "obliques"], "why": "The swing that drives the flip.", "pose": "kick" },
+      { "name": "Wide-leg stretch", "dose": "3x10-20 s", "muscles": ["adductors", "hamstrings"], "why": "Range for the kick.", "pose": "straddle-reach" },
+      { "name": "Single-leg bounds", "dose": "3x6 per leg", "muscles": ["quads", "glutes", "calves"], "why": "One-leg take-off power.", "pose": "single-leg-bound" },
+      { "name": "Single-leg calf raises", "dose": "2x12 per side", "muscles": ["calves"], "why": "The take-off calf and Achilles take a lot of force.", "pose": "calf-raise-step" },
+      { "name": "Side plank with top-leg lift", "dose": "3x10 per side", "muscles": ["obliques", "glutes"], "why": "Control on the slanted axis.", "pose": "side-plank" }
     ],
     "cues": [
       "Kick over the opposite shoulder",
@@ -1108,6 +1117,7 @@
   },
 
   "webster": {
+    "pose": "webster",
     "summary": "A forward flip off one leg: the free leg and arms swing back and up, the hips pop and you turn over in a tuck to land facing forward. It shares the front flip's rotation but takes off from a running step instead of a two-foot block, and is a staple of parkour and tricking.",
     "aka": ["One-foot front flip"],
     "equipment": ["floor-mat", "crash-mat"],
@@ -1119,7 +1129,7 @@
         "name": "One-foot jump with a back kick",
         "how": "Find your take-off foot; your swing foot is the one that naturally leaves the floor first. Jump off the take-off foot while the arms swing back and down and the swing leg kicks up behind you, leaning a little forward.",
         "benchmark": { "kind": "hold", "target": 30, "sets": 1, "from": "creator", "note": "30 s of reps on flat ground" },
-        "pose": "kick"
+        "pose": "single-leg-bound"
       },
       {
         "id": "webster/2",
@@ -1147,14 +1157,14 @@
         "name": "Webster onto a cushion ramp",
         "how": "Build a ramp of couch cushions or a sloped crash mat in front of a mattress. Take off and try to get your head above its peak, driving the arms and swing leg up while the head goes down, tuck just after leaving the floor and land on the mattress.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "cushion ramp or crash mat onto a mattress" },
-        "pose": "front-flip"
+        "pose": "webster"
       },
       {
         "id": "webster/6",
         "name": "Webster on flat ground",
         "how": "One step, take off from the comfortable foot, swing leg and arms back and up, hips pop, tuck right after leaving the floor and open to land solidly on the balls of the feet.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat grass or sprung floor" },
-        "pose": "front-flip"
+        "pose": "webster"
       }
     ],
     "faults": [
@@ -1219,11 +1229,11 @@
       }
     ],
     "conditioning": [
-      { "name": "Single-leg bounds", "dose": "3x6 per leg", "muscles": ["quads", "glutes", "calves"], "why": "Explosive one-leg take-off." },
-      { "name": "Jumping switch lunges", "dose": "3x30 s", "muscles": ["quads", "glutes", "hip-flexors"], "why": "Leg power and knee control." },
-      { "name": "Standing leg swings", "dose": "2x10 per leg, front to back", "muscles": ["hip-flexors", "hamstrings", "glutes"], "why": "A high back kick." },
-      { "name": "Bodyweight squat to a stick", "dose": "3x10", "muscles": ["quads", "glutes"], "why": "Landing mechanics." },
-      { "name": "Hanging knee raises", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "A fast tuck." }
+      { "name": "Single-leg bounds", "dose": "3x6 per leg", "muscles": ["quads", "glutes", "calves"], "why": "Explosive one-leg take-off.", "pose": "single-leg-bound" },
+      { "name": "Jumping switch lunges", "dose": "3x30 s", "muscles": ["quads", "glutes", "hip-flexors"], "why": "Leg power and knee control.", "pose": "split-squat" },
+      { "name": "Standing leg swings", "dose": "2x10 per leg, front to back", "muscles": ["hip-flexors", "hamstrings", "glutes"], "why": "A high back kick.", "pose": "kick" },
+      { "name": "Bodyweight squat to a stick", "dose": "3x10", "muscles": ["quads", "glutes"], "why": "Landing mechanics.", "pose": "squat" },
+      { "name": "Hanging knee raises", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "A fast tuck.", "pose": "hanging-knee-raise" }
     ],
     "cues": [
       "Arms and swing leg go back, then up",
@@ -1249,6 +1259,7 @@
   },
 
   "cody": {
+    "pose": "trampoline-backflip",
     "summary": "A backflip started from a stomach landing on a trampoline: you drop flat onto your front, use the rebound and a small flick of the feet to rotate backward, and land on your feet. It is a trampoline skill with no ground version, and it teaches you to create rotation from an unusual take-off.",
     "equipment": ["trampoline"],
     "muscles": { "primary": ["abs", "hip-flexors", "front-delts"], "secondary": ["triceps", "pecs", "glutes", "quads", "neck"] },
@@ -1265,7 +1276,8 @@
         "id": "cody/2",
         "name": "Stomach drop to feet",
         "how": "From a small bounce, land flat on your front with the forearms down, then push with the forearms and bend the legs up to bounce back to your feet. Chest, stomach and thighs land together, never knees first.",
-        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "centre of the bed, small bounces" }
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "centre of the bed, small bounces" },
+        "pose": "plank"
       },
       {
         "id": "cody/3",
@@ -1278,21 +1290,22 @@
         "id": "cody/4",
         "name": "Stomach-drop spin",
         "how": "Bounce from your knees and forearms into a flat 360 turn to your feet, then do the same from your stomach and forearms. The spin teaches you to leave the bed feet first from a front landing.",
-        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "from the knees first, then the stomach" }
+        "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "from the knees first, then the stomach" },
+        "pose": "plank"
       },
       {
         "id": "cody/5",
         "name": "Over-the-shoulder Cody",
         "how": "From the stomach drop, give a small flick of the feet as you leave the bed and go backward over your backflip shoulder, landing on your feet. Turn a little more straight back each rep.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a net" },
-        "pose": "backflip"
+        "pose": "trampoline-backflip"
       },
       {
         "id": "cody/6",
         "name": "Cody",
         "how": "Stomach drop, small foot flick, then tuck as soon as you are off the bed and rotate straight back to your feet in the middle of the bed.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a net, landing in the centre" },
-        "pose": "backflip"
+        "pose": "trampoline-backflip"
       }
     ],
     "faults": [
@@ -1351,10 +1364,10 @@
       }
     ],
     "conditioning": [
-      { "name": "Lying tuck-ups", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "A fast tuck off the bed." },
-      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A tight body in the air." },
-      { "name": "Push-up", "dose": "3x10", "muscles": ["pecs", "triceps", "front-delts"], "why": "The forearm push off the stomach drop." },
-      { "name": "Neck isometrics", "dose": "3x10 s each direction, hand pressing gently", "muscles": ["neck"], "why": "Prepares the neck for front landings." }
+      { "name": "Lying tuck-ups", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "A fast tuck off the bed.", "pose": "tuck-hollow" },
+      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A tight body in the air.", "pose": "hollow" },
+      { "name": "Push-up", "dose": "3x10", "muscles": ["pecs", "triceps", "front-delts"], "why": "The forearm push off the stomach drop.", "pose": "pushup" },
+      { "name": "Neck isometrics", "dose": "3x10 s each direction, hand pressing gently", "muscles": ["neck"], "why": "Prepares the neck for front landings.", "pose": "neck-side-stretch" }
     ],
     "cues": [
       "Land flat: chest, stomach and thighs together",
@@ -1380,6 +1393,7 @@
   },
 
   "hack-flip": {
+    "pose": "side-flip",
     "summary": "A backward flip thrown on a diagonal over one shoulder, so you can keep your eyes on the floor almost the whole way round. Rough versions of it are a stepping stone on the way to the backflip; this skill is the clean, controlled version on both sides, which feeds links, whips and backward twisting tricks.",
     "aka": ["Over-the-shoulder backflip"],
     "equipment": ["floor-mat", "crash-mat", "trampoline"],
@@ -1391,7 +1405,7 @@
         "name": "Hand-down pop around",
         "how": "Squat with the hand of your flip side planted behind you, fingers turned in so the wrist is not forced, and pop the hips up and around it while you toss the other arm over that shoulder.",
         "benchmark": { "kind": "clean", "target": 8, "sets": 1, "from": "calym", "note": "on a mat" },
-        "pose": "back-walkover"
+        "pose": "macaco"
       },
       {
         "id": "hack-flip/2",
@@ -1405,35 +1419,35 @@
         "name": "Feet first, hand last",
         "how": "Jump so your feet leave the floor before the hand touches, hand turned in and arm soft. Press less each rep while staying ready to catch, until there is no contact at all.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat" },
-        "pose": "backflip"
+        "pose": "side-flip"
       },
       {
         "id": "hack-flip/4",
         "name": "Hack flip on a trampoline",
         "how": "On a trampoline with a net, keep your eyes on the bed throughout and whip the legs over your chosen shoulder using the bounce, landing on your feet.",
         "benchmark": { "kind": "clean", "target": 10, "sets": 1, "from": "calym", "note": "trampoline with a net" },
-        "pose": "backflip"
+        "pose": "side-flip"
       },
       {
         "id": "hack-flip/5",
         "name": "Hack flip onto a crash mat",
         "how": "From standing on flat ground, swing the arms and flip over your shoulder onto a raised mattress or crash mat, landing on your feet.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "onto a raised mattress or crash mat" },
-        "pose": "backflip"
+        "pose": "side-flip"
       },
       {
         "id": "hack-flip/6",
         "name": "Clean hack flip on flat ground",
         "how": "Swing, jump, whip over the shoulder in a tight shape with the floor in view, and land on both feet with control and the chest up.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat grass or sprung floor" },
-        "pose": "backflip"
+        "pose": "side-flip"
       },
       {
         "id": "hack-flip/7",
         "name": "Hack flip on both sides",
         "how": "Learn the mirror side, restarting it on the trampoline and the crash mat before flat ground. One strong side and one new side make links and combinations far easier.",
         "benchmark": { "kind": "clean", "target": 3, "sets": 1, "perSide": true, "from": "calym", "note": "flat grass or sprung floor, each side" },
-        "pose": "backflip"
+        "pose": "side-flip"
       }
     ],
     "faults": [
@@ -1497,10 +1511,10 @@
       }
     ],
     "conditioning": [
-      { "name": "Side plank with hip lifts", "dose": "3x10 per side", "muscles": ["obliques", "glutes"], "why": "Power for the diagonal whip." },
-      { "name": "Arm-swing power jumps", "dose": "3x15 s", "muscles": ["quads", "glutes", "calves"], "why": "Height before the whip." },
-      { "name": "Lying tuck-ups", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "A quick, tight tuck." },
-      { "name": "Kneeling palm rocks", "dose": "2x10", "muscles": ["forearms", "wrist-flexors"], "why": "Wrist prep for the hand-down drills." }
+      { "name": "Side plank with hip lifts", "dose": "3x10 per side", "muscles": ["obliques", "glutes"], "why": "Power for the diagonal whip.", "pose": "side-plank-dips" },
+      { "name": "Arm-swing power jumps", "dose": "3x15 s", "muscles": ["quads", "glutes", "calves"], "why": "Height before the whip.", "pose": "arm-swing-jump" },
+      { "name": "Lying tuck-ups", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "A quick, tight tuck.", "pose": "tuck-hollow" },
+      { "name": "Kneeling palm rocks", "dose": "2x10", "muscles": ["forearms", "wrist-flexors"], "why": "Wrist prep for the hand-down drills.", "pose": "wrist-rocks" }
     ],
     "cues": [
       "Pick a shoulder and stay with it",
@@ -1528,6 +1542,7 @@
   },
 
   "double-backflip": {
+    "pose": "double-backflip",
     "summary": "Two full backward rotations in one jump, usually out of a round-off, landing on your feet. It is the top skill of the branch: it needs a big, high single backflip, a very fast tuck and the air awareness to know where you are in both turns, so it is learned in a gym with a coach.",
     "aka": ["Double back", "Double back tuck"],
     "equipment": ["trampoline", "crash-mat", "air-track", "partner"],
@@ -1539,14 +1554,14 @@
         "name": "High, tight trampoline backflips",
         "how": "On a trampoline with a net, do single backflips that rise high, turn fast and land on the same spot every time with the chest up.",
         "benchmark": { "kind": "clean", "target": 10, "sets": 1, "from": "calym", "note": "trampoline with a net, landing on the take-off spot" },
-        "pose": "backflip"
+        "pose": "trampoline-backflip"
       },
       {
         "id": "double-backflip/2",
         "name": "Back one-and-a-half to a front drop",
         "how": "Throw a backflip and keep turning another half, landing flat on your stomach and chest at the same moment with the arms in front. It teaches you to stay tucked past your normal landing point.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a net, coach recommended" },
-        "pose": "backflip"
+        "pose": "double-backflip"
       },
       {
         "id": "double-backflip/3",
@@ -1631,11 +1646,11 @@
       }
     ],
     "conditioning": [
-      { "name": "Box jumps", "dose": "3x8, step down", "muscles": ["quads", "glutes", "calves"], "why": "Height for two rotations." },
-      { "name": "Hanging knee raises", "dose": "3x10", "muscles": ["abs", "hip-flexors", "forearms"], "why": "Tuck speed." },
-      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "A tight body through both turns." },
-      { "name": "Single-leg bounds", "dose": "3x6 per leg", "muscles": ["quads", "glutes", "calves"], "why": "Run and round-off power." },
-      { "name": "Neck isometrics", "dose": "3x10 s each direction, hand pressing gently", "muscles": ["neck"], "why": "A stronger neck for the odd bad landing." }
+      { "name": "Box jumps", "dose": "3x8, step down", "muscles": ["quads", "glutes", "calves"], "why": "Height for two rotations.", "pose": "box-jump" },
+      { "name": "Hanging knee raises", "dose": "3x10", "muscles": ["abs", "hip-flexors", "forearms"], "why": "Tuck speed.", "pose": "hanging-knee-raise" },
+      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "A tight body through both turns.", "pose": "hollow" },
+      { "name": "Single-leg bounds", "dose": "3x6 per leg", "muscles": ["quads", "glutes", "calves"], "why": "Run and round-off power.", "pose": "single-leg-bound" },
+      { "name": "Neck isometrics", "dose": "3x10 s each direction, hand pressing gently", "muscles": ["neck"], "why": "A stronger neck for the odd bad landing.", "pose": "neck-side-stretch" }
     ],
     "cues": [
       "Set tall before you turn",

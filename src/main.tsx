@@ -6,10 +6,13 @@ import { Shell, Wordmark } from './components/Shell';
 import { Home } from './pages/Home';
 import { PathPage } from './pages/PathPage';
 import { Warmup } from './pages/Warmup';
+import { Stretch } from './pages/Stretch';
+import { Workouts } from './pages/Workouts';
 import { LevelTest } from './pages/LevelTest';
 import { Profile } from './pages/Profile';
 import { Sources } from './pages/Sources';
 import { Legal } from './pages/Legal';
+import { CloudProvider } from './lib/cloud';
 
 function NotFound() {
   return (
@@ -62,11 +65,15 @@ const router = createBrowserRouter([
       { path: '/cali/:skillId', element: <PathPage path="cali" /> },
       { path: '/gym', element: <PathPage path="gym" /> },
       { path: '/gym/:skillId', element: <PathPage path="gym" /> },
+      { path: '/train', element: <Workouts /> },
       { path: '/warmup', element: <Warmup /> },
+      { path: '/stretch', element: <Stretch /> },
       { path: '/test', element: <LevelTest /> },
       { path: '/profile', element: <Profile /> },
       { path: '/sources', element: <Sources /> },
       { path: '/legal', element: <Legal /> },
+      // motion lab for checking animations, left out of production builds
+      ...(import.meta.env.DEV ? [{ path: '/lab', lazy: async () => ({ Component: (await import('./pages/Lab')).default }) }] : []),
       { path: '*', element: <NotFound /> },
     ],
   },
@@ -74,6 +81,8 @@ const router = createBrowserRouter([
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <RouterProvider router={router} />
+    <CloudProvider>
+      <RouterProvider router={router} />
+    </CloudProvider>
   </StrictMode>,
 );

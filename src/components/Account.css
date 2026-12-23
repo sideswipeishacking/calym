@@ -1,0 +1,110 @@
+.acct {
+  display: grid;
+  gap: var(--s-3);
+}
+.acct__intro {
+  color: var(--ink-2);
+  max-width: 64ch;
+}
+.acct__box {
+  display: grid;
+  gap: var(--s-4);
+  max-width: 560px;
+  padding: var(--s-5);
+}
+.acct__tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+.acct__tabs button {
+  min-height: 44px;
+  padding: 0 var(--s-3);
+  border: 1px solid var(--line-2);
+  border-radius: var(--r-control);
+  background: var(--space-1);
+  color: var(--ink-2);
+  font-size: var(--t-sm);
+  transition:
+    border-color var(--dur-fast) var(--ease-out),
+    color var(--dur-fast) var(--ease-out),
+    background var(--dur-fast) var(--ease-out);
+}
+.acct__tabs button:hover {
+  border-color: var(--ink-3);
+  color: var(--ink);
+}
+.acct__tabs button.is-on {
+  border-color: var(--path);
+  background: color-mix(in srgb, var(--path) 10%, var(--space-1));
+  color: var(--ink);
+}
+.acct__tabs button:focus-visible {
+  outline: 2px solid var(--path);
+  outline-offset: 2px;
+}
+.acct__form {
+  display: grid;
+  gap: var(--s-4);
+}
+.acct__form .input {
+  width: 100%;
+  color: var(--ink);
+}
+.acct__hint {
+  color: var(--ink-3);
+  font-size: var(--t-sm);
+}
+.acct__error,
+.acct__warn {
+  color: var(--warn);
+  font-size: var(--t-sm);
+}
+.acct__row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-3);
+  align-items: center;
+}
+.acct__who {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--s-3);
+  align-items: start;
+}
+.acct__name {
+  font-family: var(--font-display);
+  font-size: var(--t-lg);
+}
+.acct__name strong {
+  color: var(--path);
+  font-weight: 600;
+}
+.acct__dot {
+  width: 10px;
+  height: 10px;
+  margin-top: 9px;
+  border-radius: 50%;
+  background: var(--pass);
+  box-shadow: 0 0 10px color-mix(in srgb, var(--pass) 60%, transparent);
+}
+.acct__dot.is-saving {
+  background: var(--ready);
+  box-shadow: 0 0 10px var(--ready-glow);
+}
+.acct__dot.is-error {
+  background: var(--warn);
+  box-shadow: none;
+}
+.acct__panel {
+  display: grid;
+  gap: var(--s-3);
+  padding-top: var(--s-4);
+  border-top: 1px solid var(--line);
+}
+.acct__panel p {
+  color: var(--ink-2);
+}
+.acct__panel .acct__warn {
+  color: var(--warn);
+}

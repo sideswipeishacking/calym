@@ -1,65 +1,141 @@
-.mannequin {
+/* the 3D exercise clip: canvas over a faint holo backdrop, a slim video bar underneath */
+.clip {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin: 0;
+  min-height: 160px;
+}
+
+.clip__stage {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 60% 48% at 50% 78%, color-mix(in srgb, var(--path) 9%, transparent), transparent 70%),
+    radial-gradient(ellipse 80% 70% at 50% 40%, rgb(30 44 82 / 0.32), transparent 75%);
+}
+
+.clip__canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
   display: block;
-  max-width: 100%;
-  height: auto;
-  overflow: visible;
 }
 
-.mannequin line {
-  stroke-linecap: round;
+.clip__loading {
+  position: absolute;
+  left: 50%;
+  bottom: 22%;
+  width: 46%;
+  height: 2px;
+  translate: -50% 0;
+  background: linear-gradient(90deg, transparent, var(--path), transparent);
+  background-size: 50% 100%;
+  background-repeat: no-repeat;
+  opacity: 0.6;
+  animation: clip-scan 1.4s var(--ease-in-out) infinite;
+}
+@keyframes clip-scan {
+  from {
+    background-position: -50% 0;
+  }
+  to {
+    background-position: 150% 0;
+  }
 }
 
-.mannequin .live line {
-  stroke: var(--path);
-  stroke-width: 4.2;
-}
-.mannequin .live .torso {
-  stroke-width: 6;
-}
-.mannequin .live .far line {
-  stroke: var(--path-deep);
-  stroke-width: 3.6;
-}
-.mannequin--front .live .far line {
-  stroke: var(--path);
-}
-.mannequin .live .head {
-  fill: var(--space-0);
-  stroke: var(--path);
-  stroke-width: 3;
-}
-.mannequin .live .joint {
-  fill: var(--space-0);
-  stroke: var(--ink);
-  stroke-width: 1.2;
+.clip__fallback {
+  position: absolute;
+  inset: auto var(--s-4) var(--s-4);
+  margin: 0;
+  color: var(--ink-3);
+  font-size: var(--t-sm);
+  text-align: center;
 }
 
-.mannequin .ghost line {
-  stroke: var(--path);
-  stroke-width: 1.4;
-  opacity: 0.16;
-}
-.mannequin .ghost .head {
-  fill: none;
-  stroke: var(--path);
-  stroke-width: 1;
-  opacity: 0.16;
-}
-.mannequin .ghost .joint {
-  display: none;
+.clip__bar {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  padding: var(--s-1) var(--s-1) 0;
 }
 
-.mannequin .floor line {
-  stroke: var(--ink-4);
-  stroke-width: 1;
+.clip__btn,
+.clip__speed {
+  flex: none;
+  display: grid;
+  place-items: center;
+  height: 28px;
+  border: 1px solid var(--line-2);
+  border-radius: var(--r-control);
+  background: var(--glass);
+  color: var(--ink-2);
+  cursor: pointer;
+  transition:
+    color var(--dur-fast),
+    border-color var(--dur-fast);
+}
+.clip__btn {
+  width: 28px;
+}
+.clip__btn svg {
+  width: 12px;
+  height: 12px;
+  fill: currentColor;
+}
+.clip__btn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.clip__speed {
+  min-width: 44px;
+  padding: 0 var(--s-2);
+  font: 500 var(--t-xs) / 1 var(--font-mono);
+}
+.clip__btn:not(:disabled):hover,
+.clip__speed:hover {
+  color: var(--path);
+  border-color: color-mix(in srgb, var(--path) 50%, transparent);
 }
 
-.mannequin .prop,
-.mannequin .prop line,
-.mannequin .prop circle,
-.mannequin .prop path {
-  stroke: var(--ink-2);
-  stroke-width: 3;
-  fill: none;
-  stroke-linecap: round;
+.clip__track {
+  position: relative;
+  flex: 1;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+.clip__track::before {
+  content: '';
+  position: absolute;
+  inset: 13px 0;
+  border-radius: 2px;
+  background: var(--line-2);
+}
+.clip__fill {
+  position: absolute;
+  inset: 13px 0;
+  border-radius: 2px;
+  background: var(--path);
+  box-shadow: 0 0 8px var(--path-glow);
+  transform-origin: left center;
+  transform: scaleX(0);
+  pointer-events: none;
+}
+.clip__track input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.clip__track:has(input:focus-visible)::before {
+  outline: 2px solid var(--path);
+  outline-offset: 4px;
 }

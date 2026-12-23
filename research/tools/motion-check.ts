@@ -1,0 +1,49 @@
+/**
+ * Checks exercise animations numerically, no browser needed.
+ *   node research/tools/motion-check.ts              every motion
+ *   node research/tools/motion-check.ts pushup dip   only these ids (or a prefix ending in *)
+ *   node research/tools/motion-check.ts --json ...   machine-readable
+ * Flags: sinking into the floor, hands/feet that cannot reach their pins, snaps, loop seams.
+ * Exit code 1 if any motion fails.
+ */
+import { MOTIONS } from '../../src/anim/motions/index.ts';
+import { Performer } from '../../src/anim/performer.ts';
+
+const args = process.argv.slice(2);
+const json = args.includes('--json');
+const wanted = args.filter((a) => !a.startsWith('--'));
+const ids = Object.keys(MOTIONS).filter((id) => !wanted.length || wanted.some((w) => (w.endsWith('*') ? id.startsWith(w.slice(0, -1)) : id === w)));
+if (!ids.length) {
+  console.log(`no motion matches ${wanted.join(' ')}`);
+  process.exit(1);
+}
+
+// limits: sinking below the floor, IK miss, snap (fast flips are allowed more), loop seam
+const LIMIT = { floor: -0.02, miss: 0.03, pop: 450, popFast: 900, seam: 0.5 };
+const perf = new Performer();
+const rows: Record<string, unknown>[] = [];
+let failed = 0;
+for (const id of ids) {
+  const m = MOTIONS[id];
+  perf.load(m);
+  const d = perf.diagnostics();
+  const fast = (m.keys.some((k) => k.air) ?? false) || Math.max(...m.keys.map((k) => Math.abs(k.rot?.[1] ?? 0) + Math.abs(k.rot?.[2] ?? 0) + Math.abs(k.rot?.[3] ?? 0))) >= 300;
+  const problems: string[] = [];
+  if (d.lowest.y < LIMIT.floor) problems.push(`${d.lowest.part} ${Math.round(-d.lowest.y * 100)} cm into the floor at ${d.lowest.t}s`);
+  if (d.miss.d > LIMIT.miss) problems.push(`${d.miss.limb} misses its pin by ${Math.round(d.miss.d * 100)} cm at ${d.miss.t}s`);
+  if (d.pop.a > (fast ? LIMIT.popFast : LIMIT.pop)) problems.push(`snap: ${d.pop.part} ${d.pop.a} m/s² at ${d.pop.t}s`);
+  if (d.seam > LIMIT.seam) problems.push(`loop seam ${d.seam} (last key should equal the first)`);
+  const keysSorted = m.keys.every((k, i) => i === 0 || k.t > m.keys[i - 1].t + (m.keys[i - 1].hold ?? 0) - 1e-9);
+  if (!keysSorted) problems.push('keys must be in time order and the next key must come after t + hold');
+  if (m.still !== undefined && !m.keys[m.still]) problems.push(`still ${m.still} is not a key index`);
+  if (m.placeholder) problems.push('placeholder: still to be written');
+  if (problems.length) failed++;
+  rows.push({ id, ok: !problems.length, duration: d.duration, lowest: d.lowest, miss: d.miss, pop: d.pop, seam: d.seam, problems });
+}
+
+if (json) console.log(JSON.stringify(rows, null, 1));
+else {
+  for (const r of rows) console.log(`${r.ok ? 'ok  ' : 'FAIL'} ${String(r.id).padEnd(26)} ${(r.problems as string[]).join('; ')}`);
+  console.log(`\n${ids.length - failed}/${ids.length} motions pass`);
+}
+process.exit(failed ? 1 : 0);

@@ -1,0 +1,126 @@
+/**
+ * Authoring helpers for motions. Plain data, no three.js.
+ *
+ *   key(0.4, STAND, sym({ sh: [180, 0, 0], el: 0 }), { pos: [0, 0.98, 0] })
+ *
+ * merges left to right, so later parts override earlier ones.
+ */
+import type { Key, Pose, V2, V3 } from './types';
+import { REST } from './timeline.ts';
+
+export { REST };
+
+type SymPose = {
+  sc?: V2;
+  sh?: V3;
+  el?: number;
+  pr?: number;
+  wr?: V2;
+  hd?: number;
+  hp?: V3;
+  kn?: number;
+  an?: number;
+  to?: number;
+};
+
+/** the same values on the left and right side: sym({ sh: [180, 0, 0], el: 0 }) */
+export function sym(p: SymPose): Pose {
+  const out: Pose = {};
+  if (p.sc) out.scL = out.scR = p.sc;
+  if (p.sh) out.shL = out.shR = p.sh;
+  if (p.el !== undefined) out.elL = out.elR = p.el;
+  if (p.pr !== undefined) out.prL = out.prR = p.pr;
+  if (p.wr) out.wrL = out.wrR = p.wr;
+  if (p.hd !== undefined) out.hdL = out.hdR = p.hd;
+  if (p.hp) out.hpL = out.hpR = p.hp;
+  if (p.kn !== undefined) out.knL = out.knR = p.kn;
+  if (p.an !== undefined) out.anL = out.anR = p.an;
+  if (p.to !== undefined) out.toL = out.toR = p.to;
+  return out;
+}
+
+/** swap left and right (for the second side of one-sided moves); heading/roll/twist and side/twist channels flip too */
+export function mirror(p: Pose): Pose {
+  const o: Pose = {};
+  const swap: [keyof Pose, keyof Pose][] = [
+    ['scL', 'scR'],
+    ['shL', 'shR'],
+    ['elL', 'elR'],
+    ['prL', 'prR'],
+    ['wrL', 'wrR'],
+    ['hdL', 'hdR'],
+    ['hpL', 'hpR'],
+    ['knL', 'knR'],
+    ['anL', 'anR'],
+    ['toL', 'toR'],
+  ];
+  for (const [l, r] of swap) {
+    if (p[l] !== undefined) (o as Record<string, unknown>)[r] = p[l];
+    if (p[r] !== undefined) (o as Record<string, unknown>)[l] = p[r];
+  }
+  if (p.pos) o.pos = [-p.pos[0], p.pos[1], p.pos[2]];
+  if (p.rot) o.rot = [-p.rot[0], p.rot[1], -p.rot[2], -p.rot[3]];
+  for (const c of ['sp', 'ch', 'nk'] as const) {
+    const v = p[c];
+    if (v) o[c] = [v[0], -v[1], -v[2]];
+  }
+  return o;
+}
+
+/** merge pose parts into one, later parts win */
+export const pose = (...parts: Pose[]): Pose => Object.assign({}, ...parts);
+
+/** a keyframe at time t built from pose parts, plus optional key options as the last part */
+export const key = (t: number, ...parts: (Pose & Partial<Omit<Key, 't'>>)[]): Key => Object.assign({}, ...parts, { t });
+
+// ---------------------------------------------------------------- base poses
+
+/** relaxed standing */
+export const STAND: Pose = { ...REST };
+
+/** standing tall, arms straight overhead (handstand line) */
+export const REACH: Pose = pose(STAND, sym({ sh: [178, 0, 0], el: 0, sc: [14, 0], hd: 0 }));
+
+/** arms straight forward at shoulder height */
+export const ARMS_FWD: Pose = sym({ sh: [90, 0, 0], el: 0, hd: 0.2 });
+
+/** arms out to the sides (T) */
+export const ARMS_T: Pose = sym({ sh: [90, 90, 0], el: 0, hd: 0.15 });
+
+/** a tight tuck in the air: knees to chest, hands on shins */
+export const TUCK: Pose = pose(sym({ hp: [125, 0, 0], kn: 135, an: -25, sh: [55, 15, 0], el: 85, hd: 0.7 }), {
+  sp: [22, 0, 0],
+  ch: [12, 0, 0],
+  nk: [10, 0, 0],
+});
+
+/** hollow body: ribs down, legs together, toes pointed */
+export const HOLLOW: Pose = pose(sym({ an: -35, kn: 0, hp: [8, 0, 0] }), { sp: [10, 0, 0], ch: [8, 0, 0], nk: [12, 0, 0] });
+
+/** arched body (back extension), legs straight */
+export const ARCH: Pose = pose(sym({ an: -30, kn: 0, hp: [-14, 0, 0] }), { sp: [-16, 0, 0], ch: [-12, 0, 0], nk: [-14, 0, 0] });
+
+/** flat hands for floor support: fingers open, wrists ready */
+export const PALMS: Pose = sym({ hd: 0, pr: 0 });
+
+/** closed grip (bar, rings, handles) */
+export const GRIP: Pose = sym({ hd: 1 });
+
+/** pointed toes, straight legs together */
+export const LEGS_TIGHT: Pose = sym({ hp: [0, 0, 0], kn: 0, an: -40 });
+
+/** pelvis heights (metres) for common positions, measured on the rig */
+export const PELVIS = {
+  stand: 0.98,
+  /** feet flat, half squat */
+  halfSquat: 0.74,
+  /** feet flat, deep squat, hips just above heels */
+  deepSquat: 0.42,
+  /** lying on the back or the belly */
+  lying: 0.11,
+  /** sitting on the floor */
+  sitting: 0.1,
+};
+
+/** wrist/ankle heights when flat on the floor (what contacts with y: 'floor' use) */
+export const FLOOR = { hand: 0.03, foot: 0.08 };

@@ -1,5 +1,6 @@
 {
   "kip-up": {
+    "pose": "kip-up",
     "summary": "Rolling onto your upper back and snapping your legs up and over so the whip of your hips and a push of your hands throw you onto your feet. It teaches you to turn a roll into upward momentum and leads to the no-hands kip-up and to springing off your hands in the handsprings.",
     "aka": ["Nip-up"],
     "equipment": ["floor-mat", "crash-mat", "band"],
@@ -18,7 +19,7 @@
         "name": "Roll back, roll to the squat",
         "how": "From the wide squat, sit and roll back onto your upper shoulder blades with your palms flat beside your ears and the fingers turned in toward your shoulders. Rock straight forward again and arrive in the wide squat with no kick, then stand. You are learning to reverse the momentum.",
         "benchmark": { "kind": "clean", "target": 8, "sets": 1, "from": "calym", "note": "on a mat, arrive in the wide squat" },
-        "pose": "backward-roll"
+        "pose": "rock-to-stand"
       },
       {
         "id": "kip-up/3",
@@ -124,12 +125,12 @@
       }
     ],
     "conditioning": [
-      { "name": "Deep squat hold", "dose": "3x30 s", "muscles": ["quads", "glutes", "adductors", "calves"], "why": "The low, wide landing position." },
-      { "name": "V-ups", "dose": "3x8", "muscles": ["abs", "hip-flexors"], "why": "The fast fold that brings the chest up after the legs." },
-      { "name": "Reverse crunch", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Lifts the hips off the floor the way the leg snap does." },
-      { "name": "Pike push-up", "dose": "3x8", "muscles": ["front-delts", "triceps"], "why": "The push from the hands beside your head." },
-      { "name": "Bridge hold", "dose": "3x20 s", "muscles": ["lower-back", "front-delts", "glutes"], "why": "An easy arch makes the curve over the top feel natural." },
-      { "name": "Kneeling palm rocks", "dose": "2x10", "muscles": ["forearms", "wrist-flexors"], "why": "Warms the wrists for the push." }
+      { "name": "Deep squat hold", "dose": "3x30 s", "muscles": ["quads", "glutes", "adductors", "calves"], "why": "The low, wide landing position.", "pose": "squat-hold" },
+      { "name": "V-ups", "dose": "3x8", "muscles": ["abs", "hip-flexors"], "why": "The fast fold that brings the chest up after the legs.", "pose": "l-to-v" },
+      { "name": "Reverse crunch", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Lifts the hips off the floor the way the leg snap does.", "pose": "lying-leg-raises" },
+      { "name": "Pike push-up", "dose": "3x8", "muscles": ["front-delts", "triceps"], "why": "The push from the hands beside your head.", "pose": "pike-pushup" },
+      { "name": "Bridge hold", "dose": "3x20 s", "muscles": ["lower-back", "front-delts", "glutes"], "why": "An easy arch makes the curve over the top feel natural.", "pose": "bridge" },
+      { "name": "Kneeling palm rocks", "dose": "2x10", "muscles": ["forearms", "wrist-flexors"], "why": "Warms the wrists for the push.", "pose": "wrist-rocks" }
     ],
     "cues": [
       "Land wide and low, pelvis between your feet",
@@ -166,6 +167,7 @@
   },
 
   "bridge-kickover": {
+    "pose": "bridge-kickover",
     "summary": "From a bridge you shift your shoulders over your hands, lift one leg and kick it over the top, passing through a split handstand to land in a lunge. It joins bridge flexibility to handstand strength and is the second half of the back walkover and a key drill for the back handspring.",
     "aka": ["Kickover", "Back kickover"],
     "equipment": ["floor-mat", "wall", "box"],
@@ -191,28 +193,28 @@
         "name": "Walk up the wall and kick over",
         "how": "Set up in a bridge with your feet at the base of a solid wall. Walk your feet up the wall until your hips are above your shoulders and your shoulders are over your hands, then kick one leg off the wall and over, the other following, and land in a lunge facing away from the wall.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "feet on a solid wall, mat under you" },
-        "pose": "back-walkover"
+        "pose": "bridge-kickover"
       },
       {
         "id": "bridge-kickover/4",
         "name": "One foot up the wall",
         "how": "Do the same with only the push foot on the wall and the kicking leg already lifted, so the kick and the shoulder push have to do more of the work. A pillow pressed against the wall as a heel rest makes the first tries easier.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "one foot on the wall" },
-        "pose": "back-walkover"
+        "pose": "bridge-kickover"
       },
       {
         "id": "bridge-kickover/5",
         "name": "Kickover from raised feet",
         "how": "Away from the wall, start the bridge with your feet on a low, stable step or a firm stack of mats so your hips sit higher than your hands. Rock the shoulders over, lift the kicking leg, push off the standing foot and pass over into a lunge.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "feet on a shin-high firm surface" },
-        "pose": "back-walkover"
+        "pose": "bridge-kickover"
       },
       {
         "id": "bridge-kickover/6",
         "name": "Bridge kickover from the floor",
         "how": "From a straight-arm bridge on the floor, walk your feet a little closer, rock your shoulders past your hands, lift the kicking leg and push off the other foot. Pass through a split handstand with straight arms and land softly in a lunge, arms by your ears.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat mat, legs split over the top" },
-        "pose": "back-walkover"
+        "pose": "bridge-kickover"
       }
     ],
     "faults": [
@@ -274,12 +276,12 @@
       }
     ],
     "conditioning": [
-      { "name": "Straight-arm bridge hold", "dose": "3x30 s", "muscles": ["lower-back", "front-delts", "triceps"], "why": "The base position, held with locked arms." },
-      { "name": "Wall handstand hold", "dose": "3x20 s", "muscles": ["front-delts", "triceps", "serratus"], "why": "Straight-arm strength for passing through the handstand." },
-      { "name": "Wall shoulder stretch", "dose": "2x20 s", "muscles": ["lats", "pecs"], "why": "Lets the shoulders travel over the hands." },
-      { "name": "Single-leg glute bridge", "dose": "3x10 per side", "muscles": ["glutes", "hamstrings"], "why": "Drives the hips high off the standing foot." },
-      { "name": "Front split stretch", "dose": "2x30 s per side", "muscles": ["hamstrings", "hip-flexors"], "why": "Room for a straight-leg kick and a lunge landing." },
-      { "name": "Kneeling palm rocks", "dose": "2x10", "muscles": ["forearms", "wrist-flexors"], "why": "The wrists carry you through the bridge and the handstand." }
+      { "name": "Straight-arm bridge hold", "dose": "3x30 s", "muscles": ["lower-back", "front-delts", "triceps"], "why": "The base position, held with locked arms.", "pose": "bridge" },
+      { "name": "Wall handstand hold", "dose": "3x20 s", "muscles": ["front-delts", "triceps", "serratus"], "why": "Straight-arm strength for passing through the handstand.", "pose": "wall-handstand" },
+      { "name": "Wall shoulder stretch", "dose": "2x20 s", "muscles": ["lats", "pecs"], "why": "Lets the shoulders travel over the hands.", "pose": "chest-wall-stretch" },
+      { "name": "Single-leg glute bridge", "dose": "3x10 per side", "muscles": ["glutes", "hamstrings"], "why": "Drives the hips high off the standing foot.", "pose": "single-leg-bridge" },
+      { "name": "Front split stretch", "dose": "2x30 s per side", "muscles": ["hamstrings", "hip-flexors"], "why": "Room for a straight-leg kick and a lunge landing.", "pose": "split" },
+      { "name": "Kneeling palm rocks", "dose": "2x10", "muscles": ["forearms", "wrist-flexors"], "why": "The wrists carry you through the bridge and the handstand.", "pose": "wrist-rocks" }
     ],
     "cues": [
       "Arms locked, shoulders over your hands",
@@ -303,6 +305,7 @@
   },
 
   "headspring": {
+    "pose": "front-handspring",
     "summary": "From a crouch you place your hands and the front of your head on the mat, let your hips tip past your head, then snap your legs over and push through your arms to arch onto your feet. It teaches the delayed kick and arm push that the front handspring uses, with the head only a light pivot.",
     "aka": ["Headspring"],
     "equipment": ["floor-mat", "crash-mat", "box", "partner"],
@@ -411,11 +414,11 @@
       }
     ],
     "conditioning": [
-      { "name": "Pike push-up", "dose": "3x8", "muscles": ["front-delts", "triceps"], "why": "The overhead push that controls the head and throws you over." },
-      { "name": "Deep squat hold", "dose": "3x30 s", "muscles": ["quads", "glutes", "adductors"], "why": "The low landing position." },
-      { "name": "V-ups", "dose": "3x8", "muscles": ["abs", "hip-flexors"], "why": "The snap of the legs and the chest coming up." },
-      { "name": "Bridge hold", "dose": "3x20 s", "muscles": ["lower-back", "front-delts"], "why": "The arch over the top." },
-      { "name": "Gentle neck range of motion", "dose": "5 slow turns each way", "muscles": ["neck"], "why": "A warm, mobile neck copes better with light head contact." }
+      { "name": "Pike push-up", "dose": "3x8", "muscles": ["front-delts", "triceps"], "why": "The overhead push that controls the head and throws you over.", "pose": "pike-pushup" },
+      { "name": "Deep squat hold", "dose": "3x30 s", "muscles": ["quads", "glutes", "adductors"], "why": "The low landing position.", "pose": "squat-hold" },
+      { "name": "V-ups", "dose": "3x8", "muscles": ["abs", "hip-flexors"], "why": "The snap of the legs and the chest coming up.", "pose": "l-to-v" },
+      { "name": "Bridge hold", "dose": "3x20 s", "muscles": ["lower-back", "front-delts"], "why": "The arch over the top.", "pose": "bridge" },
+      { "name": "Gentle neck range of motion", "dose": "5 slow turns each way", "muscles": ["neck"], "why": "A warm, mobile neck copes better with light head contact.", "pose": "neck-rolls" }
     ],
     "cues": [
       "Hands firm, head light",
@@ -437,6 +440,7 @@
   },
 
   "no-hands-kip-up": {
+    "pose": "kip-up",
     "summary": "A kip-up with the hands off the floor, so the leg whip and a tight core alone bring your chest up and onto your feet. It needs a solid kip-up and an easy deep squat, and it is harder on the back, so it is learned on padding.",
     "aka": ["Hands-free kip-up", "No-handed kip-up"],
     "equipment": ["floor-mat", "crash-mat"],
@@ -448,14 +452,14 @@
         "name": "Roll back and sit up",
         "how": "Sit, roll onto your back with the hips lifting, then throw your legs forward and use your abs to come up to sitting with the arms reaching forward. The hands never touch the floor.",
         "benchmark": { "kind": "reps", "target": 10, "sets": 2, "from": "calym", "note": "on a mattress or mat, no hands" },
-        "pose": "backward-roll"
+        "pose": "rock-to-stand"
       },
       {
         "id": "no-hands-kip-up/2",
         "name": "Roll back to the squat, knees wide",
         "how": "Same roll, but let the knees spread wide so your pelvis can fit between your feet. Bring your chest between your knees and reach the arms forward to rock all the way up into a deep squat.",
         "benchmark": { "kind": "clean", "target": 8, "sets": 1, "from": "calym", "note": "no hands, arrive in the squat" },
-        "pose": "squat"
+        "pose": "rock-to-stand"
       },
       {
         "id": "no-hands-kip-up/3",
@@ -542,10 +546,10 @@
       }
     ],
     "conditioning": [
-      { "name": "V-ups", "dose": "3x8", "muscles": ["abs", "hip-flexors"], "why": "The fold that brings the chest up with no help from the hands." },
-      { "name": "Hollow body rocks", "dose": "3x15", "muscles": ["abs", "deep-core"], "why": "A tight, rounded body that rolls instead of thudding." },
-      { "name": "Reverse crunch", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Lifts the pelvis off the floor for the hip pop." },
-      { "name": "Deep squat hold", "dose": "3x30 s", "muscles": ["quads", "glutes", "adductors", "calves"], "why": "The wide, low landing." }
+      { "name": "V-ups", "dose": "3x8", "muscles": ["abs", "hip-flexors"], "why": "The fold that brings the chest up with no help from the hands.", "pose": "l-to-v" },
+      { "name": "Hollow body rocks", "dose": "3x15", "muscles": ["abs", "deep-core"], "why": "A tight, rounded body that rolls instead of thudding.", "pose": "hollow-rocks" },
+      { "name": "Reverse crunch", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Lifts the pelvis off the floor for the hip pop.", "pose": "lying-leg-raises" },
+      { "name": "Deep squat hold", "dose": "3x30 s", "muscles": ["quads", "glutes", "adductors", "calves"], "why": "The wide, low landing.", "pose": "squat-hold" }
     ],
     "cues": [
       "Knees wide, pelvis between your feet",
@@ -568,6 +572,7 @@
   },
 
   "back-walkover": {
+    "pose": "back-walkover",
     "summary": "From standing you arch backward onto your hands, then kick one leg over the top so you pass through a split handstand and step down into a lunge. It joins a drop-back to the bridge with the bridge kickover and gives you the upside-down, backward feeling of a back handspring at slow speed.",
     "aka": ["Walkover"],
     "equipment": ["floor-mat", "wall", "crash-mat", "box", "partner"],
@@ -586,14 +591,14 @@
         "name": "Wall walk-down to a bridge",
         "how": "Stand with your back to a solid wall, a step or two away. Reach up and back, place your hands on the wall and walk them down into a bridge on the floor, then walk them back up to standing.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "solid wall, mat under you" },
-        "pose": "bridge"
+        "pose": "drop-back"
       },
       {
         "id": "back-walkover/3",
         "name": "Drop back to a bridge with support",
         "how": "Stand with your kicking leg pointed slightly in front, arms by your ears, push your hips forward and arch back until your hands reach the floor, fingers turned in. Use a spotter's hand under your lower back, or let your hands land on a raised soft stack behind you to shorten the arc.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "spotter or raised soft stack first" },
-        "pose": "bridge"
+        "pose": "drop-back"
       },
       {
         "id": "back-walkover/4",
@@ -677,11 +682,11 @@
       }
     ],
     "conditioning": [
-      { "name": "Bridge hold", "dose": "3x20 s", "muscles": ["lower-back", "front-delts", "triceps"], "why": "The arch the walkover passes through." },
-      { "name": "Wall handstand hold", "dose": "3x20 s", "muscles": ["front-delts", "triceps", "serratus"], "why": "Straight arms through the split handstand." },
-      { "name": "Front split stretch", "dose": "2x30 s per side", "muscles": ["hamstrings", "hip-flexors"], "why": "A wide split makes the kick and the lunge landing easier." },
-      { "name": "Single-leg glute bridge", "dose": "3x10 per side", "muscles": ["glutes", "hamstrings"], "why": "Pushes the hips forward and up." },
-      { "name": "Hands-and-knees back rocks", "dose": "about 1 minute", "muscles": ["lower-back", "abs"], "why": "Warms the spine through both directions before arching." }
+      { "name": "Bridge hold", "dose": "3x20 s", "muscles": ["lower-back", "front-delts", "triceps"], "why": "The arch the walkover passes through.", "pose": "bridge" },
+      { "name": "Wall handstand hold", "dose": "3x20 s", "muscles": ["front-delts", "triceps", "serratus"], "why": "Straight arms through the split handstand.", "pose": "wall-handstand" },
+      { "name": "Front split stretch", "dose": "2x30 s per side", "muscles": ["hamstrings", "hip-flexors"], "why": "A wide split makes the kick and the lunge landing easier.", "pose": "split" },
+      { "name": "Single-leg glute bridge", "dose": "3x10 per side", "muscles": ["glutes", "hamstrings"], "why": "Pushes the hips forward and up.", "pose": "single-leg-bridge" },
+      { "name": "Hands-and-knees back rocks", "dose": "about 1 minute", "muscles": ["lower-back", "abs"], "why": "Warms the spine through both directions before arching.", "pose": "quadruped" }
     ],
     "cues": [
       "Arms by your ears from start to finish",
@@ -707,6 +712,7 @@
   },
 
   "back-handspring": {
+    "pose": "back-handspring",
     "summary": "A jump backward onto your hands with your arms by your ears, followed by a fast push off the shoulders that snaps your feet back down to the floor. It turns backward momentum into a rebound, links with round-offs and flips, and is the first backward skill on this branch with real flight.",
     "aka": ["Flic-flac", "Flip-flop", "BHS"],
     "equipment": ["floor-mat", "crash-mat", "wall", "partner"],
@@ -725,7 +731,7 @@
         "name": "Handstand snap-down",
         "how": "Kick to a handstand, then push hard through straight arms and open shoulders while you tighten your abs and whip both feet down together just in front of your hips.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat, arms straight, feet together" },
-        "pose": "handstand"
+        "pose": "snap-down"
       },
       {
         "id": "back-handspring/3",
@@ -828,12 +834,12 @@
       }
     ],
     "conditioning": [
-      { "name": "Handstand hold", "dose": "3x10 s, wall allowed", "muscles": ["front-delts", "triceps", "serratus"], "why": "The arms have to take your full weight upside down." },
-      { "name": "Handstand snap-downs", "dose": "3x5", "muscles": ["abs", "front-delts", "triceps"], "why": "The push and snap of the second half." },
-      { "name": "Bridge hold", "dose": "3x20 s", "muscles": ["lower-back", "front-delts"], "why": "Spine and shoulder flexibility make the backward reach safer." },
-      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A tight body passes the push through." },
-      { "name": "Squat jumps with arm swing", "dose": "3x8", "muscles": ["quads", "glutes", "calves"], "why": "Power for the jump back." },
-      { "name": "Kneeling palm rocks", "dose": "2x10", "muscles": ["forearms", "wrist-flexors"], "why": "Prepares the wrists for landing on them backward." }
+      { "name": "Handstand hold", "dose": "3x10 s, wall allowed", "muscles": ["front-delts", "triceps", "serratus"], "why": "The arms have to take your full weight upside down.", "pose": "handstand" },
+      { "name": "Handstand snap-downs", "dose": "3x5", "muscles": ["abs", "front-delts", "triceps"], "why": "The push and snap of the second half.", "pose": "snap-down" },
+      { "name": "Bridge hold", "dose": "3x20 s", "muscles": ["lower-back", "front-delts"], "why": "Spine and shoulder flexibility make the backward reach safer.", "pose": "bridge" },
+      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A tight body passes the push through.", "pose": "hollow" },
+      { "name": "Squat jumps with arm swing", "dose": "3x8", "muscles": ["quads", "glutes", "calves"], "why": "Power for the jump back.", "pose": "arm-swing-jump" },
+      { "name": "Kneeling palm rocks", "dose": "2x10", "muscles": ["forearms", "wrist-flexors"], "why": "Prepares the wrists for landing on them backward.", "pose": "wrist-rocks" }
     ],
     "cues": [
       "Arms by your ears the whole way",
@@ -866,6 +872,7 @@
   },
 
   "front-handspring": {
+    "pose": "front-handspring",
     "summary": "From a lunge you reach long onto your hands, kick through a handstand and push hard off your shoulders so you fly over and land on your feet facing forward. It turns forward speed into rotation over the hands and leads to the front flip, the Webster and forward tumbling.",
     "aka": ["Handspring"],
     "equipment": ["floor-mat", "crash-mat", "wall", "box"],
@@ -877,7 +884,7 @@
         "name": "Handstand shoulder pops",
         "how": "At the wall, kick to a handstand and do small, quick shoulder pushes: sink a little through the shoulders, then shove the floor away to grow tall. This pop is what throws you over in the handspring.",
         "benchmark": { "kind": "reps", "target": 8, "sets": 3, "from": "calym", "note": "at the wall, arms straight" },
-        "pose": "wall-handstand"
+        "pose": "wall-shrugs"
       },
       {
         "id": "front-handspring/2",
@@ -973,12 +980,12 @@
       }
     ],
     "conditioning": [
-      { "name": "Wall handstand shoulder pops", "dose": "3x8", "muscles": ["front-delts", "triceps", "upper-traps", "serratus"], "why": "The block off the hands." },
-      { "name": "Pike push-up", "dose": "3x8", "muscles": ["front-delts", "triceps"], "why": "Overhead pushing strength." },
-      { "name": "Bridge push-up to standing", "dose": "2x3 per side", "muscles": ["abs", "hip-flexors", "lower-back", "front-delts"], "why": "Core and flexibility to come up out of the arch." },
-      { "name": "Seated chest throws", "dose": "3x8", "muscles": ["abs", "hip-flexors"], "why": "Lifts the chest on landing." },
-      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A tight body passes the push through." },
-      { "name": "Kneeling palm rocks", "dose": "2x10", "muscles": ["forearms", "wrist-flexors"], "why": "The wrists take the impact of the reach." }
+      { "name": "Wall handstand shoulder pops", "dose": "3x8", "muscles": ["front-delts", "triceps", "upper-traps", "serratus"], "why": "The block off the hands.", "pose": "wall-shrugs" },
+      { "name": "Pike push-up", "dose": "3x8", "muscles": ["front-delts", "triceps"], "why": "Overhead pushing strength.", "pose": "pike-pushup" },
+      { "name": "Bridge push-up to standing", "dose": "2x3 per side", "muscles": ["abs", "hip-flexors", "lower-back", "front-delts"], "why": "Core and flexibility to come up out of the arch.", "pose": "drop-back" },
+      { "name": "Seated chest throws", "dose": "3x8", "muscles": ["abs", "hip-flexors"], "why": "Lifts the chest on landing.", "pose": "explosive-pushup" },
+      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A tight body passes the push through.", "pose": "hollow" },
+      { "name": "Kneeling palm rocks", "dose": "2x10", "muscles": ["forearms", "wrist-flexors"], "why": "The wrists take the impact of the reach.", "pose": "wrist-rocks" }
     ],
     "cues": [
       "Reach long into the lunge",

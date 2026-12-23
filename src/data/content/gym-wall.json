@@ -1,5 +1,6 @@
 {
   "wall-spin": {
+    "pose": "cartwheel",
     "summary": "Moving toward a wall, you place both hands on it one above the other and swing your body sideways around them in a full turn, landing on your feet facing the wall. It joins the 360 turn with cartwheel hand placement and is the gentlest of the wall tricks.",
     "aka": ["Palm spin"],
     "equipment": ["wall", "floor-mat", "crash-mat"],
@@ -11,7 +12,7 @@
         "name": "Low 360 around your hands",
         "how": "Squat, plant both hands on the floor in front of you, hop your feet half way round the hands, then pivot through the rest of the turn so you finish facing where you started. Once it flows, start it from a walk-in.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on flat ground, then from a walk-in" },
-        "pose": "squat"
+        "pose": "cartwheel"
       },
       {
         "id": "wall-spin/2",
@@ -107,11 +108,11 @@
       }
     ],
     "conditioning": [
-      { "name": "Pike push-up", "dose": "3x8", "muscles": ["front-delts", "triceps"], "why": "Pushing strength for the hands on the wall." },
-      { "name": "Side plank", "dose": "3x20 s per side", "muscles": ["obliques", "deep-core"], "why": "Holds the trunk tight through the sideways turn." },
-      { "name": "Tuck jumps", "dose": "3x8", "muscles": ["quads", "calves", "hip-flexors"], "why": "Height and fast knees for the spin." },
-      { "name": "360 jump turns", "dose": "2x5 each way", "muscles": ["obliques", "quads", "calves"], "why": "The turn the wall spin is built on." },
-      { "name": "Kneeling palm rocks", "dose": "2x10", "muscles": ["forearms", "wrist-flexors"], "why": "Prepares the wrists for the twisting load." }
+      { "name": "Pike push-up", "dose": "3x8", "muscles": ["front-delts", "triceps"], "why": "Pushing strength for the hands on the wall.", "pose": "pike-pushup" },
+      { "name": "Side plank", "dose": "3x20 s per side", "muscles": ["obliques", "deep-core"], "why": "Holds the trunk tight through the sideways turn.", "pose": "side-plank" },
+      { "name": "Tuck jumps", "dose": "3x8", "muscles": ["quads", "calves", "hip-flexors"], "why": "Height and fast knees for the spin.", "pose": "tuck-jump" },
+      { "name": "360 jump turns", "dose": "2x5 each way", "muscles": ["obliques", "quads", "calves"], "why": "The turn the wall spin is built on.", "pose": "jump-360" },
+      { "name": "Kneeling palm rocks", "dose": "2x10", "muscles": ["forearms", "wrist-flexors"], "why": "Prepares the wrists for the twisting load.", "pose": "wrist-rocks" }
     ],
     "cues": [
       "Lower hand leads, upper hand guides",
@@ -135,6 +136,7 @@
   },
 
   "wall-flip": {
+    "pose": "wall-flip",
     "summary": "Running at a wall, you step one foot onto it, swing the other leg and your arms up and lean back so you flip backward off the wall and land on your feet. The wall starts the rotation for you, and the skill leads on to the palm flip and other wall tricks.",
     "aka": ["Wall backflip", "One-step wall flip"],
     "equipment": ["wall", "floor-mat", "crash-mat", "trampoline"],
@@ -153,21 +155,21 @@
         "name": "Wall macaco to the side",
         "how": "Start roughly a foot away from the wall. Rest your jump foot lightly against it, set the same-side hand on the floor behind you with the fingers turned in, and hold that position tight until it feels steady. Then kick the free leg through and turn around the planted hand, going to the side.",
         "benchmark": { "kind": "clean", "target": 8, "sets": 1, "from": "calym", "note": "on a mat, hand down" },
-        "pose": "back-walkover"
+        "pose": "macaco"
       },
       {
         "id": "wall-flip/3",
         "name": "Wall macaco over the top",
         "how": "Same drill, kicking higher each rep. Swing the free arm along with the kicking leg and push your hips up into a bridge so you pass more over the hand and less around it.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat, hand down" },
-        "pose": "back-walkover"
+        "pose": "macaco"
       },
       {
         "id": "wall-flip/4",
         "name": "Step-in wall macaco",
         "how": "Add a walk-in: the last foot on the floor is your kicking leg, then the jump foot goes on the wall. Use the hand-down drill to work out the spacing that suits you, and mark where your last step lands.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "walk-in, hand down, marked spacing" },
-        "pose": "back-walkover"
+        "pose": "macaco"
       },
       {
         "id": "wall-flip/5",
@@ -265,11 +267,11 @@
       }
     ],
     "conditioning": [
-      { "name": "Tuck jumps", "dose": "3x8", "muscles": ["quads", "calves", "hip-flexors", "abs"], "why": "Height and a quick tuck for the flip." },
-      { "name": "Jump kicks", "dose": "3x5 per side", "muscles": ["hip-flexors", "glutes", "quads"], "why": "Times the kicking leg and the arm swing together, as the take-off needs." },
-      { "name": "Single-leg bounds", "dose": "3x6 per leg", "muscles": ["quads", "glutes", "calves"], "why": "Explosive drive off one leg." },
-      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A tight body rotates faster." },
-      { "name": "Kneeling palm rocks", "dose": "2x10", "muscles": ["forearms", "wrist-flexors"], "why": "The hand-down drills load the wrist behind you." }
+      { "name": "Tuck jumps", "dose": "3x8", "muscles": ["quads", "calves", "hip-flexors", "abs"], "why": "Height and a quick tuck for the flip.", "pose": "tuck-jump" },
+      { "name": "Jump kicks", "dose": "3x5 per side", "muscles": ["hip-flexors", "glutes", "quads"], "why": "Times the kicking leg and the arm swing together, as the take-off needs.", "pose": "jump-kick" },
+      { "name": "Single-leg bounds", "dose": "3x6 per leg", "muscles": ["quads", "glutes", "calves"], "why": "Explosive drive off one leg.", "pose": "single-leg-bound" },
+      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A tight body rotates faster.", "pose": "hollow" },
+      { "name": "Kneeling palm rocks", "dose": "2x10", "muscles": ["forearms", "wrist-flexors"], "why": "The hand-down drills load the wrist behind you.", "pose": "wrist-rocks" }
     ],
     "cues": [
       "Kicking leg takes the last step",
@@ -300,6 +302,7 @@
   },
 
   "palm-flip": {
+    "pose": "backflip",
     "summary": "A backflip started by pushing off a wall with both hands: you jump at the wall, catch it on your palms with your body leaning in, then shove away and rotate backward to land on your feet facing the wall. It builds on the wall flip and is one of the hardest wall tricks to commit to, so it is learned on soft, raised landings first.",
     "aka": ["Wall palm flip"],
     "equipment": ["wall", "trampoline", "crash-mat", "floor-mat"],
@@ -311,7 +314,7 @@
         "name": "Wall push-offs",
         "how": "Stand a little more than an arm's length from a solid wall, fall forward onto both palms with your body straight, and shove yourself back to standing as fast as you can. Once that is easy, start each rep from a small hop toward the wall.",
         "benchmark": { "kind": "reps", "target": 8, "sets": 3, "from": "calym", "note": "body straight, elbows soft on contact" },
-        "pose": "stand"
+        "pose": "wall-pushup"
       },
       {
         "id": "palm-flip/2",
@@ -422,11 +425,11 @@
       }
     ],
     "conditioning": [
-      { "name": "Explosive push-ups", "dose": "3x5", "muscles": ["pecs", "triceps", "front-delts"], "why": "Fast pushing strength for the shove off the wall." },
-      { "name": "Wall push-offs", "dose": "3x8", "muscles": ["triceps", "front-delts", "pecs"], "why": "The exact push of the palm flip, at low risk." },
-      { "name": "Tuck jumps", "dose": "3x8", "muscles": ["quads", "calves", "hip-flexors", "abs"], "why": "Height and a fast tuck." },
-      { "name": "Hollow body rocks", "dose": "3x15", "muscles": ["abs", "deep-core"], "why": "A tight body rotates faster." },
-      { "name": "Kneeling palm rocks", "dose": "2x10", "muscles": ["forearms", "wrist-flexors"], "why": "Wrists ready for the impact on the wall." }
+      { "name": "Explosive push-ups", "dose": "3x5", "muscles": ["pecs", "triceps", "front-delts"], "why": "Fast pushing strength for the shove off the wall.", "pose": "explosive-pushup" },
+      { "name": "Wall push-offs", "dose": "3x8", "muscles": ["triceps", "front-delts", "pecs"], "why": "The exact push of the palm flip, at low risk.", "pose": "wall-pushup" },
+      { "name": "Tuck jumps", "dose": "3x8", "muscles": ["quads", "calves", "hip-flexors", "abs"], "why": "Height and a fast tuck.", "pose": "tuck-jump" },
+      { "name": "Hollow body rocks", "dose": "3x15", "muscles": ["abs", "deep-core"], "why": "A tight body rotates faster.", "pose": "hollow-rocks" },
+      { "name": "Kneeling palm rocks", "dose": "2x10", "muscles": ["forearms", "wrist-flexors"], "why": "Wrists ready for the impact on the wall.", "pose": "wrist-rocks" }
     ],
     "cues": [
       "Lean into the wall, then shove it away",

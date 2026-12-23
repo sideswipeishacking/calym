@@ -32,10 +32,18 @@ export function Legal() {
       <section aria-labelledby="l-privacy">
         <h2 id="l-privacy">Privacy</h2>
         <p>
-          Calym has no accounts, no cookies, no analytics, no ads and no tracking. Your progress, test answers and attempts are
-          saved only in your browser's local storage on this device, under the key <code>calym:v1</code>. They never leave
-          your device unless you save a progress file yourself. You can erase everything on the{' '}
+          Calym has no cookies, no analytics, no ads and no tracking. Your progress, test answers, attempts and workouts are
+          saved in your browser's local storage on this device (keys starting with <code>calym:</code>). Without an account
+          they never leave your device unless you save a progress file yourself. You can erase them on the{' '}
           <Link to="/profile">profile page</Link>.
+        </p>
+        <p>
+          Accounts are optional. If you create one, we store your username, a one-way hash of your password (never the
+          password itself), your sign-in sessions, and your training progress and saved workouts, so they can follow you
+          between devices. No email address or real name is needed. This is stored with Convex (convex.dev), the database
+          service this site uses, which processes it on our behalf. We use it only to run your account. You can delete the
+          account and everything in it at any time on the profile page; it is removed straight away. The legal basis is the
+          use of the service you asked for (GDPR Art. 6(1)(b)).
         </p>
         <p>
           Fonts and all other files are served from this site itself. Links to Instagram and YouTube open those sites, where

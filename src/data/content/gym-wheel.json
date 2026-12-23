@@ -1,5 +1,6 @@
 {
   "cartwheel": {
+    "pose": "cartwheel",
     "summary": "Turning sideways over your hands one at a time, hand, hand, foot, foot, in a straight line like the spokes of a wheel. It teaches you to pass your body over your hands and is the root of the round-off, the aerial and most side and twisting flips.",
     "aka": ["Wheel"],
     "equipment": ["none", "floor-mat"],
@@ -10,7 +11,8 @@
         "id": "cartwheel/1",
         "name": "Pick your side and hop over a line",
         "how": "Choose a lead hand and the lead foot on the same side. Squat beside a line, plant both hands and hop your feet over to the other side and back, keeping your weight on your hands for a moment each time.",
-        "benchmark": { "kind": "clean", "target": 10, "sets": 1, "from": "calym", "note": "low, feet land on the other side of the line" }
+        "benchmark": { "kind": "clean", "target": 10, "sets": 1, "from": "calym", "note": "low, feet land on the other side of the line" },
+        "pose": "cartwheel"
       },
       {
         "id": "cartwheel/2",
@@ -115,11 +117,11 @@
       }
     ],
     "conditioning": [
-      { "name": "Pike hold", "dose": "3x30 s", "muscles": ["front-delts", "triceps", "upper-traps"], "why": "Straight-arm shoulder strength for the push." },
-      { "name": "Side plank", "dose": "3x20 s per side", "muscles": ["obliques", "deep-core"], "why": "The trunk holds the sideways line." },
-      { "name": "Wall kick-ups", "dose": "3x5", "muscles": ["front-delts", "triceps", "glutes"], "why": "Gets the hips used to passing over the hands." },
-      { "name": "Sideways leg swings", "dose": "2x10 per leg", "muscles": ["adductors", "hip-flexors", "glutes"], "why": "Opens the hips for a wide, straight-leg wheel." },
-      { "name": "Kneeling palm rocks", "dose": "2x10", "muscles": ["forearms", "wrist-flexors"], "why": "Prepares the wrists for one-at-a-time landings." }
+      { "name": "Pike hold", "dose": "3x30 s", "muscles": ["front-delts", "triceps", "upper-traps"], "why": "Straight-arm shoulder strength for the push.", "pose": "pike-hold" },
+      { "name": "Side plank", "dose": "3x20 s per side", "muscles": ["obliques", "deep-core"], "why": "The trunk holds the sideways line.", "pose": "side-plank" },
+      { "name": "Wall kick-ups", "dose": "3x5", "muscles": ["front-delts", "triceps", "glutes"], "why": "Gets the hips used to passing over the hands.", "pose": "wall-kickup" },
+      { "name": "Sideways leg swings", "dose": "2x10 per leg", "muscles": ["adductors", "hip-flexors", "glutes"], "why": "Opens the hips for a wide, straight-leg wheel.", "pose": "kick" },
+      { "name": "Kneeling palm rocks", "dose": "2x10", "muscles": ["forearms", "wrist-flexors"], "why": "Prepares the wrists for one-at-a-time landings.", "pose": "wrist-rocks" }
     ],
     "cues": [
       "Lead hand and lead foot on the same side",
@@ -148,6 +150,7 @@
   },
 
   "round-off": {
+    "pose": "round-off",
     "summary": "A cartwheel that brings the legs together at the top, turns a quarter more and snaps both feet down at once, so you land facing back the way you came. It turns forward running speed into a backward rebound and is the entry for back handsprings and round-off backflips.",
     "aka": ["Roundoff"],
     "equipment": ["floor-mat", "none"],
@@ -173,7 +176,7 @@
         "name": "Handstand snap-down",
         "how": "Kick to a handstand, then push hard through straight arms and open shoulders while you whip both feet down together to the floor. The elbows stay almost straight with a touch of give, never jammed, and the body stays tight.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "arms straight, feet land together just in front of the hips" },
-        "pose": "handstand"
+        "pose": "snap-down"
       },
       {
         "id": "round-off/4",
@@ -251,11 +254,11 @@
       }
     ],
     "conditioning": [
-      { "name": "Handstand snap-downs", "dose": "3x5", "muscles": ["front-delts", "triceps", "abs"], "why": "The shoulder push and feet snap of the round-off." },
-      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A tight body passes the push through." },
-      { "name": "Pogo jumps", "dose": "3x15", "muscles": ["calves", "quads"], "why": "Springy ankles for the rebound." },
-      { "name": "Pike push-up", "dose": "3x8", "muscles": ["front-delts", "triceps"], "why": "Overhead pushing strength." },
-      { "name": "Plank scapular push", "dose": "3x10", "muscles": ["serratus", "front-delts"], "why": "Teaches the shoulder blades to push the floor away." }
+      { "name": "Handstand snap-downs", "dose": "3x5", "muscles": ["front-delts", "triceps", "abs"], "why": "The shoulder push and feet snap of the round-off.", "pose": "snap-down" },
+      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A tight body passes the push through.", "pose": "hollow" },
+      { "name": "Pogo jumps", "dose": "3x15", "muscles": ["calves", "quads"], "why": "Springy ankles for the rebound.", "pose": "pogo-jump" },
+      { "name": "Pike push-up", "dose": "3x8", "muscles": ["front-delts", "triceps"], "why": "Overhead pushing strength.", "pose": "pike-pushup" },
+      { "name": "Plank scapular push", "dose": "3x10", "muscles": ["serratus", "front-delts"], "why": "Teaches the shoulder blades to push the floor away.", "pose": "scapula-pushup" }
     ],
     "cues": [
       "Same lead foot and hand as your cartwheel",
@@ -281,6 +284,7 @@
   },
 
   "one-handed-cartwheel": {
+    "pose": "cartwheel",
     "summary": "A cartwheel on a single hand, either the first hand down or the second. It asks for a harder kick, a straighter line and a stronger push, and is the bridge from the cartwheel to the aerial and side flip.",
     "aka": ["One-arm cartwheel"],
     "equipment": ["floor-mat", "none"],
@@ -370,10 +374,10 @@
       }
     ],
     "conditioning": [
-      { "name": "Straight-arm side plank", "dose": "3x20 s per side", "muscles": ["obliques", "front-delts", "serratus"], "why": "The one-arm support of the move." },
-      { "name": "Plank shoulder taps", "dose": "3x10 per side", "muscles": ["front-delts", "abs", "obliques"], "why": "Stability while weight moves onto one arm." },
-      { "name": "Wall kick-ups", "dose": "3x5", "muscles": ["front-delts", "triceps", "glutes"], "why": "Comfort with the hips over the hands." },
-      { "name": "Standing leg swings", "dose": "2x10 per leg", "muscles": ["hip-flexors", "hamstrings", "adductors"], "why": "A big, straight-leg kick needs open hips." }
+      { "name": "Straight-arm side plank", "dose": "3x20 s per side", "muscles": ["obliques", "front-delts", "serratus"], "why": "The one-arm support of the move.", "pose": "side-plank" },
+      { "name": "Plank shoulder taps", "dose": "3x10 per side", "muscles": ["front-delts", "abs", "obliques"], "why": "Stability while weight moves onto one arm.", "pose": "plank-shoulder-taps" },
+      { "name": "Wall kick-ups", "dose": "3x5", "muscles": ["front-delts", "triceps", "glutes"], "why": "Comfort with the hips over the hands.", "pose": "wall-kickup" },
+      { "name": "Standing leg swings", "dose": "2x10 per leg", "muscles": ["hip-flexors", "hamstrings", "adductors"], "why": "A big, straight-leg kick needs open hips.", "pose": "kick" }
     ],
     "cues": [
       "Kick the back leg hard, push off the front",
@@ -394,6 +398,7 @@
   },
 
   "aerial": {
+    "pose": "aerial",
     "summary": "A cartwheel with no hands: you swing your arms, drive the rear leg up and over and take off from the front leg, turning sideways through the air to land one foot after the other. It needs a strong one-handed cartwheel, leg drive and a clear view of the floor, and leads to the A-twist and other twisting tricks.",
     "aka": ["No-handed cartwheel", "Side aerial"],
     "equipment": ["floor-mat", "crash-mat", "trampoline"],
@@ -507,11 +512,11 @@
       }
     ],
     "conditioning": [
-      { "name": "Jump lunges", "dose": "3x8 per side", "muscles": ["quads", "glutes", "calves"], "why": "Single-leg power for the take-off." },
-      { "name": "Standing leg swings", "dose": "2x10 per leg, front to back", "muscles": ["hip-flexors", "hamstrings", "glutes"], "why": "A high, free back-leg kick." },
-      { "name": "Single-leg bounds", "dose": "3x6 per leg", "muscles": ["quads", "glutes", "calves"], "why": "Explosive push off one leg." },
-      { "name": "Front split and straddle stretching", "dose": "2x30 s each", "muscles": ["hamstrings", "adductors", "hip-flexors"], "why": "Room for straight legs over the top." },
-      { "name": "Side plank with top-leg lift", "dose": "3x10 per side", "muscles": ["obliques", "glutes"], "why": "Sideways trunk control in the air." }
+      { "name": "Jump lunges", "dose": "3x8 per side", "muscles": ["quads", "glutes", "calves"], "why": "Single-leg power for the take-off.", "pose": "split-squat" },
+      { "name": "Standing leg swings", "dose": "2x10 per leg, front to back", "muscles": ["hip-flexors", "hamstrings", "glutes"], "why": "A high, free back-leg kick.", "pose": "kick" },
+      { "name": "Single-leg bounds", "dose": "3x6 per leg", "muscles": ["quads", "glutes", "calves"], "why": "Explosive push off one leg.", "pose": "single-leg-bound" },
+      { "name": "Front split and straddle stretching", "dose": "2x30 s each", "muscles": ["hamstrings", "adductors", "hip-flexors"], "why": "Room for straight legs over the top.", "pose": "split" },
+      { "name": "Side plank with top-leg lift", "dose": "3x10 per side", "muscles": ["obliques", "glutes"], "why": "Sideways trunk control in the air.", "pose": "side-plank" }
     ],
     "cues": [
       "Lean toward the toes of the lead leg",

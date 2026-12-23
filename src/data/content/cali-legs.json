@@ -1,5 +1,6 @@
 {
   "squat": {
+    "pose": "squat",
     "summary": "The bodyweight squat: sit your hips down between your feet and stand back up with control. It builds the leg strength, ankle and hip mobility and depth that every single-leg skill on this branch needs.",
     "aka": ["Bodyweight squat", "Air squat", "Deep squat"],
     "equipment": ["none", "chair", "wall"],
@@ -11,7 +12,7 @@
         "name": "Box squat",
         "how": "Stand in front of a sturdy chair or bench, feet about shoulder width, arms reaching forward. Sit back until you just touch the seat, then stand up without rocking forward.",
         "benchmark": { "kind": "reps", "target": 10, "sets": 3, "from": "calym", "note": "touch the seat, do not relax onto it" },
-        "pose": "squat"
+        "pose": "box-squat"
       },
       {
         "id": "squat/2",
@@ -25,28 +26,28 @@
         "name": "Bottom squat hold",
         "how": "Sink into the deepest squat you can hold with heels down and a long back, elbows inside the knees if that helps. Rock gently side to side and breathe; this is where depth and ankle range are built.",
         "benchmark": { "kind": "hold", "target": 60, "sets": 1, "from": "creator", "note": "hold a door frame if you tip back" },
-        "pose": "squat"
+        "pose": "squat-hold"
       },
       {
         "id": "squat/4",
         "name": "Narrow-stance squat",
         "how": "Bring your feet close together, toes pointing forward, arms out in front. Squat until your hips are level with your knees while your torso stays upright; leaning forward is what tips you over.",
         "benchmark": { "kind": "reps", "target": 12, "sets": 3, "from": "creator" },
-        "pose": "squat"
+        "pose": "narrow-squat"
       },
       {
         "id": "squat/5",
         "name": "Tempo squat",
         "how": "Lower over a slow three-count, pause for two seconds at the bottom while staying braced, then stand. Fewer reps than usual is fine; control is the point.",
         "benchmark": { "kind": "reps", "target": 8, "sets": 3, "from": "calym", "note": "3 s down, 2 s pause" },
-        "pose": "squat"
+        "pose": "tempo-squat"
       },
       {
         "id": "squat/6",
         "name": "Deep squat test",
         "how": "Stand with feet shoulder width and toes turned out a touch. Sit down until your thighs touch your calves with heels flat and chest up, then stand; every rep reaches the same depth.",
         "benchmark": { "kind": "reps", "target": 13, "sets": 1, "from": "creator", "note": "one unbroken set" },
-        "pose": "squat"
+        "pose": "deep-squat"
       }
     ],
     "faults": [
@@ -117,12 +118,12 @@
       }
     ],
     "conditioning": [
-      { "name": "Jump squat", "dose": "3x12", "muscles": ["quads", "glutes", "calves"], "why": "Builds leg power; do plain squats instead until your landings are soft." },
-      { "name": "Wall-sit calf raise", "dose": "3x15-20", "muscles": ["calves", "quads"], "why": "Sit against the wall with thighs level, then lift and lower your heels slowly; strengthens the lower leg for balance and landings." },
-      { "name": "Single-leg calf raise on a step", "dose": "3x12 per leg, pause at the top", "muscles": ["calves"], "why": "Slow, full-range calf work with no bouncing." },
-      { "name": "Glute bridge with top pause", "dose": "3x12, 2 s pause", "muscles": ["glutes", "hamstrings"], "why": "Strengthens the hips that keep your knees in line." },
-      { "name": "100-squat set", "dose": "100 continuous reps, up to 3 times a week", "muscles": ["quads", "glutes", "hamstrings"], "why": "A strength-endurance test; once it is comfortable, single-leg work is the next step." },
-      { "name": "No-hands sit to stand", "dose": "3x5", "muscles": ["quads", "glutes", "adductors"], "why": "From a deep squat, sit down on the floor and get back up without using your hands; strength and control through the deepest range, and a useful way to get down and up safely." }
+      { "name": "Jump squat", "dose": "3x12", "muscles": ["quads", "glutes", "calves"], "why": "Builds leg power; do plain squats instead until your landings are soft.", "pose": "jump-squat" },
+      { "name": "Wall-sit calf raise", "dose": "3x15-20", "muscles": ["calves", "quads"], "why": "Sit against the wall with thighs level, then lift and lower your heels slowly; strengthens the lower leg for balance and landings.", "pose": "wall-sit-calf-raise" },
+      { "name": "Single-leg calf raise on a step", "dose": "3x12 per leg, pause at the top", "muscles": ["calves"], "why": "Slow, full-range calf work with no bouncing.", "pose": "calf-raise-step" },
+      { "name": "Glute bridge with top pause", "dose": "3x12, 2 s pause", "muscles": ["glutes", "hamstrings"], "why": "Strengthens the hips that keep your knees in line.", "pose": "glute-bridge" },
+      { "name": "100-squat set", "dose": "100 continuous reps, up to 3 times a week", "muscles": ["quads", "glutes", "hamstrings"], "why": "A strength-endurance test; once it is comfortable, single-leg work is the next step.", "pose": "squat" },
+      { "name": "No-hands sit to stand", "dose": "3x5", "muscles": ["quads", "glutes", "adductors"], "why": "From a deep squat, sit down on the floor and get back up without using your hands; strength and control through the deepest range, and a useful way to get down and up safely.", "pose": "sit-to-stand" }
     ],
     "cues": [
       "Feet about shoulder width, toes turned out a little",
@@ -159,6 +160,7 @@
   },
 
   "split-squat": {
+    "pose": "bulgarian-split-squat",
     "summary": "A single-leg squat with the rear foot raised on a chair or bench. It loads one leg at a time and builds the strength and balance that the pistol squat and the Nordic curl build on.",
     "aka": ["Rear-foot-elevated split squat"],
     "equipment": ["chair", "box", "none"],
@@ -170,35 +172,35 @@
         "name": "Split squat",
         "how": "Take a long step forward and keep both feet on the floor, back heel up. Lower straight down until the back knee hovers just above the floor, most of your weight on the front leg, then stand.",
         "benchmark": { "kind": "reps", "target": 12, "sets": 1, "perSide": true, "from": "creator" },
-        "pose": "squat"
+        "pose": "split-squat"
       },
       {
         "id": "split-squat/2",
         "name": "Bulgarian split squat",
         "how": "Stand about two feet in front of a sturdy chair or bench and rest the top of your rear foot on it. Drop straight down, not forward, until the back knee is as low as is comfortable, then drive up through the front foot.",
         "benchmark": { "kind": "reps", "target": 6, "sets": 3, "perSide": true, "from": "creator", "note": "3 min rest between sets" },
-        "pose": "squat"
+        "pose": "bulgarian-split-squat"
       },
       {
         "id": "split-squat/3",
         "name": "Bulgarian test set",
         "how": "After a warm-up, do one unbroken set per leg with the same depth on every rep. Passing it means you are ready for more volume.",
         "benchmark": { "kind": "reps", "target": 7, "sets": 1, "perSide": true, "from": "creator" },
-        "pose": "squat"
+        "pose": "bulgarian-split-squat"
       },
       {
         "id": "split-squat/4",
         "name": "Slow Bulgarian split squat",
         "how": "Same setup, now lowering slowly until the thigh covers the calf with the front heel down. Keep the knee over the foot and the torso and front shin at a similar angle.",
         "benchmark": { "kind": "reps", "target": 8, "sets": 3, "perSide": true, "from": "creator", "note": "slow on the way down" },
-        "pose": "squat"
+        "pose": "bulgarian-split-squat"
       },
       {
         "id": "split-squat/5",
         "name": "Bulgarian split squat, full sets",
         "how": "Three solid sets per leg with the back knee close to the floor and no push from the rear foot. This is the gate for the pistol squat and the Nordic curl.",
         "benchmark": { "kind": "reps", "target": 10, "sets": 3, "perSide": true, "from": "creator", "note": "2 min rest between sets" },
-        "pose": "squat"
+        "pose": "bulgarian-split-squat"
       }
     ],
     "faults": [
@@ -258,10 +260,10 @@
       }
     ],
     "conditioning": [
-      { "name": "Step-up onto a chair", "dose": "3x30 s per leg, slow", "muscles": ["quads", "glutes"], "why": "Teaches single-leg drive and balance at low risk." },
-      { "name": "Glute bridge with top pause", "dose": "3x12, 2 s pause", "muscles": ["glutes", "hamstrings"], "why": "Strengthens the hips for a steady front knee." },
-      { "name": "Half-kneeling hip flexor stretch", "dose": "2x45 s per side", "muscles": ["hip-flexors", "quads"], "why": "Lets the rear knee reach full depth." },
-      { "name": "Backpack Bulgarian split squat", "dose": "3x8 per side", "muscles": ["quads", "glutes", "adductors"], "why": "Progressive load once bodyweight sets are easy." }
+      { "name": "Step-up onto a chair", "dose": "3x30 s per leg, slow", "muscles": ["quads", "glutes"], "why": "Teaches single-leg drive and balance at low risk.", "pose": "step-up" },
+      { "name": "Glute bridge with top pause", "dose": "3x12, 2 s pause", "muscles": ["glutes", "hamstrings"], "why": "Strengthens the hips for a steady front knee.", "pose": "glute-bridge" },
+      { "name": "Half-kneeling hip flexor stretch", "dose": "2x45 s per side", "muscles": ["hip-flexors", "quads"], "why": "Lets the rear knee reach full depth.", "pose": "hip-flexor-stretch" },
+      { "name": "Backpack Bulgarian split squat", "dose": "3x8 per side", "muscles": ["quads", "glutes", "adductors"], "why": "Progressive load once bodyweight sets are easy.", "pose": "bulgarian-split-squat" }
     ],
     "cues": [
       "Front foot far enough out that you stay balanced",
@@ -292,6 +294,7 @@
   },
 
   "pistol-squat": {
+    "pose": "pistol",
     "summary": "A full squat on one leg with the other leg held straight out in front. It needs single-leg strength, ankle mobility and balance, and is the base for the dragon squat.",
     "aka": ["One-legged squat", "Single-leg squat"],
     "equipment": ["none", "box", "chair", "wall", "band"],
@@ -303,28 +306,28 @@
         "name": "Cossack squat",
         "how": "Feet wide, toes turned out. Shift onto one leg and sit down into it while the other leg stays straight, bent-leg heel flat and back long; the wide archer squat is the same idea. Go only as low as your hips allow.",
         "benchmark": { "kind": "reps", "target": 7, "sets": 1, "perSide": true, "from": "creator", "note": "one unbroken set per side" },
-        "pose": "squat"
+        "pose": "cossack-squat"
       },
       {
         "id": "pistol-squat/2",
         "name": "Box pistol",
         "how": "Balance on one leg with a box or chair just behind you, free leg forward and arms out. Lower slowly until you touch the seat without dropping onto it, then drive up through the heel of the same leg.",
         "benchmark": { "kind": "reps", "target": 10, "sets": 1, "perSide": true, "from": "creator", "note": "train it as 3x9 per side, 2 min rest" },
-        "pose": "pistol"
+        "pose": "box-pistol"
       },
       {
         "id": "pistol-squat/3",
         "name": "Eccentric pistol",
         "how": "Lower on one leg over 3-4 seconds all the way to the bottom, free leg and arms reaching forward. Put the other foot down and stand up on both legs; a pad behind you lets you roll back safely if you lose it.",
         "benchmark": { "kind": "reps", "target": 5, "sets": 3, "perSide": true, "from": "calym", "note": "3-4 s down" },
-        "pose": "pistol"
+        "pose": "eccentric-pistol"
       },
       {
         "id": "pistol-squat/4",
         "name": "Assisted pistol",
         "how": "Rest your fingertips on a door frame or hold a rail, band, ring or pole, and do the full pistol down and up. Use as little help as you need and less each session; the leg does the work.",
         "benchmark": { "kind": "reps", "target": 5, "sets": 1, "perSide": true, "from": "creator" },
-        "pose": "pistol"
+        "pose": "assisted-pistol"
       },
       {
         "id": "pistol-squat/5",
@@ -410,12 +413,12 @@
       }
     ],
     "conditioning": [
-      { "name": "Cossack squat", "dose": "3x8 per side", "muscles": ["adductors", "quads", "glutes"], "why": "Single-leg strength and hip mobility in one move." },
-      { "name": "Bulgarian split squat", "dose": "3x10 per side", "muscles": ["quads", "glutes"], "why": "Keeps building the leg strength the pistol runs on." },
-      { "name": "Deep squat", "dose": "3x12", "muscles": ["quads", "glutes", "calves"], "why": "Holds the depth and ankle range of the bottom position." },
-      { "name": "Single-leg calf raise on a step", "dose": "3x12 per leg, pause at the top", "muscles": ["calves"], "why": "A steadier ankle means less wobble." },
-      { "name": "Knee-to-wall ankle rock", "dose": "2x10 per side", "muscles": ["calves", "tibialis"], "why": "Builds the forward knee travel that stops you falling back." },
-      { "name": "Seated straight-leg lift", "dose": "3x10 per leg", "muscles": ["hip-flexors", "quads"], "why": "Keeps the free leg up for the whole rep." }
+      { "name": "Cossack squat", "dose": "3x8 per side", "muscles": ["adductors", "quads", "glutes"], "why": "Single-leg strength and hip mobility in one move.", "pose": "cossack-squat" },
+      { "name": "Bulgarian split squat", "dose": "3x10 per side", "muscles": ["quads", "glutes"], "why": "Keeps building the leg strength the pistol runs on.", "pose": "bulgarian-split-squat" },
+      { "name": "Deep squat", "dose": "3x12", "muscles": ["quads", "glutes", "calves"], "why": "Holds the depth and ankle range of the bottom position.", "pose": "deep-squat" },
+      { "name": "Single-leg calf raise on a step", "dose": "3x12 per leg, pause at the top", "muscles": ["calves"], "why": "A steadier ankle means less wobble.", "pose": "calf-raise-step" },
+      { "name": "Knee-to-wall ankle rock", "dose": "2x10 per side", "muscles": ["calves", "tibialis"], "why": "Builds the forward knee travel that stops you falling back.", "pose": "ankle-rock" },
+      { "name": "Seated straight-leg lift", "dose": "3x10 per leg", "muscles": ["hip-flexors", "quads"], "why": "Keeps the free leg up for the whole rep.", "pose": "seated-leg-lift" }
     ],
     "cues": [
       "Free leg straight and lifted the whole rep",
@@ -450,6 +453,7 @@
   },
 
   "nordic-curl": {
+    "pose": "nordic-curl",
     "summary": "Kneeling with your ankles pinned, you lower your straight body toward the floor using your hamstrings, then pull back up. It is the hardest bodyweight hamstring exercise and balances all the squatting on this branch.",
     "aka": ["Nordic hamstring curl"],
     "equipment": ["floor-mat", "partner", "band", "low-bar"],
@@ -460,37 +464,43 @@
         "id": "nordic-curl/1",
         "name": "Single-leg hip bridge",
         "how": "Lie on your back with one foot planted near your hips and the other leg pointing up. Drive through the heel until hips and knee are in line, pause, and lower slowly.",
-        "benchmark": { "kind": "reps", "target": 10, "sets": 3, "perSide": true, "from": "calym" }
+        "benchmark": { "kind": "reps", "target": 10, "sets": 3, "perSide": true, "from": "calym" },
+        "pose": "single-leg-bridge"
       },
       {
         "id": "nordic-curl/2",
         "name": "Towel hamstring curl",
         "how": "Lie on your back with your heels on a towel on a smooth floor and lift your hips. Slide the heels out until the legs are almost straight, then pull them back in without letting the hips drop.",
-        "benchmark": { "kind": "reps", "target": 8, "sets": 3, "from": "calym" }
+        "benchmark": { "kind": "reps", "target": 8, "sets": 3, "from": "calym" },
+        "pose": "towel-curl"
       },
       {
         "id": "nordic-curl/3",
         "name": "Nordic lean hold",
         "how": "Kneel on a pad with your ankles anchored under a sofa, a padded low bar or a partner's hands. Keep one straight line from knees to head with glutes squeezed, lean forward until the hamstrings work hard, and hold.",
-        "benchmark": { "kind": "hold", "target": 10, "sets": 3, "from": "calym", "note": "lean only as far as the line holds" }
+        "benchmark": { "kind": "hold", "target": 10, "sets": 3, "from": "calym", "note": "lean only as far as the line holds" },
+        "pose": "nordic-lean"
       },
       {
         "id": "nordic-curl/4",
         "name": "Band-assisted Nordic negative",
         "how": "Anchor a band high behind you and loop it around your waist. Lower as slowly as you can in one straight line, catch yourself with your hands, and come back up with the band's help.",
-        "benchmark": { "kind": "reps", "target": 5, "sets": 3, "from": "calym", "note": "3-5 s down" }
+        "benchmark": { "kind": "reps", "target": 5, "sets": 3, "from": "calym", "note": "3-5 s down" },
+        "pose": "nordic-negative"
       },
       {
         "id": "nordic-curl/5",
         "name": "Nordic negative",
         "how": "Without the band, lower all the way to the floor under control and catch yourself in a push-up. Push yourself back up to kneeling with your hands so only the lowering is hard.",
-        "benchmark": { "kind": "reps", "target": 5, "sets": 3, "from": "calym", "note": "aim for 5 s down" }
+        "benchmark": { "kind": "reps", "target": 5, "sets": 3, "from": "calym", "note": "aim for 5 s down" },
+        "pose": "nordic-negative"
       },
       {
         "id": "nordic-curl/6",
         "name": "Nordic curl",
         "how": "Lower slowly, then pull yourself back up to kneeling with your hamstrings, using no hands or only a light push at the very bottom. Keep your hands ready to catch.",
-        "benchmark": { "kind": "reps", "target": 3, "sets": 2, "from": "calym" }
+        "benchmark": { "kind": "reps", "target": 3, "sets": 2, "from": "calym" },
+        "pose": "nordic-curl"
       }
     ],
     "faults": [
@@ -553,10 +563,10 @@
       }
     ],
     "conditioning": [
-      { "name": "Single-leg hip bridge", "dose": "3x10 per side", "muscles": ["hamstrings", "glutes"], "why": "Basic hamstring and glute strength for the hip line." },
-      { "name": "Towel hamstring curl", "dose": "3x8", "muscles": ["hamstrings", "glutes"], "why": "Trains knee bending with the hamstrings, the same job as the Nordic." },
-      { "name": "Single-leg hip hinge", "dose": "3x8 per side, slow", "muscles": ["hamstrings", "glutes", "lower-back"], "why": "Strengthens the hamstrings in a long position with balance." },
-      { "name": "Arch hold", "dose": "3x20 s", "muscles": ["lower-back", "glutes"], "why": "Supports a straight body line from knees to head." }
+      { "name": "Single-leg hip bridge", "dose": "3x10 per side", "muscles": ["hamstrings", "glutes"], "why": "Basic hamstring and glute strength for the hip line.", "pose": "single-leg-bridge" },
+      { "name": "Towel hamstring curl", "dose": "3x8", "muscles": ["hamstrings", "glutes"], "why": "Trains knee bending with the hamstrings, the same job as the Nordic.", "pose": "towel-curl" },
+      { "name": "Single-leg hip hinge", "dose": "3x8 per side, slow", "muscles": ["hamstrings", "glutes", "lower-back"], "why": "Strengthens the hamstrings in a long position with balance.", "pose": "single-leg-deadlift" },
+      { "name": "Arch hold", "dose": "3x20 s", "muscles": ["lower-back", "glutes"], "why": "Supports a straight body line from knees to head.", "pose": "arch-hold" }
     ],
     "cues": [
       "Knees to head in one straight line",
@@ -576,6 +586,7 @@
   },
 
   "dragon-squat": {
+    "pose": "dragon-squat",
     "summary": "A single-leg squat where the free leg reaches back and across behind the standing leg, as in a very low curtsy. It tests hip and ankle mobility, knee control and balance beyond the pistol.",
     "equipment": ["none", "wall", "band"],
     "muscles": { "primary": ["quads", "glutes"], "secondary": ["adductors", "calves", "hip-flexors", "obliques"] },
@@ -586,35 +597,35 @@
         "name": "Deep curtsy lunge",
         "how": "Step one foot behind and across the standing leg with its toes lightly touching the floor, and sink down on the front leg. Keep the front heel down and the knee over the toes.",
         "benchmark": { "kind": "reps", "target": 8, "sets": 3, "perSide": true, "from": "calym" },
-        "pose": "squat"
+        "pose": "curtsy-lunge"
       },
       {
         "id": "dragon-squat/2",
         "name": "Supported dragon squat",
         "how": "Hold a door frame, a stick or a band. Shift onto one leg, sweep the other behind and across, lower only as far as balance allows, then stand.",
         "benchmark": { "kind": "reps", "target": 5, "sets": 3, "perSide": true, "from": "creator", "note": "support allowed" },
-        "pose": "pistol"
+        "pose": "assisted-dragon-squat"
       },
       {
         "id": "dragon-squat/3",
         "name": "Dragon squat negative",
         "how": "Without holding on, lower slowly to full depth with the free leg hovering behind you. At the bottom, take light support to stand back up.",
         "benchmark": { "kind": "reps", "target": 3, "sets": 3, "perSide": true, "from": "calym", "note": "3 s down" },
-        "pose": "pistol"
+        "pose": "dragon-squat-negative"
       },
       {
         "id": "dragon-squat/4",
         "name": "Fingertip dragon squat, full depth",
         "how": "Full depth down and up with only fingertips on the support and the free leg off the floor the whole rep.",
         "benchmark": { "kind": "reps", "target": 8, "sets": 3, "perSide": true, "from": "creator" },
-        "pose": "pistol"
+        "pose": "fingertip-dragon-squat"
       },
       {
         "id": "dragon-squat/5",
         "name": "Dragon squat",
         "how": "No support. Sweep the leg, lower slowly to the bottom and stand up on the same leg with control.",
         "benchmark": { "kind": "reps", "target": 5, "sets": 3, "perSide": true, "from": "creator" },
-        "pose": "pistol"
+        "pose": "dragon-squat"
       }
     ],
     "faults": [
@@ -666,11 +677,11 @@
       }
     ],
     "conditioning": [
-      { "name": "Cossack squat", "dose": "3x8 per side", "muscles": ["adductors", "quads", "glutes"], "why": "Hip range and single-leg strength." },
-      { "name": "90/90 hip switches", "dose": "2x8 per side", "muscles": ["glutes", "hip-flexors", "adductors"], "why": "Hip rotation for the leg sweep." },
-      { "name": "Pistol squat", "dose": "3x5 per side", "muscles": ["quads", "glutes"], "why": "The strength base for the dragon squat." },
-      { "name": "Wall-sit calf raise", "dose": "3x15-20", "muscles": ["calves", "quads"], "why": "Ankle stability for balance." },
-      { "name": "Jump rope", "dose": "3x60 s", "muscles": ["calves", "tibialis"], "why": "Light, quick lower-leg work for balance and springy ankles." }
+      { "name": "Cossack squat", "dose": "3x8 per side", "muscles": ["adductors", "quads", "glutes"], "why": "Hip range and single-leg strength.", "pose": "cossack-squat" },
+      { "name": "90/90 hip switches", "dose": "2x8 per side", "muscles": ["glutes", "hip-flexors", "adductors"], "why": "Hip rotation for the leg sweep.", "pose": "hip-switch" },
+      { "name": "Pistol squat", "dose": "3x5 per side", "muscles": ["quads", "glutes"], "why": "The strength base for the dragon squat.", "pose": "pistol" },
+      { "name": "Wall-sit calf raise", "dose": "3x15-20", "muscles": ["calves", "quads"], "why": "Ankle stability for balance.", "pose": "wall-sit-calf-raise" },
+      { "name": "Jump rope", "dose": "3x60 s", "muscles": ["calves", "tibialis"], "why": "Light, quick lower-leg work for balance and springy ankles.", "pose": "jump-rope" }
     ],
     "cues": [
       "Swing the free leg back and across, as in a low curtsy",

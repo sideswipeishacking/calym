@@ -1,0 +1,223 @@
+.routine {
+  --routine-c: var(--ready);
+  display: grid;
+  gap: var(--s-6);
+}
+
+.routine__player {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--s-6);
+  align-items: center;
+  padding: var(--s-6);
+}
+.routine__ring {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  display: grid;
+  place-items: center;
+}
+.routine__svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.routine__track {
+  fill: none;
+  stroke: var(--space-3);
+  stroke-width: 6;
+}
+.routine__prog {
+  fill: none;
+  stroke: var(--routine-c);
+  stroke-width: 6;
+  stroke-linecap: round;
+  filter: drop-shadow(0 0 8px color-mix(in srgb, var(--routine-c) 45%, transparent));
+}
+.routine__ring.is-untimed .routine__prog {
+  stroke-dasharray: 2 10;
+  stroke-dashoffset: 0;
+  filter: none;
+  opacity: 0.7;
+}
+.routine__mark {
+  stroke: var(--ink-2);
+  stroke-width: 2;
+}
+.routine__fig {
+  width: 74%;
+  margin-top: -56px;
+}
+.routine__time {
+  position: absolute;
+  bottom: 38px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.routine__secs {
+  font-size: var(--t-3xl);
+  font-weight: 600;
+  color: var(--ink);
+}
+.routine__count {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+}
+.routine__unit {
+  font-size: var(--t-sm);
+  color: var(--ink-3);
+}
+
+.routine__info {
+  display: grid;
+  gap: var(--s-4);
+  align-content: start;
+}
+.routine__meta {
+  font-size: var(--t-xs);
+  color: var(--ink-3);
+}
+.routine__move {
+  display: grid;
+  gap: var(--s-2);
+}
+.routine__move h2 {
+  font-size: var(--t-2xl);
+}
+.routine__target {
+  font-size: var(--t-sm);
+  color: var(--routine-c);
+}
+.routine__how {
+  color: var(--ink);
+  max-width: 62ch;
+}
+.routine__why {
+  color: var(--ink-3);
+  font-size: var(--t-sm);
+  max-width: 62ch;
+}
+.routine__switch {
+  font-family: var(--font-mono);
+  font-size: var(--t-xs);
+  color: var(--ink-3);
+}
+.routine__switch.is-on {
+  color: var(--routine-c);
+}
+.routine__controls {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  flex-wrap: wrap;
+}
+.routine__controls .btn--ghost {
+  min-width: 48px;
+  justify-content: center;
+  font-size: var(--t-lg);
+}
+.routine__play {
+  --btn-c: var(--routine-c);
+  min-width: 140px;
+  justify-content: center;
+}
+.routine__sound {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: var(--s-3);
+  font-size: var(--t-sm);
+  color: var(--ink-3);
+}
+.routine__sound input {
+  accent-color: var(--routine-c);
+  width: 18px;
+  height: 18px;
+}
+.routine__muscles {
+  max-width: 260px;
+}
+
+.routine__done {
+  display: grid;
+  gap: var(--s-3);
+  justify-items: start;
+  padding: var(--s-5) var(--s-6);
+}
+
+.routine__list h2 {
+  font-size: var(--t-xl);
+}
+.routine__list ol {
+  list-style: none;
+  margin: var(--s-4) 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 4px var(--s-4);
+  align-items: end;
+}
+.routine__block {
+  display: block;
+  padding: var(--s-4) var(--s-3) 2px;
+  font-family: var(--font-mono);
+  font-size: var(--t-xs);
+  color: var(--ink-3);
+}
+.routine__list button {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 28px 1fr auto;
+  gap: var(--s-3);
+  align-items: center;
+  min-height: 44px;
+  padding: 0 var(--s-3);
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: transparent;
+  text-align: left;
+  color: var(--ink-2);
+}
+.routine__list button:hover {
+  color: var(--ink);
+}
+.routine__sub {
+  color: var(--ink-3);
+  font-size: var(--t-sm);
+}
+.routine__list .is-current button {
+  color: var(--routine-c);
+  border-bottom-color: var(--routine-c);
+}
+.routine__list .is-past button {
+  color: var(--ink-4);
+}
+.routine__list .is-past .routine__sub {
+  color: var(--ink-4);
+}
+.routine__list .mono {
+  font-size: var(--t-xs);
+}
+
+@media (max-width: 860px) {
+  .routine__player {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    padding: var(--s-5) var(--s-4);
+  }
+  .routine__info {
+    width: 100%;
+  }
+  .routine__list ol {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 400px) {
+  .routine__ring {
+    width: 260px;
+    height: 260px;
+  }
+}

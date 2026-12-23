@@ -1,5 +1,6 @@
 {
   "wrist-prep": {
+    "pose": "planche-lean",
     "summary": "A short routine that warms, loosens and strengthens the wrists before they carry your bodyweight. Every handstand, planche lean, frog stand and floor hold depends on it.",
     "aka": ["Wrist warm-up"],
     "equipment": ["none", "floor-mat"],
@@ -11,31 +12,35 @@
         "name": "Blood-flow routine",
         "how": "Seated or standing, make easy wrist circles, spread and close the fingers, make fist circles, then move the hands up, down and side to side. Keep it gentle: the aim is warmth, not effort.",
         "benchmark": { "kind": "reps", "target": 10, "sets": 1, "from": "creator", "note": "10 of each drill, each direction" },
-        "pose": "stand"
+        "pose": "wrist-circles"
       },
       {
         "id": "wrist-prep/2",
         "name": "Kneeling palm rocks",
         "how": "On hands and knees, palms flat and fingers forward. Rock the shoulders forward past the wrists and back again, only as far as feels easy.",
-        "benchmark": { "kind": "reps", "target": 10, "sets": 2, "from": "calym" }
+        "benchmark": { "kind": "reps", "target": 10, "sets": 2, "from": "calym" },
+        "pose": "wrist-rocks"
       },
       {
         "id": "wrist-prep/3",
         "name": "Reverse-hand stretches",
         "how": "Still kneeling, turn the fingers to point at your knees and sit back gently, then repeat with the backs of the hands on the floor. Hold each position at a light stretch.",
-        "benchmark": { "kind": "hold", "target": 20, "sets": 2, "from": "calym", "note": "each hand position" }
+        "benchmark": { "kind": "hold", "target": 20, "sets": 2, "from": "calym", "note": "each hand position" },
+        "pose": "wrist-flexor-stretch"
       },
       {
         "id": "wrist-prep/4",
         "name": "Fingertip raises",
         "how": "On hands and knees, lift the heels of the hands so your weight rolls onto the fingers, then lower slowly.",
-        "benchmark": { "kind": "reps", "target": 10, "sets": 2, "from": "calym" }
+        "benchmark": { "kind": "reps", "target": 10, "sets": 2, "from": "calym" },
+        "pose": "fingertip-raise"
       },
       {
         "id": "wrist-prep/5",
         "name": "Wrist roller",
         "how": "Tie a light weight to a rope threaded through a short pipe about 3 cm thick. Hold the pipe palms down and wind the weight up by turning one hand after the other, then lower it slowly; do it at the end of a workout so your skills get fresh arms.",
-        "benchmark": { "kind": "reps", "target": 1, "sets": 3, "from": "creator", "note": "1 rep = wind all the way up and down; start around 5 lb (2 kg)" }
+        "benchmark": { "kind": "reps", "target": 1, "sets": 3, "from": "creator", "note": "1 rep = wind all the way up and down; start around 5 lb (2 kg)" },
+        "pose": "wrist-roller"
       },
       {
         "id": "wrist-prep/6",
@@ -109,10 +114,10 @@
       }
     ],
     "conditioning": [
-      { "name": "Wrist roller", "dose": "3-5 sets, start around 5 lb", "muscles": ["forearms", "wrist-flexors"], "why": "Strengthens the upper forearm and wrist tendons." },
-      { "name": "Fingertip raises", "dose": "2x10", "muscles": ["wrist-flexors", "forearms"], "why": "Finger strength that handstand balance relies on." },
-      { "name": "Hand-on-hand wrist presses", "dose": "10 s each direction, 2 rounds", "muscles": ["wrist-flexors", "forearms"], "why": "Gentle isometric strength in every direction." },
-      { "name": "Plank shoulder taps", "dose": "30 taps", "muscles": ["wrist-flexors", "deep-core", "front-delts"], "why": "Shifts the load from hand to hand, like small handstand corrections." }
+      { "name": "Wrist roller", "dose": "3-5 sets, start around 5 lb", "muscles": ["forearms", "wrist-flexors"], "why": "Strengthens the upper forearm and wrist tendons.", "pose": "wrist-roller" },
+      { "name": "Fingertip raises", "dose": "2x10", "muscles": ["wrist-flexors", "forearms"], "why": "Finger strength that handstand balance relies on.", "pose": "fingertip-raise" },
+      { "name": "Hand-on-hand wrist presses", "dose": "10 s each direction, 2 rounds", "muscles": ["wrist-flexors", "forearms"], "why": "Gentle isometric strength in every direction.", "pose": "wrist-press" },
+      { "name": "Plank shoulder taps", "dose": "30 taps", "muscles": ["wrist-flexors", "deep-core", "front-delts"], "why": "Shifts the load from hand to hand, like small handstand corrections.", "pose": "plank-shoulder-taps" }
     ],
     "cues": [
       "Warm the wrists before any hand balance",
@@ -135,6 +140,7 @@
   },
 
   "shoulder-prep": {
+    "pose": "shoulder-extension-stretch",
     "summary": "Warm-up, mobility and light strength work that keeps the shoulders balanced and ready for handstands, planche and hanging skills. It opens the range overhead and behind you and strengthens the small muscles that keep the joint centred.",
     "equipment": ["none", "wall", "band"],
     "muscles": { "primary": ["rotator-cuff", "rear-delts"], "secondary": ["rhomboids", "lower-traps", "pecs", "lats", "serratus", "triceps"] },
@@ -145,46 +151,49 @@
         "name": "Arm circles",
         "how": "Stand tall and make big, slow circles with straight arms, forward and then backward.",
         "benchmark": { "kind": "reps", "target": 10, "sets": 1, "from": "calym", "note": "each direction" },
-        "pose": "stand"
+        "pose": "arm-circles"
       },
       {
         "id": "shoulder-prep/2",
         "name": "Wall chest stretch",
         "how": "Put one hand on a wall at shoulder height with the arm straight, and slowly turn your body away until the front of the shoulder and chest open up.",
         "benchmark": { "kind": "hold", "target": 30, "sets": 1, "perSide": true, "from": "calym" },
-        "pose": "stand"
+        "pose": "chest-wall-stretch"
       },
       {
         "id": "shoulder-prep/3",
         "name": "Cross-body and eagle-arm stretch",
         "how": "Pull one straight arm across your chest with the other forearm, then wrap the arms with one elbow resting in the crook of the other and lift the elbows a little. This opens the back of the shoulder and the triceps that the wall stretch misses.",
         "benchmark": { "kind": "hold", "target": 30, "sets": 1, "perSide": true, "from": "calym", "note": "each position" },
-        "pose": "stand"
+        "pose": "cross-body-stretch"
       },
       {
         "id": "shoulder-prep/4",
         "name": "Side-lying external rotation",
         "how": "Lie on your side with the top elbow tucked against the ribs and a very light weight, such as a water bottle, in that hand. Rotate the forearm up toward the ceiling and lower it slowly, staying pain-free.",
-        "benchmark": { "kind": "reps", "target": 15, "sets": 3, "perSide": true, "from": "creator", "note": "about 1 min rest between sets" }
+        "benchmark": { "kind": "reps", "target": 15, "sets": 3, "perSide": true, "from": "creator", "note": "about 1 min rest between sets" },
+        "pose": "side-lying-er"
       },
       {
         "id": "shoulder-prep/5",
         "name": "Light rear-delt raises",
         "how": "Hinge forward with a flat back and raise very light weights or a band out to the sides, leading with the elbows. As you get stronger, add rows and inclined pull-ups to balance all your pushing.",
-        "benchmark": { "kind": "reps", "target": 15, "sets": 3, "from": "creator", "note": "about 1 min rest between sets" }
+        "benchmark": { "kind": "reps", "target": 15, "sets": 3, "from": "creator", "note": "about 1 min rest between sets" },
+        "pose": "rear-delt-raise"
       },
       {
         "id": "shoulder-prep/6",
         "name": "Overhead wall reach",
         "how": "Stand with your back flat against a wall, lower back touching it. Raise straight arms overhead and try to touch the wall with your thumbs without arching away from it.",
         "benchmark": { "kind": "hold", "target": 30, "sets": 2, "from": "calym", "note": "thumbs on the wall, lower back stays on the wall" },
-        "pose": "stand"
+        "pose": "overhead-wall-reach"
       },
       {
         "id": "shoulder-prep/7",
         "name": "Shoulder extension stretch",
         "how": "Sit on the floor with the hands behind you, fingers pointing back, and slowly slide the hips forward away from the hands with the chest up. This opens the range German hangs and skin the cat need.",
-        "benchmark": { "kind": "hold", "target": 30, "sets": 2, "from": "calym" }
+        "benchmark": { "kind": "hold", "target": 30, "sets": 2, "from": "calym" },
+        "pose": "shoulder-extension-stretch"
       }
     ],
     "faults": [
@@ -253,11 +262,11 @@
       }
     ],
     "conditioning": [
-      { "name": "Band pull-apart", "dose": "3x15", "muscles": ["rear-delts", "rhomboids"], "why": "Upper-back balance for all the pushing." },
-      { "name": "Side-lying external rotation", "dose": "3-5 sets of 12-15 per side, very light", "muscles": ["rotator-cuff"], "why": "Keeps the joint centred under load." },
-      { "name": "Australian row", "dose": "3x12-15", "muscles": ["lats", "rear-delts", "rhomboids"], "why": "Pulling volume that counters push-heavy training." },
-      { "name": "Scapular push-up", "dose": "2x10", "muscles": ["serratus"], "why": "Shoulder blade control for planche and handstand." },
-      { "name": "Prone Y raise", "dose": "2x10", "muscles": ["lower-traps", "rear-delts"], "why": "Strength in the overhead position handstands use." }
+      { "name": "Band pull-apart", "dose": "3x15", "muscles": ["rear-delts", "rhomboids"], "why": "Upper-back balance for all the pushing.", "pose": "band-pull-apart" },
+      { "name": "Side-lying external rotation", "dose": "3-5 sets of 12-15 per side, very light", "muscles": ["rotator-cuff"], "why": "Keeps the joint centred under load.", "pose": "side-lying-er" },
+      { "name": "Australian row", "dose": "3x12-15", "muscles": ["lats", "rear-delts", "rhomboids"], "why": "Pulling volume that counters push-heavy training.", "pose": "australian-row" },
+      { "name": "Scapular push-up", "dose": "2x10", "muscles": ["serratus"], "why": "Shoulder blade control for planche and handstand.", "pose": "scapula-pushup" },
+      { "name": "Prone Y raise", "dose": "2x10", "muscles": ["lower-traps", "rear-delts"], "why": "Strength in the overhead position handstands use.", "pose": "prone-ytw-raise" }
     ],
     "cues": [
       "Very light weight, slow and pain-free",
@@ -278,6 +287,7 @@
   },
 
   "pike-compression": {
+    "pose": "pike-lift-forward",
     "summary": "Folding forward over straight legs and, just as important, actively pulling the legs toward the body. The press to handstand and the V-sit both need this mix of flexibility and compression strength.",
     "equipment": ["floor-mat", "wall"],
     "muscles": { "primary": ["hamstrings", "hip-flexors", "abs"], "secondary": ["lower-back", "calves", "quads"] },
@@ -288,26 +298,28 @@
         "name": "Seated toe reach",
         "how": "Sit with straight legs together and reach toward the toes until you feel a light stretch in the hamstrings and lower back. You don't need to touch the toes yet.",
         "benchmark": { "kind": "hold", "target": 20, "sets": 2, "from": "creator" },
-        "pose": "pike-fold"
+        "pose": "seated-toe-reach"
       },
       {
         "id": "pike-compression/2",
         "name": "Standing fold to the floor",
         "how": "Feet together, hinge forward and bend the knees enough to lay the chest on the thighs. Slide the hands down, then slowly straighten the legs while keeping the chest close, until the fingertips touch the floor.",
         "benchmark": { "kind": "hold", "target": 30, "sets": 2, "from": "calym", "note": "legs straight, fingertips on the floor" },
-        "pose": "pike-fold"
+        "pose": "bent-knee-fold"
       },
       {
         "id": "pike-compression/3",
         "name": "Seated pike lifts",
         "how": "Sit tall in a pike with the hands flat on the floor beside the hips. Lift both straight legs a few centimetres off the floor, hold a moment, and lower.",
-        "benchmark": { "kind": "reps", "target": 10, "sets": 3, "from": "creator" }
+        "benchmark": { "kind": "reps", "target": 10, "sets": 3, "from": "creator" },
+        "pose": "seated-pike-lift"
       },
       {
         "id": "pike-compression/4",
         "name": "Seated compression hold",
         "how": "Sit tall, reach both arms forward past the knees, and lift the straight legs off the floor using only the front of the hips and the abs. Hold without leaning back.",
-        "benchmark": { "kind": "hold", "target": 20, "sets": 2, "from": "creator" }
+        "benchmark": { "kind": "hold", "target": 20, "sets": 2, "from": "creator" },
+        "pose": "compression-hold"
       },
       {
         "id": "pike-compression/5",
@@ -320,7 +332,8 @@
         "id": "pike-compression/6",
         "name": "Hands-by-knees pike lifts",
         "how": "Sit in a pike with the hands flat on the floor next to the knees, lean forward over the legs and lift both heels off the floor. This is the compression a press to handstand uses.",
-        "benchmark": { "kind": "reps", "target": 8, "sets": 3, "from": "calym", "note": "heels clear the floor, 1 s pause" }
+        "benchmark": { "kind": "reps", "target": 8, "sets": 3, "from": "calym", "note": "heels clear the floor, 1 s pause" },
+        "pose": "pike-lift-forward"
       }
     ],
     "faults": [
@@ -401,12 +414,12 @@
       }
     ],
     "conditioning": [
-      { "name": "Seated pike lifts", "dose": "3x10", "muscles": ["hip-flexors", "abs"], "why": "Compression strength at short range." },
-      { "name": "Lying leg raises", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Hip flexor strength through the full range." },
-      { "name": "Hanging leg raises", "dose": "3x8", "muscles": ["abs", "hip-flexors", "forearms"], "why": "Compression with no floor support." },
-      { "name": "Wall calf stretch", "dose": "About 20 s per leg", "muscles": ["calves"], "why": "Removes the lower-leg limit on the fold." },
-      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "The abs that pull the trunk toward the legs." },
-      { "name": "Contract-relax (PNF) hamstring stretch", "dose": "2-3 rounds: 20-40 s stretch, 5-10 s contraction", "muscles": ["hamstrings"], "why": "Adds range faster than passive holds alone; keep it to the end of the session." }
+      { "name": "Seated pike lifts", "dose": "3x10", "muscles": ["hip-flexors", "abs"], "why": "Compression strength at short range.", "pose": "seated-pike-lift" },
+      { "name": "Lying leg raises", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Hip flexor strength through the full range.", "pose": "lying-leg-raises" },
+      { "name": "Hanging leg raises", "dose": "3x8", "muscles": ["abs", "hip-flexors", "forearms"], "why": "Compression with no floor support.", "pose": "hanging-leg-raise" },
+      { "name": "Wall calf stretch", "dose": "About 20 s per leg", "muscles": ["calves"], "why": "Removes the lower-leg limit on the fold.", "pose": "wall-calf-stretch" },
+      { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "The abs that pull the trunk toward the legs.", "pose": "hollow" },
+      { "name": "Contract-relax (PNF) hamstring stretch", "dose": "2-3 rounds: 20-40 s stretch, 5-10 s contraction", "muscles": ["hamstrings"], "why": "Adds range faster than passive holds alone; keep it to the end of the session.", "pose": "contract-relax-pike" }
     ],
     "cues": [
       "Fold from the hips, not the waist",

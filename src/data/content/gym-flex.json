@@ -1,5 +1,6 @@
 {
   "pike-stretch": {
+    "pose": "pike-chest-to-thighs",
     "summary": "Folding forward over straight legs until your chest rests on your thighs, standing or seated. It frees the hamstrings, calves and lower back for kick-ups, pikes, walkovers and the splits.",
     "aka": ["Forward fold", "Pike fold", "Toe touch"],
     "equipment": ["floor-mat", "wall"],
@@ -11,35 +12,35 @@
         "name": "Downward dog with pedalling",
         "how": "Start on hands and feet with the hips lifted into an upside-down V and a long back. Press one heel toward the floor and then the other, then hold with both heels reaching down and the legs as straight as they will go.",
         "benchmark": { "kind": "hold", "target": 30, "sets": 2, "from": "calym", "note": "back long, heels reaching down" },
-        "pose": "pike-pushup"
+        "pose": "downward-dog"
       },
       {
         "id": "pike-stretch/2",
         "name": "Bent-knee fold, then straighten",
         "how": "Stand with feet together and fold forward with your knees bent so your chest rests on your thighs. Slide your hands down your legs toward the floor, then slowly straighten the knees without letting the chest leave the thighs.",
         "benchmark": { "kind": "hold", "target": 30, "sets": 2, "from": "calym", "note": "chest stays on the thighs" },
-        "pose": "pike-fold"
+        "pose": "bent-knee-fold"
       },
       {
         "id": "pike-stretch/3",
         "name": "Seated pike fold",
         "how": "Sit tall with straight legs together and hinge forward from the hips toward your toes, keeping the back long. Touching the toes is not the goal yet; a light stretch in the hamstrings and lower back is.",
         "benchmark": { "kind": "hold", "target": 20, "sets": 2, "from": "creator", "note": "a towel around the feet if you can't reach" },
-        "pose": "pike-fold"
+        "pose": "seated-pike-fold"
       },
       {
         "id": "pike-stretch/4",
         "name": "Contract-relax pike",
         "how": "At the end of a session, fold to mild discomfort and wait until the stretch eases. Then press your heels into the floor to tense the hamstrings without moving, relax, and sink a little further. You should reach slightly deeper each round.",
         "benchmark": { "kind": "hold", "target": 20, "sets": 3, "from": "creator", "note": "20 s fold, 5-10 s light press, then sink deeper" },
-        "pose": "pike-fold"
+        "pose": "contract-relax-pike"
       },
       {
         "id": "pike-stretch/5",
         "name": "Chest-to-thighs pike",
         "how": "Seated with legs straight and together, fold until your chest rests on your thighs and your hands reach past your feet, knees straight but not jammed.",
         "benchmark": { "kind": "hold", "target": 30, "sets": 2, "from": "calym", "note": "knees straight, chest on the thighs" },
-        "pose": "pike-fold"
+        "pose": "pike-chest-to-thighs"
       }
     ],
     "faults": [
@@ -101,10 +102,10 @@
       }
     ],
     "conditioning": [
-      { "name": "Single-leg hip hinge", "dose": "3x8 per side, slow", "muscles": ["hamstrings", "glutes", "lower-back"], "why": "Builds strength in the lengthened hamstring." },
-      { "name": "Bodyweight good morning", "dose": "3x12", "muscles": ["hamstrings", "lower-back"], "why": "Teaches the hip hinge under light load." },
-      { "name": "Seated pike lifts", "dose": "3x10", "muscles": ["hip-flexors", "abs"], "why": "Pulls you into the fold actively instead of just hanging in it." },
-      { "name": "Wall calf stretch", "dose": "2x20 s per leg", "muscles": ["calves"], "why": "Takes the calf limit out of the fold." }
+      { "name": "Single-leg hip hinge", "dose": "3x8 per side, slow", "muscles": ["hamstrings", "glutes", "lower-back"], "why": "Builds strength in the lengthened hamstring.", "pose": "single-leg-deadlift" },
+      { "name": "Bodyweight good morning", "dose": "3x12", "muscles": ["hamstrings", "lower-back"], "why": "Teaches the hip hinge under light load.", "pose": "good-morning" },
+      { "name": "Seated pike lifts", "dose": "3x10", "muscles": ["hip-flexors", "abs"], "why": "Pulls you into the fold actively instead of just hanging in it.", "pose": "seated-pike-lift" },
+      { "name": "Wall calf stretch", "dose": "2x20 s per leg", "muscles": ["calves"], "why": "Takes the calf limit out of the fold.", "pose": "wall-calf-stretch" }
     ],
     "cues": [
       "Fold from the hips, not the waist",
@@ -130,6 +131,7 @@
   },
 
   "front-split": {
+    "pose": "split",
     "summary": "Sliding one leg forward and the other back until both rest straight on the floor with the hips square. It needs long hamstrings in the front leg and open hip flexors in the back leg, and feeds kicks, leaps, walkovers and aerials.",
     "aka": ["Front splits", "Lunge split"],
     "equipment": ["floor-mat", "box", "wall"],
@@ -140,34 +142,36 @@
         "id": "front-split/1",
         "name": "Kneeling quad and hip flexor stretch",
         "how": "Kneel in a low lunge on a padded surface, tuck your pelvis under and shift forward until you feel the front of the back hip open. To add the quad, reach back and hold the back foot.",
-        "benchmark": { "kind": "hold", "target": 30, "sets": 2, "perSide": true, "from": "creator", "note": "pad under the back knee" }
+        "benchmark": { "kind": "hold", "target": 30, "sets": 2, "perSide": true, "from": "creator", "note": "pad under the back knee" },
+        "pose": "kneeling-quad-stretch"
       },
       {
         "id": "front-split/2",
         "name": "Half split",
         "how": "From the lunge, shift your hips back over the back knee and straighten the front leg with the toes pointing up. Hinge forward over it with a long back.",
         "benchmark": { "kind": "hold", "target": 30, "sets": 2, "perSide": true, "from": "calym", "note": "front knee straight but soft" },
-        "pose": "pike-fold"
+        "pose": "half-split"
       },
       {
         "id": "front-split/3",
         "name": "Pigeon, then lizard",
         "how": "In pigeon, the front shin lies across in front of you and the back leg stretches long behind; it opens the back hip and works the front hip from the other side. Then move to lizard, a deep lunge with both hands inside the front foot.",
-        "benchmark": { "kind": "hold", "target": 30, "sets": 1, "perSide": true, "from": "creator", "note": "30 s in each position" }
+        "benchmark": { "kind": "hold", "target": 30, "sets": 1, "perSide": true, "from": "creator", "note": "30 s in each position" },
+        "pose": "pigeon-lizard"
       },
       {
         "id": "front-split/4",
         "name": "Split slides on blocks",
         "how": "On a smooth floor in socks, or with a towel under the front heel, put your hands on blocks or thick books. Slowly slide the front foot out to mild tension and draw it back in, keeping the hips square.",
         "benchmark": { "kind": "reps", "target": 6, "sets": 2, "perSide": true, "from": "calym", "note": "slow in and out, hands on blocks" },
-        "pose": "split"
+        "pose": "split-slides"
       },
       {
         "id": "front-split/5",
         "name": "Split attempts",
         "how": "At the end of a stretching session, once you are fully warm, lower into the split as far as you can without pain and hold. Rest about a minute between attempts, as you would between sets.",
         "benchmark": { "kind": "hold", "target": 30, "sets": 2, "perSide": true, "from": "creator", "note": "rest about 1 min between attempts" },
-        "pose": "split"
+        "pose": "split-attempt"
       },
       {
         "id": "front-split/6",
@@ -236,10 +240,10 @@
       }
     ],
     "conditioning": [
-      { "name": "Front-to-back leg swings", "dose": "2x10 per leg", "muscles": ["hip-flexors", "hamstrings", "glutes"], "why": "Moving through the full range is the safest way to gain split flexibility." },
-      { "name": "Bulgarian split squat", "dose": "3x8 per side", "muscles": ["quads", "glutes", "hip-flexors"], "why": "Strength in the stretched back-hip position." },
-      { "name": "Single-leg hip hinge", "dose": "3x8 per side", "muscles": ["hamstrings", "glutes"], "why": "Strength at the end of the front-leg range." },
-      { "name": "Seated straight-leg lift", "dose": "3x10 per leg", "muscles": ["hip-flexors", "quads"], "why": "Active control of the front leg, used in kicks and leaps." }
+      { "name": "Front-to-back leg swings", "dose": "2x10 per leg", "muscles": ["hip-flexors", "hamstrings", "glutes"], "why": "Moving through the full range is the safest way to gain split flexibility.", "pose": "leg-swing" },
+      { "name": "Bulgarian split squat", "dose": "3x8 per side", "muscles": ["quads", "glutes", "hip-flexors"], "why": "Strength in the stretched back-hip position.", "pose": "bulgarian-split-squat" },
+      { "name": "Single-leg hip hinge", "dose": "3x8 per side", "muscles": ["hamstrings", "glutes"], "why": "Strength at the end of the front-leg range.", "pose": "single-leg-deadlift" },
+      { "name": "Seated straight-leg lift", "dose": "3x10 per leg", "muscles": ["hip-flexors", "quads"], "why": "Active control of the front leg, used in kicks and leaps.", "pose": "seated-leg-lift" }
     ],
     "cues": [
       "Warm up first, then stretch",
@@ -264,6 +268,7 @@
   },
 
   "middle-split": {
+    "pose": "middle-split",
     "summary": "Opening the legs out to the sides until the inner thighs and hips reach the floor, together with the pancake, the forward fold in a wide straddle. It opens the inner thighs and hips for straddle presses, straddle jumps and side leaps.",
     "aka": ["Side split", "Straddle split", "Centre split", "Pancake"],
     "equipment": ["floor-mat", "wall"],
@@ -274,47 +279,50 @@
         "id": "middle-split/1",
         "name": "Butterfly",
         "how": "Sit with the soles of your feet together, hold your feet and lean forward a little with a long back to open the inner groin.",
-        "benchmark": { "kind": "hold", "target": 20, "sets": 2, "from": "creator" }
+        "benchmark": { "kind": "hold", "target": 20, "sets": 2, "from": "creator" },
+        "pose": "butterfly"
       },
       {
         "id": "middle-split/2",
         "name": "Frog",
         "how": "On your forearms, slide your knees wide apart with the shins parallel and the ankles in line with the knees. Rock your hips gently back toward your heels and settle.",
-        "benchmark": { "kind": "hold", "target": 30, "sets": 2, "from": "calym", "note": "padding under the knees" }
+        "benchmark": { "kind": "hold", "target": 30, "sets": 2, "from": "calym", "note": "padding under the knees" },
+        "pose": "frog"
       },
       {
         "id": "middle-split/3",
         "name": "Seated straddle reaches",
         "how": "Open your legs only as wide as feels pain free. Lean toward one foot with the arm on that side while the other arm arcs overhead, then fold toward the centre, then toward the other foot.",
         "benchmark": { "kind": "hold", "target": 30, "sets": 1, "from": "creator", "note": "30 s to each side and to the middle" },
-        "pose": "pike-fold"
+        "pose": "straddle-reach"
       },
       {
         "id": "middle-split/4",
         "name": "Wall straddle",
         "how": "Lie on your back with your seat close to a wall and your legs up it, then let them fall apart under their own weight without pushing. Finish by bending the knees into a butterfly on the wall.",
-        "benchmark": { "kind": "hold", "target": 60, "sets": 1, "from": "creator", "note": "relaxed, gravity does the work" }
+        "benchmark": { "kind": "hold", "target": 60, "sets": 1, "from": "creator", "note": "relaxed, gravity does the work" },
+        "pose": "wall-straddle"
       },
       {
         "id": "middle-split/5",
         "name": "Pancake fold",
         "how": "Sit in a wide straddle with your knees and toes pointing up or turned slightly out, never rolled in. Hinge forward from the hips with a flat back and walk your hands out in front of you.",
         "benchmark": { "kind": "hold", "target": 60, "sets": 1, "from": "creator", "note": "flat back, toes up or slightly out" },
-        "pose": "pike-fold"
+        "pose": "pancake"
       },
       {
         "id": "middle-split/6",
         "name": "Supported middle split",
         "how": "Facing forward with your hands on blocks or thick books, slide your feet apart to a comfortable depth, toes up or forward, and hold with the weight shared between hands and legs.",
         "benchmark": { "kind": "hold", "target": 30, "sets": 2, "from": "calym", "note": "after the full routine, hands on blocks" },
-        "pose": "split"
+        "pose": "supported-middle-split"
       },
       {
         "id": "middle-split/7",
         "name": "Full middle split",
         "how": "Legs straight out to the sides, knees and toes facing up or forward, hips resting at floor level with the back upright or folded forward.",
         "benchmark": { "kind": "hold", "target": 30, "sets": 1, "from": "calym", "note": "knees not rolled in" },
-        "pose": "split"
+        "pose": "middle-split"
       }
     ],
     "faults": [
@@ -378,10 +386,10 @@
       }
     ],
     "conditioning": [
-      { "name": "Straddle leg lifts", "dose": "3x8", "muscles": ["hip-flexors", "abs", "quads"], "why": "Sit in a straddle with your fingertips on the floor in front, lift one straight leg, then both; active strength in the open position." },
-      { "name": "Cossack squat", "dose": "3x8 per side", "muscles": ["adductors", "quads", "glutes"], "why": "Strength and range for the inner thigh in one move." },
-      { "name": "Deep sumo squat hold", "dose": "3x30 s", "muscles": ["adductors", "glutes", "quads"], "why": "Sit low with the joints stacked and breathe; opens the hips under load." },
-      { "name": "Short-lever Copenhagen plank", "dose": "3x15 s per side", "muscles": ["adductors", "obliques"], "why": "Strengthens the inner thigh against the stretch." }
+      { "name": "Straddle leg lifts", "dose": "3x8", "muscles": ["hip-flexors", "abs", "quads"], "why": "Sit in a straddle with your fingertips on the floor in front, lift one straight leg, then both; active strength in the open position.", "pose": "straddle-leg-lift" },
+      { "name": "Cossack squat", "dose": "3x8 per side", "muscles": ["adductors", "quads", "glutes"], "why": "Strength and range for the inner thigh in one move.", "pose": "cossack-squat" },
+      { "name": "Deep sumo squat hold", "dose": "3x30 s", "muscles": ["adductors", "glutes", "quads"], "why": "Sit low with the joints stacked and breathe; opens the hips under load.", "pose": "sumo-squat-hold" },
+      { "name": "Short-lever Copenhagen plank", "dose": "3x15 s per side", "muscles": ["adductors", "obliques"], "why": "Strengthens the inner thigh against the stretch.", "pose": "copenhagen-plank" }
     ],
     "cues": [
       "Knees and toes point up, never rolled in",

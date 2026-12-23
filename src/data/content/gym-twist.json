@@ -1,5 +1,6 @@
 {
   "spin-360": {
+    "pose": "jump-360",
     "summary": "A straight jump that turns one full circle in the air and lands facing the way you started. Every twisting flip on this branch is this spin made faster, tilted or added to a flip, so a sharp, controlled 360 is the base of all of them.",
     "aka": ["360 spin", "Jump 360"],
     "equipment": ["none", "floor-mat"],
@@ -11,35 +12,35 @@
         "name": "Half-turn jumps",
         "how": "Swing your arms up and jump a half turn, landing softly facing the other way, then jump back. Go both directions and land balanced without an extra step.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "perSide": true, "from": "calym", "note": "on grass or a mat" },
-        "pose": "tuck-jump"
+        "pose": "jump-180"
       },
       {
         "id": "spin-360/2",
         "name": "360 both ways, then pick your side",
         "how": "Jump a full turn to the left and to the right. Keep the direction that feels more natural: it becomes your twist side for every spin, twist and hack flip that follows.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "perSide": true, "from": "creator", "note": "on grass or a mat, landing facing the front" },
-        "pose": "tuck-jump"
+        "pose": "jump-360"
       },
       {
         "id": "spin-360/3",
         "name": "Arms-in 360",
         "how": "Start with the arms wide, turn the head and shoulders as your feet push off and snap the arms into your chest so the turn finishes early. Hold the whole body tight from head to feet, open the arms as you come round and stick the landing.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on your side, on grass or a mat, no hop on landing" },
-        "pose": "tuck-jump"
+        "pose": "jump-360"
       },
       {
         "id": "spin-360/4",
         "name": "Power 360 set",
         "how": "Do ten spins to your side, each a little faster and snappier than the last, with about ten seconds of rest between them. You are hunting for the moment in the jump where pulling in gives the quickest turn.",
         "benchmark": { "kind": "clean", "target": 10, "sets": 1, "from": "creator", "note": "about 10 s rest between spins, on grass or a mat" },
-        "pose": "tuck-jump"
+        "pose": "jump-360"
       },
       {
         "id": "spin-360/5",
         "name": "540",
         "how": "Add another half turn so you land facing back the way you came. If it will not come round, spin the 360 and flow straight into a half-turn step, then shrink the step until the whole turn happens in the air.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on grass or a mat, balanced landing" },
-        "pose": "tuck-jump"
+        "pose": "jump-540"
       }
     ],
     "faults": [
@@ -98,11 +99,11 @@
       }
     ],
     "conditioning": [
-      { "name": "Tuck jumps", "dose": "3x5", "muscles": ["quads", "glutes", "calves", "abs"], "why": "Explosive height to fit the turn in." },
-      { "name": "Pogo jumps", "dose": "3x15", "muscles": ["calves", "quads"], "why": "Stiff, springy ankles for a quick take-off." },
-      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A braced body spins as one unit." },
-      { "name": "Lying windshield wipers", "dose": "3x6 per side", "muscles": ["obliques", "abs", "hip-flexors"], "why": "Trunk rotation that starts and stops the twist." },
-      { "name": "One-foot balance", "dose": "2x15 s per leg", "muscles": ["calves", "glutes", "tibialis"], "why": "Ankle and knee stability for twisting landings." }
+      { "name": "Tuck jumps", "dose": "3x5", "muscles": ["quads", "glutes", "calves", "abs"], "why": "Explosive height to fit the turn in.", "pose": "tuck-jump" },
+      { "name": "Pogo jumps", "dose": "3x15", "muscles": ["calves", "quads"], "why": "Stiff, springy ankles for a quick take-off.", "pose": "pogo-jump" },
+      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A braced body spins as one unit.", "pose": "hollow" },
+      { "name": "Lying windshield wipers", "dose": "3x6 per side", "muscles": ["obliques", "abs", "hip-flexors"], "why": "Trunk rotation that starts and stops the twist.", "pose": "lying-leg-raises" },
+      { "name": "One-foot balance", "dose": "2x15 s per leg", "muscles": ["calves", "glutes", "tibialis"], "why": "Ankle and knee stability for twisting landings.", "pose": "stand" }
     ],
     "cues": [
       "Pick one side and keep it",
@@ -129,6 +130,7 @@
   },
 
   "arabian": {
+    "pose": "arabian",
     "summary": "A jump that takes off backward, turns a half twist and finishes as a front tuck, so you land facing the way you were travelling. It joins a backward take-off, a twist and a forward flip in one move and is the stepping stone to the front full.",
     "equipment": ["floor-mat", "trampoline", "crash-mat"],
     "muscles": { "primary": ["abs", "hip-flexors", "obliques", "quads"], "secondary": ["glutes", "calves", "deep-core", "front-delts"] },
@@ -146,35 +148,35 @@
         "name": "Front half on a trampoline",
         "how": "Bounce from the knees into a sideways roll that ends facing the other way, then go knees to knees with a tight tuck toward the opposite knee, then feet to feet. That last version is a front flip with a half twist, the forward-take-off cousin of the Arabian, and you can see the bed the whole time.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a safety net, feet to feet" },
-        "pose": "front-flip"
+        "pose": "arabian"
       },
       {
         "id": "arabian/3",
         "name": "Hand-down half turn",
         "how": "Set one hand down behind you as in a macaco, swing the other arm over and turn only a half twist so you roll out forward like a dive roll. Then jump into it from standing and let the hands touch more lightly each rep, keeping the elbows soft.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat, hands touching lightly" },
-        "pose": "forward-roll"
+        "pose": "arabian"
       },
       {
         "id": "arabian/4",
         "name": "Jump, turn, tuck into soft landing",
         "how": "Jump with the arms, finish the half turn first, then lift the hips and pull into a tight front tuck. Keep your height before you tuck.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "into a foam pit or onto stacked crash mats" },
-        "pose": "front-flip"
+        "pose": "arabian"
       },
       {
         "id": "arabian/5",
         "name": "Arabian onto a crash mat",
         "how": "Set up like a backflip with the arms back, jump, wrap the arms up and around into the turn and finish with the front tuck. A small scoot step beforehand gives extra momentum while you learn.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "crash mat on soft ground" },
-        "pose": "front-flip"
+        "pose": "arabian"
       },
       {
         "id": "arabian/6",
         "name": "Arabian on flat ground",
         "how": "Repeat standing Arabians on soft grass or a sprung floor until the timing of the turn settles.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "soft grass or sprung floor, after the crash-mat version is consistent" },
-        "pose": "front-flip"
+        "pose": "arabian"
       }
     ],
     "faults": [
@@ -232,10 +234,10 @@
       }
     ],
     "conditioning": [
-      { "name": "Tuck jumps", "dose": "3x5", "muscles": ["quads", "glutes", "abs", "hip-flexors"], "why": "A tight tuck right after a high jump." },
-      { "name": "V-ups", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "A quick pull of the knees to the chest." },
-      { "name": "Arm-swing jumps", "dose": "3x5", "muscles": ["quads", "glutes", "front-delts"], "why": "Height from a well-timed arm swing." },
-      { "name": "Lying windshield wipers", "dose": "3x6 per side", "muscles": ["obliques", "abs"], "why": "Starts and stops the half twist." }
+      { "name": "Tuck jumps", "dose": "3x5", "muscles": ["quads", "glutes", "abs", "hip-flexors"], "why": "A tight tuck right after a high jump.", "pose": "tuck-jump" },
+      { "name": "V-ups", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "A quick pull of the knees to the chest.", "pose": "v-sit" },
+      { "name": "Arm-swing jumps", "dose": "3x5", "muscles": ["quads", "glutes", "front-delts"], "why": "Height from a well-timed arm swing.", "pose": "arm-swing-jump" },
+      { "name": "Lying windshield wipers", "dose": "3x6 per side", "muscles": ["obliques", "abs"], "why": "Starts and stops the half twist.", "pose": "lying-leg-raises" }
     ],
     "cues": [
       "Arms back, then swing up and around",
@@ -264,6 +266,7 @@
   },
 
   "b-twist": {
+    "pose": "aerial",
     "summary": "A butterfly kick with a full twist: you dip the chest, kick the back leg high and jump off the front foot, so the body spins one full turn while lying almost flat in the air. It is the friendliest horizontal twist and teaches the tilted-spin feeling that the cork, cart full and other twisting flips rely on.",
     "aka": ["Butterfly twist"],
     "equipment": ["floor-mat", "box", "trampoline", "crash-mat"],
@@ -282,7 +285,7 @@
         "name": "Dipped 540",
         "how": "Join the dip to your arms-in spin: dip, kick the back leg a little, jump off the front foot and add the 360 to the dip's half turn, landing facing where you came from. Each rep, dip a bit lower and kick a bit harder so the spin tilts.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat ground or a mat, tilted but not yet flat" },
-        "pose": "tuck-jump"
+        "pose": "jump-540"
       },
       {
         "id": "b-twist/3",
@@ -379,11 +382,11 @@
       }
     ],
     "conditioning": [
-      { "name": "Jump lunges", "dose": "3x8 per side", "muscles": ["quads", "glutes", "calves"], "why": "Single-leg power for the take-off." },
-      { "name": "Back-leg swings", "dose": "2x10 per leg", "muscles": ["glutes", "hamstrings", "hip-flexors"], "why": "A high, loose back-leg kick." },
-      { "name": "Single-leg bounds", "dose": "3x6 per leg", "muscles": ["quads", "glutes", "calves"], "why": "Explosive push off the front foot." },
-      { "name": "Side plank with rotation", "dose": "3x8 per side", "muscles": ["obliques", "deep-core"], "why": "Trunk control while tilted." },
-      { "name": "Power 360 set", "dose": "10 spins, about 10 s rest", "muscles": ["obliques", "quads"], "why": "Keeps the spin quick." }
+      { "name": "Jump lunges", "dose": "3x8 per side", "muscles": ["quads", "glutes", "calves"], "why": "Single-leg power for the take-off.", "pose": "split-squat" },
+      { "name": "Back-leg swings", "dose": "2x10 per leg", "muscles": ["glutes", "hamstrings", "hip-flexors"], "why": "A high, loose back-leg kick.", "pose": "kick" },
+      { "name": "Single-leg bounds", "dose": "3x6 per leg", "muscles": ["quads", "glutes", "calves"], "why": "Explosive push off the front foot.", "pose": "single-leg-bound" },
+      { "name": "Side plank with rotation", "dose": "3x8 per side", "muscles": ["obliques", "deep-core"], "why": "Trunk control while tilted.", "pose": "side-plank" },
+      { "name": "Power 360 set", "dose": "10 spins, about 10 s rest", "muscles": ["obliques", "quads"], "why": "Keeps the spin quick.", "pose": "jump-360" }
     ],
     "cues": [
       "Front foot points where you travel",
@@ -413,6 +416,7 @@
   },
 
   "a-twist": {
+    "pose": "aerial",
     "summary": "An aerial with a full twist: from a dip over the front leg you kick the back leg high and spin one full turn while the body passes close to upside down. It joins the aerial's leg drive to the 360's spin, and a rough, bent-legged version still counts.",
     "aka": ["Front twist flip", "Aerial twist"],
     "equipment": ["floor-mat", "trampoline", "crash-mat", "partner"],
@@ -424,7 +428,7 @@
         "name": "Front-foot dip half turn",
         "how": "Twist toward your aerial side and put that foot forward. Walk the back leg over and dip the chest straight toward the front leg for a half turn, then step or pivot into it for more momentum, using the arms to speed it up.",
         "benchmark": { "kind": "clean", "target": 8, "sets": 1, "from": "calym", "note": "flat ground or a mat" },
-        "pose": "aerial"
+        "pose": "jump-180"
       },
       {
         "id": "a-twist/2",
@@ -438,7 +442,7 @@
         "name": "Spins off the front foot",
         "how": "Leave the dip out and spin 180, then 360, then 540 off the front foot. Then put the dip back into each turn.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat ground or a mat, 540 with the dip" },
-        "pose": "tuck-jump"
+        "pose": "jump-360"
       },
       {
         "id": "a-twist/4",
@@ -518,11 +522,11 @@
       }
     ],
     "conditioning": [
-      { "name": "Jump lunges", "dose": "3x8 per side", "muscles": ["quads", "glutes", "calves"], "why": "Single-leg power for the take-off." },
-      { "name": "Front-to-back leg swings", "dose": "2x10 per leg", "muscles": ["hip-flexors", "hamstrings", "glutes"], "why": "A high, free back-leg kick." },
-      { "name": "Single-leg bounds", "dose": "3x6 per leg", "muscles": ["quads", "glutes", "calves"], "why": "Explosive push off the front foot." },
-      { "name": "Side plank with top-leg lift", "dose": "3x10 per side", "muscles": ["obliques", "glutes", "adductors"], "why": "Trunk and hip control while tilted." },
-      { "name": "Power 360 set", "dose": "10 spins, about 10 s rest", "muscles": ["obliques", "quads"], "why": "A quick, well-timed spin." }
+      { "name": "Jump lunges", "dose": "3x8 per side", "muscles": ["quads", "glutes", "calves"], "why": "Single-leg power for the take-off.", "pose": "split-squat" },
+      { "name": "Front-to-back leg swings", "dose": "2x10 per leg", "muscles": ["hip-flexors", "hamstrings", "glutes"], "why": "A high, free back-leg kick.", "pose": "kick" },
+      { "name": "Single-leg bounds", "dose": "3x6 per leg", "muscles": ["quads", "glutes", "calves"], "why": "Explosive push off the front foot.", "pose": "single-leg-bound" },
+      { "name": "Side plank with top-leg lift", "dose": "3x10 per side", "muscles": ["obliques", "glutes", "adductors"], "why": "Trunk and hip control while tilted.", "pose": "side-plank" },
+      { "name": "Power 360 set", "dose": "10 spins, about 10 s rest", "muscles": ["obliques", "quads"], "why": "A quick, well-timed spin.", "pose": "jump-360" }
     ],
     "cues": [
       "Twist-side foot in front",
@@ -544,6 +548,7 @@
   },
 
   "back-full": {
+    "pose": "back-full",
     "summary": "A backflip with one full twist: you take off like your backflip, start the turn with the arms and head, wrap in tight to finish it and open to land facing where you started. It is the classic twisting flip, learned here with a setup such as a pivot or step, and it leads to the standing full.",
     "aka": ["Full", "Backflip 360"],
     "equipment": ["floor-mat", "trampoline", "crash-mat", "partner"],
@@ -555,7 +560,7 @@
         "name": "Pivot 540 with a quarter set",
         "how": "Pick the shoulder you twist toward. From your tight 360, pivot a half turn first and carry it into a 540, then turn the upper body a quarter before you leave the ground and snap the arms in.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat ground or a mat" },
-        "pose": "tuck-jump"
+        "pose": "jump-540"
       },
       {
         "id": "back-full/2",
@@ -569,28 +574,28 @@
         "name": "Double-hand back full",
         "how": "Jump over the twisting shoulder; the lead hand pushes you round while the other hand takes your weight as you turn out, elbows soft and ready. Landing a quarter short is fine at first; turn a little more each rep and stay low.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat, hands guiding and catching" },
-        "pose": "backflip"
+        "pose": "back-full"
       },
       {
         "id": "back-full/4",
         "name": "Back full on a trampoline",
         "how": "Spin a 360 that bounces onto your back, then turn half and roll, then finish the turn after the back bounce, then finish it in the air landing on the knees. With enough height and a tight tuck, land on your feet.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a safety net, feet landings" },
-        "pose": "backflip"
+        "pose": "back-full"
       },
       {
         "id": "back-full/5",
         "name": "No hands onto a crash mat",
         "how": "Fade the hands out of the ground version, aiming the throw upward over the shoulder instead of down at the floor. As the throw gets higher, land on a crash mat or work with a trained spotter beside you.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "crash mat, or a trained spotter on a mat" },
-        "pose": "backflip"
+        "pose": "back-full"
       },
       {
         "id": "back-full/6",
         "name": "Back full on flat ground",
         "how": "Use your setup (a pivot, a step-in, or a round-off if you have one), jump up first, then wrap the arms into the chest, open when you see the floor and land facing front.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "grass or sprung floor, after the crash-mat version is consistent" },
-        "pose": "backflip"
+        "pose": "back-full"
       }
     ],
     "faults": [
@@ -651,10 +656,10 @@
       }
     ],
     "conditioning": [
-      { "name": "Power 360 set", "dose": "10 spins, about 10 s rest", "muscles": ["obliques", "quads"], "why": "Spin speed and timing." },
-      { "name": "Tuck jumps", "dose": "3x5", "muscles": ["quads", "glutes", "abs"], "why": "Height and a fast pull-in." },
-      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A tight body spins as one piece." },
-      { "name": "Lying windshield wipers", "dose": "3x6 per side", "muscles": ["obliques", "abs", "hip-flexors"], "why": "Trunk rotation that drives the twist." }
+      { "name": "Power 360 set", "dose": "10 spins, about 10 s rest", "muscles": ["obliques", "quads"], "why": "Spin speed and timing.", "pose": "jump-360" },
+      { "name": "Tuck jumps", "dose": "3x5", "muscles": ["quads", "glutes", "abs"], "why": "Height and a fast pull-in.", "pose": "tuck-jump" },
+      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A tight body spins as one piece.", "pose": "hollow" },
+      { "name": "Lying windshield wipers", "dose": "3x6 per side", "muscles": ["obliques", "abs", "hip-flexors"], "why": "Trunk rotation that drives the twist.", "pose": "lying-leg-raises" }
     ],
     "cues": [
       "Pick your shoulder and your lead arm",
@@ -682,6 +687,7 @@
   },
 
   "cart-full": {
+    "pose": "aerial",
     "summary": "A cartwheel that flows straight into a two-foot jump in which the hips flip up sideways while the body twists a full turn. It turns the cartwheel's speed into a twisting flip and is a common first full for trickers; early versions that land a little sideways are fine to start with.",
     "aka": ["Cartwheel full"],
     "equipment": ["floor-mat", "box", "crash-mat"],
@@ -714,21 +720,21 @@
         "name": "Over a padded barrier",
         "how": "Use a sturdy, padded, waist-high barrier about 60 cm wide and 1.2 m long with a mat beyond. Side-on, wrap the outside shoulder in, set the elbow on the pad and jump off both feet onto your back and twist off; then cartwheel in, pause and jump, then drop the pause and use the barrier less until it is gone.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "padded waist-high barrier with a mat beyond" },
-        "pose": "side-flip"
+        "pose": "aerial"
       },
       {
         "id": "cart-full/5",
         "name": "Cart full onto a crash mat",
         "how": "With no barrier, cartwheel in at an angle, jump straight up off both feet, reach one arm up and across, lift the hips and wrap the full turn tucked. Spot the landing, then drop the legs; knee landings are fine for the first tries.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "crash mat or mattress, feet landings" },
-        "pose": "side-flip"
+        "pose": "aerial"
       },
       {
         "id": "cart-full/6",
         "name": "Cart full on flat ground",
         "how": "Take it to grass or a sprung floor once the crash-mat version lands on the feet every time. Tuck the upper body tighter at take-off and the full gets more upside down with practice.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "grass or sprung floor, after the crash-mat version is consistent" },
-        "pose": "side-flip"
+        "pose": "aerial"
       }
     ],
     "faults": [
@@ -795,11 +801,11 @@
       }
     ],
     "conditioning": [
-      { "name": "Tuck jumps", "dose": "3x5", "muscles": ["quads", "glutes", "abs", "hip-flexors"], "why": "Two-foot pop and a fast tuck." },
-      { "name": "Power 360 set", "dose": "10 spins, about 10 s rest", "muscles": ["obliques", "quads"], "why": "A quick, snappy twist." },
-      { "name": "Handstand snap-downs", "dose": "3x5", "muscles": ["front-delts", "triceps", "abs"], "why": "The shoulder push out of the cartwheel." },
-      { "name": "V-ups", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Pulling the hips up and in." },
-      { "name": "Side plank", "dose": "3x20 s per side", "muscles": ["obliques", "deep-core"], "why": "Sideways trunk control." }
+      { "name": "Tuck jumps", "dose": "3x5", "muscles": ["quads", "glutes", "abs", "hip-flexors"], "why": "Two-foot pop and a fast tuck.", "pose": "tuck-jump" },
+      { "name": "Power 360 set", "dose": "10 spins, about 10 s rest", "muscles": ["obliques", "quads"], "why": "A quick, snappy twist.", "pose": "jump-360" },
+      { "name": "Handstand snap-downs", "dose": "3x5", "muscles": ["front-delts", "triceps", "abs"], "why": "The shoulder push out of the cartwheel.", "pose": "handstand" },
+      { "name": "V-ups", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Pulling the hips up and in.", "pose": "v-sit" },
+      { "name": "Side plank", "dose": "3x20 s per side", "muscles": ["obliques", "deep-core"], "why": "Sideways trunk control.", "pose": "side-plank" }
     ],
     "cues": [
       "First hand on your twist side",
@@ -826,6 +832,7 @@
   },
 
   "corkscrew": {
+    "pose": "back-full",
     "summary": "A cheat gainer taken flat with a full twist: from a J-step you kick over the opposite shoulder, lay out horizontally and spin one full turn, landing on the take-off foot. It is the classic tricking twist and needs both a solid cheat gainer and a sharp 360.",
     "aka": ["Cork"],
     "equipment": ["floor-mat", "box", "trampoline", "crash-mat"],
@@ -837,42 +844,42 @@
         "name": "J-step power 360s",
         "how": "Step out with the kick leg and arms forward, plant the jump foot at about 45 degrees with the arms back, then swing arms and kick leg up together and spin a plain 360, pulling everything in. Make each spin a little faster than the last.",
         "benchmark": { "kind": "clean", "target": 10, "sets": 1, "from": "creator", "note": "flat ground, about 10 s rest between spins" },
-        "pose": "tuck-jump"
+        "pose": "jump-360"
       },
       {
         "id": "corkscrew/2",
         "name": "Half cork",
         "how": "From the J-step, kick toward the opposite shoulder and lean back off the jump leg a little more each rep. Tuck slightly, turn part of the way, then open and spot the floor without going fully over.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat or soft grass" },
-        "pose": "backflip"
+        "pose": "back-full"
       },
       {
         "id": "corkscrew/3",
         "name": "Cork over a padded barrier",
         "how": "Set a sturdy, padded barrier at hip height with a mat beyond it. J-step toward its corner, look at it early and turn the upper body in, roll across the top and off the far corner; then kick harder, touch less and roll quicker until you barely feel it.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "padded hip-high barrier with a mat beyond" },
-        "pose": "backflip"
+        "pose": "back-full"
       },
       {
         "id": "corkscrew/4",
         "name": "Cork on a trampoline",
         "how": "Spin a fast 360, then take the arms to the twisting shoulder, pivot and toss yourself over, starting from the knees if a two-foot jump is too much. Finish the extra half turn off the bounce and land on your side, then your knees, then your feet from a two-foot J-step hop.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a safety net, feet landings" },
-        "pose": "backflip"
+        "pose": "back-full"
       },
       {
         "id": "corkscrew/5",
         "name": "Cork onto a crash mat or up a soft slope",
         "how": "Take the J-step cork to the ground, landing on a crash mat or up a soft uphill slope so the floor arrives sooner. Chest back and up, jump foot lands first.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "crash mat or soft uphill slope" },
-        "pose": "backflip"
+        "pose": "back-full"
       },
       {
         "id": "corkscrew/6",
         "name": "Cork on flat ground",
         "how": "Move to grass or a sprung floor only when the crash-mat version is consistent. Do your power 360s first, rest a minute or two, then cork with the same pull-in timing.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "dry grass or sprung floor, after the crash-mat version is consistent" },
-        "pose": "backflip"
+        "pose": "back-full"
       }
     ],
     "faults": [
@@ -940,11 +947,11 @@
       }
     ],
     "conditioning": [
-      { "name": "J-step kicks", "dose": "3x8", "muscles": ["hip-flexors", "quads", "glutes"], "why": "Kick and arms rising together for lift." },
-      { "name": "Power 360 set", "dose": "10 spins, about 10 s rest", "muscles": ["obliques", "quads"], "why": "Spin speed and timing." },
-      { "name": "Across-body leg swings", "dose": "2x10 per leg", "muscles": ["hip-flexors", "adductors", "glutes"], "why": "Room to kick toward the opposite shoulder." },
-      { "name": "Lying leg raises", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Pulls the legs into the tuck." },
-      { "name": "Side plank", "dose": "3x20 s per side", "muscles": ["obliques", "deep-core"], "why": "Trunk control while laid out." }
+      { "name": "J-step kicks", "dose": "3x8", "muscles": ["hip-flexors", "quads", "glutes"], "why": "Kick and arms rising together for lift.", "pose": "kick" },
+      { "name": "Power 360 set", "dose": "10 spins, about 10 s rest", "muscles": ["obliques", "quads"], "why": "Spin speed and timing.", "pose": "jump-360" },
+      { "name": "Across-body leg swings", "dose": "2x10 per leg", "muscles": ["hip-flexors", "adductors", "glutes"], "why": "Room to kick toward the opposite shoulder.", "pose": "kick" },
+      { "name": "Lying leg raises", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Pulls the legs into the tuck.", "pose": "lying-leg-raises" },
+      { "name": "Side plank", "dose": "3x20 s per side", "muscles": ["obliques", "deep-core"], "why": "Trunk control while laid out.", "pose": "side-plank" }
     ],
     "cues": [
       "Kick over the opposite shoulder",
@@ -978,6 +985,7 @@
   },
 
   "front-full": {
+    "pose": "front-full",
     "summary": "A front flip with one full twist, landing facing forward. It stretches the Arabian's half turn into a full one and is learned almost entirely on a trampoline before it moves to a pit, a crash mat and the floor.",
     "aka": ["Front 360"],
     "equipment": ["trampoline", "crash-mat", "floor-mat"],
@@ -989,7 +997,7 @@
         "name": "Set-arm 360s and shoulder rolls",
         "how": "Spin 360s toward your side with one arm raised on the side away from the turn and the other held a little low. Then do front rolls that drive one shoulder across toward the opposite leg, from a squat and then from standing.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat ground and a mat" },
-        "pose": "forward-roll"
+        "pose": "jump-360"
       },
       {
         "id": "front-full/2",
@@ -1003,28 +1011,28 @@
         "name": "Knees to knees with a three-quarter turn",
         "how": "From the knees, do the same motion without touching your back, turning about three-quarters so the knees land comfortably. Look toward the spin and tuck the arms tighter if the turn stalls.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline, knee landings" },
-        "pose": "front-flip"
+        "pose": "front-full"
       },
       {
         "id": "front-full/4",
         "name": "Front full on the trampoline",
         "how": "Go from the knees to the feet, then feet to feet with the full turn. Pick a point ahead and about 45 degrees below eye level and open as it comes into view, so you neither under- nor over-rotate.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a safety net, feet to feet" },
-        "pose": "front-flip"
+        "pose": "front-full"
       },
       {
         "id": "front-full/5",
         "name": "Front full into a pit or onto a crash mat",
         "how": "Use your front flip take-off, standing or from a short run with a good block, and twist into a foam pit or onto stacked crash mats. Start the twist as you leave the ground, shoulder toward the opposite leg.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "foam pit or stacked crash mats" },
-        "pose": "front-flip"
+        "pose": "front-full"
       },
       {
         "id": "front-full/6",
         "name": "Front full on flat ground",
         "how": "Move to grass or a sprung floor once the crash-mat version lands on the feet every time, using the same take-off.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "grass or sprung floor, after the crash-mat version is consistent" },
-        "pose": "front-flip"
+        "pose": "front-full"
       }
     ],
     "faults": [
@@ -1082,10 +1090,10 @@
       }
     ],
     "conditioning": [
-      { "name": "Tuck jumps", "dose": "3x5", "muscles": ["quads", "glutes", "abs", "hip-flexors"], "why": "Height and a fast tuck." },
-      { "name": "V-ups", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Quick pull into the flip." },
-      { "name": "Power 360 set", "dose": "10 spins, about 10 s rest", "muscles": ["obliques", "quads"], "why": "Twist speed." },
-      { "name": "Hollow rocks", "dose": "3x15", "muscles": ["abs", "deep-core"], "why": "A tight, round shape in the air." }
+      { "name": "Tuck jumps", "dose": "3x5", "muscles": ["quads", "glutes", "abs", "hip-flexors"], "why": "Height and a fast tuck.", "pose": "tuck-jump" },
+      { "name": "V-ups", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Quick pull into the flip.", "pose": "v-sit" },
+      { "name": "Power 360 set", "dose": "10 spins, about 10 s rest", "muscles": ["obliques", "quads"], "why": "Twist speed.", "pose": "jump-360" },
+      { "name": "Hollow rocks", "dose": "3x15", "muscles": ["abs", "deep-core"], "why": "A tight, round shape in the air.", "pose": "hollow-rocks" }
     ],
     "cues": [
       "Shoulder across toward the opposite leg",
@@ -1108,6 +1116,7 @@
   },
 
   "h-twist": {
+    "pose": "aerial",
     "summary": "A horizontal twist from a plain stance: you lean over the front leg and jump off it while the back leg kicks up at the same instant, so a standing 540 tips over and turns flat in the air. Its creator presents it as a gentler cousin of the B-twist because it needs no dip and no upside-down phase; on this map it follows the B-twist, so you arrive with the flat-spin feel and use it to twist flatter and higher straight from the stance.",
     "aka": ["Horizontal twist"],
     "equipment": ["floor-mat", "trampoline", "crash-mat"],
@@ -1119,14 +1128,14 @@
         "name": "Standing 540",
         "how": "Jump and turn one and a half times, pulling the arms in to the centre to turn faster, and land facing the way you came.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat ground or a mat" },
-        "pose": "tuck-jump"
+        "pose": "jump-540"
       },
       {
         "id": "h-twist/2",
         "name": "Twist stance",
         "how": "To twist left, put the left foot in front pointing into the twist and the back foot at about a right angle or turned slightly in. Spin your 540 from this stance; a half-turn pivot on the back foot and back in adds momentum but is optional.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat ground or a mat" },
-        "pose": "tuck-jump"
+        "pose": "jump-180"
       },
       {
         "id": "h-twist/3",
@@ -1202,10 +1211,10 @@
       }
     ],
     "conditioning": [
-      { "name": "Single-leg bounds", "dose": "3x6 per leg", "muscles": ["quads", "glutes", "calves"], "why": "Explosive push off the front foot." },
-      { "name": "Back-leg swings", "dose": "2x10 per leg", "muscles": ["glutes", "hamstrings", "hip-flexors"], "why": "A high back-leg kick." },
-      { "name": "Power 360 set", "dose": "10 spins, about 10 s rest", "muscles": ["obliques", "quads"], "why": "A quick spin." },
-      { "name": "Side plank with rotation", "dose": "3x8 per side", "muscles": ["obliques", "deep-core"], "why": "Trunk control while tilted." }
+      { "name": "Single-leg bounds", "dose": "3x6 per leg", "muscles": ["quads", "glutes", "calves"], "why": "Explosive push off the front foot.", "pose": "single-leg-bound" },
+      { "name": "Back-leg swings", "dose": "2x10 per leg", "muscles": ["glutes", "hamstrings", "hip-flexors"], "why": "A high back-leg kick.", "pose": "kick" },
+      { "name": "Power 360 set", "dose": "10 spins, about 10 s rest", "muscles": ["obliques", "quads"], "why": "A quick spin.", "pose": "jump-360" },
+      { "name": "Side plank with rotation", "dose": "3x8 per side", "muscles": ["obliques", "deep-core"], "why": "Trunk control while tilted.", "pose": "side-plank" }
     ],
     "cues": [
       "Front foot points into the twist",
@@ -1227,6 +1236,7 @@
   },
 
   "standing-full": {
+    "pose": "back-full",
     "summary": "A full-twisting backflip from a still, two-footed stand, with no step, pivot or round-off to lend momentum. All the height and twist come from your arm swing and jump, which makes it the last and hardest twist on this branch.",
     "aka": ["Standing back full"],
     "equipment": ["trampoline", "crash-mat", "floor-mat", "partner"],
@@ -1238,7 +1248,7 @@
         "name": "Big-swing backward 360s",
         "how": "Bend the knees slightly, swing the arms out and up, then pull them in tight and spin a 360 that travels a little backward.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat ground or a mat" },
-        "pose": "tuck-jump"
+        "pose": "jump-360"
       },
       {
         "id": "standing-full/2",
@@ -1252,28 +1262,28 @@
         "name": "Standing full on a trampoline",
         "how": "From one small bounce, set up like your standing backflip: throw the body up first, then wrap the arms in and twist, then open and land.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a safety net" },
-        "pose": "backflip"
+        "pose": "back-full"
       },
       {
         "id": "standing-full/4",
         "name": "Standing full off a low raised mat",
         "how": "Stand on a firm, stable mat no higher than your knees and do the standing full down onto a crash mat. The drop buys time for the twist to finish.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "from a firm raised mat onto a crash mat" },
-        "pose": "backflip"
+        "pose": "back-full"
       },
       {
         "id": "standing-full/5",
         "name": "Standing full onto a crash mat",
         "how": "Take off from the floor, level with the landing, onto a crash mat, with a trained spotter beside you for the first tries if you have one.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "level crash mat, trained spotter if available" },
-        "pose": "backflip"
+        "pose": "back-full"
       },
       {
         "id": "standing-full/6",
         "name": "Standing full on flat ground",
         "how": "Move to grass or a sprung floor only when the crash-mat version lands on the feet every time. Feet together, up first, twist, spot, land facing front.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "grass or sprung floor, after the crash-mat version is consistent" },
-        "pose": "backflip"
+        "pose": "back-full"
       }
     ],
     "faults": [
@@ -1332,11 +1342,11 @@
       }
     ],
     "conditioning": [
-      { "name": "Squat jumps", "dose": "3x5", "muscles": ["quads", "glutes", "calves"], "why": "Two-foot power from a still stand." },
-      { "name": "Arm-swing jumps", "dose": "3x5", "muscles": ["quads", "glutes", "front-delts"], "why": "Linking the arm swing to the jump." },
-      { "name": "Power 360 set", "dose": "10 spins, about 10 s rest", "muscles": ["obliques", "quads"], "why": "A fast pull-in." },
-      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A tight body spins as one piece." },
-      { "name": "Tuck jumps", "dose": "3x5", "muscles": ["quads", "abs", "hip-flexors"], "why": "Height with a quick knee pull." }
+      { "name": "Squat jumps", "dose": "3x5", "muscles": ["quads", "glutes", "calves"], "why": "Two-foot power from a still stand.", "pose": "jump-squat" },
+      { "name": "Arm-swing jumps", "dose": "3x5", "muscles": ["quads", "glutes", "front-delts"], "why": "Linking the arm swing to the jump.", "pose": "arm-swing-jump" },
+      { "name": "Power 360 set", "dose": "10 spins, about 10 s rest", "muscles": ["obliques", "quads"], "why": "A fast pull-in.", "pose": "jump-360" },
+      { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A tight body spins as one piece.", "pose": "hollow" },
+      { "name": "Tuck jumps", "dose": "3x5", "muscles": ["quads", "abs", "hip-flexors"], "why": "Height with a quick knee pull.", "pose": "tuck-jump" }
     ],
     "cues": [
       "Arms swing big, then pull in tight",

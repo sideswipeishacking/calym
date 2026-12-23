@@ -2,6 +2,9 @@ import { NavLink, Outlet, useLocation, Link } from 'react-router-dom';
 import { useEffect, type ReactNode } from 'react';
 import './Shell.css';
 
+/** the training section covers the workout builder, the warm-up and the stretching guide */
+const TRAIN = ['/train', '/warmup', '/stretch'];
+
 const NAV: { to: string; label: string; short: string; icon: ReactNode }[] = [
   {
     to: '/cali',
@@ -26,9 +29,9 @@ const NAV: { to: string; label: string; short: string; icon: ReactNode }[] = [
     ),
   },
   {
-    to: '/warmup',
-    label: 'Warm-up',
-    short: 'Warm-up',
+    to: '/train',
+    label: 'Train',
+    short: 'Train',
     icon: (
       <svg viewBox="0 0 24 24" aria-hidden="true">
         <circle cx="12" cy="13" r="7.5" />
@@ -97,7 +100,7 @@ export function Shell() {
         </Link>
         <nav className="topnav" aria-label="Main">
           {NAV.map((n) => (
-            <NavLink key={n.to} to={n.to} className="topnav__link">
+            <NavLink key={n.to} to={n.to} className={({ isActive }) => `topnav__link${isActive || (n.to === '/train' && TRAIN.includes(pathname)) ? ' active' : ''}`}>
               {n.label}
             </NavLink>
           ))}
@@ -124,7 +127,12 @@ export function Shell() {
 
       <nav className="tabbar" aria-label="Main">
         {NAV.map((n) => (
-          <NavLink key={n.to} to={n.to} className="tabbar__link" data-p={n.to === '/gym' ? 'gym' : n.to === '/cali' ? 'cali' : undefined}>
+          <NavLink
+            key={n.to}
+            to={n.to}
+            className={({ isActive }) => `tabbar__link${isActive || (n.to === '/train' && TRAIN.includes(pathname)) ? ' active' : ''}`}
+            data-p={n.to === '/gym' ? 'gym' : n.to === '/cali' ? 'cali' : undefined}
+          >
             {n.icon}
             <span>{n.short}</span>
           </NavLink>

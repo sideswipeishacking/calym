@@ -44,7 +44,7 @@ export const WARMUP: WarmupMove[] = [
     switchAt: 15,
     how: 'Tuck the chin, roll the ear toward the shoulder and around, slowly. Never force the back of the neck. Switch direction halfway.',
     why: 'Headstands, rolls and flips all load the neck; it should never be the cold part.',
-    pose: 'stand',
+    pose: 'neck-rolls',
     muscles: ['neck', 'upper-traps'],
   },
   {
@@ -54,7 +54,7 @@ export const WARMUP: WarmupMove[] = [
     switchAt: 15,
     how: 'Interlace or hold your hands out and circle the wrists, first with fingers spread, then with closed fists. Both directions.',
     why: 'Every handstand, planche and handspring puts your full weight through the wrists.',
-    pose: 'stand',
+    pose: 'wrist-circles',
     muscles: ['wrist-flexors', 'forearms'],
   },
   {
@@ -64,7 +64,7 @@ export const WARMUP: WarmupMove[] = [
     switchAt: 15,
     how: 'Hands flat under the shoulders, fingers forward: rock your shoulders past your wrists and back. Halfway, turn the fingers to face your knees and rock gently.',
     why: 'Loads the wrist in the bent position it meets in handstands and lean work, gradually.',
-    pose: 'quadruped',
+    pose: 'wrist-rocks',
     muscles: ['wrist-flexors', 'forearms', 'front-delts'],
   },
   {
@@ -73,7 +73,7 @@ export const WARMUP: WarmupMove[] = [
     secs: 30,
     how: 'Back against a wall (or lying down), elbows bent, slide the arms up overhead while keeping them in contact, then back down. Slow.',
     why: 'Opens the overhead position you need for a straight handstand and for reaching back in flips.',
-    pose: 'arm-circles',
+    pose: 'wall-slides',
     muscles: ['lower-traps', 'serratus', 'lats'],
   },
   {
@@ -100,7 +100,7 @@ export const WARMUP: WarmupMove[] = [
     secs: 30,
     how: 'Sink into a deep squat with heels down, pause, stand up and rise onto your toes. Smooth and controlled.',
     why: 'Prepares knees, ankles and Achilles for jumping and landing.',
-    pose: 'squat',
+    pose: 'squat-calf-raise',
     muscles: ['quads', 'glutes', 'calves', 'adductors'],
   },
   {
@@ -110,7 +110,7 @@ export const WARMUP: WarmupMove[] = [
     switchAt: 15,
     how: 'In a plank, keep the arms straight and let the chest sink between the shoulders, then push the floor away; 15 seconds. Roll onto your back and hold a hollow body for the rest.',
     why: 'Switches on the shoulder blades and the core so the first real set feels solid, and teaches the tight body you need before any flip.',
-    pose: 'plank',
+    pose: 'scap-hollow',
     muscles: ['serratus', 'abs', 'deep-core', 'front-delts'],
   },
 ];
