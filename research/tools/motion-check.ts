@@ -3,17 +3,31 @@
  *   node research/tools/motion-check.ts              every motion
  *   node research/tools/motion-check.ts pushup dip   only these ids (or a prefix ending in *)
  *   node research/tools/motion-check.ts --json ...   machine-readable
+ *   node research/tools/motion-check.ts --file=steps-flip   every motion of one library file, loading only that file
+ *   node research/tools/motion-check.ts --part=2/6   the second sixth of the library (run the parts side by side)
  * Flags: sinking into the floor or a prop (mats give a little), pinned parts that cannot reach their pins,
  * snaps, loop seams, hands turned a way the forearm cannot follow (twist left at the wrist).
  * Exit code 1 if any motion fails.
  */
-import { MOTIONS } from '../../src/anim/motions/index.ts';
+import type { Motion } from '../../src/anim/types.ts';
 import { Performer } from '../../src/anim/performer.ts';
 
 const args = process.argv.slice(2);
 const json = args.includes('--json');
+const opt = (name: string) => args.find((a) => a.startsWith(`--${name}=`))?.split('=')[1];
+const file = opt('file');
+// one file at a time stays usable while another one is being edited
+const MOTIONS: Record<string, Motion> = file
+  ? Object.fromEntries(
+      Object.values((await import(`../../src/anim/motions/${file}.ts`)) as Record<string, unknown>)
+        .filter((v): v is Motion[] => Array.isArray(v) && Array.isArray(v[0]?.keys))
+        .flat()
+        .map((m) => [m.id, m]),
+    )
+  : (await import('../../src/anim/motions/index.ts')).MOTIONS;
+const [part, parts] = (opt('part') ?? '1/1').split('/').map(Number);
 const wanted = args.filter((a) => !a.startsWith('--'));
-const ids = Object.keys(MOTIONS).filter((id) => !wanted.length || wanted.some((w) => (w.endsWith('*') ? id.startsWith(w.slice(0, -1)) : id === w)));
+const ids = Object.keys(MOTIONS).filter((id) => !wanted.length || wanted.some((w) => (w.endsWith('*') ? id.startsWith(w.slice(0, -1)) : id === w))).filter((_, i) => i % parts === part - 1);
 if (!ids.length) {
   console.log(`no motion matches ${wanted.join(' ')}`);
   process.exit(1);

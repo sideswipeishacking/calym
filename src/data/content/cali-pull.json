@@ -111,7 +111,7 @@
       { "name": "Fingertip push-up", "dose": "3 x 5, on your knees if needed", "muscles": ["forearms", "wrist-flexors", "pecs"], "why": "Builds finger strength and hand control.", "pose": "fingertip-pushup" },
       { "name": "Rice bucket drills", "dose": "2-3 min of digging, opening and squeezing", "muscles": ["forearms", "wrist-flexors"], "why": "Works the small hand stabilisers that a bar alone does not reach.", "pose": "rice-bucket" },
       { "name": "Hollow body hold", "dose": "3 x 30 s", "muscles": ["abs", "deep-core"], "why": "Teaches the tight core that keeps the active hang still.", "pose": "hollow" },
-      { "name": "Mixed-grip hangs", "dose": "2 x 20 s each overhand, underhand and neutral", "muscles": ["forearms", "lats"], "why": "Changing the grip trains the hand from several angles and spreads the load.", "pose": "mixed-grip-hang" }
+      { "name": "Mixed-grip hangs", "dose": "2 x 20 s each overhand, underhand and neutral", "muscles": ["forearms", "lats"], "why": "Changing the grip trains the hand from several angles and spreads the load.", "pose": "grip-change-hang" }
     ],
     "cues": [
       "Wrap the whole hand and the thumb around the bar",
@@ -245,7 +245,7 @@
     "conditioning": [
       { "name": "Prone Y-T-W raises", "dose": "2 x 8 of each letter, holding water bottles once easy", "muscles": ["lower-traps", "rhomboids", "rear-delts", "rotator-cuff"], "why": "Strengthens the small upper-back muscles that set the shoulder blades.", "pose": "prone-ytw-raise" },
       { "name": "Superman hold", "dose": "3 x 20 s", "muscles": ["lower-back", "glutes"], "why": "Builds the back of the body that keeps your line straight under the bar.", "pose": "arch-hold" },
-      { "name": "Backpack one-arm row", "dose": "3 x 10-12 per side, near failure", "muscles": ["lats", "rhomboids", "biceps", "rear-delts"], "why": "A loaded bag braced on a bench or chair gives heavy pulling work without a bar.", "pose": "one-arm-row" },
+      { "name": "Backpack one-arm row", "dose": "3 x 10-12 per side, near failure", "muscles": ["lats", "rhomboids", "biceps", "rear-delts"], "why": "A loaded bag braced on a bench or chair gives heavy pulling work without a bar.", "pose": "backpack-row" },
       { "name": "Hollow body hold", "dose": "3 x 30 s", "muscles": ["abs", "deep-core"], "why": "Keeps the hips from sagging during rows.", "pose": "hollow" },
       { "name": "Bed-sheet door row", "dose": "3 x 10, walk the feet forward to make it harder", "muscles": ["lats", "rhomboids", "biceps"], "why": "A knotted sheet shut in a door gives a home row with adjustable difficulty.", "pose": "sheet-door-row" }
     ],
@@ -296,7 +296,7 @@
         "name": "Paused scapular pull",
         "how": "Draw the blades down toward your back pockets, hold the top for 2 to 3 seconds, then release slowly. Do these before anything else in the session.",
         "benchmark": { "kind": "reps", "target": 10, "sets": 1, "from": "creator", "note": "2-3 s hold at the top of each rep" },
-        "pose": "scapular-pullup"
+        "pose": "paused-scapular-pullup"
       },
       {
         "id": "scapular-pullup/3",
@@ -370,7 +370,7 @@
       { "name": "Active hang", "dose": "3 x 20-30 s", "muscles": ["lats", "lower-traps", "forearms"], "why": "Holds the same shoulder position for time.", "pose": "active-hang" },
       { "name": "Prone Y-T-W raises", "dose": "2 x 8 of each letter", "muscles": ["lower-traps", "rhomboids", "rear-delts", "rotator-cuff"], "why": "Strengthens the muscles that move and steady the shoulder blades.", "pose": "prone-ytw-raise" },
       { "name": "Push-up", "dose": "3 x 10-15", "muscles": ["serratus", "pecs", "triceps"], "why": "Push-ups strengthen the serratus and the shoulder stability that pulling relies on.", "pose": "pushup" },
-      { "name": "Australian row", "dose": "3 x 12 with a pause at the top", "muscles": ["rhomboids", "lats", "rear-delts"], "why": "Trains the shoulder blades to move under load in a second direction.", "pose": "australian-row" }
+      { "name": "Australian row", "dose": "3 x 12 with a pause at the top", "muscles": ["rhomboids", "lats", "rear-delts"], "why": "Trains the shoulder blades to move under load in a second direction.", "pose": "paused-australian-row" }
     ],
     "cues": [
       "Elbows stay locked",
@@ -421,14 +421,14 @@
         "name": "Five-second negatives",
         "how": "Take a full 5 seconds to come down, moving at an even speed rather than dropping through the bottom half. Step back up to the top for each rep.",
         "benchmark": { "kind": "reps", "target": 3, "sets": 3, "from": "creator", "note": "5 s lowering each rep" },
-        "pose": "negative-pullup"
+        "pose": "box-pullup-negative"
       },
       {
         "id": "negative-pullup/4",
         "name": "Set of five negatives",
         "how": "Do five 5-second negatives back to back, with only the step back up between them.",
         "benchmark": { "kind": "reps", "target": 5, "sets": 1, "from": "creator", "note": "5 s lowering each rep" },
-        "pose": "negative-pullup"
+        "pose": "box-pullup-negative"
       },
       {
         "id": "negative-pullup/5",
@@ -512,7 +512,7 @@
       { "name": "Australian row", "dose": "3 x 12", "muscles": ["lats", "rhomboids", "biceps"], "why": "Builds pulling strength at an angle you can already do for reps.", "pose": "australian-row" },
       { "name": "Scapular pull-up", "dose": "10 reps at the start of each session", "muscles": ["lower-traps", "lats"], "why": "Primes the back to set before every negative.", "pose": "scapular-pullup" },
       { "name": "Negative chin-up", "dose": "3 x 3 with 5 s down", "muscles": ["biceps", "lats"], "why": "The palms-toward-you grip lets the biceps help and varies the load on the elbow.", "pose": "negative-chinup" },
-      { "name": "Bent-over row", "dose": "3 rounds of 13, with a loaded backpack or a band around a broomstick", "muscles": ["lats", "rhomboids", "biceps"], "why": "Setting the shoulder blades before the elbows row is the same order a pull-up uses.", "pose": "bent-over-row" },
+      { "name": "Bent-over row", "dose": "3 rounds of 13, with a loaded backpack or a band around a broomstick", "muscles": ["lats", "rhomboids", "biceps"], "why": "Setting the shoulder blades before the elbows row is the same order a pull-up uses.", "pose": "band-stick-row" },
       { "name": "Dead hang", "dose": "3 x 30 s", "muscles": ["forearms", "wrist-flexors"], "why": "Keeps your grip ahead of your pulling strength.", "pose": "dead-hang" }
     ],
     "cues": [
@@ -681,7 +681,7 @@
     "conditioning": [
       { "name": "Weighted pull-up", "dose": "3 x 5, starting with 2.5 kg once you have 8-10 clean reps", "muscles": ["lats", "biceps", "forearms"], "why": "Small, steady load increases are the next step once bodyweight reps get high.", "pose": "weighted-pullup" },
       { "name": "Chin-up", "dose": "3 sets twice a week, stopping 1-2 reps short of failure", "muscles": ["biceps", "lats"], "why": "Palms toward you shifts more work to the biceps; a close grip, the chest pulled high and a slow, squeezed top add to that. Once reps come easily, add weight.", "pose": "chinup" },
-      { "name": "Australian row", "dose": "3 x 12 with a pause at the top", "muscles": ["rhomboids", "rear-delts", "lats"], "why": "Balances vertical pulling with horizontal work for the mid back.", "pose": "australian-row" },
+      { "name": "Australian row", "dose": "3 x 12 with a pause at the top", "muscles": ["rhomboids", "rear-delts", "lats"], "why": "Balances vertical pulling with horizontal work for the mid back.", "pose": "paused-australian-row" },
       { "name": "Push-up", "dose": "3 x 10-15", "muscles": ["serratus", "pecs", "triceps"], "why": "Strengthens the serratus and shoulder stability that support the pull.", "pose": "pushup" },
       { "name": "Dead hang", "dose": "3 max hangs at the end of a session", "muscles": ["forearms", "wrist-flexors"], "why": "Keeps grip from ending your sets early.", "pose": "dead-hang" },
       { "name": "Hollow body hold", "dose": "3 x 30 s", "muscles": ["abs", "deep-core"], "why": "A hollow body keeps the pull strict and leads straight into muscle-up work.", "pose": "hollow" }
@@ -753,14 +753,14 @@
         "name": "Chest-to-bar negative",
         "how": "Step up from a box until your chest touches the bar, hold for 3 seconds with your elbows behind you, then lower slowly to a dead hang.",
         "benchmark": { "kind": "reps", "target": 3, "sets": 3, "from": "calym", "note": "3 s hold at the top, slow lowering" },
-        "pose": "chest-to-bar-negative"
+        "pose": "box-chest-to-bar-negative"
       },
       {
         "id": "chest-to-bar/3",
         "name": "Collarbone pull-up",
         "how": "Lift your chest and lean back slightly, then pull until the bar reaches your collarbone, driving the elbows down and behind your body.",
         "benchmark": { "kind": "reps", "target": 5, "sets": 3, "from": "calym" },
-        "pose": "chest-to-bar"
+        "pose": "collarbone-pullup"
       },
       {
         "id": "chest-to-bar/4",
@@ -837,7 +837,7 @@
       { "name": "Weighted pull-up", "dose": "3 x 5, adding 2.5 kg at a time", "muscles": ["lats", "biceps", "forearms"], "why": "Weighted pulling is the strength base that gives you the power to get high on the bar.", "pose": "weighted-pullup" },
       { "name": "Hollow body hold", "dose": "3 x 30 s", "muscles": ["abs", "deep-core"], "why": "The hollow shape keeps the pull strict and leads into the muscle-up.", "pose": "hollow" },
       { "name": "Hanging leg raise", "dose": "3 x 10", "muscles": ["abs", "hip-flexors"], "why": "Core control in the hang stops the body swinging when you pull fast.", "pose": "hanging-leg-raise" },
-      { "name": "Paused Australian row", "dose": "3 x 12", "muscles": ["rhomboids", "rear-delts", "lats"], "why": "Strengthens the shoulder-blade squeeze that finishes each rep.", "pose": "australian-row" },
+      { "name": "Paused Australian row", "dose": "3 x 12", "muscles": ["rhomboids", "rear-delts", "lats"], "why": "Strengthens the shoulder-blade squeeze that finishes each rep.", "pose": "paused-australian-row" },
       { "name": "Scapular pull-up", "dose": "2 x 10", "muscles": ["lower-traps", "lats"], "why": "Keeps the shoulders set at the start of every explosive pull.", "pose": "scapular-pullup" }
     ],
     "cues": [
@@ -965,7 +965,7 @@
     "conditioning": [
       { "name": "Weighted pull-up", "dose": "3 x 5, adding 2.5 kg at a time", "muscles": ["lats", "biceps", "forearms"], "why": "A stronger two-arm pull makes each one-sided rep easier.", "pose": "weighted-pullup" },
       { "name": "Archer row", "dose": "3 x 8 per side on a low bar", "muscles": ["lats", "rhomboids", "rear-delts"], "why": "Builds the one-sided pattern at a lighter load.", "pose": "archer-row" },
-      { "name": "Backpack one-arm row", "dose": "3 x 10-12 per side", "muscles": ["lats", "rhomboids", "biceps"], "why": "Heavy single-arm pulling without a bar.", "pose": "one-arm-row" },
+      { "name": "Backpack one-arm row", "dose": "3 x 10-12 per side", "muscles": ["lats", "rhomboids", "biceps"], "why": "Heavy single-arm pulling without a bar.", "pose": "backpack-row" },
       { "name": "Hollow body hold", "dose": "3 x 30 s", "muscles": ["abs", "obliques", "deep-core"], "why": "Stops the body rotating under an uneven pull.", "pose": "hollow" },
       { "name": "Chin-up", "dose": "3 sets, stopping 1-2 reps short of failure", "muscles": ["biceps", "lats"], "why": "Strong biceps help most at the top of the archer.", "pose": "chinup" },
       { "name": "Side-to-side pull-up", "dose": "3 x 3 per side", "muscles": ["lats", "biceps", "rear-delts"], "why": "Pulling toward one hand and then the other, with both hands still gripping, shifts the load onto one arm before you take on the full archer.", "pose": "side-to-side-pullup" }
@@ -1267,7 +1267,7 @@
       { "name": "Weighted pull-up", "dose": "3 x 3-5, 3-5 min rest", "muscles": ["lats", "biceps", "forearms"], "why": "Heavy two-arm pulling raises the strength ceiling the one-arm rep draws on.", "pose": "weighted-pullup" },
       { "name": "Archer pull-up", "dose": "3 x 5 per side", "muscles": ["lats", "biceps", "rear-delts"], "why": "The closest two-arm version of the one-arm pull.", "pose": "archer-pullup" },
       { "name": "One-arm dead hang", "dose": "3 x 20 s per side", "muscles": ["forearms", "wrist-flexors"], "why": "Your grip has to hold your whole weight on one hand.", "pose": "one-arm-hang" },
-      { "name": "Backpack one-arm row", "dose": "3 x 10-12 per side", "muscles": ["lats", "rhomboids", "biceps"], "why": "Heavy single-arm pulling volume.", "pose": "one-arm-row" },
+      { "name": "Backpack one-arm row", "dose": "3 x 10-12 per side", "muscles": ["lats", "rhomboids", "biceps"], "why": "Heavy single-arm pulling volume.", "pose": "backpack-row" },
       { "name": "Hollow body hold", "dose": "3 x 30 s", "muscles": ["abs", "obliques", "deep-core"], "why": "Keeps you from spinning under a one-arm load.", "pose": "hollow" }
     ],
     "cues": [

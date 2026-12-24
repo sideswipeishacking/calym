@@ -27,7 +27,7 @@ const toes = (from: number, to: number, ball?: [number, number]): Contact[] =>
     : [{ limb: ['fL', 'fR'], from, to, y: 'floor', on: 'toes' }];
 
 /** prone plank on straight arms, hands under the shoulders, on the toes */
-const PLANK_TOP: Pose = pose(PALMS, sym({ sh: [77.8, 11.3, 20], el: 0, wr: [0, 0], sc: [0, 8], hp: [0, 0, 0], kn: 0, an: -10, to: 70 }), {
+export const PLANK_TOP: Pose = pose(PALMS, sym({ sh: [77.8, 11.3, 20], el: 0, wr: [0, 0], sc: [0, 8], hp: [0, 0, 0], kn: 0, an: -10, to: 70 }), {
   pos: [0, 0.458, -0.439],
   rot: [0, 71.8, 0, 0],
   sp: [3, 0, 0],
@@ -36,7 +36,7 @@ const PLANK_TOP: Pose = pose(PALMS, sym({ sh: [77.8, 11.3, 20], el: 0, wr: [0, 0
 });
 
 /** bottom of a push-up: chest a few centimetres off the floor, elbows back at about 45 degrees */
-const PLANK_LOW: Pose = pose(PLANK_TOP, sym({ sh: [20, 0, 30], el: 100, sc: [0, -6] }), {
+export const PLANK_LOW: Pose = pose(PLANK_TOP, sym({ sh: [20, 0, 30], el: 100, sc: [0, -6] }), {
   pos: [0, 0.205, -0.4],
   rot: [0, 85.5, 0, 0],
 });
@@ -45,7 +45,7 @@ const PLANK_LOW: Pose = pose(PLANK_TOP, sym({ sh: [20, 0, 30], el: 100, sc: [0, 
 // hands flat at x ±0.2, z 0, fingers turned out about 45 degrees
 
 /** plank with the hands under the shoulders and the heels pushed back over the balls of the feet */
-const PL_PLANK: Pose = pose(PALMS, sym({ sh: [72, 0, 18], el: 0, sc: [0, 8], hp: [0, 0, 0], kn: 0, an: 4, to: 64 }), {
+export const PL_PLANK: Pose = pose(PALMS, sym({ sh: [72, 0, 18], el: 0, sc: [0, 8], hp: [0, 0, 0], kn: 0, an: 4, to: 64 }), {
   pos: [0, 0.457, -0.408],
   rot: [0, 71.8, 0, 0],
   sp: [3, 0, 0],
@@ -53,16 +53,16 @@ const PL_PLANK: Pose = pose(PALMS, sym({ sh: [72, 0, 18], el: 0, sc: [0, 8], hp:
   nk: [-8, 0, 0],
 });
 /** the same plank pushed tall: shoulder blades spread, upper back slightly round, pelvis tucked */
-const PL_PRO: Pose = pose(PL_PLANK, sym({ sc: [-4, 24], sh: [70, 0, 18], to: 60 }), { pos: [0, 0.512, -0.439], rot: [0, 68, 0, 0], sp: [7, 0, 0], ch: [9, 0, 0], nk: [-2, 0, 0] });
+export const PL_PRO: Pose = pose(PL_PLANK, sym({ sc: [-4, 24], sh: [70, 0, 18], to: 60 }), { pos: [0, 0.512, -0.439], rot: [0, 68, 0, 0], sp: [7, 0, 0], ch: [9, 0, 0], nk: [-2, 0, 0] });
 /** planche lean: up on the tips of the toes, shoulders about 10 cm past the wrists, arms locked */
-const PL_LEAN: Pose = pose(PL_PRO, sym({ sh: [55, 0, 16], an: -30, to: 92, sc: [-6, 24] }), { pos: [0, 0.484, -0.344], rot: [0, 68.5, 0, 0], sp: [4, 0, 0], ch: [6, 0, 0], nk: [-6, 0, 0] });
+export const PL_LEAN: Pose = pose(PL_PRO, sym({ sh: [55, 0, 16], an: -30, to: 92, sc: [-6, 24] }), { pos: [0, 0.484, -0.344], rot: [0, 68.5, 0, 0], sp: [4, 0, 0], ch: [6, 0, 0], nk: [-6, 0, 0] });
 /** bottom of a pseudo planche push-up: chest low, shoulders far ahead of the hands, elbows brushing the ribs */
-const PPP_LOW: Pose = pose(PL_LEAN, sym({ sh: [12, 0, 30], el: 100, sc: [-2, 0], an: -14, to: 95 }), { pos: [0, 0.22, -0.28], rot: [0, 86, 0, 0], sp: [2, 0, 0], ch: [2, 0, 0], nk: [-10, 0, 0] });
+export const PPP_LOW: Pose = pose(PL_LEAN, sym({ sh: [12, 0, 30], el: 100, sc: [-2, 0], an: -14, to: 95 }), { pos: [0, 0.22, -0.28], rot: [0, 86, 0, 0], sp: [2, 0, 0], ch: [2, 0, 0], nk: [-10, 0, 0] });
 
 /** straight planche arms: locked, shoulder blades pushed apart and down */
 const PL_ARMS = (e: number): Pose => sym({ sh: [e, 0, 14], el: 0, sc: [-8, 26], wr: [0, 0], hd: 0 });
 /** crouched with the hands on the floor, shoulders over the wrists, on the balls of the feet */
-const CROUCH: Pose = pose(PALMS, PL_ARMS(64), sym({ sc: [0, 14], hp: [129, 0, 0], kn: 136, an: -14, to: 75 }), {
+export const CROUCH: Pose = pose(PALMS, PL_ARMS(64), sym({ sc: [0, 14], hp: [129, 0, 0], kn: 136, an: -14, to: 75 }), {
   pos: [0, 0.508, -0.416],
   rot: [0, 65.2, 0, 0],
   sp: [14, 0, 0],
@@ -70,21 +70,21 @@ const CROUCH: Pose = pose(PALMS, PL_ARMS(64), sym({ sc: [0, 14], hp: [129, 0, 0]
   nk: [-22, 0, 0],
 });
 /** rocked forward until the feet go light: weight over the hands, toes still touching */
-const TUCK_LIFT: Pose = pose(PL_ARMS(46), sym({ hp: [98, 0, 0], kn: 118, an: -24, to: 90 }), { pos: [0, 0.521, -0.128], rot: [0, 72.1, 0, 0], sp: [16, 0, 0], ch: [13, 0, 0], nk: [-14, 0, 0] });
+export const TUCK_LIFT: Pose = pose(PL_ARMS(46), sym({ hp: [98, 0, 0], kn: 118, an: -24, to: 90 }), { pos: [0, 0.521, -0.128], rot: [0, 72.1, 0, 0], sp: [16, 0, 0], ch: [13, 0, 0], nk: [-14, 0, 0] });
 /** tuck planche: knees to the chest, hips at shoulder height, back rounded, arms locked */
-const TUCK_PL: Pose = pose(PL_ARMS(42), sym({ hp: [132, 0, 0], kn: 142, an: -40, to: 36 }), { pos: [0, 0.522, -0.167], rot: [0, 67.3, 0, 0], sp: [18, 0, 0], ch: [14, 0, 0], nk: [-14, 0, 0] });
+export const TUCK_PL: Pose = pose(PL_ARMS(42), sym({ hp: [132, 0, 0], kn: 142, an: -40, to: 36 }), { pos: [0, 0.522, -0.167], rot: [0, 67.3, 0, 0], sp: [18, 0, 0], ch: [14, 0, 0], nk: [-14, 0, 0] });
 /** on the way from tuck to advanced tuck: knees pass under the hips with the hips lifted */
-const ADV_MID: Pose = pose(PL_ARMS(44), sym({ hp: [80, 0, 0], kn: 128, an: -40, to: 30 }), { pos: [0, 0.551, -0.072], rot: [0, 88.7, 0, 0], sp: [10, 0, 0], ch: [9, 0, 0], nk: [-14, 0, 0] });
+export const ADV_MID: Pose = pose(PL_ARMS(44), sym({ hp: [80, 0, 0], kn: 128, an: -40, to: 30 }), { pos: [0, 0.551, -0.072], rot: [0, 88.7, 0, 0], sp: [10, 0, 0], ch: [9, 0, 0], nk: [-14, 0, 0] });
 /** advanced tuck: flat back, hips open, knees bent behind and below the hips */
-const ADV_PL: Pose = pose(PL_ARMS(42), sym({ hp: [38, 0, 0], kn: 70, an: -40, to: 30 }), { pos: [0, 0.416, -0.018], rot: [0, 84.8, 0, 0], sp: [4, 0, 0], ch: [5, 0, 0], nk: [-14, 0, 0] });
+export const ADV_PL: Pose = pose(PL_ARMS(42), sym({ hp: [38, 0, 0], kn: 70, an: -40, to: 30 }), { pos: [0, 0.416, -0.018], rot: [0, 84.8, 0, 0], sp: [4, 0, 0], ch: [5, 0, 0], nk: [-14, 0, 0] });
 /** straddle planche: legs wide and straight, hips level with the shoulders */
-const STR_PL: Pose = pose(PL_ARMS(40), sym({ hp: [44, 108, 0], kn: 0, an: -40, to: 0 }), { pos: [0, 0.369, -0.022], rot: [0, 81.8, 0, 0], sp: [1, 0, 0], ch: [2, 0, 0], nk: [-14, 0, 0] });
+export const STR_PL: Pose = pose(PL_ARMS(40), sym({ hp: [44, 108, 0], kn: 0, an: -40, to: 0 }), { pos: [0, 0.369, -0.022], rot: [0, 81.8, 0, 0], sp: [1, 0, 0], ch: [2, 0, 0], nk: [-14, 0, 0] });
 /** deep straddle lean with the feet still down on the tops of the toes */
-const STR_LEAN: Pose = pose(STR_PL, sym({ hp: [44, 96, 0], an: -60, to: -54 }), { pos: [0, 0.294, -0.048], rot: [0, 66.2, 0, 0] });
+export const STR_LEAN: Pose = pose(STR_PL, sym({ hp: [44, 96, 0], an: -60, to: -54 }), { pos: [0, 0.294, -0.048], rot: [0, 66.2, 0, 0] });
 /** full planche: one straight line from shoulders to toes, level with the floor */
-const FULL_PL: Pose = pose(PL_ARMS(40), sym({ hp: [-10, 0, 0], kn: 0, an: -40, to: 0 }), { pos: [0, 0.325, 0.009], rot: [0, 82.1, 0, 0], sp: [1, 0, 0], ch: [1, 0, 0], nk: [-14, 0, 0] });
+export const FULL_PL: Pose = pose(PL_ARMS(40), sym({ hp: [-10, 0, 0], kn: 0, an: -40, to: 0 }), { pos: [0, 0.325, 0.009], rot: [0, 82.1, 0, 0], sp: [1, 0, 0], ch: [1, 0, 0], nk: [-14, 0, 0] });
 /** deep planche lean, legs together, feet down on the tops of the toes */
-const FULL_LEAN: Pose = pose(FULL_PL, sym({ hp: [0, 0, 0], an: -62, to: -43 }), { pos: [0, 0.321, -0.028], rot: [0, 74.7, 0, 0] });
+export const FULL_LEAN: Pose = pose(FULL_PL, sym({ hp: [0, 0, 0], an: -62, to: -43 }), { pos: [0, 0.321, -0.028], rot: [0, 74.7, 0, 0] });
 /** bent-arm planche: body level and low, elbows bent against the hips */
 const BAP: Pose = pose(PALMS, sym({ sh: [10, 0, 30], el: 85, sc: [-6, 4], hp: [-6, 0, 0], kn: 0, an: -40, to: 0 }), { pos: [0, 0.272, 0.01], rot: [0, 88.4, 0, 0], sp: [1, 0, 0], ch: [1, 0, 0], nk: [-18, 0, 0] });
 const BAP_START: Pose = pose(BAP, sym({ hp: [0, 0, 0], an: -62, to: -38 }), { pos: [0, 0.226, -0.06], rot: [0, 79.9, 0, 0] });
@@ -92,7 +92,7 @@ const BAP_START: Pose = pose(BAP, sym({ hp: [0, 0, 0], an: -62, to: -38 }), { po
 // ---------------------------------------------------------------- balances on bent arms
 
 /** frog stand: knees resting on the backs of the bent elbows, hips high, head forward, feet tucked behind */
-const CROW: Pose = pose(PALMS, sym({ sh: [60, 0, 10], el: 90, sc: [-4, 16], hp: [131.5, 27.3, -45], kn: 128, an: -40, to: 0 }), {
+export const CROW: Pose = pose(PALMS, sym({ sh: [60, 0, 10], el: 90, sc: [-4, 16], hp: [131.5, 27.3, -45], kn: 128, an: -40, to: 0 }), {
   pos: [0, 0.734, -0.048],
   rot: [0, 121.2, 0, 0],
   sp: [12.3, 0, 0],
@@ -100,12 +100,12 @@ const CROW: Pose = pose(PALMS, sym({ sh: [60, 0, 10], el: 90, sc: [-4, 16], hp: 
   nk: [-40, 0, 0],
 });
 /** deep squat on the balls of the feet, hands down, knees pressed against the elbows, weight still back */
-const CROW_SQUAT: Pose = pose(CROW, sym({ hp: [131.4, 27.3, -45], kn: 131.6, an: -22, to: 92 }), { pos: [0, 0.54, -0.334], rot: [0, 69.7, 0, 0], nk: [-30, 0, 0] });
+export const CROW_SQUAT: Pose = pose(CROW, sym({ hp: [131.4, 27.3, -45], kn: 131.6, an: -22, to: 92 }), { pos: [0, 0.54, -0.334], rot: [0, 69.7, 0, 0], nk: [-30, 0, 0] });
 /** leaning in: weight into the hands, toes just touching */
-const CROW_LIGHT: Pose = pose(CROW, sym({ kn: 128, an: 0, to: 92 }), { pos: [0, 0.65, -0.2], rot: [0, 95, 0, 0], nk: [-36, 0, 0] });
+export const CROW_LIGHT: Pose = pose(CROW, sym({ kn: 128, an: 0, to: 92 }), { pos: [0, 0.65, -0.2], rot: [0, 95, 0, 0], nk: [-36, 0, 0] });
 
 /** elbow lever: body level, balanced on the elbows dug into the belly, fingers turned back */
-const ELBOW_LEVER: Pose = pose(PALMS, { shL: [15.4, -39.7, -18.1], shR: [15.4, -39.7, -18.1], elL: 67, elR: 67, scL: [-6, 10], scR: [-6, 10] }, sym({ hp: [0, 0, 0], kn: 0, an: -40, to: 0 }), {
+export const ELBOW_LEVER: Pose = pose(PALMS, { shL: [15.4, -39.7, -18.1], shR: [15.4, -39.7, -18.1], elL: 67, elR: 67, scL: [-6, 10], scR: [-6, 10] }, sym({ hp: [0, 0, 0], kn: 0, an: -40, to: 0 }), {
   pos: [0, 0.344, 0],
   rot: [0, 92.8, 0, 0],
   sp: [2, 0, 0],
@@ -113,7 +113,7 @@ const ELBOW_LEVER: Pose = pose(PALMS, { shL: [15.4, -39.7, -18.1], shR: [15.4, -
   nk: [-24, 0, 0],
 });
 /** set up for the lever: elbows in, toes still on the floor */
-const ELBOW_SET: Pose = pose(ELBOW_LEVER, sym({ an: -20, to: 70 }), { pos: [0, 0.309, -0.013], rot: [0, 80.3, 0, 0], nk: [-10, 0, 0] });
+export const ELBOW_SET: Pose = pose(ELBOW_LEVER, sym({ an: -20, to: 70 }), { pos: [0, 0.309, -0.013], rot: [0, 80.3, 0, 0], nk: [-10, 0, 0] });
 
 // ---------------------------------------------------------------- dips
 // parallel bars along z at x ±0.26; wrists 5 cm above the grip
@@ -125,7 +125,7 @@ const bars = (from: number, to: number, h = DIP_H): Contact[] => [
   { limb: 'hR', from, to, at: [-0.26, h + 0.05, 0] },
 ];
 /** straight-arm support: shoulders pushed down away from the ears, legs together and still */
-const DIP_TOP: Pose = pose(STAND, GRIP, sym({ sh: [8, 90, 0], el: 0, pr: 0, sc: [-12, 4], hp: [10, 0, 0], kn: 12, an: -30, hd: 0.9 }), {
+export const DIP_TOP: Pose = pose(STAND, GRIP, sym({ sh: [8, 90, 0], el: 0, pr: 0, sc: [-12, 4], hp: [10, 0, 0], kn: 12, an: -30, hd: 0.9 }), {
   pos: [0, 1.503, -0.02],
   rot: [0, 4, 0, 0],
   sp: [2, 0, 0],
@@ -133,18 +133,18 @@ const DIP_TOP: Pose = pose(STAND, GRIP, sym({ sh: [8, 90, 0], el: 0, pr: 0, sc: 
   nk: [4, 0, 0],
 });
 /** halfway down: chest tipping forward, elbows travelling back */
-const DIP_MID: Pose = pose(DIP_TOP, sym({ sh: [30, 160, 4], el: 50, sc: [-4, 0], hp: [16, 0, 0], kn: 16 }), { pos: [0, 1.376, -0.026], rot: [0, 13, 0, 0], sp: [3, 0, 0], ch: [2, 0, 0], nk: [5, 0, 0] });
+export const DIP_MID: Pose = pose(DIP_TOP, sym({ sh: [30, 160, 4], el: 50, sc: [-4, 0], hp: [16, 0, 0], kn: 16 }), { pos: [0, 1.376, -0.026], rot: [0, 13, 0, 0], sp: [3, 0, 0], ch: [2, 0, 0], nk: [5, 0, 0] });
 /** bottom: upper arms level with the floor, chest forward, elbows back */
-const DIP_LOW: Pose = pose(DIP_TOP, sym({ sh: [58, 172, 8], el: 98, sc: [4, -6], hp: [24, 0, 0], kn: 22 }), { pos: [0, 1.226, -0.042], rot: [0, 24, 0, 0], sp: [4, 0, 0], ch: [4, 0, 0], nk: [6, 0, 0] });
+export const DIP_LOW: Pose = pose(DIP_TOP, sym({ sh: [58, 172, 8], el: 98, sc: [4, -6], hp: [24, 0, 0], kn: 22 }), { pos: [0, 1.226, -0.042], rot: [0, 24, 0, 0], sp: [4, 0, 0], ch: [4, 0, 0], nk: [6, 0, 0] });
 /** support with the shoulders let up toward the ears (the bottom of a support shrug) */
 const DIP_SINK: Pose = pose(DIP_TOP, sym({ sc: [16, 2] }), { pos: [0, 1.429, -0.021], nk: [8, 0, 0] });
 
 // support hold on low bars: stand, jump to straight arms, hold, step back down
 const SUP_H = 1.0;
-const SUP_TOP: Pose = pose(DIP_TOP, sym({ hp: [12, 0, 0], kn: 64 }), { pos: [0, 1.152, -0.005] });
-const SUP_STAND: Pose = pose(STAND, GRIP, sym({ sh: [34, 150, 0], el: 95, pr: 0, sc: [6, 0], hd: 0.9 }), { pos: [0, 0.975, -0.04] });
-const SUP_DIP: Pose = pose(SUP_STAND, sym({ hp: [40, 0, 0], kn: 62, an: 24, sh: [40, 160, 0], el: 105 }), { pos: [0, 0.858, -0.012], rot: [0, 12, 0, 0], sp: [6, 0, 0] });
-const SUP_DRIVE: Pose = pose(SUP_STAND, sym({ hp: [16, 0, 0], kn: 24, an: -20, to: 34, sh: [24, 120, 0], el: 60, sc: [0, 2] }), { pos: [0, 1.036, 0.032], rot: [0, 6, 0, 0], sp: [3, 0, 0] });
+export const SUP_TOP: Pose = pose(DIP_TOP, sym({ hp: [12, 0, 0], kn: 64 }), { pos: [0, 1.152, -0.005] });
+export const SUP_STAND: Pose = pose(STAND, GRIP, sym({ sh: [34, 150, 0], el: 95, pr: 0, sc: [6, 0], hd: 0.9 }), { pos: [0, 0.975, -0.04] });
+export const SUP_DIP: Pose = pose(SUP_STAND, sym({ hp: [40, 0, 0], kn: 62, an: 24, sh: [40, 160, 0], el: 105 }), { pos: [0, 0.858, -0.012], rot: [0, 12, 0, 0], sp: [6, 0, 0] });
+export const SUP_DRIVE: Pose = pose(SUP_STAND, sym({ hp: [16, 0, 0], kn: 24, an: -20, to: 34, sh: [24, 120, 0], el: 60, sc: [0, 2] }), { pos: [0, 1.036, 0.032], rot: [0, 6, 0, 0], sp: [3, 0, 0] });
 /** feet flat beside each other between the bars: ankles, and balls of the feet for the push-off */
 const SUP_FEET = { ankle: [0.1, -0.054] as [number, number], ball: [0.095, 0.091] as [number, number] };
 const feetFlat = (from: number, to: number, a: [number, number]): Contact[] => [
@@ -182,36 +182,36 @@ const handAt = (from: number, to: number, l: [number, number, number], r: [numbe
 ];
 
 // wide hands (±0.42), fingers turned out
-const WIDE_TOP: Pose = pose(PLANK_TOP, sym({ sh: [66, 38, 10], el: 0 }), { pos: [0, 0.422, -0.451], rot: [0, 74.1, 0, 0] });
-const WIDE_LOW: Pose = pose(WIDE_TOP, sym({ sh: [14, 62, 25], el: 95, sc: [0, -6] }), { pos: [0, 0.168, -0.378], rot: [0, 89.4, 0, 0] });
+export const WIDE_TOP: Pose = pose(PLANK_TOP, sym({ sh: [66, 38, 10], el: 0 }), { pos: [0, 0.422, -0.451], rot: [0, 74.1, 0, 0] });
+export const WIDE_LOW: Pose = pose(WIDE_TOP, sym({ sh: [14, 62, 25], el: 95, sc: [0, -6] }), { pos: [0, 0.168, -0.378], rot: [0, 89.4, 0, 0] });
 // close grip (±0.12), elbows brushing the ribs
-const CLOSE_TOP: Pose = pose(PLANK_TOP, sym({ sh: [74, -6, 20], el: 0 }), { pos: [0, 0.456, -0.449], rot: [0, 71.9, 0, 0] });
-const CLOSE_LOW: Pose = pose(CLOSE_TOP, sym({ sh: [22, 0, 8], el: 108, sc: [0, -6] }), { pos: [0, 0.182, -0.362], rot: [0, 88.6, 0, 0] });
+export const CLOSE_TOP: Pose = pose(PLANK_TOP, sym({ sh: [74, -6, 20], el: 0 }), { pos: [0, 0.456, -0.449], rot: [0, 71.9, 0, 0] });
+export const CLOSE_LOW: Pose = pose(CLOSE_TOP, sym({ sh: [22, 0, 8], el: 108, sc: [0, -6] }), { pos: [0, 0.182, -0.362], rot: [0, 88.6, 0, 0] });
 // diamond: hands together under the chest, fingers turned in
-const DIA_TOP: Pose = pose(PLANK_TOP, sym({ sh: [74, -8, 40], el: 0 }), { pos: [0, 0.443, -0.37], rot: [0, 72.7, 0, 0] });
-const DIA_LOW: Pose = pose(DIA_TOP, sym({ sh: [12, 40, 58], el: 112, sc: [0, -4] }), { pos: [0, 0.202, -0.292], rot: [0, 87.4, 0, 0] });
+export const DIA_TOP: Pose = pose(PLANK_TOP, sym({ sh: [74, -8, 40], el: 0 }), { pos: [0, 0.443, -0.37], rot: [0, 72.7, 0, 0] });
+export const DIA_LOW: Pose = pose(DIA_TOP, sym({ sh: [12, 40, 58], el: 112, sc: [0, -4] }), { pos: [0, 0.202, -0.292], rot: [0, 87.4, 0, 0] });
 // archer: hands very wide (±0.56), feet a little apart; the low shifts over the bending arm, the other arm stays long
-const ARCH_TOP: Pose = pose(PALMS, sym({ sh: [55, 60, 10], el: 0, sc: [0, 8], hp: [8, 90, 0], kn: 0, an: -10, to: 70 }), {
+export const ARCH_TOP: Pose = pose(PALMS, sym({ sh: [55, 60, 10], el: 0, sc: [0, 8], hp: [8, 90, 0], kn: 0, an: -10, to: 70 }), {
   pos: [0, 0.354, -0.456],
   rot: [0, 78.2, 0, 0],
   sp: [3, 0, 0],
   ch: [2, 0, 0],
   nk: [-8, 0, 0],
 });
-const ARCH_LOW: Pose = pose(
+export const ARCH_LOW: Pose = pose(
   ARCH_TOP,
   { shL: [14, 50, 20], elL: 100, shR: [55, 85, 0], elR: 0, scL: [0, -4], scR: [0, 10], hpL: [-1.6, 90, 0], hpR: [18.9, 90, 0], anL: 29.8, anR: 13 },
   { pos: [0.152, 0.211, -0.511], rot: [0, 87.9, 0, 0], sp: [3, -5.7, 0], ch: [2, 6, 0] },
 );
 // one-arm: feet wide, the working hand under the chest, the free hand on the lower back
-const OA_TOP: Pose = pose(PALMS, sym({ sc: [0, 8], hp: [22, 90, -10], kn: 0, an: -10, to: 70 }), { shL: [72, -10, 20], elL: 0, shR: [30, 150, 70], elR: 95, prR: 40 }, {
+export const OA_TOP: Pose = pose(PALMS, sym({ sc: [0, 8], hp: [22, 90, -10], kn: 0, an: -10, to: 70 }), { shL: [72, -10, 20], elL: 0, shR: [30, 150, 70], elR: 95, prR: 40 }, {
   pos: [-0.001, 0.443, -0.477],
   rot: [0, 71, 0, 0],
   sp: [3, -13, 0],
   ch: [2, 0, 0],
   nk: [-8, 0, 0],
 });
-const OA_LOW: Pose = pose(OA_TOP, { shL: [24, 20, 10], elL: 105, scL: [0, -4] }, { pos: [-0.001, 0.236, -0.4], rot: [0, 84.9, 0, 0], sp: [3, -11.8, 0] });
+export const OA_LOW: Pose = pose(OA_TOP, { shL: [24, 20, 10], elL: 105, scL: [0, -4] }, { pos: [-0.001, 0.236, -0.4], rot: [0, 84.9, 0, 0], sp: [3, -11.8, 0] });
 /** the free hand out to the side on its fingertips (pinned with on: 'fingers') */
 const ASSIST: Pose = { shR: [50, 80, 0], elR: 10, prR: 0, wrR: [70, 0], hdR: 0.2 };
 // incline one-arm: the hand on a table (0.75 m), feet wide
@@ -230,8 +230,8 @@ const KNEE_AIR: Pose = pose(KNEE_TOP, sym({ sh: [69, -1, 20], el: 30, wr: [40, 0
 const KNEE_PRESS: Pose = pose(KNEE_TOP, sym({ sh: [56.4, 10.2, 20], el: 0, wr: [70, 0] }), { pos: [0, 0.342, -0.384], rot: [0, 50.9, 0, 0] });
 // incline push-up: hands on a box top (0.45 m), shoulders a little behind the hands at the top
 const INC_H = 0.45;
-const INC_TOP: Pose = pose(PLANK_TOP, sym({ sh: [80, 0, 20], el: 0, an: 0, to: 60 }), { pos: [0, 0.744, -0.482], rot: [0, 50.7, 0, 0], nk: [-12, 0, 0] });
-const INC_LOW: Pose = pose(INC_TOP, sym({ sh: [32, 0, 30], el: 100, sc: [0, -6], an: 6 }), { pos: [0, 0.486, -0.295], rot: [0, 70.2, 0, 0] });
+export const INC_TOP: Pose = pose(PLANK_TOP, sym({ sh: [80, 0, 20], el: 0, an: 0, to: 60 }), { pos: [0, 0.744, -0.482], rot: [0, 50.7, 0, 0], nk: [-12, 0, 0] });
+export const INC_LOW: Pose = pose(INC_TOP, sym({ sh: [32, 0, 30], el: 100, sc: [0, -6], an: 6 }), { pos: [0, 0.486, -0.295], rot: [0, 70.2, 0, 0] });
 const INC_AIR: Pose = pose(INC_TOP, sym({ sh: [67, 8, 20], el: 10, wr: [70, 0] }), { pos: [0, 0.846, -0.618], rot: [0, 40.6, 0, 0] });
 const INC_PRESS: Pose = pose(INC_TOP, sym({ sh: [68.5, 9.9, 20], el: 0, wr: [70, 0] }), { pos: [0, 0.772, -0.515], rot: [0, 48.1, 0, 0] });
 // wall push-up: hands on the wall at shoulder height, feet flat about 1.1 m away
@@ -436,9 +436,9 @@ const SBAP: Pose = pose(BAP, sym({ sc: [-6, 6], sh: [14.8, 49.2, -0.9], el: 50.7
 /** on the way between: knees swung out to the sides at hip height, shins back (keeps the knees off the floor) */
 const SBAP_MID: Pose = pose(TBAP, sym({ sh: [28.6, 23.2, -4.4], el: 65.5, hp: [85, 90, -80], kn: 60, an: -40, to: 10 }), { pos: [0, 0.41, -0.072], rot: [0, 91, 0, 0], sp: [10, 0, 0], ch: [8, 0, 0], nk: [-19, 0, 0] });
 /** forward-lean tuck push-up: arms locked with the shoulders 18 cm ahead of the hands, balls of the feet at z −0.5 */
-const TLP_TOP: Pose = pose(CROUCH, sym({ sc: [-8, 26], sh: [83.9, 30.1, 14], hp: [112.6, 0, 0], kn: 117.3, an: -15, to: 80 }), { pos: [0, 0.6, -0.244], rot: [0, 73.8, 0, 0], sp: [16, 0, 0], ch: [13, 0, 0], nk: [-16, 0, 0] });
+export const TLP_TOP: Pose = pose(CROUCH, sym({ sc: [-8, 26], sh: [83.9, 30.1, 14], hp: [112.6, 0, 0], kn: 117.3, an: -15, to: 80 }), { pos: [0, 0.6, -0.244], rot: [0, 73.8, 0, 0], sp: [16, 0, 0], ch: [13, 0, 0], nk: [-16, 0, 0] });
 /** bottom: elbows back by the ribs, shoulders still 18 cm ahead of the hands */
-const TLP_LOW: Pose = pose(TUCK_PL, sym({ sc: [-6, 6], sh: [45.3, 18.3, -4.4], el: 106.9, hp: [134.9, 0, 0], kn: 130.4, an: -15, to: 80 }), { pos: [0, 0.473, -0.215], rot: [0, 94.5, 0, 0], nk: [-20, 0, 0] });
+export const TLP_LOW: Pose = pose(TUCK_PL, sym({ sc: [-6, 6], sh: [45.3, 18.3, -4.4], el: 106.9, hp: [134.9, 0, 0], kn: 130.4, an: -15, to: 80 }), { pos: [0, 0.473, -0.215], rot: [0, 94.5, 0, 0], nk: [-20, 0, 0] });
 /** hips-high lean: hips over the hands, shoulders 25 cm ahead, arms a little bent, toes just off the floor */
 const HHL_LEAN: Pose = pose(CROUCH, sym({ sc: [-4, 18], sh: [105, 29.8, 14], el: 25, hp: [112.2, 0, 0], kn: 42.5, an: -10, to: 90 }), { pos: [0, 0.84, -0.057], rot: [0, 122.8, 0, 0], sp: [10, 0, 0], ch: [8, 0, 0], nk: [-25, 0, 0] });
 /** its start: feet walked in to z −0.5 on the balls, hips high, knees soft, shoulders over the hands */
@@ -453,7 +453,7 @@ const HHL_START: Pose = pose(HHL_LEAN, sym({ sh: [127.3, 29.7, 14], el: 12, hp: 
 // tucked in over the hands (elbow 2.5 cm outside the wrist)
 
 /** freestanding handstand on the planche hand spots: shrugged tall, elbow pits forward */
-const N90_HS: Pose = pose(PALMS, sym({ sh: [146, 92, -60], el: 0, pr: -60, wr: [87, 0], sc: [20, 2], hp: [4, -90, 0], kn: 0, an: -42, to: 0 }), { pos: [0, 1.106, 0.036], rot: [0, 179.3, 0, 0], sp: [3, 0, 0], ch: [0, 0, 0], nk: [-14, 0, 0] });
+export const N90_HS: Pose = pose(PALMS, sym({ sh: [146, 92, -60], el: 0, pr: -60, wr: [87, 0], sc: [20, 2], hp: [4, -90, 0], kn: 0, an: -42, to: 0 }), { pos: [0, 1.106, 0.036], rot: [0, 179.3, 0, 0], sp: [3, 0, 0], ch: [0, 0, 0], nk: [-14, 0, 0] });
 // straight body, legs together: the line from shoulders to toes stays straight the whole way down
 const N90_1: Pose = pose(PALMS, sym({ sh: [123, 29, -50], el: 52.5, pr: -60, wr: [87, 0], sc: [14, 3], hp: [0, 0, 0], kn: 0, an: -40, to: 0 }), { pos: [0, 1.004, 0.04], rot: [0, 167, 0, 0], sp: [3, 0, 0], ch: [0, 0, 0], nk: [-16, 0, 0] });
 const N90_2: Pose = pose(PALMS, sym({ sh: [82.1, 11.7, -7.4], el: 63.2, pr: -40, wr: [87, 0], sc: [6, 4], hp: [0, 0, 0], kn: 0, an: -40, to: 0 }), { pos: [0, 0.812, 0.034], rot: [0, 147, 0, 0], sp: [2, 0, 0], ch: [0, 0, 0], nk: [-18, 0, 0] });
@@ -595,8 +595,8 @@ const WD_LOW: Pose = pose(DIP_LOW, sym({ hp: [6, 0, 0], kn: 85, an: -25 }));
 // negative push-up with a knee press: lower as one plank, the knees go down where they are with the toes still tucked,
 // press up from the knees (body straight from the knees, shoulders just behind the hands), then straighten the legs
 const NK_Z = -0.86;
-const NK_LOW: Pose = pose(PLANK_LOW, sym({ hp: [5, 0, 0], kn: 29.6, an: 11.5 }), { pos: [0, 0.168, -0.391], rot: [0, 80.9, 0, 0] });
-const NK_TOP: Pose = pose(PLANK_TOP, sym({ sh: [68.1, 11.6, 20], hp: [-2, 0, 0], kn: 49, an: 10.7 }), { pos: [0, 0.325, -0.457], rot: [0, 54.4, 0, 0] });
+export const NK_LOW: Pose = pose(PLANK_LOW, sym({ hp: [5, 0, 0], kn: 29.6, an: 11.5 }), { pos: [0, 0.168, -0.391], rot: [0, 80.9, 0, 0] });
+export const NK_TOP: Pose = pose(PLANK_TOP, sym({ sh: [68.1, 11.6, 20], hp: [-2, 0, 0], kn: 49, an: 10.7 }), { pos: [0, 0.325, -0.457], rot: [0, 54.4, 0, 0] });
 // slide push-up: the right hand slides out to x -0.59 while the body lowers over the left arm (hips 8 cm toward it)
 const SLIDE_OUT = 0.59;
 const SL_LOW: Pose = pose(PLANK_LOW, { shL: [38.1, 27.1, 30], elL: 127.8, shR: [81.3, 64.5, 0], elR: 14.7 }, { pos: [0.08, 0.23, -0.4] });

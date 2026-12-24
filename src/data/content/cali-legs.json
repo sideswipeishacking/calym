@@ -193,7 +193,7 @@
         "name": "Slow Bulgarian split squat",
         "how": "Same setup, now lowering slowly until the thigh covers the calf with the front heel down. Keep the knee over the foot and the torso and front shin at a similar angle.",
         "benchmark": { "kind": "reps", "target": 8, "sets": 3, "perSide": true, "from": "creator", "note": "slow on the way down" },
-        "pose": "bulgarian-split-squat"
+        "pose": "slow-bulgarian-split-squat"
       },
       {
         "id": "split-squat/5",
@@ -263,7 +263,7 @@
       { "name": "Step-up onto a chair", "dose": "3x30 s per leg, slow", "muscles": ["quads", "glutes"], "why": "Teaches single-leg drive and balance at low risk.", "pose": "step-up" },
       { "name": "Glute bridge with top pause", "dose": "3x12, 2 s pause", "muscles": ["glutes", "hamstrings"], "why": "Strengthens the hips for a steady front knee.", "pose": "glute-bridge" },
       { "name": "Half-kneeling hip flexor stretch", "dose": "2x45 s per side", "muscles": ["hip-flexors", "quads"], "why": "Lets the rear knee reach full depth.", "pose": "hip-flexor-stretch" },
-      { "name": "Backpack Bulgarian split squat", "dose": "3x8 per side", "muscles": ["quads", "glutes", "adductors"], "why": "Progressive load once bodyweight sets are easy.", "pose": "bulgarian-split-squat" }
+      { "name": "Backpack Bulgarian split squat", "dose": "3x8 per side", "muscles": ["quads", "glutes", "adductors"], "why": "Progressive load once bodyweight sets are easy.", "pose": "backpack-bulgarian-split-squat" }
     ],
     "cues": [
       "Front foot far enough out that you stay balanced",
@@ -465,7 +465,7 @@
         "name": "Single-leg hip bridge",
         "how": "Lie on your back with one foot planted near your hips and the other leg pointing up. Drive through the heel until hips and knee are in line, pause, and lower slowly.",
         "benchmark": { "kind": "reps", "target": 10, "sets": 3, "perSide": true, "from": "calym" },
-        "pose": "single-leg-bridge"
+        "pose": "single-leg-bridge-leg-up"
       },
       {
         "id": "nordic-curl/2",
@@ -563,7 +563,7 @@
       }
     ],
     "conditioning": [
-      { "name": "Single-leg hip bridge", "dose": "3x10 per side", "muscles": ["hamstrings", "glutes"], "why": "Basic hamstring and glute strength for the hip line.", "pose": "single-leg-bridge" },
+      { "name": "Single-leg hip bridge", "dose": "3x10 per side", "muscles": ["hamstrings", "glutes"], "why": "Basic hamstring and glute strength for the hip line.", "pose": "single-leg-bridge-leg-up" },
       { "name": "Towel hamstring curl", "dose": "3x8", "muscles": ["hamstrings", "glutes"], "why": "Trains knee bending with the hamstrings, the same job as the Nordic.", "pose": "towel-curl" },
       { "name": "Single-leg hip hinge", "dose": "3x8 per side, slow", "muscles": ["hamstrings", "glutes", "lower-back"], "why": "Strengthens the hamstrings in a long position with balance.", "pose": "single-leg-deadlift" },
       { "name": "Arch hold", "dose": "3x20 s", "muscles": ["lower-back", "glutes"], "why": "Supports a straight body line from knees to head.", "pose": "arch-hold" }

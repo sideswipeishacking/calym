@@ -484,14 +484,14 @@
         "name": "Long parallette L-sit",
         "how": "Keep adding a few seconds a week on the parallettes, or on tall book stacks, until you can hold the clean shape for half a minute.",
         "benchmark": { "kind": "hold", "target": 30, "sets": 1, "from": "creator" },
-        "pose": "l-sit"
+        "pose": "l-sit-tall-blocks"
       },
       {
         "id": "lsit/5",
         "name": "Low-hands L-sit",
         "how": "Take books off the stack until the hands are only slightly raised, and rebuild a clean hold at that height. Keep removing books as the hold comes back.",
         "benchmark": { "kind": "hold", "target": 5, "sets": 3, "from": "creator" },
-        "pose": "l-sit"
+        "pose": "l-sit-low-hands"
       },
       {
         "id": "lsit/6",
@@ -759,7 +759,7 @@
         "name": "Feet-supported V-sit",
         "how": "Hands on books or parallettes about shoulder-width apart, fingers spread. Rest the heels on a stool or chair seat so the legs point upward, then push down hard and lift the hips.",
         "benchmark": { "kind": "hold", "target": 15, "sets": 3, "from": "calym" },
-        "pose": "supported-vsit"
+        "pose": "supported-vsit-hold"
       },
       {
         "id": "vsit/2",
@@ -773,7 +773,7 @@
         "name": "Free V-sit on raised hands",
         "how": "Lift both heels off the stool and hold the legs above it with nothing underneath. Stay tall through locked arms and keep the knees straight.",
         "benchmark": { "kind": "hold", "target": 5, "sets": 3, "from": "calym" },
-        "pose": "v-sit"
+        "pose": "free-vsit-over-stool"
       },
       {
         "id": "vsit/4",

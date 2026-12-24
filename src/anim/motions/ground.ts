@@ -12,7 +12,7 @@ const ARMS_UP: Pose = sym({ sh: [160, 80, 0], el: 0, sc: [12, 0] });
 const ARMS_BACK: Pose = sym({ sh: [155, 120, 0], el: 0, sc: [14, 0] });
 
 /** deep squat on the mat, arms forward, ready to roll */
-const ROLL_SQUAT: Pose = pose(PALMS, sym({ hp: [112, 10, -6], kn: 132, an: 26, sh: [70, 8, 0], el: 12, hd: 0.2 }), {
+export const ROLL_SQUAT: Pose = pose(PALMS, sym({ hp: [112, 10, -6], kn: 132, an: 26, sh: [70, 8, 0], el: 12, hd: 0.2 }), {
   pos: [0, 0.47 + MAT, -0.1],
   rot: [0, 32, 0, 0],
   sp: [10, 0, 0],
@@ -1880,7 +1880,7 @@ const TABLETOP: Pose = pose(PALMS, sym({ sh: [-84, 12, 0], el: 0, pr: 0, sc: [0,
 });
 
 /** tall kneeling: knees under the hips, toes tucked under, arms by the sides */
-const TALL_KNEEL: Pose = pose(PALMS, sym({ sc: [0, 0], sh: [6, 10, 0], el: 8, hd: 0.3, hp: [0, 4, 0], kn: 90, an: 20, to: 70 }), {
+export const TALL_KNEEL: Pose = pose(PALMS, sym({ sc: [0, 0], sh: [6, 10, 0], el: 8, hd: 0.3, hp: [0, 4, 0], kn: 90, an: 20, to: 70 }), {
   pos: [0, 0.54, 0],
   rot: [0, 0, 0, 0],
   sp: [0, 0, 0],
@@ -1897,7 +1897,7 @@ const KNEEL_LEAN: Pose = pose(TALL_KNEEL, sym({ sh: [-72, 18, 0], el: 0, hd: 0.5
 });
 
 /** forearm side plank on the left side, hips lifted, right hand on the hip (the values of core's side plank) */
-const SIDE_PLANK_L: Pose = {
+export const SIDE_PLANK_L: Pose = {
   pos: [-0.495, 0.363, -0.039],
   rot: [0, 0, 71.7, 0],
   sp: [0, 0, 0],
@@ -2142,7 +2142,7 @@ GROUND.push(...ROLLS);
 // ---------------------------------------------------------------- rolls over one shoulder
 
 /** a key with the body tipped onto its right side: roll (head to the left) and twist (right side back) added, the head turned left */
-function overRight(k: Key, roll: number, twist: number, head: number): Key {
+export function overRight(k: Key, roll: number, twist: number, head: number): Key {
   const out: Key = { ...k };
   if (k.rot) out.rot = [k.rot[0], k.rot[1], k.rot[2] + roll, k.rot[3] + twist];
   const nk = k.nk ?? [0, 0, 0];

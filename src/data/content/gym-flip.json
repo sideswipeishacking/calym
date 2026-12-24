@@ -187,35 +187,35 @@
         "name": "Jumping back shoulder roll onto a mattress",
         "how": "Pick the shoulder you naturally roll back over; it is the side you will flip over in the next steps. Stand with your back to a mattress or crash mat, make a small jump and sit back into a back shoulder roll onto it, the elbow on your side guiding you over. Then add a cushion or folded mat to roll over so you go upside down more boldly.",
         "benchmark": { "kind": "clean", "target": 8, "sets": 1, "from": "calym", "note": "onto a mattress or crash mat, same shoulder every time" },
-        "pose": "backward-roll"
+        "pose": "jump-back-shoulder-roll"
       },
       {
         "id": "backflip/2",
         "name": "Macaco onto a soft surface",
         "how": "Squat with your back to the mattress, set the hand of your chosen side behind you with the fingers turned inward, drive the hips up and kick the opposite leg over so you turn over that hand. Make it more upside down each rep, then start from standing with a small hop. A soft, gentle slope works as well as a mattress.",
         "benchmark": { "kind": "clean", "target": 8, "sets": 1, "from": "calym", "note": "mattress, crash mat or soft slope, hand turned in" },
-        "pose": "macaco"
+        "pose": "macaco-mattress"
       },
       {
         "id": "backflip/3",
         "name": "Over-the-shoulder flip onto a mattress",
         "how": "From standing, swing both arms back and up, jump and whip over your chosen shoulder with the elbow on that side tucked in to protect your head, eyes on the mattress. Let the hand or elbow touch less each rep until nothing touches, landing on your knees at first and then on your feet. This rough sideways version is what the creators call a hack flip.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "onto a raised mattress or crash mat, knees first, then feet" },
-        "pose": "backflip"
+        "pose": "over-shoulder-flip-mattress"
       },
       {
         "id": "backflip/4",
         "name": "Backflip with help",
         "how": "Learn the straight version where something helps you round. On a trampoline with a net, jump almost straight up, lean back only slightly, bring the knees in and look for the bed as your head passes over. Without a trampoline, work with a trained spotter who stands on the side away from your turn, one hand on your lower back to lift and the other ready to turn you over.",
         "benchmark": { "kind": "clean", "target": 10, "sets": 1, "from": "calym", "note": "trampoline with a net, or a trained spotter on a mat" },
-        "pose": "trampoline-backflip"
+        "pose": "trampoline-back-tuck"
       },
       {
         "id": "backflip/5",
         "name": "Backflip without the bounce",
         "how": "Take the spring away step by step: flip from the less bouncy area near the springs, staying planted until you actually jump, then from a bed deadened with a firm mat laid flat and tied down. Or flip from flat ground onto a crash mat. With no bounce you have to drive harder through the toes and use the arms more.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline edge, deadened bed or onto a crash mat" },
-        "pose": "backflip"
+        "pose": "backflip-crash-mat"
       },
       {
         "id": "backflip/6",
@@ -379,42 +379,42 @@
         "name": "Side shoulder roll with the lead foot out",
         "how": "Pick the shoulder you like to roll over; the foot on that side leads your side flip. Kneeling first, then standing with that foot forward, roll diagonally from the shoulder across the back to the opposite hip, popping the arm of that side up and in toward the lead foot. The side flip is this same roll done in the air.",
         "benchmark": { "kind": "clean", "target": 8, "sets": 1, "from": "calym", "note": "on a mat, your flip side" },
-        "pose": "forward-roll"
+        "pose": "kneeling-side-shoulder-roll"
       },
       {
         "id": "side-flip/2",
         "name": "Angled block and arm throw",
         "how": "Walk or jog in and plant the lead foot ahead of you at about 45 degrees instead of stepping flat to the side. Punch the back arm up, pull the lead arm down and turn the shoulders while you jump straight up off the toes, then land on both feet without flipping.",
         "benchmark": { "kind": "hold", "target": 60, "sets": 1, "from": "creator", "note": "a minute of continuous block jumps on grass or a mat" },
-        "pose": "block-jump"
+        "pose": "angled-block-jump"
       },
       {
         "id": "side-flip/3",
         "name": "Roll over a soft obstacle",
         "how": "Stack cushions or a rolled crash mat to knee height in front of a mattress. Step in with the block, throw the arms and roll sideways over the stack with your back, landing on the mattress. Touch it more lightly each time, raise it toward hip height, then try to clear it and land on your feet.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "stable soft obstacle knee to hip high, mattress landing" },
-        "pose": "side-flip"
+        "pose": "side-roll-over-stack"
       },
       {
         "id": "side-flip/4",
         "name": "Two-hand assisted side flip",
         "how": "Throw the lead hand down to the mat with the fingers turned in and keep the other hand by your hip as a catch, both elbows slightly bent. Jump high first, then throw the arm down and pop the hips over the hand. Use less hand each rep until it only brushes the mat.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat, arms never locked" },
-        "pose": "side-flip"
+        "pose": "hand-assisted-side-flip"
       },
       {
         "id": "side-flip/5",
         "name": "Side flip on a trampoline",
         "how": "On a trampoline with a net, begin with sideways rolls starting on your knees, then out of little bounces and up onto your feet. Next, drive the lead arm down as you rise, snap into a tight tuck while still travelling upward, at roughly four fifths of your height, and open to land. A small one-two step before the flip makes it behave more like the ground.",
         "benchmark": { "kind": "clean", "target": 10, "sets": 1, "from": "calym", "note": "trampoline with a net" },
-        "pose": "side-flip"
+        "pose": "trampoline-side-flip"
       },
       {
         "id": "side-flip/6",
         "name": "Side flip onto a crash mat",
         "how": "On flat ground, run in, block and flip onto a thick mattress or crash mat. When you land on your feet there every time, you are ready for the floor.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "onto a thick mattress or crash mat" },
-        "pose": "side-flip"
+        "pose": "side-flip-crash-mat"
       },
       {
         "id": "side-flip/7",
@@ -563,28 +563,28 @@
         "name": "Block into a hip-pop dive roll",
         "how": "Run, block and pop the hips as the arms come down, then roll forward onto a mattress and come straight up into a squat. Rolls straight over the back belong on soft surfaces only.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "onto a mattress or crash mat" },
-        "pose": "forward-roll"
+        "pose": "block-dive-roll"
       },
       {
         "id": "front-flip/4",
         "name": "Two-hand assisted front flip",
         "how": "Place one hand ahead of you and the other at your side near the hip, both elbows soft and the fingers relaxed, and turn over the front hand while the side hand cushions the landing. Add a run and the block, and get lighter on the hands until they barely touch.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat, never grip the floor or lock the arms" },
-        "pose": "front-flip"
+        "pose": "hand-assisted-front-flip"
       },
       {
         "id": "front-flip/5",
         "name": "Front tuck on a trampoline",
         "how": "On a trampoline with a net, jump, take the arms up and then down, pop the hips, tuck tight and open about 45 degrees before upright to land. Then add a small step into it and work toward the edge where the bed is less springy, until the landings there are on your feet.",
         "benchmark": { "kind": "clean", "target": 10, "sets": 1, "from": "calym", "note": "trampoline with a net, then near the edge" },
-        "pose": "front-flip"
+        "pose": "trampoline-front-tuck"
       },
       {
         "id": "front-flip/6",
         "name": "Front flip onto a crash mat",
         "how": "Run, block, throw the arms, pop the hips and tuck over a soft roll or cushion stack in front of a mattress. Thin the padding out gradually until your feet meet the mattress itself.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "onto a raised mattress or crash mat" },
-        "pose": "front-flip"
+        "pose": "front-flip-over-roll"
       },
       {
         "id": "front-flip/7",
@@ -705,7 +705,7 @@
   },
 
   "flash-kick": {
-    "pose": "flash-kick",
+    "pose": "flash-kick-late-split",
     "summary": "A backflip in which the legs split on the way down: the kicking leg comes over and lands first while the other trails behind. It keeps the backflip's rotation, adds a kick shape, and teaches you to open part of the body while the rest stays tight; it is one of the first variations worth adding once the backflip is solid.",
     "equipment": ["floor-mat", "crash-mat", "trampoline"],
     "muscles": { "primary": ["quads", "hip-flexors", "abs", "glutes"], "secondary": ["hamstrings", "obliques", "calves", "adductors"] },
@@ -716,42 +716,42 @@
         "name": "Kicking-foot macaco",
         "how": "Decide which leg kicks; it is usually the leg that goes over first in your macaco or the kicking leg of a cheat gainer. Do a macaco with the hand down and land on that kicking foot first, like a cartwheel over the hand.",
         "benchmark": { "kind": "hold", "target": 60, "sets": 1, "from": "creator", "note": "a minute of reps on a mat" },
-        "pose": "macaco"
+        "pose": "macaco-kicking-foot"
       },
       {
         "id": "flash-kick/2",
         "name": "Two-foot macaco",
         "how": "From the same set-up throw both feet over together and land on both, the shape of the macaco you used on the way to your first backflip.",
         "benchmark": { "kind": "hold", "target": 60, "sets": 1, "from": "creator", "note": "a minute of reps on a mat" },
-        "pose": "macaco"
+        "pose": "macaco-two-foot"
       },
       {
         "id": "flash-kick/3",
         "name": "Split-leg macaco",
         "how": "Now touch down on the kicking foot while the other leg stays behind, so the legs are apart in the air while the hand is still on the floor. Make the macaco higher and the hand lighter each rep.",
         "benchmark": { "kind": "hold", "target": 60, "sets": 1, "from": "creator", "note": "a minute of reps on a mat, hand lighter each rep" },
-        "pose": "macaco"
+        "pose": "macaco-split-leg"
       },
       {
         "id": "flash-kick/4",
         "name": "Small split in a backflip, soft landing",
         "how": "On a trampoline with a net, or flipping onto a crash mat, do backflips with the upper body tight and let only the legs separate a little on the way down; the kicking foot touches first and the other one follows.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a net or onto a crash mat" },
-        "pose": "flash-kick"
+        "pose": "small-split-backflip"
       },
       {
         "id": "flash-kick/5",
         "name": "Flash kick on soft ground",
         "how": "Move to soft grass or a thick mat and bring the front leg a little further forward each attempt, keeping the split late and the top half tight.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "soft dry grass or a thick mat" },
-        "pose": "flash-kick"
+        "pose": "flash-kick-late-split"
       },
       {
         "id": "flash-kick/6",
         "name": "Flash kick on flat ground",
         "how": "Full backflip height first, then the split on the way down: the kicking foot lands first and the trailing foot follows under your hips.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat grass or sprung floor" },
-        "pose": "flash-kick"
+        "pose": "flash-kick-late-split"
       }
     ],
     "faults": [
@@ -845,28 +845,28 @@
         "name": "Round-off rebound and side check",
         "how": "Run in and land your round-off with the feet together slightly in front of your hips, then rebound into a tall jump with the arms up. Decide your flip side now: you usually go over the shoulder of the first hand in your cartwheel, and the round-off and the flip must turn the same way.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "mat or grass, rebound goes up and slightly back" },
-        "pose": "round-off"
+        "pose": "round-off-rebound"
       },
       {
         "id": "round-off-backflip/2",
         "name": "Round-off into a macaco",
         "how": "Cartwheel or round-off to two feet and go straight into a macaco on your flip side, keeping the backward momentum moving instead of stopping between the two.",
         "benchmark": { "kind": "hold", "target": 30, "sets": 1, "from": "creator", "note": "30 s of reps on a mat" },
-        "pose": "round-off"
+        "pose": "round-off-macaco"
       },
       {
         "id": "round-off-backflip/3",
         "name": "Round-off to an over-the-shoulder flip onto a raised mattress",
         "how": "Mark where your round-off lands and put a raised mattress or crash mat behind that spot. Out of the round-off, send both arms up and pull the elbow of your flip side in close to steer you over onto it, arriving on your knees at first and leaning further back each rep. Clean knee landings every time mean you are ready to move on.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "onto a raised mattress or crash mat, knees first" },
-        "pose": "round-off-backflip"
+        "pose": "round-off-over-shoulder-knees"
       },
       {
         "id": "round-off-backflip/4",
         "name": "Round-off backflip onto thick pads",
         "how": "On thick gym mats, into a foam pit or with a trained spotter, do the full round-off backflip. A short pause after the round-off is fine at first; then snap straight out of it.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "thick pads, foam pit or a trained spotter" },
-        "pose": "round-off-backflip"
+        "pose": "round-off-backflip-mats"
       },
       {
         "id": "round-off-backflip/5",
@@ -978,28 +978,28 @@
         "name": "Step-in with a flat twirl",
         "how": "Step forward onto the kicking leg with the arms reaching ahead, then plant the take-off foot turned about 45 degrees as the arms swing back, turning from the hip rather than the knee. Swing the kicking leg and arms up and spin an upright turn to land facing where you started.",
         "benchmark": { "kind": "clean", "target": 8, "sets": 1, "from": "calym", "note": "flat ground, land facing the start" },
-        "pose": "kick"
+        "pose": "gainer-twirl"
       },
       {
         "id": "cheat-gainer/3",
         "name": "Kick over the opposite shoulder",
         "how": "Keep the same entry but send the kick and the arms over the shoulder on the take-off side, and lean the hips back a little more each rep. Your body tilts from upright toward flat; stay with this slanted version until it feels easy.",
         "benchmark": { "kind": "clean", "target": 8, "sets": 1, "from": "calym", "note": "flat ground, a little more tilt each session" },
-        "pose": "kick"
+        "pose": "gainer-tilted-kick"
       },
       {
         "id": "cheat-gainer/4",
         "name": "Hand-down cheat gainer onto a mattress",
         "how": "With your back to a mattress, do the same step-in and kick, plant the take-off side's hand behind you, fingers pointing in as in a macaco, and turn over onto the mattress. Lighten the hand each rep.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "onto a mattress or crash mat" },
-        "pose": "macaco"
+        "pose": "gainer-hand-down"
       },
       {
         "id": "cheat-gainer/5",
         "name": "Cheat gainer onto a soft landing",
         "how": "Take the hand away and lean back further until you turn all the way over, spotting the landing and coming down on the kicking foot. Do it on a trampoline with a net, or onto a crash mat.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a net or onto a crash mat" },
-        "pose": "cheat-gainer"
+        "pose": "gainer-crash-mat"
       },
       {
         "id": "cheat-gainer/6",
@@ -1086,7 +1086,7 @@
       { "name": "Wide-leg stretch", "dose": "3x10-20 s", "muscles": ["adductors", "hamstrings"], "why": "Range for the kick.", "pose": "straddle-reach" },
       { "name": "Single-leg bounds", "dose": "3x6 per leg", "muscles": ["quads", "glutes", "calves"], "why": "One-leg take-off power.", "pose": "single-leg-bound" },
       { "name": "Single-leg calf raises", "dose": "2x12 per side", "muscles": ["calves"], "why": "The take-off calf and Achilles take a lot of force.", "pose": "calf-raise-step" },
-      { "name": "Side plank with top-leg lift", "dose": "3x10 per side", "muscles": ["obliques", "glutes"], "why": "Control on the slanted axis.", "pose": "side-plank" }
+      { "name": "Side plank with top-leg lift", "dose": "3x10 per side", "muscles": ["obliques", "glutes"], "why": "Control on the slanted axis.", "pose": "side-plank-leg-lift" }
     ],
     "cues": [
       "Kick over the opposite shoulder",
@@ -1129,35 +1129,35 @@
         "name": "One-foot jump with a back kick",
         "how": "Find your take-off foot; your swing foot is the one that naturally leaves the floor first. Jump off the take-off foot while the arms swing back and down and the swing leg kicks up behind you, leaning a little forward.",
         "benchmark": { "kind": "hold", "target": 30, "sets": 1, "from": "creator", "note": "30 s of reps on flat ground" },
-        "pose": "single-leg-bound"
+        "pose": "webster-hop"
       },
       {
         "id": "webster/2",
         "name": "Webster roll",
         "how": "Use the same take-off, then roll forward onto a mattress and come straight up into a squat with ankle, knee and shoulder lined up.",
         "benchmark": { "kind": "hold", "target": 60, "sets": 1, "from": "creator", "note": "a minute of rolls onto a mattress" },
-        "pose": "forward-roll"
+        "pose": "webster-roll"
       },
       {
         "id": "webster/3",
         "name": "Over-the-hand Webster",
         "how": "Set the hand on your swing-foot side down beside you and the other hand above your head. Take off, kick and go over the top hand while the side hand waits to catch you, elbows a little bent. Add speed, lighter hands and more jump each rep.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat" },
-        "pose": "front-handspring"
+        "pose": "webster-over-hand"
       },
       {
         "id": "webster/4",
         "name": "Light-hand Webster with a hip pop",
         "how": "Turn it into a one-arm front handspring on the take-off side and spring off the hand as the hips pop, until the hand barely touches.",
         "benchmark": { "kind": "hold", "target": 30, "sets": 1, "from": "creator", "note": "30 s of reps on a mat" },
-        "pose": "front-handspring"
+        "pose": "webster-light-hand"
       },
       {
         "id": "webster/5",
         "name": "Webster onto a cushion ramp",
         "how": "Build a ramp of couch cushions or a sloped crash mat in front of a mattress. Take off and try to get your head above its peak, driving the arms and swing leg up while the head goes down, tuck just after leaving the floor and land on the mattress.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "cushion ramp or crash mat onto a mattress" },
-        "pose": "webster"
+        "pose": "webster-ramp"
       },
       {
         "id": "webster/6",
@@ -1259,7 +1259,7 @@
   },
 
   "cody": {
-    "pose": "cody",
+    "pose": "trampoline-cody",
     "summary": "A backflip started from a stomach landing on a trampoline: you drop flat onto your front, use the rebound and a small flick of the feet to rotate backward, and land on your feet. It is a trampoline skill with no ground version, and it teaches you to create rotation from an unusual take-off.",
     "equipment": ["trampoline"],
     "muscles": { "primary": ["abs", "hip-flexors", "front-delts"], "secondary": ["triceps", "pecs", "glutes", "quads", "neck"] },
@@ -1270,42 +1270,42 @@
         "name": "Bounce to back roll",
         "how": "On a trampoline with a net, bounce lightly, land on your back and roll the legs over to your feet. It reminds you where you are when you go backward from lying down.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a net, small bounces" },
-        "pose": "backward-roll"
+        "pose": "bounce-back-drop-roll"
       },
       {
         "id": "cody/2",
         "name": "Stomach drop to feet",
         "how": "From a small bounce, land flat on your front with the forearms down, then push with the forearms and bend the legs up to bounce back to your feet. Chest, stomach and thighs land together, never knees first.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "centre of the bed, small bounces" },
-        "pose": "stomach-drop"
+        "pose": "trampoline-stomach-drop"
       },
       {
         "id": "cody/3",
         "name": "Stomach drop to back drop",
         "how": "Land on your front, use the rebound to go to your back, then bounce from your back to your feet. Keep the feet light once the stomach touches so they lift clear of the bed.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a net" },
-        "pose": "backward-roll"
+        "pose": "stomach-drop-to-back"
       },
       {
         "id": "cody/4",
         "name": "Stomach-drop spin",
         "how": "Bounce from your knees and forearms into a flat 360 turn to your feet, then do the same from your stomach and forearms. The spin teaches you to leave the bed feet first from a front landing.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "from the knees first, then the stomach" },
-        "pose": "stomach-drop"
+        "pose": "stomach-drop-spin"
       },
       {
         "id": "cody/5",
         "name": "Over-the-shoulder Cody",
         "how": "From the stomach drop, give a small flick of the feet as you leave the bed and go backward over your backflip shoulder, landing on your feet. Turn a little more straight back each rep.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a net" },
-        "pose": "cody"
+        "pose": "over-shoulder-cody"
       },
       {
         "id": "cody/6",
         "name": "Cody",
         "how": "Stomach drop, small foot flick, then tuck as soon as you are off the bed and rotate straight back to your feet in the middle of the bed.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a net, landing in the centre" },
-        "pose": "cody"
+        "pose": "trampoline-cody"
       }
     ],
     "faults": [
@@ -1405,35 +1405,35 @@
         "name": "Hand-down pop around",
         "how": "Squat with the hand of your flip side planted behind you, fingers turned in so the wrist is not forced, and pop the hips up and around it while you toss the other arm over that shoulder.",
         "benchmark": { "kind": "clean", "target": 8, "sets": 1, "from": "calym", "note": "on a mat" },
-        "pose": "macaco"
+        "pose": "hack-hand-pop"
       },
       {
         "id": "hack-flip/2",
         "name": "Wheel turned away",
         "how": "Do a loose sideways cartwheel on that hand and turn the line of travel a little further away from your facing direction each rep, until the wheel travels backward over the shoulder.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat or a trampoline with a net" },
-        "pose": "cartwheel"
+        "pose": "backward-wheel"
       },
       {
         "id": "hack-flip/3",
         "name": "Feet first, hand last",
         "how": "Jump so your feet leave the floor before the hand touches, hand turned in and arm soft. Press less each rep while staying ready to catch, until there is no contact at all.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat" },
-        "pose": "hack-flip"
+        "pose": "hack-feet-first"
       },
       {
         "id": "hack-flip/4",
         "name": "Hack flip on a trampoline",
         "how": "On a trampoline with a net, keep your eyes on the bed throughout and whip the legs over your chosen shoulder using the bounce, landing on your feet.",
         "benchmark": { "kind": "clean", "target": 10, "sets": 1, "from": "calym", "note": "trampoline with a net" },
-        "pose": "hack-flip"
+        "pose": "trampoline-hack-flip"
       },
       {
         "id": "hack-flip/5",
         "name": "Hack flip onto a crash mat",
         "how": "From standing on flat ground, swing the arms and flip over your shoulder onto a raised mattress or crash mat, landing on your feet.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "onto a raised mattress or crash mat" },
-        "pose": "hack-flip"
+        "pose": "hack-flip-crash-mat"
       },
       {
         "id": "hack-flip/6",
@@ -1447,7 +1447,7 @@
         "name": "Hack flip on both sides",
         "how": "Learn the mirror side, restarting it on the trampoline and the crash mat before flat ground. One strong side and one new side make links and combinations far easier.",
         "benchmark": { "kind": "clean", "target": 3, "sets": 1, "perSide": true, "from": "calym", "note": "flat grass or sprung floor, each side" },
-        "pose": "hack-flip"
+        "pose": "hack-flip-both-sides"
       }
     ],
     "faults": [
@@ -1542,7 +1542,7 @@
   },
 
   "double-backflip": {
-    "pose": "double-backflip",
+    "pose": "trampoline-double-backflip",
     "summary": "Two full backward rotations in one jump, usually out of a round-off, landing on your feet. It is the top skill of the branch: it needs a big, high single backflip, a very fast tuck and the air awareness to know where you are in both turns, so it is learned in a gym with a coach.",
     "aka": ["Double back", "Double back tuck"],
     "equipment": ["trampoline", "crash-mat", "air-track", "partner"],
@@ -1554,42 +1554,42 @@
         "name": "High, tight trampoline backflips",
         "how": "On a trampoline with a net, do single backflips that rise high, turn fast and land on the same spot every time with the chest up.",
         "benchmark": { "kind": "clean", "target": 10, "sets": 1, "from": "calym", "note": "trampoline with a net, landing on the take-off spot" },
-        "pose": "trampoline-backflip"
+        "pose": "trampoline-back-tuck"
       },
       {
         "id": "double-backflip/2",
         "name": "Back one-and-a-half to a front drop",
         "how": "Throw a backflip and keep turning another half, landing flat on your stomach and chest at the same moment with the arms in front. It teaches you to stay tucked past your normal landing point.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a net, coach recommended" },
-        "pose": "double-backflip"
+        "pose": "one-and-half-front-drop"
       },
       {
         "id": "double-backflip/3",
         "name": "Low double to a soft landing",
         "how": "With a coach and a spotting rig or a landing mat on the bed, throw a low double on purpose and let it land on your back or seat. The goal is to feel where you are through both turns, not yet to land on your feet.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline, coach with a spotting rig or landing mat" },
-        "pose": "double-backflip"
+        "pose": "low-double-back-drop"
       },
       {
         "id": "double-backflip/4",
         "name": "Double backflip on a trampoline",
         "how": "Add height, tuck as hard as you can, see the bed after the first turn and again at the end, then open and land on your feet.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline with a net, coach present" },
-        "pose": "double-backflip"
+        "pose": "trampoline-double-backflip"
       },
       {
         "id": "double-backflip/5",
         "name": "Round-off double into a foam pit",
         "how": "From a round-off on a tumble track or air track, throw the double into a foam pit or onto a thick landing mat until you land on your feet every time.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "tumble track or air track into a foam pit or landing mat" },
-        "pose": "double-backflip"
+        "pose": "round-off-double-pit"
       },
       {
         "id": "double-backflip/6",
         "name": "Round-off double backflip on a sprung floor",
         "how": "When the pit landings are consistent and on your feet, take it to a sprung floor with a coach spotting the first attempts.",
         "benchmark": { "kind": "clean", "target": 3, "sets": 1, "from": "calym", "note": "sprung floor in a gym, coach present" },
-        "pose": "double-backflip"
+        "pose": "round-off-double-backflip"
       }
     ],
     "faults": [

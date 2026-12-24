@@ -12,35 +12,35 @@
         "name": "Low 360 around your hands",
         "how": "Squat, plant both hands on the floor in front of you, hop your feet half way round the hands, then pivot through the rest of the turn so you finish facing where you started. Once it flows, start it from a walk-in.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on flat ground, then from a walk-in" },
-        "pose": "cartwheel"
+        "pose": "low-360-hands"
       },
       {
         "id": "wall-spin/2",
         "name": "One hand on the wall, one on the floor",
         "how": "Squat beside a wall with a mat at its base. Keep the lower hand flat and firmly planted on the floor and put the upper hand on the wall to guide you, then jump half way round through your hands and pivot out.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "mat at the base of the wall" },
-        "pose": "cartwheel"
+        "pose": "wall-floor-pivot"
       },
       {
         "id": "wall-spin/3",
         "name": "Cartwheel path over both hands",
         "how": "Same setup, but lift your hips above your hands as in a cartwheel. Lift the upper hand away from the wall at the moment your legs pass over, keeping the lower hand pressed down.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "low and slow first" },
-        "pose": "cartwheel"
+        "pose": "wall-cartwheel-path"
       },
       {
         "id": "wall-spin/4",
         "name": "Half-turn push off the wall",
         "how": "Now put both hands on the wall, the lower one placed ahead of the upper one. Jump in, push off through a half turn and come back down to the ground. Then go faster with lighter hands: draw your body in toward the wall for an instant, then shove away from it.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "both hands on a solid, dry wall" },
-        "pose": "wall-spin"
+        "pose": "wall-half-turn-push"
       },
       {
         "id": "wall-spin/5",
         "name": "Full spin onto a slanted mattress",
         "how": "Lean a mattress at an angle against the base of the wall so the landing slopes away under you and you never drop straight down. Jump high into your hands, pull yourself over them and spin round onto the slope, moving it closer to the wall as you improve.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "slanted mattress at the wall" },
-        "pose": "wall-spin"
+        "pose": "wall-spin-mattress"
       },
       {
         "id": "wall-spin/6",
@@ -148,42 +148,42 @@
         "name": "Wall-foot back roll",
         "how": "Squat facing a wall about an arm's length away and choose the side you roll toward. Put that side's foot on the wall, kick off and roll back over that shoulder while the other leg swings through, pushing up with the hand on the rolling side.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat at the wall, your chosen side" },
-        "pose": "backward-roll"
+        "pose": "wall-foot-back-roll"
       },
       {
         "id": "wall-flip/2",
         "name": "Wall macaco to the side",
         "how": "Start roughly a foot away from the wall. Rest your jump foot lightly against it, set the same-side hand on the floor behind you with the fingers turned in, and hold that position tight until it feels steady. Then kick the free leg through and turn around the planted hand, going to the side.",
         "benchmark": { "kind": "clean", "target": 8, "sets": 1, "from": "calym", "note": "on a mat, hand down" },
-        "pose": "macaco"
+        "pose": "wall-macaco-side"
       },
       {
         "id": "wall-flip/3",
         "name": "Wall macaco over the top",
         "how": "Same drill, kicking higher each rep. Swing the free arm along with the kicking leg and push your hips up into a bridge so you pass more over the hand and less around it.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat, hand down" },
-        "pose": "macaco"
+        "pose": "wall-macaco-over"
       },
       {
         "id": "wall-flip/4",
         "name": "Step-in wall macaco",
         "how": "Add a walk-in: the last foot on the floor is your kicking leg, then the jump foot goes on the wall. Use the hand-down drill to work out the spacing that suits you, and mark where your last step lands.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "walk-in, hand down, marked spacing" },
-        "pose": "macaco"
+        "pose": "wall-macaco-step-in"
       },
       {
         "id": "wall-flip/5",
         "name": "Over the shoulder without the hand",
         "how": "From the walk-in, kick and turn over your shoulder without putting the hand down, still going partly to the side and watching the floor as you come round. Go further over and more backward each time, with the hand ready to touch down if needed.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "onto a mat; the hand may still touch" },
-        "pose": "wall-flip"
+        "pose": "wall-flip-shoulder"
       },
       {
         "id": "wall-flip/6",
         "name": "Wall flip onto a soft landing",
         "how": "Do the full flip where a miss is soft: on a trampoline pushed against a solid wall, or with a thick crash mat at the base of the wall. Light foot on the wall, arms and kicking leg swing up together, lean back and push up and slightly away.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline against a solid wall or a thick crash mat" },
-        "pose": "wall-flip"
+        "pose": "wall-flip-crash-mat"
       },
       {
         "id": "wall-flip/7",
@@ -314,42 +314,42 @@
         "name": "Wall push-offs",
         "how": "Stand a little more than an arm's length from a solid wall, fall forward onto both palms with your body straight, and shove yourself back to standing as fast as you can. Once that is easy, start each rep from a small hop toward the wall.",
         "benchmark": { "kind": "reps", "target": 8, "sets": 3, "from": "calym", "note": "body straight, elbows soft on contact" },
-        "pose": "wall-pushup"
+        "pose": "wall-fall-push-off"
       },
       {
         "id": "palm-flip/2",
         "name": "Push-off with a tuck",
         "how": "Hop at the wall, catch it on your palms, shove away and pull your knees up into a quick tuck before landing on your feet a step back. This links the arm push to the knee drive of the flip.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat" },
-        "pose": "tuck-jump"
+        "pose": "wall-push-tuck"
       },
       {
         "id": "palm-flip/3",
         "name": "Side half-turn off the palms",
         "how": "Push off the wall and send your hips up and over one shoulder in a half turn, landing side-on on your feet on a crash mat. Each rep, go a little more upside down and a little more backward.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "onto a crash mat" },
-        "pose": "side-flip"
+        "pose": "palm-side-half-turn"
       },
       {
         "id": "palm-flip/4",
         "name": "Palm flip on a trampoline",
         "how": "With a trampoline pushed against a solid wall, use the bounce to jump at the wall, push off with both palms and flip backward onto the trampoline. The bounce gives you height and a forgiving landing while the fear wears off.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline against a solid wall; watch for a slippery net or surface" },
-        "pose": "palm-flip"
+        "pose": "trampoline-palm-flip"
       },
       {
         "id": "palm-flip/5",
         "name": "Palm flip onto a raised crash pad",
         "how": "Build a landing at the foot of the wall from a crash pad with a second mat laid over it, so you come down higher than the floor. Jump from the floor, catch the wall, push off and land on the stack.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "raised crash pad stack" },
-        "pose": "palm-flip"
+        "pose": "palm-flip-crash-pad"
       },
       {
         "id": "palm-flip/6",
         "name": "Lower the landing",
         "how": "Take one layer away at a time, and only after five good landings at each height, until you are landing at floor level on a single mat.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "remove one layer after 5 good landings" },
-        "pose": "palm-flip"
+        "pose": "palm-flip-low-mat"
       },
       {
         "id": "palm-flip/7",
@@ -426,7 +426,7 @@
     ],
     "conditioning": [
       { "name": "Explosive push-ups", "dose": "3x5", "muscles": ["pecs", "triceps", "front-delts"], "why": "Fast pushing strength for the shove off the wall.", "pose": "explosive-pushup" },
-      { "name": "Wall push-offs", "dose": "3x8", "muscles": ["triceps", "front-delts", "pecs"], "why": "The exact push of the palm flip, at low risk.", "pose": "wall-pushup" },
+      { "name": "Wall push-offs", "dose": "3x8", "muscles": ["triceps", "front-delts", "pecs"], "why": "The exact push of the palm flip, at low risk.", "pose": "wall-fall-push-off" },
       { "name": "Tuck jumps", "dose": "3x8", "muscles": ["quads", "calves", "hip-flexors", "abs"], "why": "Height and a fast tuck.", "pose": "tuck-jump" },
       { "name": "Hollow body rocks", "dose": "3x15", "muscles": ["abs", "deep-core"], "why": "A tight body rotates faster.", "pose": "hollow-rocks" },
       { "name": "Kneeling palm rocks", "dose": "2x10", "muscles": ["forearms", "wrist-flexors"], "why": "Wrists ready for the impact on the wall.", "pose": "wrist-rocks" }

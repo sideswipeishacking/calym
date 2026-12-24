@@ -18,7 +18,7 @@ const QUAD_ARMS: Pose = sym({ el: 3, pr: 88, wr: [85, 0], hd: 0, sc: [0, 4] });
 const QUAD_LEGS: Pose = sym({ kn: 90, an: -62, to: 0 });
 
 /** neutral all fours: flat back, head in line, eyes on the floor just ahead of the hands */
-const QUAD: Pose = pose(QUAD_ARMS, QUAD_LEGS, sym({ sh: [80, 0, 10], hp: [80, 0, 0] }), {
+export const QUAD: Pose = pose(QUAD_ARMS, QUAD_LEGS, sym({ sh: [80, 0, 10], hp: [80, 0, 0] }), {
   pos: quadPelvis(80),
   rot: [0, 80, 0, 0],
   sp: [0, 0, 0],
@@ -46,7 +46,7 @@ const COW: Pose = pose(QUAD, sym({ sh: [66.5, 0, 10], hp: [98.5, 0, 0], sc: [-2,
 
 /** all fours with the shoulders rocked ~12 cm past the wrists: thighs and arms pivot on the knees and hands */
 const ROCK = 0.12;
-const QUAD_FWD: Pose = pose(QUAD, sym({ sh: [67.6, 0, 10], hp: [63.8, 0, 0] }), {
+export const QUAD_FWD: Pose = pose(QUAD, sym({ sh: [67.6, 0, 10], hp: [63.8, 0, 0] }), {
   pos: quadPelvis(80, ROCK, -0.017),
   nk: [-4, 0, 0],
 });
@@ -113,19 +113,19 @@ const quadBack = (back: number, s = 80): Pose => {
   // the knee bends by as much as the thigh tips back, so the shin and the top of the foot stay flat on the floor
   return pose(sym({ sh: [s + arm, 0, 0], hp: [s + thigh, 0, 0], kn: 90 + thigh }), { pos: quadPelvis(s, -back, -drop), rot: [0, s, 0, 0] });
 };
-const FLEX_START: Pose = pose(QUAD, FLEXOR_ARMS, quadBack(0.02));
-const FLEX_LEAN: Pose = pose(QUAD, FLEXOR_ARMS, quadBack(0.09), { nk: [-4, 0, 0] });
-const FLEX_DEEP: Pose = pose(QUAD, FLEXOR_ARMS, quadBack(0.11), { nk: [-4, 0, 0] });
-const EXT_START: Pose = pose(QUAD, EXTENSOR_ARMS, quadBack(0.02), sym({ wr: [-80, 0] }));
-const EXT_LEAN: Pose = pose(QUAD, EXTENSOR_ARMS, quadBack(0.07), sym({ wr: [-88, 0] }), { nk: [-4, 0, 0] });
-const EXT_DEEP: Pose = pose(QUAD, EXTENSOR_ARMS, quadBack(0.085), sym({ wr: [-90, 0] }), { nk: [-4, 0, 0] });
+export const FLEX_START: Pose = pose(QUAD, FLEXOR_ARMS, quadBack(0.02));
+export const FLEX_LEAN: Pose = pose(QUAD, FLEXOR_ARMS, quadBack(0.09), { nk: [-4, 0, 0] });
+export const FLEX_DEEP: Pose = pose(QUAD, FLEXOR_ARMS, quadBack(0.11), { nk: [-4, 0, 0] });
+export const EXT_START: Pose = pose(QUAD, EXTENSOR_ARMS, quadBack(0.02), sym({ wr: [-80, 0] }));
+export const EXT_LEAN: Pose = pose(QUAD, EXTENSOR_ARMS, quadBack(0.07), sym({ wr: [-88, 0] }), { nk: [-4, 0, 0] });
+export const EXT_DEEP: Pose = pose(QUAD, EXTENSOR_ARMS, quadBack(0.085), sym({ wr: [-90, 0] }), { nk: [-4, 0, 0] });
 
 // ---------------------------------------------------------------- standing
 /** both feet flat where the standing pose puts them, for a whole clip */
 const feetFlat = (to: number, from = 0): Contact => ({ limb: ['fL', 'fR'], from, to, y: 'floor', flat: true });
 
 /** relaxed standing, shoulders down, arms long */
-const TALL: Pose = pose(STAND, sym({ sc: [-2, 0], hd: 0.3 }));
+export const TALL: Pose = pose(STAND, sym({ sc: [-2, 0], hd: 0.3 }));
 
 /** slow neck roll: chin down, right ear to the right shoulder, a gentle look up, left ear down, around (ellipse in flex/side) */
 const neckRoll = (deg: number): Pose => {
@@ -136,7 +136,7 @@ const neckRoll = (deg: number): Pose => {
 };
 
 /** forearms level in front of the chest, palms down; the wrists circle (extension cos, deviation sin) */
-const WRIST_ARMS: Pose = pose(TALL, sym({ sh: [32, 12, 0], el: 62, pr: 85, sc: [0, 4] }));
+export const WRIST_ARMS: Pose = pose(TALL, sym({ sh: [32, 12, 0], el: 62, pr: 85, sc: [0, 4] }));
 const wristCircle = (deg: number, fist: number): Pose => {
   const a = rad(deg);
   return pose(WRIST_ARMS, sym({ wr: [+(50 * Math.cos(a)).toFixed(1), +(22 * Math.sin(a) - 6).toFixed(1)], hd: fist }));
@@ -185,10 +185,10 @@ const NECK_HAND: Pose = pose(NECK_TILT, { shL: [133, 11, 0], elL: 98.4, prL: -13
 const NECK_DEEP: Pose = pose(NECK_HAND, { nk: [7, 33, 0], scR: [-11, 0], shR: [14, 90, 0], shL: [133.6, 13.9, 0], elL: 99.7 });
 
 /** cross-body shoulder stretch: right arm straight across at chest height, left hand draws it in above the elbow */
-const CROSS: Pose = pose(TALL, { shR: [88, -48, 0], elR: 6, prR: 0, hdR: 0.3, shL: [55, 10, 30], elL: 105, prL: 30, hdL: 0.5 });
-const CROSS_DEEP: Pose = pose(CROSS, { shR: [90, -58, 0] });
+export const CROSS: Pose = pose(TALL, { shR: [88, -48, 0], elR: 6, prR: 0, hdR: 0.3, shL: [55, 10, 30], elL: 105, prL: 30, hdL: 0.5 });
+export const CROSS_DEEP: Pose = pose(CROSS, { shR: [90, -58, 0] });
 /** on the way in and out: the right arm rises in front, the left hand comes up to meet it */
-const CROSS_LIFT: Pose = pose(TALL, { shR: [62, -8, 0], elR: 10, prR: 0, hdR: 0.3, shL: [30, 10, 20], elL: 70, prL: 20, hdL: 0.4 });
+export const CROSS_LIFT: Pose = pose(TALL, { shR: [62, -8, 0], elR: 10, prR: 0, hdR: 0.3, shL: [30, 10, 20], elL: 70, prL: 20, hdL: 0.4 });
 
 /** overhead triceps stretch: right arm up, elbow bent, hand down the upper back; left hand on the right elbow */
 const TRI: Pose = pose(TALL, { shR: [165, 100, -172.3], elR: 136, prR: 0, hdR: 0.3, scR: [8, 0], shL: [150, 23.7, 0], elL: 82.8, prL: -20, wrL: [-32, 0], hdL: 0.5, scL: [6, 0] });

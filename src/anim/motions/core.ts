@@ -72,7 +72,7 @@ type Joints = Record<string, V3> & { surface: V3[] };
 type Part = 'torso' | 'head' | 'arms' | 'legs';
 
 /** world positions of joints and body-surface points for a pose (channels not given come from REST) */
-function fk(p: Pose, parts: Part[] = ['torso', 'head', 'arms', 'legs']): Joints {
+export function fk(p: Pose, parts: Part[] = ['torso', 'head', 'arms', 'legs']): Joints {
   const P = pose(REST, p) as Required<Pose>;
   const out = { surface: [] as V3[] } as Joints;
   const surf = (o: V3, R: M3, rest: V3, pts: V3[]) => {
@@ -143,7 +143,7 @@ function fk(p: Pose, parts: Part[] = ['torso', 'head', 'arms', 'legs']): Joints 
 }
 
 /** approximate centre of mass (segment masses as fractions of the body) */
-function comOf(j: Joints): V3 {
+export function comOf(j: Joints): V3 {
   const lerp = (a: V3, b: V3, k: number) => add(a, scale(sub(b, a), k));
   const parts: [V3, number][] = [
     [lerp(j.headTop, j.chest, 0.25), 0.08],
@@ -260,7 +260,7 @@ function getVar(p: Pose, spec: string): number {
  * fit a pose to its contacts: adjust the named unknowns (see setVar) until every residual is zero
  * (damped least squares; residuals in metres, from the pose's joints and surface points)
  */
-function fit(p: Pose, vars: string[], res: (j: Joints) => number[], parts: Part[] = []): Pose {
+export function fit(p: Pose, vars: string[], res: (j: Joints) => number[], parts: Part[] = []): Pose {
   const make = (x: number[]) => vars.reduce((q, v, k) => setVar(q, v, x[k]), p);
   const R = (x: number[]) => res(fk(make(x), parts));
   const cost = (r: number[]) => r.reduce((a, b) => a + b * b, 0);
@@ -308,10 +308,10 @@ function fit(p: Pose, vars: string[], res: (j: Joints) => number[], parts: Part[
 const lowest = (j: Joints) => Math.min(...j.surface.map((q) => q[1]));
 
 /** where a pose puts a point (for pins that must match the posed limb exactly) */
-const pt = (p: Pose, name: string): V3 => fk(p)[name];
+export const pt = (p: Pose, name: string): V3 => fk(p)[name];
 
 /** a wrist pin on the floor under the posed hand (keeps x and z) */
-const floorHand = (p: Pose, s: 'L' | 'R', y = 0.03): V3 => {
+export const floorHand = (p: Pose, s: 'L' | 'R', y = 0.03): V3 => {
   const w = pt(p, `wr${s}`);
   return [w[0], y, w[2]];
 };
@@ -334,16 +334,16 @@ const HS_BODY: Pose = pose(STAND, PALMS, LEGS_TOGETHER, sym({ sh: [146, 107, -60
 });
 
 /** where a handstand balances: the centre of mass over the palm, this far from the wrists toward the fingers (+z) */
-const PALM = 0.04;
+export const PALM = 0.04;
 /** a handstand balanced over hands centred at z (centre of mass `ahead` toward the fingers), arms just at full reach */
-function onHands(body: Pose, ahead = PALM, z = 0, lift = 0.003): Pose {
+export function onHands(body: Pose, ahead = PALM, z = 0, lift = 0.003): Pose {
   return seat(balance(body, ['wrL', 'wrR'], ahead), ['wrL', 'wrR'], [0, 0.03, z], lift);
 }
 
 const HS = onHands(HS_BODY);
 const HAND_L = floorHand(HS, 'L');
 const HAND_R = floorHand(HS, 'R');
-const handPins = (from: number, to: number, l = HAND_L, r = HAND_R, turn = 4): Contact[] => [
+export const handPins = (from: number, to: number, l = HAND_L, r = HAND_R, turn = 4): Contact[] => [
   { limb: 'hL', from, to, at: l, flat: true, turn },
   { limb: 'hR', from, to, at: r, flat: true, turn },
 ];
@@ -352,7 +352,7 @@ const handPins = (from: number, to: number, l = HAND_L, r = HAND_R, turn = 4): C
  * thigh or upper-arm swing [elevation, plane, rotation] for a limb flexed `flex` degrees forward in the sagittal
  * plane and then tilted `open` degrees out to the side (− = in toward the midline)
  */
-function swing(flex: number, open = 0, rot = 0): V3 {
+export function swing(flex: number, open = 0, rot = 0): V3 {
   const f = flex * D2R;
   const a = open * D2R;
   const e = Math.acos(Math.cos(a) * Math.cos(f)) / D2R;
@@ -556,7 +556,7 @@ const LYING: Motion[] = (
 
 // ---------------------------------------------------------------- planks
 
-const mid2 = (j: Joints, a: string, i: number) => (j[`${a}L`][i] + j[`${a}R`][i]) / 2;
+export const mid2 = (j: Joints, a: string, i: number) => (j[`${a}L`][i] + j[`${a}R`][i]) / 2;
 
 /** forearm plank on the toes: elbows under the shoulders, one line from the head to the heels, eyes just ahead of the hands */
 const FA_BODY: Pose = pose(STAND, sym({ sh: [82, 0, 0], el: 92, pr: 86, wr: [4, 0], hd: 0.15, sc: [0, 8], hp: swing(0, -3), kn: 0, an: -2, to: 58 }), {
@@ -601,7 +601,7 @@ const forearmPins = (p: Pose, from: number, to: number): Contact[] => [
 ];
 const toePins = (from: number, to: number, limb: ('fL' | 'fR')[] = ['fL', 'fR']): Contact => ({ limb, from, to, y: 'floor', on: 'toes' });
 /** a ball-of-foot pin at the posed foot of p (for feet that leave the floor and come back) */
-const ballPin = (p: Pose, s: 'L' | 'R', from: number, to: number): Contact => {
+export const ballPin = (p: Pose, s: 'L' | 'R', from: number, to: number): Contact => {
   const b = pt(p, `ball${s}`);
   return { limb: `f${s}`, from, to, at: [b[0], 0.022, b[2]], on: 'toes' };
 };
@@ -622,14 +622,14 @@ const onHandsPlank = (p: Pose, ballZ?: number) =>
     ballZ === undefined ? j.shL[2] - j.wrL[2] : mid2(j, 'ball', 2) - ballZ,
     mid2(j, 'ball', 1) - 0.022,
   ]);
-const HIGH_PLANK: Pose = onHandsPlank(HIGH_BODY);
+export const HIGH_PLANK: Pose = onHandsPlank(HIGH_BODY);
 const HIGH_BALL = fk(HIGH_PLANK).ballL[2];
 /** hollow plank: tailbone tucked, ribs down, upper back pushed full (protracted) */
 const HOLLOW_PLANK: Pose = onHandsPlank(pose(HIGH_BODY, sym({ sc: [2, 20] }), { sp: [9, 0, 0], ch: [6, 0, 0], nk: [2, 0, 0] }), HIGH_BALL);
 /** feet wider for a stable base under one-hand work */
 const WIDE_PLANK: Pose = onHandsPlank(pose(HIGH_BODY, sym({ hp: swing(0, 9) })));
 const WIDE_BALL = fk(WIDE_PLANK).ballL[2];
-const handPinsOf = (p: Pose, from: number, to: number, side: ('L' | 'R')[] = ['L', 'R'], turn = 6): Contact[] =>
+export const handPinsOf = (p: Pose, from: number, to: number, side: ('L' | 'R')[] = ['L', 'R'], turn = 6): Contact[] =>
   side.map((s) => ({ limb: `h${s}` as const, from, to, at: floorHand(p, s), flat: true, turn }));
 
 /** left hand lifts to tap the right shoulder while the weight shifts a little onto the right hand */
@@ -970,7 +970,7 @@ const SHUT: Pose = sym({ hp: [-4, 90, 0], kn: 0, an: -42, to: 0 });
 /** straddle legs, `open` degrees each side (with `flex`, the hips also pike, as in a press) */
 const straddle = (open: number, flex = 0): Pose => sym({ hp: flex ? swing(flex, open) : [open, 90, 0], kn: 0, an: -42, to: 0 });
 /** split legs: left forward toward the chest side (hip flexion), right back */
-const splitLegs = (front: number, back: number): Pose => ({
+export const splitLegs = (front: number, back: number): Pose => ({
   hpL: swing(front, -3),
   hpR: swing(-back, -3),
   knL: 0,
@@ -980,12 +980,12 @@ const splitLegs = (front: number, back: number): Pose => ({
   toL: 0,
   toR: 0,
 });
-const HS_B: Pose = pose(HS_BODY, SHUT);
+export const HS_B: Pose = pose(HS_BODY, SHUT);
 const WR_Y = 0.033;
 type Res = (j: Joints) => number[];
 const none: Res = () => [];
 /** bend each foot's toes up so they lie level under the ball of the foot, as the engine's toe pins do (within what toes can do) */
-const levelFeet = (p: Pose): Pose => {
+export const levelFeet = (p: Pose): Pose => {
   let q = p;
   for (const s of ['L', 'R'] as const) {
     const k = s === 'L' ? 'toL' : 'toR';
@@ -998,7 +998,7 @@ const levelFeet = (p: Pose): Pose => {
   return q;
 };
 /** fit an inverted pose: wrists on the floor at z (arms just at full reach), then more unknowns and residuals */
-const onFloor = (p: Pose, vars: string[], res: Res, z = 0): Pose =>
+export const onFloor = (p: Pose, vars: string[], res: Res, z = 0): Pose =>
   fit(p, ['pos.1', 'pos.2', ...vars], (j) => [mid2(j, 'wr', 1) - WR_Y, mid2(j, 'wr', 2) - z, ...res(j)]);
 /** balanced on both hands: centre of mass `ahead` metres toward the fingers (+z) of the hands */
 const stack = (p: Pose, ahead = PALM, vars: string[] = [], res: Res = none): Pose =>
@@ -1019,7 +1019,7 @@ const handTo = (p: Pose, s: 'L' | 'R', target: (j: Joints) => V3, seed: Pose = {
   });
 const other = (s: 'L' | 'R'): 'L' | 'R' => (s === 'L' ? 'R' : 'L');
 /** solve arm s so its wrist lands on `wrist`, the elbow swung toward the direction `pole` (it bends as much as the reach needs) */
-const armTo = (p: Pose, s: 'L' | 'R', wrist: V3, pole: V3): Pose => {
+export const armTo = (p: Pose, s: 'L' | 'R', wrist: V3, pole: V3): Pose => {
   const A = 0.29;
   const B = 0.255;
   const S = fk(p)[`sh${s}`];
@@ -1034,7 +1034,7 @@ const armTo = (p: Pose, s: 'L' | 'R', wrist: V3, pole: V3): Pose => {
   return fit(q, [`sh${s}.2`, `el${s}`], (j) => [0, 1, 2].map((i) => j[`wr${s}`][i] - wrist[i]));
 };
 /** point hand s along the direction d with its wrist (flexion and deviation), the forearm turn kept */
-const aimHand = (p: Pose, s: 'L' | 'R', d: V3): Pose => {
+export const aimHand = (p: Pose, s: 'L' | 'R', d: V3): Pose => {
   const u = scale(d, 1 / Math.hypot(...d));
   return fit(p, [`wr${s}.0`, `wr${s}.1`], (j) => {
     const h = sub(j[`kk${s}`], j[`wr${s}`]);
@@ -1105,12 +1105,12 @@ const CW_TAP_R = cwTap('L');
 // freestanding shapes
 const SPLIT_HS: Pose = stack(pose(HS_B, splitLegs(38, 38), { sp: [4, 0, 0] }), 0.045);
 const SPLIT_HS_2: Pose = stack(pose(HS_B, splitLegs(42, 34), { sp: [3, 0, 0] }), 0.03);
-const STRADDLE_HS: Pose = stack(pose(HS_B, straddle(48), { sp: [5, 0, 0] }), 0.04);
+export const STRADDLE_HS: Pose = stack(pose(HS_B, straddle(48), { sp: [5, 0, 0] }), 0.04);
 const STRADDLE_SET: Pose = stack(pose(HS_B, straddle(52), { sp: [4, 0, 0], ch: [1, 0, 0] }), 0.025);
-const SHIFT_L = shiftTo(STRADDLE_HS, 'L', 0.7);
+export const SHIFT_L = shiftTo(STRADDLE_HS, 'L', 0.7);
 const SHIFT_R = shiftTo(STRADDLE_HS, 'R', 0.7);
 /** the body with hand s only just peeled off the floor (the first part of its path): the palm still flat-ish, the forearm as it was on the floor */
-const peel = (p: Pose, s: 'L' | 'R', from: V3, up = 0.07, out = 0): Pose =>
+export const peel = (p: Pose, s: 'L' | 'R', from: V3, up = 0.07, out = 0): Pose =>
   aimHand(handTo(pose(p, { [`sh${s}`]: [140, 104, -60], [`el${s}`]: 14, [`pr${s}`]: -60 }), s, () => [from[0] + out, from[1] + up, from[2]], { [`wr${s}`]: [80, 0], [`hd${s}`]: 0.2 }), s, [0, -0.2, 1]);
 /** free arm out to the side, a little below horizontal, fingers relaxed */
 const freeArm = (s: 'L' | 'R'): Pose => ({ [`sh${s}`]: [118, 92, -50], [`el${s}`]: 8, [`pr${s}`]: -40, [`wr${s}`]: [30, 0], [`hd${s}`]: 0.35, [`sc${s}`]: [14, 0] });
@@ -1118,7 +1118,7 @@ const freeArm = (s: 'L' | 'R'): Pose => ({ [`sh${s}`]: [118, 92, -50], [`el${s}`
  * offset handstand: the weight mostly over the left hand (a fraction `frac` of the way from the middle to it), the
  * body balanced over it in z
  */
-const offsetBody = (frac: number, ahead = 0.035, legs = 52): Pose => {
+export const offsetBody = (frac: number, ahead = 0.035, legs = 52): Pose => {
   const hand = pt(STRADDLE_HS, 'wrL');
   return fit(pose(STRADDLE_HS, straddle(legs), freeArm('R')), ['pos.0', 'pos.1', 'pos.2', 'rot.1', 'rot.2', 'shL.0', 'shL.1'], (j) => [
     ...[0, 1, 2].map((i) => j.wrL[i] - hand[i]),
@@ -1130,22 +1130,22 @@ const offsetBody = (frac: number, ahead = 0.035, legs = 52): Pose => {
  * the helper (right) hand out to the side on its fingertips, palm lifted: the arm almost straight, its wrist `y` above
  * the floor at `out` metres beside the shoulder, the fingers pointing down and out
  */
-const HELP_DIR: V3 = [-0.75, -0.65, -0.1];
-const helperOn = (p: Pose, y = 0.08, reach = 0.54): Pose => {
+export const HELP_DIR: V3 = [-0.75, -0.65, -0.1];
+export const helperOn = (p: Pose, y = 0.08, reach = 0.54): Pose => {
   const S = fk(p).shR;
   const dz = -0.03;
   const out = Math.sqrt(Math.max(reach * reach - (S[1] - y) ** 2 - dz * dz, 0.0001));
   const w: V3 = [S[0] - out, y, S[2] + dz];
   return aimHand(armTo(pose(p, { prR: 80, wrR: [18, 0], hdR: 0.55 }), 'R', w, [0, 1, -0.3]), 'R', HELP_DIR);
 };
-const tipOf = (p: Pose, s: 'L' | 'R'): V3 => {
+export const tipOf = (p: Pose, s: 'L' | 'R'): V3 => {
   const j = fk(p);
   const d = sub(j[`kk${s}`], j[`wr${s}`]);
   return [j[`kk${s}`][0] + d[0] * 0.8, 0.006, j[`kk${s}`][2] + d[2] * 0.8];
 };
 /** three fingers down: the helper takes a little weight */
-const OFFSET: Pose = helperOn(offsetBody(0.72));
-const HELP_TIP: V3 = tipOf(OFFSET, 'R');
+export const OFFSET: Pose = helperOn(offsetBody(0.72));
+export const HELP_TIP: V3 = tipOf(OFFSET, 'R');
 /** finger tap: the helper lifts a few centimetres straight up off its spot while the body stays over the working hand */
 const OFFSET_TAP: Pose = aimHand(armTo(pose(offsetBody(0.98, 0.03), { shR: OFFSET.shR, elR: OFFSET.elR, prR: 80, wrR: OFFSET.wrR, hdR: 0.55 }), 'R', add(pt(OFFSET, 'wrR'), [0.02, 0.045, 0]), [0, 1, -0.3]), 'R', HELP_DIR);
 const OAH: Pose = oneArm(pose(STRADDLE_HS, straddle(54), { sp: [4, 0, 0] }), 'L', freeArm('R'), 0.03);
@@ -1303,13 +1303,13 @@ const HANDSTANDS: Motion[] = [
 // ---------------------------------------------------------------- kick-ups (freestanding and to the wall)
 
 /** where the front (left) foot stands for a kick-up */
-const KICK_FRONT: V3 = [0.045, 0.08, -0.78];
+export const KICK_FRONT: V3 = [0.045, 0.08, -0.78];
 /** wrist height of a flat hand: the kick-up poses keep their palms posed roughly flat (the pins lay them down exactly) */
 const KK_Y = pt(HS, 'kkL')[1];
 const palmsDown = (vars: string[], res: Res): [string[], Res] => [[...vars, 'wr.0'], (j) => [...res(j), mid2(j, 'kk', 1) - KK_Y]];
 const wristPins = (p: Pose, from: number, to: number): Contact[] => (['L', 'R'] as const).map((s) => ({ limb: `h${s}` as const, from, to, at: floorHand(p, s) }));
 /** both palms flat on the floor under the posed wrists, fingers a touch outward (toward the back side when inverted) */
-const flatHands = (p: Pose, from: number, to: number, turn = 4): Contact[] => handPinsOf(p, from, to, ['L', 'R'], turn);
+export const flatHands = (p: Pose, from: number, to: number, turn = 4): Contact[] => handPinsOf(p, from, to, ['L', 'R'], turn);
 /** straight arm length, shoulder joint to wrist */
 const ARM = 0.545;
 /** point straight arms at a spot (hands reaching for the floor): solve each arm's elevation and plane from a seed */
@@ -1341,7 +1341,7 @@ const kickLegs = (front: number, frontKnee: number, back: number, frontAnkle = 0
 const byFrontFoot = (p: Pose, vars: string[] = [], res: Res = none): Pose =>
   fit(p, ['pos.1', 'pos.2', 'anL', ...vars], (j) => [j.anL[1] - KICK_FRONT[1], j.anL[2] - KICK_FRONT[2], j.ballL[1] - 0.017, ...res(j)]);
 /** lunge with the arms overhead: weight on the front foot, the back foot on its toes */
-const KICK_A: Pose = byFrontFoot(pose(STAND, ARMS_UP, kickLegs(26, 22, 14), { rot: [0, 6, 0, 0], sp: [2, 0, 0], ch: [2, 0, 0], nk: [-4, 0, 0], toR: 40 }), ['hpR.0', 'toR'], (j) => [
+export const KICK_A: Pose = byFrontFoot(pose(STAND, ARMS_UP, kickLegs(26, 22, 14), { rot: [0, 6, 0, 0], sp: [2, 0, 0], ch: [2, 0, 0], nk: [-4, 0, 0], toR: 40 }), ['hpR.0', 'toR'], (j) => [
   j.ballR[1] - 0.022,
   j.tipR[1] - 0.013,
 ]);
@@ -1350,25 +1350,25 @@ const KICK_BALL_R = pt(KICK_A, 'ballR');
  * the lever: trunk and back leg tip forward together while the hips stay over the bending front leg; the straight
  * arms reach forward and down at the hand spots, the hands half a metre above them
  */
-const KICK_B: Pose = aimArms(
+export const KICK_B: Pose = aimArms(
   byFrontFoot(pose(STAND, ARMS_UP, kickLegs(84, 52, 10), { rot: [0, 74, 0, 0], sp: [2, 0, 0], ch: [1, 0, 0], nk: [-12, 0, 0] }), ['hpL.0'], (j) => [j.pelvis[2] + 0.85]),
   [0.19, WR_Y, 0],
 );
 /** hands down at z = 0, the front knee bent to push, the back leg swinging up */
-const KICK_C: Pose = byFrontFoot(
+export const KICK_C: Pose = byFrontFoot(
   pose(HS_B, kickLegs(118, 68, 46), { rot: [0, 128, 0, 0], sp: [2, 0, 0], ch: [0, 0, 0], nk: [-14, 0, 0] }),
   ...palmsDown(['rot.1', 'hpL.0'], (j) => [mid2(j, 'wr', 1) - WR_Y, mid2(j, 'wr', 2)]),
 );
 /** the push: the front leg straightens and leaves the floor while the back leg rises toward vertical */
-const KICK_D: Pose = onFloor(pose(HS_B, kickLegs(84, 24, 82, 12), { rot: [0, 160, 0, 0], sp: [3, 0, 0], nk: [-14, 0, 0] }), ...palmsDown([], none));
+export const KICK_D: Pose = onFloor(pose(HS_B, kickLegs(84, 24, 82, 12), { rot: [0, 160, 0, 0], sp: [3, 0, 0], nk: [-14, 0, 0] }), ...palmsDown([], none));
 /** between the two: the hips rising over the hands with the arms locked */
-const KICK_CD: Pose = onFloor(
+export const KICK_CD: Pose = onFloor(
   pose(HS_B, kickLegs(104, 46, 64, 8), { rot: [0, 145, 0, 0], sp: [2.5, 0, 0], nk: [-14, 0, 0] }),
   ...palmsDown(['rot.1', 'hpL.0'], (j) => [j.anL[1] - KICK_FRONT[1] - 0.05, j.anL[2] - KICK_FRONT[2] - 0.04]),
 );
-const KICK_DE: Pose = onFloor(pose(HS_B, kickLegs(68, 10, 76, -20), { rot: [0, 170, 0, 0], sp: [3.5, 0, 0], nk: [-14, 0, 0] }), ...palmsDown([], none));
+export const KICK_DE: Pose = onFloor(pose(HS_B, kickLegs(68, 10, 76, -20), { rot: [0, 170, 0, 0], sp: [3.5, 0, 0], nk: [-14, 0, 0] }), ...palmsDown([], none));
 /** nearly up: legs split over the hands, the hips arriving above the shoulders */
-const KICK_E: Pose = stack(pose(HS_B, splitLegs(48, 34), { sp: [4, 0, 0] }), -0.03);
+export const KICK_E: Pose = stack(pose(HS_B, splitLegs(48, 34), { sp: [4, 0, 0] }), -0.03);
 const kickPins = (t: { c: number; d: number; up: number; down: number; c2: number; a2: number; end: number }): Contact[] => [
   { limb: 'fL', from: 0, to: t.c + 0.08, at: KICK_FRONT, flat: true },
   { limb: 'fL', from: t.c2 - 0.18, to: t.end, at: KICK_FRONT, flat: true },
@@ -1378,17 +1378,17 @@ const kickPins = (t: { c: number; d: number; up: number; down: number; c2: numbe
 ];
 
 /** legs together written as a hair of split, so the legs close from a split without crossing */
-const HS_K: Pose = onHands(pose(HS_BODY, { hpL: swing(2, -3), hpR: swing(-2, -3) }));
+export const HS_K: Pose = onHands(pose(HS_BODY, { hpL: swing(2, -3), hpR: swing(-2, -3) }));
 const HS_K_SET: Pose = onHands(pose(HS_K, { sp: [4.5, 0, 0], ch: [0.5, 0, 0] }), 0.05);
 /** back-to-wall: the wall stands behind the back, the fingertips about 15 cm from it, heels resting on it */
-const WALL_B = 0.34;
+export const WALL_B = 0.34;
 const heelZ = (j: Joints) => Math.max(j.heelL[2], j.heelR[2]) + 0.006;
-const BW: Pose = onFloor(pose(HS_K, { sp: [1, 0, 0], ch: [-1, 0, 0] }), ['rot.1'], (j) => [heelZ(j) - WALL_B]);
-const BW_LIGHT: Pose = onFloor(pose(HS_K, { sp: [2.5, 0, 0], ch: [0, 0, 0] }), ['rot.1'], (j) => [heelZ(j) - (WALL_B - 0.012)]);
+export const BW: Pose = onFloor(pose(HS_K, { sp: [1, 0, 0], ch: [-1, 0, 0] }), ['rot.1'], (j) => [heelZ(j) - WALL_B]);
+export const BW_LIGHT: Pose = onFloor(pose(HS_K, { sp: [2.5, 0, 0], ch: [0, 0, 0] }), ['rot.1'], (j) => [heelZ(j) - (WALL_B - 0.012)]);
 /** the farthest a leg reaches toward the back side (its knee, heel and toe markers) */
 const legFar = (j: Joints, s: 'L' | 'R') => Math.max(j[`kn${s}`][2] + 0.05, j[`heel${s}`][2] + 0.006, j[`tip${s}`][2] + 0.012, j[`ball${s}`][2] + 0.025);
 /** keep a rising leg off a wall at z: if any part of it reaches past, close its hip until it only just comes up to it */
-const offWall = (p: Pose, s: 'L' | 'R', z: number): Pose => (legFar(fk(p), s) <= z ? p : fit(p, [`hp${s}.0`], (j) => [legFar(j, s) - z]));
+export const offWall = (p: Pose, s: 'L' | 'R', z: number): Pose => (legFar(fk(p), s) <= z ? p : fit(p, [`hp${s}.0`], (j) => [legFar(j, s) - z]));
 /** kick-up to the wall: the kicking (right) leg rises short of the wall, its heel lands on it, then the left leg joins */
 const KICK_WALL_LEGS = {
   d: offWall(KICK_D, 'R', WALL_B - 0.06),
@@ -1475,7 +1475,7 @@ const KICKS: Motion[] = [
 /** elbows back toward the chest side and a little out */
 const ELBOWS_BACK: V3 = [0.5, 0.5, -1];
 /** a pose part way down: the crown at (headY, headZ), the body fitted by `vars` to its residuals, then the arms bent onto the hands */
-const lowerTo = (p: Pose, hands: V3[], headY: number, headZ: number | null, vars: string[], res: Res): Pose => {
+export const lowerTo = (p: Pose, hands: V3[], headY: number, headZ: number | null, vars: string[], res: Res): Pose => {
   let q = p;
   for (let k = 0; k < 2; k++) {
     q = fit(q, ['pos.1', 'pos.2', 'rot.1', ...vars], (j) => [j.headTop[1] - headY, ...(headZ === null ? [] : [j.headTop[2] - headZ]), ...res(j)]);
@@ -1485,7 +1485,7 @@ const lowerTo = (p: Pose, hands: V3[], headY: number, headZ: number | null, vars
 };
 
 /** pike: hands a little wider than the shoulders at z = 0, balls of the feet at z = feetZ (height feetY: floor or box top), hips high, legs straight */
-const PIKE_BODY: Pose = pose(STAND, PALMS, sym({ sh: [146, 107, -60], el: 3, pr: 30, wr: [70, 0], hd: 0, sc: [16, 4], hp: swing(100, -3), kn: 0, an: 18, to: 20 }), {
+export const PIKE_BODY: Pose = pose(STAND, PALMS, sym({ sh: [146, 107, -60], el: 3, pr: 30, wr: [70, 0], hd: 0, sc: [16, 4], hp: swing(100, -3), kn: 0, an: 18, to: 20 }), {
   pos: [0, 1.0, -0.4],
   rot: [0, 128, 0, 0],
   sp: [2, 0, 0],
@@ -1493,11 +1493,11 @@ const PIKE_BODY: Pose = pose(STAND, PALMS, sym({ sh: [146, 107, -60], el: 3, pr:
   nk: [-16, 0, 0],
 });
 /** balls of the feet on their spot (levelFeet then lays the toes flat) */
-const feetAt = (feetZ: number, feetY = 0): Res => (j) => [mid2(j, 'ball', 1) - feetY - 0.022, mid2(j, 'ball', 2) - feetZ];
+export const feetAt = (feetZ: number, feetY = 0): Res => (j) => [mid2(j, 'ball', 1) - feetY - 0.022, mid2(j, 'ball', 2) - feetZ];
 /** a pike on straight arms: solve the pelvis, salto and hip angle so hands and feet sit on their spots */
-const pike = (p: Pose, feetZ: number, feetY = 0): Pose => levelFeet(onFloor(p, ['rot.1', 'hp.0'], feetAt(feetZ, feetY)));
+export const pike = (p: Pose, feetZ: number, feetY = 0): Pose => levelFeet(onFloor(p, ['rot.1', 'hp.0'], feetAt(feetZ, feetY)));
 /** lower a pike: the crown to (headY, headZ), the feet kept on their spots, the hips opening as the shoulders travel forward */
-const pikeDown = (p: Pose, hands: V3[], headY: number, headZ: number, nk: number, feetZ: number, feetY = 0): Pose =>
+export const pikeDown = (p: Pose, hands: V3[], headY: number, headZ: number, nk: number, feetZ: number, feetY = 0): Pose =>
   levelFeet(lowerTo(pose(p, { nk: [nk, 0, 0] }), hands, headY, headZ, ['hp.0'], feetAt(feetZ, feetY)));
 const PIKE_FEET_Z = -0.92;
 const PIKE: Pose = pike(PIKE_BODY, PIKE_FEET_Z);
@@ -1511,7 +1511,7 @@ const PIKE_MID: Pose = pikeDown(PIKE, PIKE_HANDS, 0.14, 0.05, -3, PIKE_FEET_Z);
 const PIKE_KNEES: Pose = levelFeet(
   lowerTo(pose(PIKE, sym({ kn: 100, an: 10 }), { sp: [6, 0, 0], nk: [0, 0, 0] }), PIKE_HANDS, 0.2, null, ['hp.0', 'kn'], (j) => [mid2(j, 'kn', 1) - 0.075, ...feetAt(PIKE_FEET_Z)(j)]),
 );
-const pikeFeetPins = (p: Pose, from: number, to: number, feetY = 0): Contact[] =>
+export const pikeFeetPins = (p: Pose, from: number, to: number, feetY = 0): Contact[] =>
   (['L', 'R'] as const).map((s) => {
     const b = pt(p, `ball${s}`);
     return { limb: `f${s}` as const, from, to, at: [b[0], feetY + 0.022, b[2]] as V3, on: 'toes' as const };
@@ -1531,12 +1531,12 @@ const BOX = { kind: 'box' as const, z: BOX_FEET_Z - 0.06, h: BOX_H, d: 0.42 };
  * back-to-wall handstand push-up: the heels stay on the wall while the head lowers in front of the hands, toward the
  * wall, so the hands stand farther from it than for a kick-up
  */
-const WALL_P = 0.42;
+export const WALL_P = 0.42;
 const onWallP: Res = (j) => [heelZ(j) - WALL_P];
-const HSPU_TOP: Pose = onFloor(pose(HS_K, { sp: [1, 0, 0], ch: [-1, 0, 0] }), ['rot.1'], onWallP);
+export const HSPU_TOP: Pose = onFloor(pose(HS_K, { sp: [1, 0, 0], ch: [-1, 0, 0] }), ['rot.1'], onWallP);
 const HSPU_HANDS = [floorHand(HSPU_TOP, 'L', WR_Y), floorHand(HSPU_TOP, 'R', WR_Y)];
 const HSPU_LOW: Pose = lowerTo(pose(HSPU_TOP, { sp: [4, 0, 0], nk: [6, 0, 0] }), HSPU_HANDS, 0.012, 0.2, [], onWallP);
-const HSPU_MID: Pose = lowerTo(pose(HSPU_TOP, { sp: [3, 0, 0], nk: [-4, 0, 0] }), HSPU_HANDS, 0.26, 0.08, [], onWallP);
+export const HSPU_MID: Pose = lowerTo(pose(HSPU_TOP, { sp: [3, 0, 0], nk: [-4, 0, 0] }), HSPU_HANDS, 0.26, 0.08, [], onWallP);
 const HSPU_HOLD: Pose = lowerTo(pose(HSPU_TOP, { sp: [4, 0, 0], nk: [6, 0, 0] }), HSPU_HANDS, 0.05, 0.19, [], onWallP);
 /** mini-range: down to a folded mat stack under the head and back up */
 const MAT_H = 0.14;
@@ -1678,13 +1678,13 @@ const PIKES: Motion[] = [
 /** balls of the feet on the floor at feetZ (the chest side); levelFeet then bends the toes flat */
 const feetOn = (feetZ: number): Res => (j) => [mid2(j, 'ball', 1) - 0.022, mid2(j, 'ball', 2) - feetZ];
 /** shoulders `z` metres past the wrists, away from the feet */
-const shouldersAt = (z: number): Res => (j) => [mid2(j, 'sh', 2) - z];
+export const shouldersAt = (z: number): Res => (j) => [mid2(j, 'sh', 2) - z];
 /** lowest point of the feet at y */
 const feetUp = (y: number): Res => (j) => [Math.min(j.heelL[1], j.heelR[1], j.tipL[1], j.tipR[1], j.ballL[1] - 0.022, j.ballR[1] - 0.022) - y];
-const both = (...r: Res[]): Res => (j) => r.flatMap((f) => f(j));
+export const both = (...r: Res[]): Res => (j) => r.flatMap((f) => f(j));
 /** hands as wide as in the handstand */
 const HAND_X = pt(HS, 'wrL')[0];
-const handsX: Res = (j) => [j.wrL[0] - HAND_X];
+export const handsX: Res = (j) => [j.wrL[0] - HAND_X];
 /**
  * the hands are flat pins: the engine lays the palms on the floor with the fingers toward the back side and the
  * forearm rolls to follow, so a fit only solves the arm's elevation and plane (its rotation stays externally
@@ -1692,11 +1692,11 @@ const handsX: Res = (j) => [j.wrL[0] - HAND_X];
  */
 const palmsFlat = (vars: string[], res: Res): [string[], Res] => [vars, res];
 /** balanced over the palms with the shoulders at sz: solve the trunk and arm angles (plus more unknowns) */
-const pressOn = (p: Pose, sz: number, vars: string[], res: Res = none): Pose =>
+export const pressOn = (p: Pose, sz: number, vars: string[], res: Res = none): Pose =>
   stack(p, PALM, ...palmsFlat(['sh.0', 'sh.1', ...vars], both(shouldersAt(sz), handsX, res)));
 
 /** the humeral rotation of each key taken the short way round from the key before (fits can land a whole turn apart) */
-const unwrap = (keys: Motion['keys']): Motion['keys'] =>
+export const unwrap = (keys: Motion['keys']): Motion['keys'] =>
   keys.reduce<Motion['keys']>((out, k) => {
     const prev = out[out.length - 1];
     const o = { ...k };
@@ -1713,7 +1713,7 @@ const unwrap = (keys: Motion['keys']): Motion['keys'] =>
     return out;
   }, []);
 /** a pose part way between two (every channel blended), refitted so the hands stay flat on their spots */
-const tween = (a: Pose, b: Pose, u: number): Pose => {
+export const tween = (a: Pose, b: Pose, u: number): Pose => {
   const [A, B] = unwrap([key(0, pose(REST, a)), key(1, pose(REST, b))]) as unknown as Record<string, unknown>[];
   const o: Record<string, unknown> = {};
   for (const k of Object.keys(A)) {
@@ -1741,23 +1741,23 @@ const PR_MID: Pose = pressOn(pose(PR_FLOAT, sym({ hp: swing(92, 47), an: -42 }),
 /** straddle handstand: legs wide and level, ribs in */
 const PR_TOP: Pose = pressOn(pose(HS_B, straddle(44, 14), { sp: [4, 0, 0] }), 0.03, []);
 /** legs closed: the stacked handstand, solved flat on the same hand spots */
-const PR_HS: Pose = pressOn(pose(HS_B, { sp: [3, 0, 0] }), 0.0, []);
-const PR_HS_SET: Pose = pressOn(pose(HS_B, { sp: [4.5, 0, 0], ch: [0.5, 0, 0] }), 0.004, []);
+export const PR_HS: Pose = pressOn(pose(HS_B, { sp: [3, 0, 0] }), 0.0, []);
+export const PR_HS_SET: Pose = pressOn(pose(HS_B, { sp: [4.5, 0, 0], ch: [0.5, 0, 0] }), 0.004, []);
 
 /** tuck press: from a crouch on the balls of the feet, knees float to the chest, hips rise, legs extend */
-const TUCK_BODY: Pose = pose(HS_BODY, sym({ sc: [14, 4], hp: swing(146, -3), kn: 132, an: 8, to: 40 }), { rot: [0, 112, 0, 0], sp: [14, 0, 0], ch: [8, 0, 0], nk: [-4, 0, 0] });
+export const TUCK_BODY: Pose = pose(HS_BODY, sym({ sc: [14, 4], hp: swing(146, -3), kn: 132, an: 8, to: 40 }), { rot: [0, 112, 0, 0], sp: [14, 0, 0], ch: [8, 0, 0], nk: [-4, 0, 0] });
 const TUCK_FEET_Z = -0.3;
 const TP_SQUAT: Pose = levelFeet(onFloor(TUCK_BODY, ...palmsFlat(['rot.1', 'hp.0', 'sh.0', 'sh.1'], both(feetOn(TUCK_FEET_Z), shouldersAt(0.06), handsX))));
 const TP_LEAN: Pose = levelFeet(onFloor(pose(TP_SQUAT, sym({ sc: [18, 4] })), ...palmsFlat(['rot.1', 'hp.0', 'sh.0', 'sh.1'], both(feetOn(TUCK_FEET_Z), shouldersAt(0.14), handsX))));
 /** tuck float on straight arms: knees tight to the chest, feet just off the floor */
-const TP_FLOAT: Pose = onFloor(pose(TUCK_BODY, sym({ sh: [110, 15, -60], el: 4, wr: [68, 0], hp: swing(145, -3), kn: 150, an: -20, to: 0, sc: [18, 4] }), { rot: [0, 116, 0, 0], pos: [0, 0.6, -0.15], sp: [16, 0, 0], ch: [8, 0, 0] }), ...palmsFlat(['sh.0', 'sh.1'], both(handsX, (j) => [comOf(j)[2] - PALM])));
+export const TP_FLOAT: Pose = onFloor(pose(TUCK_BODY, sym({ sh: [110, 15, -60], el: 4, wr: [68, 0], hp: swing(145, -3), kn: 150, an: -20, to: 0, sc: [18, 4] }), { rot: [0, 116, 0, 0], pos: [0, 0.6, -0.15], sp: [16, 0, 0], ch: [8, 0, 0] }), ...palmsFlat(['sh.0', 'sh.1'], both(handsX, (j) => [comOf(j)[2] - PALM])));
 /** tuck handstand: hips stacked over the shoulders, knees still folded in */
-const TP_TUCK: Pose = pressOn(pose(HS_B, sym({ el: 4, hp: swing(112, -3), kn: 140, an: -40 }), { sp: [8, 0, 0], ch: [2, 0, 0] }), 0.03, []);
+export const TP_TUCK: Pose = pressOn(pose(HS_B, sym({ el: 4, hp: swing(112, -3), kn: 140, an: -40 }), { sp: [8, 0, 0], ch: [2, 0, 0] }), 0.03, []);
 /** knees lifting: thighs up, shins still folded */
-const TP_OPEN: Pose = pressOn(pose(HS_B, sym({ el: 2, hp: swing(40, -3), kn: 110, an: -42 }), { sp: [5, 0, 0] }), 0.01, []);
+export const TP_OPEN: Pose = pressOn(pose(HS_B, sym({ el: 2, hp: swing(40, -3), kn: 110, an: -42 }), { sp: [5, 0, 0] }), 0.01, []);
 
 const PR_RISE: Pose = tween(PR_FLOAT, PR_MID, 0.5);
-const TP_RISE: Pose = tween(TP_FLOAT, TP_TUCK, 0.5);
+export const TP_RISE: Pose = tween(TP_FLOAT, TP_TUCK, 0.5);
 
 const PRESSES: Motion[] = [
   {
@@ -1866,11 +1866,11 @@ const PRESSES: Motion[] = [
 // the head side (+z) so the forearm, not the wrist, turns them
 
 /** tripod: the crown on the floor at z = HEAD_Z, hands flat a forearm's height below the elbows, toward the chest side */
-const HEAD_Z = 0.1;
-const TRI_HAND: V3 = [0.2, WR_Y, -0.2];
+export const HEAD_Z = 0.1;
+export const TRI_HAND: V3 = [0.2, WR_Y, -0.2];
 /** palm flat, fingers pointing +z (toward the head in the tripod, along the forearm on the floor) */
 const FINGERS_FWD: V3 = [0, -0.004, 0.095];
-const fingersFwd: Res = (j) => [0, 1, 2].map((k) => j.kkL[k] - j.wrL[k] - FINGERS_FWD[k]);
+export const fingersFwd: Res = (j) => [0, 1, 2].map((k) => j.kkL[k] - j.wrL[k] - FINGERS_FWD[k]);
 const TRI_BODY: Pose = pose(STAND, PALMS, LEGS_TOGETHER, sym({ sh: [92, 12, 0], el: 92, pr: 60, wr: [80, 0], sc: [8, 4] }), {
   pos: [0, 0.95, -0.05],
   rot: [0, 182, 0, 0],
@@ -1893,22 +1893,22 @@ const tripod = (p: Pose, comZ: number | null, vars: string[] = [], res: Res = no
   ]);
 /** knees bent, pointed feet: the balls on the floor toward the chest side */
 const HD_BASE: Pose = levelFeet(tripod(pose(TRI_BODY, sym({ hp: swing(120, -3), kn: 0, an: -10, to: 30 }), { rot: [0, 150, 0, 0] }), null, ['hp.0'], feetOn(-0.62)));
-const HD_WALK: Pose = tripod(pose(HD_BASE, sym({ hp: swing(135, -3) })), -0.1, ['hp.0', 'to'], (j) => [mid2(j, 'ball', 1) - 0.022, mid2(j, 'tip', 1) - 0.013]);
+export const HD_WALK: Pose = tripod(pose(HD_BASE, sym({ hp: swing(135, -3) })), -0.1, ['hp.0', 'to'], (j) => [mid2(j, 'ball', 1) - 0.022, mid2(j, 'tip', 1) - 0.013]);
 /** knees to the chest, feet off: the weight shared by the crown and both hands */
-const HD_TUCK: Pose = tripod(pose(TRI_BODY, sym({ hp: swing(132, -3), kn: 140, an: -36, to: 0 }), { rot: [0, 168, 0, 0], sp: [8, 0, 0] }), -0.06);
+export const HD_TUCK: Pose = tripod(pose(TRI_BODY, sym({ hp: swing(132, -3), kn: 140, an: -36, to: 0 }), { rot: [0, 168, 0, 0], sp: [8, 0, 0] }), -0.06);
 /** hips stacked, thighs rising with the knees still bent */
 const stacked: Res = (j) => [j.pelvis[2] - mid2(j, 'sh', 2)];
 /** seed for the stacked tripod: neck softly flexed so the shoulders sit between crown and hands */
 const TRI_UP: Pose = pose(TRI_BODY, sym({ sh: [82, 25, 0], el: 84, pr: 63, wr: [93, 0] }), { rot: [0, 176, 0, 0], pos: [0, 0.78, -0.06], nk: [24, 0, 0] });
-const HD_KNEES: Pose = tripod(pose(TRI_UP, sym({ hp: swing(40, -3), kn: 105, an: -40, to: 0 }), { sp: [5, 0, 0] }), null, [], stacked);
+export const HD_KNEES: Pose = tripod(pose(TRI_UP, sym({ hp: swing(40, -3), kn: 105, an: -40, to: 0 }), { sp: [5, 0, 0] }), null, [], stacked);
 /** straight headstand: legs together and pointed, ribs in */
-const HD_UP: Pose = tripod(pose(TRI_UP, LEGS_TOGETHER, { sp: [3, 0, 0] }), null, [], stacked);
-const HD_SET: Pose = tripod(pose(HD_UP, { sp: [4.5, 0, 0], ch: [0.5, 0, 0] }), null, [], (j) => [j.pelvis[2] - mid2(j, 'sh', 2) - 0.006]);
+export const HD_UP: Pose = tripod(pose(TRI_UP, LEGS_TOGETHER, { sp: [3, 0, 0] }), null, [], stacked);
+export const HD_SET: Pose = tripod(pose(HD_UP, { sp: [4.5, 0, 0], ch: [0.5, 0, 0] }), null, [], (j) => [j.pelvis[2] - mid2(j, 'sh', 2) - 0.006]);
 
 /** forearms flat on the floor and parallel, elbows shoulder-width at z = 0, forearms pointing +z, palms flat */
 const FS_ARMS: Pose = sym({ sh: [176, 6, -20], el: 92, pr: 86, wr: [6, 0], hd: 0.15, sc: [12, 6] });
 const FS_ELBOW_X = 0.15;
-const onElbows = (p: Pose, vars: string[], res: Res): Pose =>
+export const onElbows = (p: Pose, vars: string[], res: Res): Pose =>
   fit(p, ['pos.1', 'pos.2', 'el', 'wr.0', 'pr', 'sh.1', 'sh.2', ...vars], (j) => [
     mid2(j, 'el', 1) - 0.045,
     mid2(j, 'el', 2),
@@ -1919,26 +1919,26 @@ const onElbows = (p: Pose, vars: string[], res: Res): Pose =>
     ...res(j),
   ]);
 /** dolphin: hips high, straight legs to the balls of the feet, shoulders a little behind the elbows */
-const DOLPH: Pose = levelFeet(onElbows(pose(STAND, FS_ARMS, sym({ hp: swing(100, -3), kn: 0, an: -10, to: 30 }), { rot: [0, 150, 0, 0], pos: [0, 1.0, -0.3], sp: [4, 0, 0], nk: [-10, 0, 0] }), ['rot.1', 'sh.0', 'hp.0'], both(feetOn(-0.8), shouldersAt(-0.1))));
+export const DOLPH: Pose = levelFeet(onElbows(pose(STAND, FS_ARMS, sym({ hp: swing(100, -3), kn: 0, an: -10, to: 30 }), { rot: [0, 150, 0, 0], pos: [0, 1.0, -0.3], sp: [4, 0, 0], nk: [-10, 0, 0] }), ['rot.1', 'sh.0', 'hp.0'], both(feetOn(-0.8), shouldersAt(-0.1))));
 /** dolphin push-up: the shoulders glide forward past the elbows, hips lower */
 const DOLPH_FWD: Pose = levelFeet(onElbows(pose(DOLPH, { sp: [2, 0, 0] }), ['rot.1', 'sh.0', 'hp.0'], both(feetOn(-0.8), shouldersAt(0.1))));
 /** walked in: hips stacked over the shoulders, feet close */
-const FS_WALK: Pose = levelFeet(onElbows(pose(DOLPH, sym({ hp: swing(140, -3) })), ['rot.1', 'sh.0', 'hp.0'], both(feetOn(-0.42), shouldersAt(-0.01))));
+export const FS_WALK: Pose = levelFeet(onElbows(pose(DOLPH, sym({ hp: swing(140, -3) })), ['rot.1', 'sh.0', 'hp.0'], both(feetOn(-0.42), shouldersAt(-0.01))));
 /** forearm stand: centre of mass over the forearms, a long gentle line with the legs together and pointed */
 const fsBal = (p: Pose, vars: string[] = [], res: Res = none): Pose =>
   onElbows(p, ['rot.1', 'sh.0', ...vars], both((j) => [comOf(j)[2] - 0.07, mid2(j, 'sh', 2) - 0.0], res));
-const FS_UP: Pose = fsBal(pose(STAND, FS_ARMS, LEGS_TOGETHER, { rot: [0, 182, 0, 0], pos: [0, 1.0, 0], sp: [-3, 0, 0], ch: [-2, 0, 0], nk: [-12, 0, 0] }));
+export const FS_UP: Pose = fsBal(pose(STAND, FS_ARMS, LEGS_TOGETHER, { rot: [0, 182, 0, 0], pos: [0, 1.0, 0], sp: [-3, 0, 0], ch: [-2, 0, 0], nk: [-12, 0, 0] }));
 const FS_SET: Pose = fsBal(pose(FS_UP, { sp: [-4.5, 0, 0], ch: [-2.5, 0, 0] }));
 /** split forearm stand: front leg toward the chest side, back leg past vertical */
 const FS_SPLIT: Pose = fsBal(pose(FS_UP, splitLegs(62, 48)));
 /** tuck between the walk-in and the split: both feet just off the floor */
 const FS_HOP: Pose = fsBal(pose(FS_UP, { hpL: swing(150, -3), knL: 90, anL: -30, hpR: swing(110, -3), knR: 20, anR: -30 }, { sp: [6, 0, 0] }));
 /** wall forearm stand: fingers a hand from the wall on the back side, heels resting on it */
-const FS_WALL_Z = 0.5;
-const FS_WALL: Pose = onElbows(pose(FS_UP, { sp: [-8, 0, 0], ch: [-4, 0, 0] }), ['rot.1', 'sh.0'], (j) => [Math.max(j.heelL[2], j.heelR[2]) + 0.03 - FS_WALL_Z, mid2(j, 'sh', 2) - 0.02]);
+export const FS_WALL_Z = 0.5;
+export const FS_WALL: Pose = onElbows(pose(FS_UP, { sp: [-8, 0, 0], ch: [-4, 0, 0] }), ['rot.1', 'sh.0'], (j) => [Math.max(j.heelL[2], j.heelR[2]) + 0.03 - FS_WALL_Z, mid2(j, 'sh', 2) - 0.02]);
 
 /** forearms on the floor: both elbows pinned where the pose puts them, the palms flat ahead of them (fingers +z) */
-const elbowPins = (p: Pose, from: number, to: number): Contact[] => [
+export const elbowPins = (p: Pose, from: number, to: number): Contact[] => [
   ...(['L', 'R'] as const).map((s) => {
     const e = pt(p, `el${s}`);
     return { limb: `e${s}` as const, from, to, at: [e[0], 0.04, e[2]] as V3 };
@@ -2122,8 +2122,8 @@ const DRAGON_FLAGS: Motion[] = [
 // parallettes beside the hips: bars along z at x ±0.25, the wrists 5 cm above the grip (as on the dip bars)
 
 const PAR_H = 0.13;
-const PAR = { kind: 'parallettes' as const, gap: 0.5, h: PAR_H };
-const PAR_WRIST: V3 = [0.25, PAR_H + 0.05, 0];
+export const PAR = { kind: 'parallettes' as const, gap: 0.5, h: PAR_H };
+export const PAR_WRIST: V3 = [0.25, PAR_H + 0.05, 0];
 /** upright trunk, straight arms down beside the hips gripping, shoulders pushed down away from the ears, legs forward */
 const SIT_BODY: Pose = pose(STAND, sym({ sh: [8, 90, 0], el: 0, pr: 0, hd: 0.9, sc: [-12, 4], hp: swing(90, -3), kn: 0, an: -38, to: 0 }), {
   pos: [0, 0.4, 0],
@@ -2133,9 +2133,9 @@ const SIT_BODY: Pose = pose(STAND, sym({ sh: [8, 90, 0], el: 0, pr: 0, hd: 0.9, 
   nk: [-6, 0, 0],
 });
 /** the same with the palms flat on the floor, fingers forward */
-const FLAT_SIT: Pose = pose(SIT_BODY, PALMS, sym({ sh: [8, 80, 0], pr: 88, wr: [80, 0] }));
+export const FLAT_SIT: Pose = pose(SIT_BODY, PALMS, sym({ sh: [8, 80, 0], pr: 88, wr: [80, 0] }));
 /** straight legs ahead with the ankles `lift` metres above the hip joints */
-const legsAt = (lift: number): Res => (j) => [mid2(j, 'an', 1) - mid2(j, 'hp', 1) - lift];
+export const legsAt = (lift: number): Res => (j) => [mid2(j, 'an', 1) - mid2(j, 'hp', 1) - lift];
 /** knees pulled to the chest: the lowest point of the feet at footY (the hip angle absorbs it; the knee bend stays as posed) */
 const tucked = (footY: number, s?: 'L' | 'R'): Res => (j) => {
   const sides = s ? [s] : ['L', 'R'];
@@ -2145,7 +2145,7 @@ const tucked = (footY: number, s?: 'L' | 'R'): Res => (j) => {
  * a support hold on straight arms: wrists on their spot, the centre of mass `lean` ahead of the hands (the arm angle
  * and the body's place absorb it), then the leg rule; the trunk angle stays as posed unless 'rot.1' is in legVars
  */
-const supportOn = (p: Pose, wrist: V3, legVars: string[], legRes: Res, lean = 0): Pose =>
+export const supportOn = (p: Pose, wrist: V3, legVars: string[], legRes: Res, lean = 0): Pose =>
   fit(pose(p, sym({ el: 0 })), ['pos.1', 'pos.2', 'sh.0', 'sh.1', ...legVars], (j) => [
     j.wrL[0] - wrist[0],
     mid2(j, 'wr', 1) - wrist[1],
@@ -2157,7 +2157,7 @@ const supportOn = (p: Pose, wrist: V3, legVars: string[], legRes: Res, lean = 0)
  * sitting: the lowest torso point on the floor, wrists at x/y of `wrist` (and at its z when given, else wherever the
  * arm reaches). `seat` lifts this model's lowest torso point: the rig's seat reaches lower when it leans back
  */
-const seatedOn = (p: Pose, wrist: number[], vars: string[] = [], res: Res = none, seat = -0.004): Pose =>
+export const seatedOn = (p: Pose, wrist: number[], vars: string[] = [], res: Res = none, seat = -0.004): Pose =>
   fit(
     p,
     ['pos.1', 'sh.0', 'sh.1', ...(wrist.length > 2 ? ['pos.2'] : []), ...vars],
@@ -2170,7 +2170,7 @@ const seatedOn = (p: Pose, wrist: number[], vars: string[] = [], res: Res = none
     ],
     ['torso'],
   );
-const gripPins = (from: number, to: number, w: V3 = PAR_WRIST): Contact[] => [
+export const gripPins = (from: number, to: number, w: V3 = PAR_WRIST): Contact[] => [
   { limb: 'hL', from, to, at: [w[0], w[1], w[2]] },
   { limb: 'hR', from, to, at: [-w[0], w[1], w[2]] },
 ];
@@ -2178,7 +2178,7 @@ const flatPins = (p: Pose, from: number, to: number): Contact[] => [
   { limb: 'hL', from, to, at: floorHand(p, 'L'), flat: true, turn: 8 },
   { limb: 'hR', from, to, at: floorHand(p, 'R'), flat: true, turn: 8 },
 ];
-const anklePins = (p: Pose, from: number, to: number, side: ('L' | 'R')[] = ['L', 'R']): Contact[] =>
+export const anklePins = (p: Pose, from: number, to: number, side: ('L' | 'R')[] = ['L', 'R']): Contact[] =>
   side.map((s) => ({ limb: `f${s}` as const, from, to, at: pt(p, `an${s}`) }));
 
 // on the parallettes
@@ -2205,11 +2205,11 @@ const TUCK_PAR_SET: Pose = supportOn(pose(TUCK_PAR, sym({ sc: [-16, 6], kn: 152 
 const L_PAR: Pose = supportOn(SIT_BODY, PAR_WRIST, ['hp.0'], legsAt(0), 0.0);
 const L_PAR_SET: Pose = supportOn(pose(SIT_BODY, sym({ sc: [-16, 6], an: -44 }), { sp: [8, 0, 0], ch: [7, 0, 0] }), PAR_WRIST, ['hp.0'], legsAt(0.012), 0.0);
 const ONE_LEG_PAR: Pose = supportOn(pose(SIT_BODY, { hpR: swing(125, -3), knR: 150, anR: -12 }), PAR_WRIST, ['hpL.0', 'hpR.0'], (j) => [j.anL[1] - j.hpL[1], ...tucked(0.08, 'R')(j)], 0.0);
-const V_PAR: Pose = supportOn(pose(SIT_BODY, sym({ hp: swing(120, -3), an: -44 }), { rot: [0, -20, 0, 0], sp: [6, 0, 0], ch: [4, 0, 0], nk: [-10, 0, 0] }), PAR_WRIST, ['hp.0'], legsAt(0.64), 0.0);
+export const V_PAR: Pose = supportOn(pose(SIT_BODY, sym({ hp: swing(120, -3), an: -44 }), { rot: [0, -20, 0, 0], sp: [6, 0, 0], ch: [4, 0, 0], nk: [-10, 0, 0] }), PAR_WRIST, ['hp.0'], legsAt(0.64), 0.0);
 /** feet-supported V-sit: heels on a box, hips lifted between the parallettes */
-const VS_H = 0.45;
-const V_SUPPORT: Pose = supportOn(pose(V_PAR, sym({ hp: swing(108, -3), an: -30 }), { rot: [0, -12, 0, 0] }), PAR_WRIST, ['hp.0'], (j) => [mid2(j, 'heel', 1) - VS_H - 0.002], 0.0);
-const VS_BOX = { kind: 'box' as const, z: pt(V_SUPPORT, 'heelL')[2] + 0.06, h: VS_H, w: 0.5, d: 0.3 };
+export const VS_H = 0.45;
+export const V_SUPPORT: Pose = supportOn(pose(V_PAR, sym({ hp: swing(108, -3), an: -30 }), { rot: [0, -12, 0, 0] }), PAR_WRIST, ['hp.0'], (j) => [mid2(j, 'heel', 1) - VS_H - 0.002], 0.0);
+export const VS_BOX = { kind: 'box' as const, z: pt(V_SUPPORT, 'heelL')[2] + 0.06, h: VS_H, w: 0.5, d: 0.3 };
 const V_ONE: Pose = fit(pose(V_SUPPORT, { hpR: swing(122, -3), anR: -44 }), ['hpR.0'], (j) => [j.heelR[1] - VS_H - 0.16]);
 
 // on the floor
@@ -2366,7 +2366,7 @@ const spot = (x: number, z: number, y = HS_WR_Y): V3 => [x, y, z];
  * moves with them) and the centre of mass `ahead` toward the fingers of the hands' mean z; the body keeps the seed's
  * salto and rolls only as much as the arms need
  */
-const onTwo = (base: Pose, wL: V3, wR: V3, comX = (wL[0] + wR[0]) / 2, ahead = PALM): Pose => {
+export const onTwo = (base: Pose, wL: V3, wR: V3, comX = (wL[0] + wR[0]) / 2, ahead = PALM): Pose => {
   // walked there in small steps from where the seed stands, so the solver stays on the nearby solution
   const j0 = fk(base);
   const [l0, r0, c0] = [j0.wrL, j0.wrR, comOf(j0)];
@@ -2406,7 +2406,7 @@ type Step = { s: 'L' | 'R'; to: V3; turn?: number };
  * a run of hand steps from (l0, r0): each step shifts the weight onto the standing hand, swings the other through the
  * air and puts it down; returns the keys and the hand pins (`body` gives the posture at each step)
  */
-const handSteps = (body: Pose, t0: number, l0: V3, r0: V3, steps: Step[], o: { dt?: number; ahead?: number; shift?: number; turn0?: [number, number] } = {}) => {
+export const handSteps = (body: Pose, t0: number, l0: V3, r0: V3, steps: Step[], o: { dt?: number; ahead?: number; shift?: number; turn0?: [number, number] } = {}) => {
   const dt = o.dt ?? 0.5;
   const ahead = o.ahead ?? 0.06;
   const shift = o.shift ?? 0.55;
@@ -2434,12 +2434,12 @@ const handSteps = (body: Pose, t0: number, l0: V3, r0: V3, steps: Step[], o: { d
   const end = { L: hands.L, R: hands.R, since, turn, t };
   return { keys, contacts, end };
 };
-const closePins = (e: { L: V3; R: V3; since: { L: number; R: number }; turn: { L: number; R: number } }, to: number): Contact[] =>
+export const closePins = (e: { L: V3; R: V3; since: { L: number; R: number }; turn: { L: number; R: number } }, to: number): Contact[] =>
   (['L', 'R'] as const).map((s) => ({ limb: `h${s}` as const, from: e.since[s], to, at: [e[s][0], 0.03, e[s][2]] as V3, flat: true, turn: e.turn[s] }));
 
 // walking on the hands: a slight lean toward the fingers, short shoulder-width steps, the legs together and long
-const WALK_BODY: Pose = pose(HS_K, sym({ el: 3 }), { sp: [4, 0, 0], ch: [1, 0, 0] });
-const HX = pt(HS, 'wrL')[0];
+export const WALK_BODY: Pose = pose(HS_K, sym({ el: 3 }), { sp: [4, 0, 0], ch: [1, 0, 0] });
+export const HX = pt(HS, 'wrL')[0];
 const WALK_STEP = 0.15;
 const WALK = (() => {
   const l0 = spot(HX, 0);
@@ -2637,22 +2637,22 @@ const SHAPES: Motion[] = [
 // steep pike: feet walked in close so the hips are high over the hands; from its bottom the weight shifts forward
 // until the feet float, then the legs rise over bent arms (bent-arm handstand) and the arms press to straight
 const STEEP_FEET_Z = -0.55;
-const STEEP: Pose = levelFeet(onFloor(pose(PIKE_BODY, sym({ hp: swing(125, -3), an: 30 }), { rot: [0, 150, 0, 0] }), ['rot.1', 'hp.0', 'an'], both(feetAt(STEEP_FEET_Z), (j) => [mid2(j, 'heel', 1) - 0.03])));
+export const STEEP: Pose = levelFeet(onFloor(pose(PIKE_BODY, sym({ hp: swing(125, -3), an: 30 }), { rot: [0, 150, 0, 0] }), ['rot.1', 'hp.0', 'an'], both(feetAt(STEEP_FEET_Z), (j) => [mid2(j, 'heel', 1) - 0.03])));
 const STEEP_HANDS = [pt(STEEP, 'wrL'), pt(STEEP, 'wrR')];
-const STEEP_MID: Pose = pikeDown(STEEP, STEEP_HANDS, 0.15, 0.06, -4, STEEP_FEET_Z);
-const STEEP_LOW: Pose = pikeDown(STEEP, STEEP_HANDS, 0.05, 0.2, 8, STEEP_FEET_Z);
+export const STEEP_MID: Pose = pikeDown(STEEP, STEEP_HANDS, 0.15, 0.06, -4, STEEP_FEET_Z);
+export const STEEP_LOW: Pose = pikeDown(STEEP, STEEP_HANDS, 0.05, 0.2, 8, STEEP_FEET_Z);
 const overSteep: Res = (j) => [comOf(j)[2] - STEEP_HANDS[0][2] - PALM];
 /** the float: shoulders far past the hands, the feet a few centimetres up, the centre of mass over the palms */
-const BA_FLOAT: Pose = lowerTo(pose(STEEP_LOW, sym({ an: -30, to: 0 }), { sp: [10, 0, 0], nk: [10, 0, 0] }), STEEP_HANDS, 0.06, 0.25, ['hp.0'], both(overSteep, feetUp(0.04)));
+export const BA_FLOAT: Pose = lowerTo(pose(STEEP_LOW, sym({ an: -30, to: 0 }), { sp: [10, 0, 0], nk: [10, 0, 0] }), STEEP_HANDS, 0.06, 0.25, ['hp.0'], both(overSteep, feetUp(0.04)));
 /** legs rising over bent arms, the hips opening */
-const BA_RISE: Pose = lowerTo(pose(BA_FLOAT, sym({ hp: swing(62, -3), an: -40 }), { sp: [8, 0, 0] }), STEEP_HANDS, 0.055, 0.22, [], overSteep);
+export const BA_RISE: Pose = lowerTo(pose(BA_FLOAT, sym({ hp: swing(62, -3), an: -40 }), { sp: [8, 0, 0] }), STEEP_HANDS, 0.055, 0.22, [], overSteep);
 /** bent-arm handstand: elbows about 90 degrees, the head a few centimetres off the floor, legs straight up */
-const BA_HS: Pose = lowerTo(pose(HS_K, sym({ el: 80 }), { sp: [6, 0, 0], nk: [8, 0, 0] }), STEEP_HANDS, 0.05, 0.19, [], overSteep);
-const BA_SET: Pose = lowerTo(pose(HS_K, sym({ el: 80 }), { sp: [7.5, 0, 0], ch: [0.5, 0, 0], nk: [8, 0, 0] }), STEEP_HANDS, 0.05, 0.195, [], (j) => [comOf(j)[2] - STEEP_HANDS[0][2] - PALM - 0.008]);
+export const BA_HS: Pose = lowerTo(pose(HS_K, sym({ el: 80 }), { sp: [6, 0, 0], nk: [8, 0, 0] }), STEEP_HANDS, 0.05, 0.19, [], overSteep);
+export const BA_SET: Pose = lowerTo(pose(HS_K, sym({ el: 80 }), { sp: [7.5, 0, 0], ch: [0.5, 0, 0], nk: [8, 0, 0] }), STEEP_HANDS, 0.05, 0.195, [], (j) => [comOf(j)[2] - STEEP_HANDS[0][2] - PALM - 0.008]);
 /** pressing up: the head rises back between the hands */
-const BA_MID: Pose = lowerTo(pose(HS_K, { sp: [4, 0, 0], nk: [-2, 0, 0] }), STEEP_HANDS, 0.18, 0.09, [], overSteep);
-const BA_TOP: Pose = lowerTo(pose(HS_K, sym({ el: 3 }), { sp: [3, 0, 0] }), STEEP_HANDS, pt(HS_K, 'headTop')[1] - 0.004, null, [], overSteep);
-const steepFeet = (from: number, to: number) => pikeFeetPins(STEEP, from, to);
+export const BA_MID: Pose = lowerTo(pose(HS_K, { sp: [4, 0, 0], nk: [-2, 0, 0] }), STEEP_HANDS, 0.18, 0.09, [], overSteep);
+export const BA_TOP: Pose = lowerTo(pose(HS_K, sym({ el: 3 }), { sp: [3, 0, 0] }), STEEP_HANDS, pt(HS_K, 'headTop')[1] - 0.004, null, [], overSteep);
+export const steepFeet = (from: number, to: number) => pikeFeetPins(STEEP, from, to);
 const steepHands = (from: number, to: number) => flatHands(STEEP, from, to);
 
 // clapping handstand push-up: an explosive press from the bottom, the hands leave the floor and clap, the catch on slightly bent arms
@@ -2686,14 +2686,14 @@ const MP_AIR: Pose = onFloor(pose(tween(PR_FLOAT, PR_MID, 0.35), sym({ el: 5 }))
 
 // frog stand (crow): bent arms, the knees resting on the backs of the upper arms just above the elbows, feet up
 const FROG_BODY: Pose = pose(TUCK_BODY, sym({ sh: [100, 20, -60], el: 40, hp: swing(128, 32), kn: 140, an: -30, to: 0 }), { rot: [0, 118, 0, 0], sp: [18, 0, 0], ch: [8, 0, 0], nk: [-12, 0, 0] });
-const FROG: Pose = onFloor(FROG_BODY, ['rot.1', 'sh.0', 'sh.1', 'el', 'hp.0', 'hp.1'], both(handsX, (j) => [
+export const FROG: Pose = onFloor(FROG_BODY, ['rot.1', 'sh.0', 'sh.1', 'el', 'hp.0', 'hp.1'], both(handsX, (j) => [
   comOf(j)[2] - PALM,
   j.knL[1] - j.elL[1] - 0.06,
   j.knL[2] - j.elL[2] + 0.01,
   j.knL[0] - j.elL[0] - 0.05,
 ]));
 /** knees peeling off the arms, hips rising toward the stack, arms straightening */
-const FROG_LIFT: Pose = onFloor(pose(FROG, sym({ el: 16, hp: swing(130, 8), kn: 140 }), { sp: [14, 0, 0] }), ['rot.1', 'sh.0', 'sh.1'], both(handsX, (j) => [comOf(j)[2] - PALM]));
+export const FROG_LIFT: Pose = onFloor(pose(FROG, sym({ el: 16, hp: swing(130, 8), kn: 140 }), { sp: [14, 0, 0] }), ['rot.1', 'sh.0', 'sh.1'], both(handsX, (j) => [comOf(j)[2] - PALM]));
 const FROG_FEET = (from: number, to: number) => [ballPin(TP_SQUAT, 'L', from, to), ballPin(TP_SQUAT, 'R', from, to)];
 
 // one-arm handstand, closing the straddle: the legs come together overhead and the free hand goes to the hip
@@ -2703,7 +2703,7 @@ const OAH_CLOSED_SET: Pose = oneArm(handOnHip(pose(STRADDLE_HS, straddle(3), { s
 
 // fingertip helper: from three fingers out to the side to a single fingertip that barely touches
 /** one fingertip: nearly all the weight over the working hand, the helper only just touching */
-const OFFSET_FAR: Pose = helperOn(offsetBody(0.9, 0.032, 53), 0.072, 0.544);
+export const OFFSET_FAR: Pose = helperOn(offsetBody(0.9, 0.032, 53), 0.072, 0.544);
 const OFFSET_SLIDE: Pose = aimHand(armTo(pose(offsetBody(0.97, 0.03, 53), { prR: 80, wrR: OFFSET.wrR, hdR: 0.6 }), 'R', add(scale(add(pt(OFFSET, 'wrR'), pt(OFFSET_FAR, 'wrR')), 0.5), [0, 0.05, 0]), [0, 1, -0.3]), 'R', HELP_DIR);
 
 // forearm stand to handstand: a kick from the hips, and at the light moment the elbows leave the floor and the arms press straight

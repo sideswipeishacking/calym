@@ -45,6 +45,9 @@ export interface Pose {
   /** finger curl: 0 = flat hand, 1 = closed grip around a bar */
   hdL?: number;
   hdR?: number;
+  /** index finger: 0 = curls with the others (default), 1 = stays straight while the others curl (a one-finger touch: hd 0.9, ix 1) */
+  ixL?: number;
+  ixR?: number;
   /** thigh [elevation, plane, rotation], same scheme as the arm: [90, 0, 0] = thigh forward horizontal */
   hpL?: V3;
   hpR?: V3;
@@ -140,9 +143,10 @@ export interface Contact {
    * back foot of a lunge); the toes bend flat onto the floor by themselves.
    * 'heel' (feet): pin the heel, toes free (heel taps, heels on the floor with the toes pulled up).
    * 'fingers' (hands): pin the fingertips with the palm lifted (fingertip push-ups and handstands).
+   * 'finger' (hands): pin the tip of the index finger alone (pose it with hd 0.9 and ix 1).
    * With y: 'floor' the point sits on the floor.
    */
-  on?: 'toes' | 'heel' | 'fingers';
+  on?: 'toes' | 'heel' | 'fingers' | 'finger';
 }
 
 /** a fixed point, or a body point the prop end follows */
@@ -159,10 +163,17 @@ export type PropSpec =
   /** a wall: give z for one across the figure's path (negative = behind it), or x for one beside it (positive = on its left) */
   | { kind: 'wall'; z?: number; x?: number }
   | { kind: 'mat'; x?: number; z?: number; w?: number; d?: number; h?: number }
-  /** incline (wedge) mat: h high at the back edge (−z side), sloping down to the floor at the front edge */
-  | { kind: 'wedge'; x?: number; z?: number; w?: number; d?: number; h?: number }
+  /**
+   * incline (wedge) mat: h high at one edge (`high`, default '-z' = the back), sloping down to the floor at the
+   * opposite edge; d is its length along the slope, w its width across it
+   */
+  | { kind: 'wedge'; x?: number; z?: number; w?: number; d?: number; h?: number; high?: '-z' | '+z' | '-x' | '+x' }
+  /** soft round barrel or rolled-up mat lying on the floor: r radius, len length, along x (default) or z */
+  | { kind: 'roll'; x?: number; z?: number; r?: number; len?: number; along?: 'x' | 'z' }
+  /** trampoline, bed level with the floor; the bed stretches down under whatever presses into it (see Motion.bed) */
   | { kind: 'trampoline'; z?: number; x?: number }
-  | { kind: 'box'; x?: number; z?: number; w?: number; d?: number; h?: number }
+  /** plyo box, step or low table; `soft` = padded barrier or stack of cushions that gives a little when rolled over */
+  | { kind: 'box'; x?: number; z?: number; w?: number; d?: number; h?: number; soft?: boolean }
   /** padded bench on legs, long along z (or x with along: 'x'); default h 0.45, w 0.3, d 1.2 */
   | { kind: 'bench'; x?: number; z?: number; w?: number; d?: number; h?: number; along?: 'x' | 'z' }
   /** half ball trainer: dome up (default) or flat side up with `flip` */
@@ -176,8 +187,12 @@ export type PropSpec =
   | { kind: 'band'; from: Anchor; to: Anchor; loop?: boolean }
   /** towel or sheet between two anchors (towel hangs, door rows) */
   | { kind: 'towel'; from: Anchor; to: Anchor }
-  /** weight that moves with the body: a dipping-belt plate hanging from the hips, a backpack, a dumbbell in a hand, an ankle weight */
-  | { kind: 'weight'; type: 'belt' | 'backpack' | 'dumbbell' | 'ankle'; on?: Attach }
+  /**
+   * weight that moves with the body: a dipping-belt plate hanging from the hips, a backpack worn on the back, a
+   * dumbbell in a hand, an ankle weight, a plate lying on the lap, a weight vest, a loaded backpack held by its
+   * handle in one hand ('bag')
+   */
+  | { kind: 'weight'; type: 'belt' | 'backpack' | 'dumbbell' | 'ankle' | 'lap' | 'vest' | 'bag'; on?: Attach }
   /** stick or pipe held in both hands (wrist roller, dowel); `rope` hangs a cord with a small weight from its middle */
   | { kind: 'stick'; w?: number; rope?: number }
   /** ab wheel rolling under both hands */
@@ -204,6 +219,12 @@ export interface Motion {
   still?: number;
   keys: Key[];
   contacts?: Contact[];
+  /**
+   * trampoline: how far the bed is pressed down over time, as [time, metres] waypoints on a smooth path (0 while in
+   * the air). It lowers the body and every pin on the bed together, so write the motion as if the bed were a floor
+   * at y = 0 and add the bounce here: e.g. [[0, 0.05], [0.4, 0.22], [0.6, 0], [1.5, 0], [1.65, 0.2], [2, 0.05]]
+   */
+  bed?: [number, number][];
   /** a stand-in still to be replaced by the real motion */
   placeholder?: boolean;
 }

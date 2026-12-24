@@ -335,8 +335,8 @@ const splitSquat: Motion = {
 };
 
 /** rear foot laces-down on a bench behind, front foot far enough forward that the front shin stays near vertical */
-const BSS_TOP: Pose = pose(STAND, LUNGE_ARMS, { pos: [0, 0.918, -0.001], rot: [0, 6, 0, 0], sp: [1, 0, 0], hpL: [32.3, 0, 0], knL: 10, anL: -16.3, hpR: [21.5, 180, 0], knR: 65.6, anR: -56.5 });
-const BSS_LOW: Pose = pose(STAND, LUNGE_ARMS, { pos: [0, 0.517, -0.155], rot: [0, 14, 0, 0], sp: [2, 0, 0], ch: [1, 0, 0], nk: [-8, 0, 0], hpL: [107.9, 0, 0], knL: 88.5, anL: -5.4, hpR: [25.2, 180, 0], knR: 115.1, anR: 4.8 });
+export const BSS_TOP: Pose = pose(STAND, LUNGE_ARMS, { pos: [0, 0.918, -0.001], rot: [0, 6, 0, 0], sp: [1, 0, 0], hpL: [32.3, 0, 0], knL: 10, anL: -16.3, hpR: [21.5, 180, 0], knR: 65.6, anR: -56.5 });
+export const BSS_LOW: Pose = pose(STAND, LUNGE_ARMS, { pos: [0, 0.517, -0.155], rot: [0, 14, 0, 0], sp: [2, 0, 0], ch: [1, 0, 0], nk: [-8, 0, 0], hpL: [107.9, 0, 0], knL: 88.5, anL: -5.4, hpR: [25.2, 180, 0], knR: 115.1, anR: 4.8 });
 
 const bulgarianSplitSquat: Motion = {
   id: 'bulgarian-split-squat',
@@ -463,7 +463,7 @@ const curtsyLunge: Motion = {
 // ---------------------------------------------------------------- bridges and hamstring curls (lying on the back, head toward -z)
 
 /** lying on the back, knees bent, feet flat hip-width, arms long on the floor, palms down */
-const BR_DOWN: Pose = pose(STAND, PALMS, sym({ hp: [45, 0, 0], kn: 100, an: -35, sh: [11, 142, 0], el: 4, pr: 80, hd: 0.1 }), {
+export const BR_DOWN: Pose = pose(STAND, PALMS, sym({ hp: [45, 0, 0], kn: 100, an: -35, sh: [11, 142, 0], el: 4, pr: 80, hd: 0.1 }), {
   pos: [0, 0.115, 0],
   rot: [0, -90, 0, 0],
   sp: [0, 0, 0],
@@ -471,7 +471,7 @@ const BR_DOWN: Pose = pose(STAND, PALMS, sym({ hp: [45, 0, 0], kn: 100, an: -35,
   nk: [6, 0, 0],
 });
 /** hips pressed up: one line from the shoulders over the hips to the knees, shins vertical */
-const BR_UP: Pose = pose(BR_DOWN, sym({ hp: [-4, 0, 0], kn: 88.6, an: -23, sh: [23, 162, 0] }), {
+export const BR_UP: Pose = pose(BR_DOWN, sym({ hp: [-4, 0, 0], kn: 88.6, an: -23, sh: [23, 162, 0] }), {
   pos: [0, 0.281, -0.015],
   rot: [0, -115.5, 0, 0],
   ch: [12.4, 0, 0],
@@ -1957,7 +1957,7 @@ const frog: Motion = {
 };
 
 /** straddle leg lifts: hands flat in front between the legs, one straight leg floats up, then the other */
-const SLL_BASE: Pose = pose(STAND, FLOOR_PALMS, STRAD(15, [98.0, 51.6, -63.3]), sym({ sh: [43.4, 1.4, 27.7], el: 26.7 }), { sp: [12, 0, 0], ch: [10, 0, 0], nk: [-8, 0, 0] });
+export const SLL_BASE: Pose = pose(STAND, FLOOR_PALMS, STRAD(15, [98.0, 51.6, -63.3]), sym({ sh: [43.4, 1.4, 27.7], el: 26.7 }), { sp: [12, 0, 0], ch: [10, 0, 0], nk: [-8, 0, 0] });
 const straddleLegLift: Motion = {
   id: 'straddle-leg-lift',
   name: 'Straddle leg lifts',
@@ -1981,7 +1981,7 @@ const straddleLegLift: Motion = {
 
 /** legs straight up the wall, opening to the sides in the wall plane: [89.7, phi, -phi] keeps the kneecaps facing the head */
 const WALL_V = (phi: number): Pose => sym({ hp: [88.5, phi, -phi], kn: 0, an: 4 });
-const WALL_LIE: Pose = pose(STAND, sym({ sh: [80, 100, 0], el: 20, pr: 80, hd: 0.2 }), { pos: [0, 0.115, 0], rot: [0, -90, 0, 0], sp: [0, 0, 0], ch: [0, 0, 0], nk: [-6, 0, 0] });
+export const WALL_LIE: Pose = pose(STAND, sym({ sh: [80, 100, 0], el: 20, pr: 80, hd: 0.2 }), { pos: [0, 0.115, 0], rot: [0, -90, 0, 0], sp: [0, 0, 0], ch: [0, 0, 0], nk: [-6, 0, 0] });
 const wallStraddle: Motion = {
   id: 'wall-straddle',
   name: 'Wall straddle',

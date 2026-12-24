@@ -301,7 +301,7 @@
         "name": "Wall straddle",
         "how": "Lie on your back with your seat close to a wall and your legs up it, then let them fall apart under their own weight without pushing. Finish by bending the knees into a butterfly on the wall.",
         "benchmark": { "kind": "hold", "target": 60, "sets": 1, "from": "creator", "note": "relaxed, gravity does the work" },
-        "pose": "wall-straddle"
+        "pose": "wall-straddle-butterfly"
       },
       {
         "id": "middle-split/5",
@@ -386,7 +386,7 @@
       }
     ],
     "conditioning": [
-      { "name": "Straddle leg lifts", "dose": "3x8", "muscles": ["hip-flexors", "abs", "quads"], "why": "Sit in a straddle with your fingertips on the floor in front, lift one straight leg, then both; active strength in the open position.", "pose": "straddle-leg-lift" },
+      { "name": "Straddle leg lifts", "dose": "3x8", "muscles": ["hip-flexors", "abs", "quads"], "why": "Sit in a straddle with your fingertips on the floor in front, lift one straight leg, then both; active strength in the open position.", "pose": "straddle-leg-lift-both" },
       { "name": "Cossack squat", "dose": "3x8 per side", "muscles": ["adductors", "quads", "glutes"], "why": "Strength and range for the inner thigh in one move.", "pose": "cossack-squat" },
       { "name": "Deep sumo squat hold", "dose": "3x30 s", "muscles": ["adductors", "glutes", "quads"], "why": "Sit low with the joints stacked and breathe; opens the hips under load.", "pose": "sumo-squat-hold" },
       { "name": "Short-lever Copenhagen plank", "dose": "3x15 s per side", "muscles": ["adductors", "obliques"], "why": "Strengthens the inner thigh against the stretch.", "pose": "copenhagen-plank" }

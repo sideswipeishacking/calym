@@ -18,14 +18,14 @@
         "name": "Short lean",
         "how": "From the protracted plank, rock your shoulders a little in front of your wrists and hold. If you cannot keep the shoulders pushed out, lean less rather than letting them sink.",
         "benchmark": { "kind": "hold", "target": 10, "sets": 3, "from": "creator" },
-        "pose": "planche-lean"
+        "pose": "short-planche-lean"
       },
       {
         "id": "planche-lean/3",
         "name": "Marked lean",
         "how": "Film yourself from the side and note where your shoulders sit over your hands. Each week move that mark a little further forward and hold there with locked elbows.",
         "benchmark": { "kind": "hold", "target": 15, "sets": 3, "from": "calym", "note": "at your current mark, elbows locked" },
-        "pose": "planche-lean"
+        "pose": "marked-planche-lean"
       },
       {
         "id": "planche-lean/4",
@@ -150,21 +150,21 @@
         "name": "Knees on elbows, feet touching",
         "how": "Squat deep with hands shoulder-width and press your inner knees against the backs of your bent elbows. Lean until your feet only lightly touch the floor, then sit back.",
         "benchmark": { "kind": "reps", "target": 4, "sets": 1, "from": "creator" },
-        "pose": "crow"
+        "pose": "crow-feet-light"
       },
       {
         "id": "frog-stand/4",
         "name": "Feet barely down",
         "how": "From the same setup, lean further so almost all of your weight is in your hands and your toes only graze the floor, then come back.",
         "benchmark": { "kind": "reps", "target": 3, "sets": 1, "from": "creator" },
-        "pose": "crow"
+        "pose": "crow-toes-graze"
       },
       {
         "id": "frog-stand/5",
         "name": "Frog stand over a pillow",
         "how": "Put a pillow where your head would land. Lean until both feet leave the floor, letting your head touch the pillow if you need it, then lift your head and look slightly ahead.",
         "benchmark": { "kind": "hold", "target": 10, "sets": 1, "from": "creator", "note": "feet up, head lifted off the pillow" },
-        "pose": "crow"
+        "pose": "crow-pillow"
       },
       {
         "id": "frog-stand/6",
@@ -220,7 +220,7 @@
       }
     ],
     "conditioning": [
-      { "name": "Clawed-finger plank", "dose": "3x20 s", "muscles": ["forearms", "wrist-flexors"], "why": "Builds the finger strength you use to brake a forward tip.", "pose": "plank" },
+      { "name": "Clawed-finger plank", "dose": "3x20 s", "muscles": ["forearms", "wrist-flexors"], "why": "Builds the finger strength you use to brake a forward tip.", "pose": "clawed-plank" },
       { "name": "Knee push-ups", "dose": "3x10", "muscles": ["triceps", "pecs", "front-delts"], "why": "Basic pressing strength for holding the bent-arm shelf.", "pose": "knee-pushup" },
       { "name": "Scapula push-ups", "dose": "3x10", "muscles": ["serratus"], "why": "Keeps the shoulders stable under your body weight.", "pose": "scapula-pushup" },
       { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A tight middle keeps the knees glued to the arms.", "pose": "hollow" }
@@ -261,21 +261,21 @@
         "name": "Tempo push-up",
         "how": "Hands under your chest and elbows close to your sides. Lower for 2 seconds, pause for 1 second at the bottom, then press up.",
         "benchmark": { "kind": "reps", "target": 10, "sets": 3, "from": "calym" },
-        "pose": "close-grip-pushup"
+        "pose": "tempo-close-pushup"
       },
       {
         "id": "pseudo-planche-pushup/2",
         "name": "Turned-out lean push-up",
         "how": "Turn your fingers outward, shift your shoulders a little ahead of your hands and keep that small lean through every rep.",
         "benchmark": { "kind": "reps", "target": 8, "sets": 3, "from": "calym" },
-        "pose": "pseudo-planche-pushup"
+        "pose": "lean-pushup"
       },
       {
         "id": "pseudo-planche-pushup/3",
         "name": "Pseudo planche negatives",
         "how": "Set a full lean with your shoulders past your fingertips and lower over 3 seconds without losing it. Drop to your knees to reset for the next rep.",
         "benchmark": { "kind": "reps", "target": 5, "sets": 3, "from": "calym" },
-        "pose": "pseudo-planche-pushup"
+        "pose": "pseudo-planche-negative"
       },
       {
         "id": "pseudo-planche-pushup/4",
@@ -333,7 +333,7 @@
       { "name": "Planche lean hold", "dose": "3x20 s", "muscles": ["front-delts", "serratus", "wrist-flexors"], "why": "Builds the static version of the same position.", "pose": "planche-lean" },
       { "name": "Scapula push-ups", "dose": "3x10", "muscles": ["serratus"], "why": "Strengthens the push-away at the top of each rep.", "pose": "scapula-pushup" },
       { "name": "Dips", "dose": "3x8", "muscles": ["triceps", "pecs", "front-delts"], "why": "General pressing strength that carries into the bottom of the rep.", "pose": "dip" },
-      { "name": "Weighted pseudo planche push-up", "dose": "3x6 once 3x10 at body weight is clean", "muscles": ["front-delts", "pecs", "triceps"], "why": "A weight vest is the next overload once body weight is easy.", "pose": "weighted-pseudo-planche-pushup" }
+      { "name": "Weighted pseudo planche push-up", "dose": "3x6 once 3x10 at body weight is clean", "muscles": ["front-delts", "pecs", "triceps"], "why": "A weight vest is the next overload once body weight is easy.", "pose": "vest-pseudo-planche-pushup" }
     ],
     "cues": [
       "Shoulders past the fingertips",
@@ -367,14 +367,14 @@
         "name": "Kneeling elbow set",
         "how": "Kneel with your hands together, fingers spread and turned out or back. Press your elbows into your belly just above the navel, brace your abs and lean forward until your weight is in your hands, knees still down.",
         "benchmark": { "kind": "hold", "target": 15, "sets": 3, "from": "calym" },
-        "pose": "elbow-lever"
+        "pose": "elbow-lever-kneeling-set"
       },
       {
         "id": "elbow-lever/2",
         "name": "Pillow lean",
         "how": "Put a pillow in front of you, straighten your legs onto your toes and lean until your head rests on the pillow. Then lift your head and look forward.",
         "benchmark": { "kind": "hold", "target": 10, "sets": 3, "from": "calym", "note": "head lifted, toes still down" },
-        "pose": "elbow-lever"
+        "pose": "elbow-lever-pillow"
       },
       {
         "id": "elbow-lever/3",
@@ -456,7 +456,7 @@
       { "name": "Arch hold", "dose": "3x20 s", "muscles": ["lower-back", "glutes"], "why": "Holds the legs level behind you.", "pose": "arch-hold" },
       { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "A strong brace makes the elbow platform firm and comfortable.", "pose": "hollow" },
       { "name": "Close-grip push-ups", "dose": "3x10", "muscles": ["triceps", "pecs"], "why": "Builds the bent-arm strength the lever sits on.", "pose": "close-grip-pushup" },
-      { "name": "Wrist rocks, fingers turned back", "dose": "2x10", "muscles": ["wrist-flexors", "forearms"], "why": "Gets the wrist used to the hand position.", "pose": "wrist-rocks" }
+      { "name": "Wrist rocks, fingers turned back", "dose": "2x10", "muscles": ["wrist-flexors", "forearms"], "why": "Gets the wrist used to the hand position.", "pose": "wrist-rocks-fingers-back" }
     ],
     "cues": [
       "Hands together, fingers spread",
@@ -508,14 +508,14 @@
         "name": "Single-leg tuck",
         "how": "In the tuck lean with locked arms, keep one foot on the floor and lift the other knee toward your chest with your abs tight. Switch legs.",
         "benchmark": { "kind": "hold", "target": 5, "sets": 3, "perSide": true, "from": "calym" },
-        "pose": "tuck-planche"
+        "pose": "tuck-lean-single-leg"
       },
       {
         "id": "tuck-planche/4",
         "name": "Tuck toe taps",
         "how": "Lean until both feet lift for a moment, tap them down softly and lift again without losing the lean.",
         "benchmark": { "kind": "reps", "target": 8, "sets": 1, "from": "creator" },
-        "pose": "tuck-planche"
+        "pose": "tuck-planche-toe-taps"
       },
       {
         "id": "tuck-planche/5",
@@ -607,7 +607,7 @@
       { "name": "Planche lean", "dose": "3x20 s", "muscles": ["front-delts", "serratus", "wrist-flexors"], "why": "Plain leans can make up most of your planche volume.", "pose": "planche-lean" },
       { "name": "Forward-lean tuck push-up ladder", "dose": "build the easiest version to 10 reps, then harder versions to 8, 6, 5, 4 and 3", "muscles": ["front-delts", "triceps", "pecs", "serratus"], "why": "Rep gates that lead to the tuck planche push-up.", "pose": "tuck-lean-pushup" },
       { "name": "Band-assisted tuck planche", "dose": "3x10 s", "muscles": ["front-delts", "serratus"], "why": "Time in the real position before you can hold it alone.", "pose": "band-tuck-planche" },
-      { "name": "Seated knee tucks", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Keeps the tuck small and tight.", "pose": "v-sit" },
+      { "name": "Seated knee tucks", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Keeps the tuck small and tight.", "pose": "seated-knee-tucks" },
       { "name": "Scapula push-ups", "dose": "3x10", "muscles": ["serratus"], "why": "Holds the upper back up in the tuck.", "pose": "scapula-pushup" },
       { "name": "Pseudo planche push-up", "dose": "3 x 8", "muscles": ["front-delts", "pecs", "triceps", "serratus"], "why": "The lean-pressing base worth building before and alongside tuck holds.", "pose": "pseudo-planche-pushup" }
     ],
@@ -784,7 +784,7 @@
         "name": "Low lean push-ups",
         "how": "Hands turned out about 45 degrees and elbows brushing your ribs, lower to the bottom of a push-up and shift your shoulders forward over your hands before pressing up.",
         "benchmark": { "kind": "reps", "target": 20, "sets": 1, "from": "creator" },
-        "pose": "pseudo-planche-pushup"
+        "pose": "low-lean-pushup"
       },
       {
         "id": "bent-arm-planche/2",
@@ -853,7 +853,7 @@
       }
     ],
     "conditioning": [
-      { "name": "Bent-arm lean push-up ladder", "dose": "20 reps of the easiest version, then harder versions at 12, 10, 8, 6, 5, 4, 3 and 2", "muscles": ["front-delts", "triceps", "pecs"], "why": "Rep gates with the legs moving further back each rung.", "pose": "pseudo-planche-pushup" },
+      { "name": "Bent-arm lean push-up ladder", "dose": "20 reps of the easiest version, then harder versions at 12, 10, 8, 6, 5, 4, 3 and 2", "muscles": ["front-delts", "triceps", "pecs"], "why": "Rep gates with the legs moving further back each rung.", "pose": "lean-pushup-ladder" },
       { "name": "Dips", "dose": "3x8", "muscles": ["triceps", "pecs", "front-delts"], "why": "Basic bent-arm pressing strength.", "pose": "dip" },
       { "name": "Pseudo planche push-up", "dose": "3x8", "muscles": ["front-delts", "pecs", "triceps"], "why": "Trains pressing with the shoulders ahead of the hands.", "pose": "pseudo-planche-pushup" },
       { "name": "Arch hold", "dose": "3x20 s", "muscles": ["lower-back", "glutes"], "why": "Keeps the legs level when they straighten.", "pose": "arch-hold" }
@@ -903,7 +903,7 @@
         "name": "Tuck-to-open pulses",
         "how": "In a tuck planche, push your knees back away from your chest to flatten your back for 2 to 3 seconds, then return to the tuck. Lean further as the knees move back.",
         "benchmark": { "kind": "reps", "target": 5, "sets": 3, "from": "calym" },
-        "pose": "adv-tuck-planche"
+        "pose": "tuck-open-pulses"
       },
       {
         "id": "adv-tuck-planche/4",
@@ -958,8 +958,8 @@
       }
     ],
     "conditioning": [
-      { "name": "Weighted pseudo planche push-up", "dose": "3x6", "muscles": ["front-delts", "pecs", "triceps"], "why": "Heavy pressing in the planche angle.", "pose": "weighted-pseudo-planche-pushup" },
-      { "name": "Deep planche lean", "dose": "3x10 s", "muscles": ["front-delts", "serratus", "wrist-flexors"], "why": "Moves your lean position forward toward what the open tuck needs.", "pose": "planche-lean" },
+      { "name": "Weighted pseudo planche push-up", "dose": "3x6", "muscles": ["front-delts", "pecs", "triceps"], "why": "Heavy pressing in the planche angle.", "pose": "vest-pseudo-planche-pushup" },
+      { "name": "Deep planche lean", "dose": "3x10 s", "muscles": ["front-delts", "serratus", "wrist-flexors"], "why": "Moves your lean position forward toward what the open tuck needs.", "pose": "deep-planche-lean" },
       { "name": "Band-assisted advanced tuck", "dose": "3x10 s", "muscles": ["front-delts", "serratus"], "why": "Time in the real shape before you can hold it alone.", "pose": "band-adv-tuck-planche" },
       { "name": "Tuck planche push-up negatives", "dose": "3x3, slow lowering, 5 s hold at the bottom", "muscles": ["front-delts", "triceps", "pecs"], "why": "Builds strength through the whole planche push-up range.", "pose": "tuck-planche-negative" },
       { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "Keeps the trunk solid as the hips open.", "pose": "hollow" }
@@ -1091,7 +1091,7 @@
     "conditioning": [
       { "name": "Side plank", "dose": "3x30 s per side", "muscles": ["obliques", "deep-core"], "why": "Holds the body up over one arm.", "pose": "side-plank" },
       { "name": "Airchair-position push-ups, feet down", "dose": "3x5 per side", "muscles": ["triceps", "front-delts"], "why": "Builds triceps strength in the freeze position.", "pose": "airchair-pushup" },
-      { "name": "Wall shoulder and chest stretch", "dose": "2x30 s per side", "muscles": ["pecs", "front-delts"], "why": "An open chest makes the turned position easier and safer.", "pose": "cross-body-stretch" },
+      { "name": "Wall shoulder and chest stretch", "dose": "2x30 s per side", "muscles": ["pecs", "front-delts"], "why": "An open chest makes the turned position easier and safer.", "pose": "chest-wall-stretch" },
       { "name": "One-arm elbow lever", "dose": "3x5 s", "muscles": ["forearms", "wrist-flexors", "obliques"], "why": "The base the airchair is built on.", "pose": "one-arm-elbow-lever" }
     ],
     "cues": [
@@ -1127,21 +1127,21 @@
         "name": "Wall handstand push-up",
         "how": "Facing the wall, lower under control until your head nearly touches the floor, then press back up.",
         "benchmark": { "kind": "reps", "target": 4, "sets": 1, "from": "creator" },
-        "pose": "hspu"
+        "pose": "chest-to-wall-hspu"
       },
       {
         "id": "ninety-degree-pushup/2",
         "name": "Deep handstand push-up",
         "how": "On parallettes against the wall, lower until your head drops below hand level, then press out. Keep the descent slow.",
         "benchmark": { "kind": "reps", "target": 2, "sets": 1, "from": "creator", "note": "full depth" },
-        "pose": "hspu"
+        "pose": "deep-wall-hspu"
       },
       {
         "id": "ninety-degree-pushup/3",
         "name": "Freestanding handstand push-up",
         "how": "Lower and press without the wall, finishing each rep in a stacked handstand.",
         "benchmark": { "kind": "reps", "target": 5, "sets": 1, "from": "creator", "note": "the gate before tucking the legs" },
-        "pose": "hspu"
+        "pose": "freestanding-hspu"
       },
       {
         "id": "ninety-degree-pushup/4",
@@ -1211,7 +1211,7 @@
     ],
     "conditioning": [
       { "name": "Weighted dips", "dose": "3x5, adding load in small steps", "muscles": ["triceps", "pecs", "front-delts"], "why": "The pressing base for the bottom of the range.", "pose": "weighted-dip" },
-      { "name": "Feet-elevated pike push-ups", "dose": "3x4", "muscles": ["front-delts", "triceps"], "why": "Builds overhead pressing at a steep angle.", "pose": "pike-pushup" },
+      { "name": "Feet-elevated pike push-ups", "dose": "3x4", "muscles": ["front-delts", "triceps"], "why": "Builds overhead pressing at a steep angle.", "pose": "elevated-pike-pushup" },
       { "name": "Bent-arm planche holds", "dose": "3x5 s", "muscles": ["front-delts", "triceps", "pecs"], "why": "Strength in the turnaround position.", "pose": "bent-arm-planche" },
       { "name": "Pseudo planche push-ups", "dose": "3x8", "muscles": ["front-delts", "pecs", "triceps"], "why": "Pressing with the shoulders forward of the hands.", "pose": "pseudo-planche-pushup" }
     ],
@@ -1261,7 +1261,7 @@
         "name": "One leg out",
         "how": "From an advanced tuck, extend one leg out to the side and hold, letting your weight shift slightly toward the opposite arm. Switch legs.",
         "benchmark": { "kind": "hold", "target": 5, "sets": 3, "perSide": true, "from": "calym" },
-        "pose": "adv-tuck-planche"
+        "pose": "one-leg-adv-tuck-planche"
       },
       {
         "id": "straddle-planche/4",
@@ -1340,7 +1340,7 @@
     "conditioning": [
       { "name": "Box-assisted straddle planche push-ups", "dose": "3x5", "muscles": ["front-delts", "serratus", "triceps"], "why": "Lets you carry part of your weight in the real position.", "pose": "box-straddle-planche-pushup" },
       { "name": "Band-assisted straddle planche", "dose": "3x8 s", "muscles": ["front-delts", "serratus"], "why": "Time in the straddle shape before you own it.", "pose": "band-straddle-planche" },
-      { "name": "Weighted pseudo planche push-up", "dose": "3x6", "muscles": ["front-delts", "pecs", "triceps"], "why": "Heavy pressing in the planche angle.", "pose": "weighted-pseudo-planche-pushup" },
+      { "name": "Weighted pseudo planche push-up", "dose": "3x6", "muscles": ["front-delts", "pecs", "triceps"], "why": "Heavy pressing in the planche angle.", "pose": "vest-pseudo-planche-pushup" },
       { "name": "Pancake stretch", "dose": "2x60 s", "muscles": ["adductors", "hamstrings"], "why": "A wider straddle shortens the lever further.", "pose": "pancake" },
       { "name": "Hollow body hold", "dose": "3x30 s", "muscles": ["abs", "deep-core"], "why": "Keeps the body flat from shoulders to hips.", "pose": "hollow" }
     ],
@@ -1384,14 +1384,14 @@
         "name": "Narrower straddle",
         "how": "Bring your legs a few centimetres closer and hold until that width is clean before narrowing again.",
         "benchmark": { "kind": "hold", "target": 5, "sets": 3, "from": "calym", "note": "hold each width clean before narrowing" },
-        "pose": "straddle-planche"
+        "pose": "narrow-straddle-planche"
       },
       {
         "id": "full-planche/3",
         "name": "Legs almost together",
         "how": "With your legs nearly closed, keep your body straight from shoulders to heels. Let the hold time drop rather than piking your hips.",
         "benchmark": { "kind": "hold", "target": 3, "sets": 3, "from": "calym" },
-        "pose": "planche"
+        "pose": "planche-legs-apart"
       },
       {
         "id": "full-planche/4",

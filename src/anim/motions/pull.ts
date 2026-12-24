@@ -222,7 +222,7 @@ const PIN_BAR = (from: number, to: number, gx = GX, z = 0): Contact[] => [
 /** overhand grip, arms locked overhead */
 const ARMS_UP: Pose = pose(GRIP, sym({ sh: [178, 0, 0], el: 0, pr: 85, wr: [0, 0] }));
 /** dead hang: shoulders shrugged to the ears, legs long and loose, toes relaxed */
-const DEAD: Pose = pose(ARMS_UP, sym({ sc: [16, 2], hp: [6, 0, 0], kn: 6, an: -24, to: 0 }), { sp: [2, 0, 0], ch: [0, 0, 0], nk: [0, 0, 0] });
+export const DEAD: Pose = pose(ARMS_UP, sym({ sc: [16, 2], hp: [6, 0, 0], kn: 6, an: -24, to: 0 }), { sp: [2, 0, 0], ch: [0, 0, 0], nk: [0, 0, 0] });
 /** active hang: shoulder blades pulled down and back, ribs down, legs together, toes pointed */
 const ACTIVE: Pose = pose(DEAD, sym({ sc: [-8, -6], hp: [9, 0, 0], kn: 0, an: -40 }), { sp: [5, 0, 0], ch: [2, 0, 0], nk: [4, 0, 0] });
 
@@ -274,13 +274,13 @@ const setOf = (g: PullGrip, legs: Pose = {}): Pose =>
 const lowOf = (g: PullGrip, legs: Pose = {}): Pose =>
   pose(lever(pose(DEAD, sym({ pr: g.pr, sc: [6, -2], hp: [8, 0, 0], an: -34 }), legs), 0, barOf(g), { lock: 0.53 }).pose, sym({ sh: [170, g.plane, 4], el: 18 }));
 
-const PULL_MID: Pose = pose(ACTIVE, sym({ sc: [-10, -8], sh: [100, 50, 6], el: 85, hp: [14, 0, 0], kn: 3 }), {
+export const PULL_MID: Pose = pose(ACTIVE, sym({ sc: [-10, -8], sh: [100, 50, 6], el: 85, hp: [14, 0, 0], kn: 3 }), {
   pos: [0, 1.48, -0.07],
   sp: [4, 0, 0],
   ch: [-3, 0, 0],
   nk: [-6, 0, 0],
 });
-const PULL_TOP: Pose = pose(ACTIVE, sym({ sc: [-10, -12], sh: [40, 62, 8], el: 142, hp: [18, 0, 0], kn: 6 }), {
+export const PULL_TOP: Pose = pose(ACTIVE, sym({ sc: [-10, -12], sh: [40, 62, 8], el: 142, hp: [18, 0, 0], kn: 6 }), {
   pos: [0, 1.79, -0.11],
   sp: [2, 0, 0],
   ch: [-4, 0, 0],
@@ -291,7 +291,7 @@ const CHIN_TOP: Pose = pose(PULL_TOP, sym({ pr: -85, sc: [-10, -14], sh: [30, 25
 const WIDE_MID: Pose = pose(PULL_MID, sym({ sh: [105, 85, -75], el: 74 }), { pos: [0, 1.5, -0.06] });
 const WIDE_TOP: Pose = pose(PULL_TOP, sym({ sh: [70, 88, -55], el: 112, hp: [14, 0, 0] }), { pos: [0, 1.76, -0.09], nk: [-12, 0, 0] });
 /** chest to the bar: leaning back, elbows driven down and behind the body */
-const C2B_TOP: Pose = pose(PULL_TOP, sym({ sc: [-10, -16], sh: [12, 55, 10], el: 128, hp: [16, 0, 0], kn: 8 }), {
+export const C2B_TOP: Pose = pose(PULL_TOP, sym({ sc: [-10, -16], sh: [12, 55, 10], el: 128, hp: [16, 0, 0], kn: 8 }), {
   pos: [0, 1.9, -0.01],
   rot: [0, -12, 0, 0],
   sp: [-4, 0, 0],

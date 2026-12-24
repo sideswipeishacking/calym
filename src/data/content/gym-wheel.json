@@ -19,14 +19,14 @@
         "name": "Side kicks, hips rising",
         "how": "Hands on the floor, kick your legs from side to side over the line, getting the hips a little higher with each rep until they pass over your shoulders.",
         "benchmark": { "kind": "clean", "target": 8, "sets": 1, "from": "calym", "note": "hips a little higher each time" },
-        "pose": "cartwheel"
+        "pose": "side-kicks-over-line"
       },
       {
         "id": "cartwheel/3",
         "name": "Sideways cartwheel",
         "how": "Stand side-on to your line with arms up. Lean toward your lead hand, place it, then the second hand, let the legs go over one after the other and land foot, foot. A loose, bent-legged version is fine at this stage; the rhythm is what matters.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat or flat grass" },
-        "pose": "cartwheel"
+        "pose": "sideways-cartwheel"
       },
       {
         "id": "cartwheel/4",
@@ -40,14 +40,14 @@
         "name": "Cartwheels on both sides",
         "how": "Learn the mirror version with the other hand leading. It feels clumsy at first, but many later tricks and falls need both sides.",
         "benchmark": { "kind": "clean", "target": 3, "sets": 1, "perSide": true, "from": "calym", "note": "lunge entry on each side" },
-        "pose": "cartwheel"
+        "pose": "cartwheel-both-sides"
       },
       {
         "id": "cartwheel/6",
         "name": "Straight-line cartwheel with a hop",
         "how": "Add a small hop off the lead leg into the lunge, pass over the top with straight legs wide apart and arms straight, pushing from the shoulders, and finish standing tall on the line. It should look and sound smooth, with no thump.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "legs straight over the top, quiet landing" },
-        "pose": "cartwheel"
+        "pose": "cartwheel-hop-entry"
       }
     ],
     "faults": [
@@ -162,7 +162,7 @@
         "name": "Cartwheel landing on two feet",
         "how": "Walk into your normal cartwheel, but bring the feet together at the top and land on both feet at once. Use the same lead foot and hand as your cartwheel.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "feet land together" },
-        "pose": "cartwheel"
+        "pose": "cartwheel-two-feet"
       },
       {
         "id": "round-off/2",
@@ -183,14 +183,14 @@
         "name": "Round-off with a hop",
         "how": "Take two or three running steps, a low hop into the lunge, and drive off the lead foot into the round-off. Speed comes from a long, low hop, not a high one.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat or grass" },
-        "pose": "round-off"
+        "pose": "round-off-hop"
       },
       {
         "id": "round-off/5",
         "name": "Round-off rebound",
         "how": "Land the round-off with your feet slightly in front of your hips and bounce straight into a tall jump with arms staying overhead. Do this many times with a calm mind before anyone mentions a flip.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "arms up, rebound travels slightly backward" },
-        "pose": "round-off"
+        "pose": "round-off-rebound"
       }
     ],
     "faults": [
@@ -296,14 +296,14 @@
         "name": "Fast straight-leg cartwheel",
         "how": "Do your best cartwheel with straight legs and a quicker rhythm, kicking the back leg hard so you pass over the top with less weight on your hands.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "legs straight over the top" },
-        "pose": "cartwheel"
+        "pose": "fast-cartwheel"
       },
       {
         "id": "one-handed-cartwheel/2",
         "name": "Fingertip second hand",
         "how": "Same cartwheel, but let the second hand only brush the floor with the fingertips. The first arm and the kick do the work.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "second hand barely touches" },
-        "pose": "cartwheel"
+        "pose": "fingertip-second-hand-cartwheel"
       },
       {
         "id": "one-handed-cartwheel/3",
@@ -324,7 +324,7 @@
         "name": "One-handed cartwheels on flat ground",
         "how": "Do both versions on grass or a firm floor with straight legs and a quiet landing on a straight line.",
         "benchmark": { "kind": "clean", "target": 3, "sets": 2, "from": "calym", "note": "one set with each hand version" },
-        "pose": "one-hand-cartwheel"
+        "pose": "one-hand-cartwheel-both"
       }
     ],
     "faults": [
@@ -374,7 +374,7 @@
       }
     ],
     "conditioning": [
-      { "name": "Straight-arm side plank", "dose": "3x20 s per side", "muscles": ["obliques", "front-delts", "serratus"], "why": "The one-arm support of the move.", "pose": "side-plank" },
+      { "name": "Straight-arm side plank", "dose": "3x20 s per side", "muscles": ["obliques", "front-delts", "serratus"], "why": "The one-arm support of the move.", "pose": "straight-arm-side-plank" },
       { "name": "Plank shoulder taps", "dose": "3x10 per side", "muscles": ["front-delts", "abs", "obliques"], "why": "Stability while weight moves onto one arm.", "pose": "plank-shoulder-taps" },
       { "name": "Wall kick-ups", "dose": "3x5", "muscles": ["front-delts", "triceps", "glutes"], "why": "Comfort with the hips over the hands.", "pose": "wall-kickup" },
       { "name": "Standing leg swings", "dose": "2x10 per leg", "muscles": ["hip-flexors", "hamstrings", "adductors"], "why": "A big, straight-leg kick needs open hips.", "pose": "leg-swing" }
@@ -410,35 +410,35 @@
         "name": "Lean and kick",
         "how": "Work out which leg and arm lead in your cartwheel; the aerial turns the same way. Walk in, drop your chest toward your lead foot and send the rear leg high behind you, then step out. No flight yet.",
         "benchmark": { "kind": "reps", "target": 10, "sets": 2, "from": "calym", "note": "chest stays low, back leg high" },
-        "pose": "cartwheel"
+        "pose": "aerial-lean-kick"
       },
       {
         "id": "aerial/2",
         "name": "Arm-swing jump off the lead leg",
         "how": "Whip the arms down and behind you, drive the rear leg up and spring off the lead leg so you turn half way round in the air and land facing back. A small pivot on the lead foot right before take-off adds power.",
         "benchmark": { "kind": "clean", "target": 8, "sets": 1, "from": "calym", "note": "on a mat" },
-        "pose": "aerial"
+        "pose": "aerial-half-turn-jump"
       },
       {
         "id": "aerial/3",
         "name": "Hands getting lighter",
         "how": "Start from your one-handed cartwheel and keep leaning and kicking harder while the hand touches less and less, from a full push to a fingertip brush. Straighten the legs as they pass over.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "one fingertip at most, on a mat" },
-        "pose": "cartwheel"
+        "pose": "cartwheel-fingertip-brush"
       },
       {
         "id": "aerial/4",
         "name": "Aerial with help",
         "how": "Take the hands away completely where a miss is harmless: on a trampoline, down a soft slope, or with a trained spotter supporting your hips. Drive the legs over aggressively once they pass above your upper body.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "trampoline, soft slope or spotter" },
-        "pose": "aerial"
+        "pose": "aerial-slope"
       },
       {
         "id": "aerial/5",
         "name": "Aerial on a thick mat",
         "how": "On a flat, thick mat, take a short walk-in or skip, lean, swing and kick into the aerial with no hands, landing one foot at a time with a soft knee.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "thick mat, nothing hard nearby" },
-        "pose": "aerial"
+        "pose": "aerial-mat"
       },
       {
         "id": "aerial/6",

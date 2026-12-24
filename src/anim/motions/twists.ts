@@ -7,18 +7,18 @@ import type { Contact, Key, Motion, Pose, V3 } from '../types';
 import { ABSORB, BALL, CATCH, DIP, DRIVE, LIFT, PUSH, TOUCH, feetFlat, feetToes, hurdle, hurdleContacts, blockContacts, BLOCK_Z, RO_CONTACTS, RO_KEYS, STAND_STEP } from './flips.ts';
 
 /** rotate a point about the vertical axis through the origin (heading + turns left) */
-const turnPt = (p: V3, deg: number): V3 => {
+export const turnPt = (p: V3, deg: number): V3 => {
   const r = (deg * Math.PI) / 180;
   return [p[0] * Math.cos(r) + p[2] * Math.sin(r), p[1], -p[0] * Math.sin(r) + p[2] * Math.cos(r)];
 };
 /** a pose with its pelvis offset turned by deg and the heading added */
-const turned = (p: Pose, deg: number): Pose => {
+export const turned = (p: Pose, deg: number): Pose => {
   const q = p.pos ?? [0, 0.98, 0];
   const r = p.rot ?? [0, 0, 0, 0];
   return { ...p, pos: turnPt(q, deg), rot: [r[0] + deg, r[1], r[2], r[3]] };
 };
 /** both feet pinned after a turn of deg (flat on the floor or on the balls) */
-const feetTurned = (from: number, to: number, deg: number, toes = false): Contact[] =>
+export const feetTurned = (from: number, to: number, deg: number, toes = false): Contact[] =>
   (toes
     ? [
         { limb: 'fL', at: turnPt([0.12, 0.022, 0.148], deg) },
@@ -31,9 +31,9 @@ const feetTurned = (from: number, to: number, deg: number, toes = false): Contac
   ).map((c) => ({ ...(c as Contact), from, to, y: 'floor', ...(toes ? { on: 'toes' } : { flat: true }) }) as Contact);
 
 /** forearms folded across the chest: the arm position that makes a twist fast */
-const WRAP: Pose = { shL: [34, 24, 40], shR: [34, 24, 40], elL: 122, elR: 122, hdL: 0.5, hdR: 0.5 };
+export const WRAP: Pose = { shL: [34, 24, 40], shR: [34, 24, 40], elL: 122, elR: 122, hdL: 0.5, hdR: 0.5 };
 /** a long, tight body for twisting: legs together, toes pointed, slight hollow */
-const TWIST_BODY: Pose = pose(sym({ hp: [12, 0, 0], kn: 6, an: -38, to: 0 }), WRAP, { sp: [6, 0, 0], ch: [4, 0, 0], nk: [-2, 0, 0] });
+export const TWIST_BODY: Pose = pose(sym({ hp: [12, 0, 0], kn: 6, an: -38, to: 0 }), WRAP, { sp: [6, 0, 0], ch: [4, 0, 0], nk: [-2, 0, 0] });
 
 // ---------------------------------------------------------------- jump turns
 /**
@@ -185,7 +185,7 @@ const aerialIn: Key[] = [
   }),
 ];
 /** mirror the way in about the middle of the flight for the way out (lands right foot first, then left) */
-function aerialKeys(): Key[] {
+export function aerialKeys(): Key[] {
   const out: Key[] = [...aerialIn];
   let acc: Key = { t: 0 };
   const full = aerialIn.map((k) => (acc = { ...acc, ...k }));
@@ -209,7 +209,7 @@ const aerialInContacts: Contact[] = [
   { limb: 'fR', from: 0.34, to: 0.41, at: [-0.81, 0.022, 0.1], y: 'floor', on: 'toes' },
 ];
 const SWAP = { fL: 'fR', fR: 'fL', hL: 'hR', hR: 'hL' } as const;
-const aerialContacts = (): Contact[] => [
+export const aerialContacts = (): Contact[] => [
   ...aerialInContacts,
   ...aerialInContacts.map((c) => ({
     ...c,
@@ -222,7 +222,7 @@ const aerialContacts = (): Contact[] => [
 
 // ---------------------------------------------------------------- twisting backflips from a stand
 /** the standing backflip take-off (as in the reference backflip), arms finishing high */
-const backTakeOff = (): Key[] => [
+export const backTakeOff = (): Key[] => [
   key(0, STAND, { hold: 0.35 }),
   key(0.62, STAND, sym({ hp: [72, 0, 0], kn: 88, an: 22, sh: [-55, 0, 0], el: 12 }), { pos: [0, 0.72, -0.02], rot: [0, 18, 0, 0], sp: [8, 0, 0], nk: [4, 0, 0] }),
   key(0.82, STAND, sym({ hp: [30, 0, 0], kn: 34, an: -18, to: 30, sh: [120, 0, 0], el: 10 }), { pos: [0, 0.96, -0.04], rot: [0, 2, 0, 0], sp: [3, 0, 0], ch: [-4, 0, 0], nk: [-6, 0, 0] }),
@@ -499,8 +499,8 @@ TWISTS.push(
       // open: the right leg reaches for the floor, the body rights itself
       key(1.16, sym({ sh: [96, 50, 0], el: 20, hd: 0.3 }), { rot: [0, 40, 0, 506], hpR: [60, 0, 0], knR: 14, anR: -20, hpL: [30, 0, 0], knL: 50, anL: -10, sp: [6, 0, 0], ch: [2, 0, 0], nk: [-10, 0, 0] }),
       key(1.3, STAND, { pos: [0.02, 0.88, 0.49], rot: [0, 14, 0, 534], hpR: [30, 0, 0], knR: 36, anR: 12, toR: 0, hpL: [50, 0, 0], knL: 90, anL: 10, toL: 0, shL: [90, 50, 0], shR: [90, 50, 0], elL: 14, elR: 14, sp: [6, 0, 0], ch: [0, 0, 0], nk: [-10, 0, 0], land: true }),
-      key(1.42, STAND, { pos: [0.02, 0.82, 0.5], rot: [0, 14, 0, 540], hpR: [50, 0, 0], knR: 62, anR: 20, hpL: [44, 0, 0], knL: 56, anL: 14, toL: 0, shL: [84, 30, 0], shR: [84, 30, 0], elL: 14, elR: 14, sp: [8, 0, 0], nk: [-8, 0, 0] }),
-      key(1.74, sym({ hp: [70, 0, 0], kn: 84, an: 24, to: 0, sh: [76, 14, 0], el: 14 }), { pos: [0.02, 0.73, 0.53], rot: [0, 14, 0, 540], sp: [10, 0, 0], ch: [0, 0, 0], nk: [-10, 0, 0] }),
+      key(1.42, STAND, { pos: [0.02, 0.82, 0.5], rot: [0, -4, 0, 540], hpR: [50, 0, 0], knR: 62, anR: 20, hpL: [44, 0, 0], knL: 56, anL: 14, toL: 0, shL: [84, 30, 0], shR: [84, 30, 0], elL: 14, elR: 14, sp: [8, 0, 0], nk: [-8, 0, 0] }),
+      key(1.74, sym({ hp: [70, 0, 0], kn: 84, an: 24, to: 0, sh: [76, 14, 0], el: 14 }), { pos: [0.02, 0.73, 0.53], rot: [0, -16, 0, 540], sp: [10, 0, 0], ch: [0, 0, 0], nk: [-10, 0, 0] }),
       key(2.4, STAND, { pos: [0.02, 0.98, 0.47], rot: [0, 0, 0, 540], hold: 0.3 }),
     ],
     contacts: [
@@ -526,18 +526,18 @@ TWISTS.push(
       // both feet land together, knees bent, arms high
       key(1.6, sym({ hp: [30, 4, 0], kn: 38, an: 10, sh: [160, 20, 0], el: 14, pr: 0, wr: [0, 0] }), { pos: [1.76, 0.94, 0], rot: [0, 0, 338, -58], sp: [4, 0, 0], ch: [2, 0, 0], nk: [-6, 0, 0], land: true }),
       key(1.67, sym({ hp: [44, 4, 0], kn: 56, an: 18, sh: [150, 20, 0], el: 14 }), { pos: [1.82, 0.92, 0], rot: [0, 0, 348, -58], sp: [6, 0, 0], ch: [2, 0, 0], nk: [-6, 0, 0] }),
-      key(1.73, sym({ hp: [24, 4, 0], kn: 30, an: -10, to: 10, sh: [150, 20, 0], el: 12 }), { pos: [1.86, 0.99, 0], rot: [0, 0, 356, -58], sp: [4, 0, 0], ch: [0, 0, 4], nk: [-6, 0, 4] }),
+      key(1.73, sym({ hp: [24, 4, 0], kn: 30, an: -10, to: 10, sh: [150, 20, 0], el: 12 }), { pos: [1.86, 0.99, 0], rot: [0, 0, 356, -56], sp: [4, 0, 0], ch: [0, 0, 4], nk: [-6, 0, 4] }),
       // jump up off both feet, the right arm reaching up and across
-      key(1.8, sym({ hp: [0, 4, 0], kn: 0, an: -34, to: 20, el: 10 }), { pos: [1.9, 1.11, 0], rot: [0, 0, 362, -62], shL: [150, 30, 0], shR: [170, -10, 30], sp: [0, 0, 0], ch: [-4, 0, 8], nk: [-8, 0, 8], air: 0.52 }),
+      key(1.8, sym({ hp: [0, 4, 0], kn: 0, an: -34, to: 20, el: 10 }), { pos: [1.9, 1.11, 0], rot: [0, 0, 362, -50], shL: [150, 30, 0], shR: [170, -10, 30], sp: [0, 0, 0], ch: [-4, 0, 8], nk: [-8, 0, 8], air: 0.52 }),
       // hips lift sideways, knees in, arms wrap
-      key(1.91, sym({ hp: [80, 6, 0], kn: 90, an: -30 }), WRAP, { rot: [0, 0, 412, -120], sp: [12, 0, 0], ch: [8, 0, 0], nk: [4, 0, 0] }),
-      key(2.03, BALL, WRAP, { rot: [0, 0, 494, -228] }),
-      key(2.15, BALL, WRAP, { rot: [0, 0, 582, -330] }),
+      key(1.91, sym({ hp: [80, 6, 0], kn: 90, an: -30 }), WRAP, { rot: [0, 0, 412, 6], sp: [12, 0, 0], ch: [8, 0, 0], nk: [4, 0, 0] }),
+      key(2.03, BALL, WRAP, { rot: [0, 0, 494, 116] }),
+      key(2.15, BALL, WRAP, { rot: [0, 0, 582, 226] }),
       // open, spot the floor
-      key(2.27, sym({ hp: [70, 6, 0], kn: 72, an: -10, sh: [90, 40, 0], el: 24, hd: 0.3 }), { rot: [0, 0, 660, -392], sp: [10, 0, 0], ch: [4, 0, 0], nk: [-8, 0, 0] }),
-      key(2.4, sym({ hp: [40, 8, -4], kn: 42, an: 10, sh: [86, 40, 0], el: 16 }), { pos: [2.24, 0.88, 0], rot: [0, 0, 710, -408], sp: [6, 0, 0], ch: [2, 0, 0], nk: [-10, 0, 0], land: true }),
-      key(2.64, sym({ hp: [76, 8, -6], kn: 88, an: 24, sh: [80, 36, 0], el: 14 }), { pos: [2.26, 0.72, 0], rot: [0, 0, 714, -410], sp: [10, 0, 0], ch: [2, 0, 0], nk: [-12, 0, 0] }),
-      key(3.28, STAND, { pos: [2.24, 0.98, 0], rot: [0, 0, 720, -410], hold: 0.3 }),
+      key(2.27, sym({ hp: [70, 6, 0], kn: 72, an: -10, sh: [90, 40, 0], el: 24, hd: 0.3 }), { rot: [0, 0, 660, 290], sp: [10, 0, 0], ch: [4, 0, 0], nk: [-8, 0, 0] }),
+      key(2.4, sym({ hp: [40, 8, -4], kn: 42, an: 10, sh: [86, 40, 0], el: 16 }), { pos: [2.24, 0.88, 0], rot: [0, 0, 710, 308], sp: [6, 0, 0], ch: [2, 0, 0], nk: [-10, 0, 0], land: true }),
+      key(2.64, sym({ hp: [76, 8, -6], kn: 88, an: 24, sh: [80, 36, 0], el: 14 }), { pos: [2.26, 0.72, 0], rot: [0, 0, 714, 310], sp: [10, 0, 0], ch: [2, 0, 0], nk: [-12, 0, 0] }),
+      key(3.28, STAND, { pos: [2.24, 0.98, 0], rot: [0, 0, 720, 310], hold: 0.3 }),
     ],
     contacts: [
       ...RO_CONTACTS,

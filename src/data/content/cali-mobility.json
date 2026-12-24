@@ -12,7 +12,7 @@
         "name": "Blood-flow routine",
         "how": "Seated or standing, make easy wrist circles, spread and close the fingers, make fist circles, then move the hands up, down and side to side. Keep it gentle: the aim is warmth, not effort.",
         "benchmark": { "kind": "reps", "target": 10, "sets": 1, "from": "creator", "note": "10 of each drill, each direction" },
-        "pose": "wrist-circles"
+        "pose": "wrist-warmup-routine"
       },
       {
         "id": "wrist-prep/2",
@@ -26,7 +26,7 @@
         "name": "Reverse-hand stretches",
         "how": "Still kneeling, turn the fingers to point at your knees and sit back gently, then repeat with the backs of the hands on the floor. Hold each position at a light stretch.",
         "benchmark": { "kind": "hold", "target": 20, "sets": 2, "from": "calym", "note": "each hand position" },
-        "pose": "wrist-flexor-stretch"
+        "pose": "reverse-hand-stretches"
       },
       {
         "id": "wrist-prep/4",
@@ -151,7 +151,7 @@
         "name": "Arm circles",
         "how": "Stand tall and make big, slow circles with straight arms, forward and then backward.",
         "benchmark": { "kind": "reps", "target": 10, "sets": 1, "from": "calym", "note": "each direction" },
-        "pose": "arm-circles"
+        "pose": "arm-circles-both-ways"
       },
       {
         "id": "shoulder-prep/2",
@@ -165,21 +165,21 @@
         "name": "Cross-body and eagle-arm stretch",
         "how": "Pull one straight arm across your chest with the other forearm, then wrap the arms with one elbow resting in the crook of the other and lift the elbows a little. This opens the back of the shoulder and the triceps that the wall stretch misses.",
         "benchmark": { "kind": "hold", "target": 30, "sets": 1, "perSide": true, "from": "calym", "note": "each position" },
-        "pose": "cross-body-stretch"
+        "pose": "cross-body-eagle-stretch"
       },
       {
         "id": "shoulder-prep/4",
         "name": "Side-lying external rotation",
         "how": "Lie on your side with the top elbow tucked against the ribs and a very light weight, such as a water bottle, in that hand. Rotate the forearm up toward the ceiling and lower it slowly, staying pain-free.",
         "benchmark": { "kind": "reps", "target": 15, "sets": 3, "perSide": true, "from": "creator", "note": "about 1 min rest between sets" },
-        "pose": "side-lying-er"
+        "pose": "weighted-side-lying-er"
       },
       {
         "id": "shoulder-prep/5",
         "name": "Light rear-delt raises",
         "how": "Hinge forward with a flat back and raise very light weights or a band out to the sides, leading with the elbows. As you get stronger, add rows and inclined pull-ups to balance all your pushing.",
         "benchmark": { "kind": "reps", "target": 15, "sets": 3, "from": "creator", "note": "about 1 min rest between sets" },
-        "pose": "rear-delt-raise"
+        "pose": "dumbbell-rear-delt-raise"
       },
       {
         "id": "shoulder-prep/6",
@@ -263,7 +263,7 @@
     ],
     "conditioning": [
       { "name": "Band pull-apart", "dose": "3x15", "muscles": ["rear-delts", "rhomboids"], "why": "Upper-back balance for all the pushing.", "pose": "band-pull-apart" },
-      { "name": "Side-lying external rotation", "dose": "3-5 sets of 12-15 per side, very light", "muscles": ["rotator-cuff"], "why": "Keeps the joint centred under load.", "pose": "side-lying-er" },
+      { "name": "Side-lying external rotation", "dose": "3-5 sets of 12-15 per side, very light", "muscles": ["rotator-cuff"], "why": "Keeps the joint centred under load.", "pose": "weighted-side-lying-er" },
       { "name": "Australian row", "dose": "3x12-15", "muscles": ["lats", "rear-delts", "rhomboids"], "why": "Pulling volume that counters push-heavy training.", "pose": "australian-row" },
       { "name": "Scapular push-up", "dose": "2x10", "muscles": ["serratus"], "why": "Shoulder blade control for planche and handstand.", "pose": "scapula-pushup" },
       { "name": "Prone Y raise", "dose": "2x10", "muscles": ["lower-traps", "rear-delts"], "why": "Strength in the overhead position handstands use.", "pose": "prone-y-raise" }

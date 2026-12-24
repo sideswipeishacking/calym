@@ -6,8 +6,8 @@
 import * as THREE from 'three';
 import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
 import { makePath, pathAt } from './performer.ts';
-import { attachPoint, type BoneName, type Rig } from './rig.ts';
-import { BENCH, BOSU, BOX, MAT, WEDGE, benchBox } from './surface.ts';
+import { attachPoint, markers, trunkPoints, type BoneName, type Rig } from './rig.ts';
+import { BED, BENCH, BOSU, BOX, MAT, ROLL, WEDGE, benchBox } from './surface.ts';
 import type { Anchor, PropSpec, V3 } from './types';
 
 export interface PropSet {
@@ -57,13 +57,13 @@ export function buildProps(specs: PropSpec[], accent: THREE.Color, t0 = 0): Prop
   const glow = new THREE.MeshBasicMaterial({ color: accent, transparent: true, opacity: 0.55 });
   const strap = new THREE.MeshStandardMaterial({ color: 0x1f2633, roughness: 0.9 });
   const band = new THREE.MeshStandardMaterial({ color: accent, roughness: 0.6, emissive: accent, emissiveIntensity: 0.25 });
-  const iron = new THREE.MeshStandardMaterial({ color: 0x3a3f48, metalness: 0.55, roughness: 0.45 });
+  const iron = new THREE.MeshStandardMaterial({ color: 0x6b7483, metalness: 0.55, roughness: 0.45 });
   const rubber = new THREE.MeshStandardMaterial({ color: 0x1c212b, roughness: 0.85, metalness: 0 });
   const dome = new THREE.MeshStandardMaterial({ color: 0x3b4c6b, roughness: 0.7, metalness: 0 });
   const plastic = new THREE.MeshStandardMaterial({ color: 0x2b3140, roughness: 0.6, metalness: 0, side: THREE.DoubleSide });
   const rice = new THREE.MeshStandardMaterial({ color: 0xd8cfae, roughness: 0.95, metalness: 0 });
   const towel = new THREE.MeshStandardMaterial({ color: 0x8794a8, roughness: 0.95, metalness: 0 });
-  const fabric = new THREE.MeshStandardMaterial({ color: 0x262d3b, roughness: 0.9, metalness: 0 });
+  const fabric = new THREE.MeshStandardMaterial({ color: 0x4d5c7c, roughness: 0.9, metalness: 0 });
   const mats: THREE.Material[] = [steel, grip, pad, padTop, wallMat, glow, strap, band, iron, rubber, dome, plastic, rice, towel, fabric];
 
   const add = (g: THREE.BufferGeometry, m: THREE.Material, parent: THREE.Object3D = group, cast = true) => {
@@ -181,28 +181,125 @@ export function buildProps(specs: PropSpec[], accent: THREE.Color, t0 = 0): Prop
         const g = new THREE.ExtrudeGeometry(shape, { depth: w, bevelEnabled: false });
         g.translate(0, 0, -w / 2);
         const o = mesh(g, pad, s.x ?? 0, 0, s.z ?? 0);
-        o.rotation.y = -Math.PI / 2;
-        pt((s.x ?? 0) - w / 2, h, (s.z ?? 0) - d / 2);
-        pt((s.x ?? 0) + w / 2, 0, (s.z ?? 0) + d / 2);
+        const high = s.high ?? '-z';
+        o.rotation.y = { '-z': -Math.PI / 2, '+z': Math.PI / 2, '-x': 0, '+x': Math.PI }[high];
+        const sideways = high[1] === 'x';
+        const hx = (sideways ? d : w) / 2;
+        const hz = (sideways ? w : d) / 2;
+        for (const [sx, sz] of [[-1, -1], [1, 1]]) pt((s.x ?? 0) + sx * hx, (high[0] === '-' ? sx : -sx) < 0 ? h : 0, (s.z ?? 0) + sz * hz);
+        break;
+      }
+      case 'roll': {
+        const r = s.r ?? ROLL.r;
+        const len = s.len ?? ROLL.len;
+        const axis = s.along ?? 'x';
+        const x = s.x ?? 0;
+        const z = s.z ?? 0;
+        cyl(r, len, pad, x, r, z, axis);
+        // the rolled-up edge at both ends
+        for (const e of [-1, 1]) {
+          for (const k of [0.75, 0.45]) {
+            const ring = mesh(new THREE.TorusGeometry(r * k, 0.006, 6, 36), padTop, axis === 'x' ? x + (e * len) / 2 : x, r, axis === 'z' ? z + (e * len) / 2 : z, false);
+            if (axis === 'x') ring.rotation.y = Math.PI / 2;
+          }
+        }
+        pt(x - (axis === 'x' ? len / 2 : r), 2 * r, z - (axis === 'z' ? len / 2 : r));
+        pt(x + (axis === 'x' ? len / 2 : r), 2 * r, z + (axis === 'z' ? len / 2 : r));
         break;
       }
       case 'trampoline': {
         const x = s.x ?? 0;
         const z = s.z ?? 0;
-        const bed = mesh(new THREE.CircleGeometry(1.35, 56), new THREE.MeshStandardMaterial({ color: 0x0d1118, roughness: 0.95 }), x, 0.004, z, false);
-        mats.push(bed.material as THREE.Material);
-        bed.rotation.x = -Math.PI / 2;
+        // the bed: rings of points from the middle to the rim, pressed down under the body
+        const RINGS = 26;
+        const SEG = 56;
+        const pos: number[] = [0, 0, 0];
+        const idx: number[] = [];
+        for (let i = 1; i <= RINGS; i++) {
+          for (let k = 0; k < SEG; k++) {
+            const a = (k / SEG) * Math.PI * 2;
+            pos.push((Math.sin(a) * BED.r * i) / RINGS, 0, (Math.cos(a) * BED.r * i) / RINGS);
+            const c = 1 + (i - 1) * SEG + k;
+            const n = 1 + (i - 1) * SEG + ((k + 1) % SEG);
+            if (i === 1) idx.push(0, c, n);
+            else idx.push(c - SEG, c, n, c - SEG, n, n - SEG);
+          }
+        }
+        const bg = new THREE.BufferGeometry();
+        bg.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+        bg.setIndex(idx);
+        bg.computeVertexNormals();
+        const bedMat = new THREE.MeshStandardMaterial({ color: 0x0d1118, roughness: 0.95, side: THREE.DoubleSide });
+        mats.push(bedMat);
+        const bed = mesh(bg, bedMat, x, 0.004, z, false);
+        bed.frustumCulled = false;
+        // a few lines across the bed show how it stretches
+        const web = new THREE.LineBasicMaterial({ color: accent, transparent: true, opacity: 0.28 });
+        mats.push(web);
+        const lineIdx: number[] = [];
+        for (let k = 0; k < SEG; k += 7) for (let i = 0; i < RINGS; i++) lineIdx.push(i ? 1 + (i - 1) * SEG + k : 0, 1 + i * SEG + k);
+        for (const i of [6, 13, 20]) for (let k = 0; k < SEG; k++) lineIdx.push(1 + i * SEG + k, 1 + i * SEG + ((k + 1) % SEG));
+        const lg = new THREE.BufferGeometry();
+        lg.setAttribute('position', bg.getAttribute('position'));
+        lg.setIndex(lineIdx);
+        geos.push(lg);
+        const lines = new THREE.LineSegments(lg, web);
+        lines.position.set(x, 0.007, z);
+        lines.frustumCulled = false;
+        group.add(lines);
+        const P = bg.getAttribute('position') as THREE.BufferAttribute;
+        const marks: THREE.Vector3[] = [];
+        const trunk: THREE.Vector3[] = [];
+        let flat = true;
+        live.push((rig) => {
+          // what presses into the bed: every body point below its rest level, each pulling a cone down to the rim
+          const load: [number, number, number][] = [];
+          for (const list of [markers(rig, marks), trunkPoints(rig, trunk)]) {
+            for (const p of list) {
+              const px = p.x - x;
+              const pz = p.z - z;
+              if (p.y < -0.002 && Math.hypot(px, pz) < BED.r - 0.05) load.push([px, pz, -p.y + 0.008]);
+            }
+          }
+          if (!load.length && flat) return;
+          flat = !load.length;
+          for (let i = 0; i < P.count; i++) {
+            const vx = P.getX(i);
+            const vz = P.getZ(i);
+            let d = 0;
+            for (const [px, pz, depth] of load) {
+              const dx = vx - px;
+              const dz = vz - pz;
+              const len = Math.hypot(dx, dz);
+              const near = Math.max(len - 0.07, 0);
+              if (near === 0) {
+                d = Math.max(d, depth);
+                continue;
+              }
+              // distance from the load through this point to the rim
+              const ux = dx / len;
+              const uz = dz / len;
+              const b = px * ux + pz * uz;
+              const rim = -b + Math.sqrt(Math.max(b * b - (px * px + pz * pz) + BED.r * BED.r, 0)) - 0.07;
+              const u = Math.min(near / Math.max(rim, 0.05), 1);
+              d = Math.max(d, depth * (1 - u) ** 1.35);
+            }
+            P.setY(i, -d);
+          }
+          P.needsUpdate = true;
+          bg.computeVertexNormals();
+        });
         const rim = mesh(new THREE.TorusGeometry(1.42, 0.07, 10, 64), pad, x, 0.03, z, false);
         rim.rotation.x = Math.PI / 2;
-        pt(x - 1.4, 0, z - 1.4);
-        pt(x + 1.4, 0, z + 1.4);
+        pt(x - 1.05, 0, z - 1.05);
+        pt(x + 1.05, 0, z + 1.05);
         break;
       }
       case 'box': {
         const w = s.w ?? BOX.w;
         const d = s.d ?? BOX.d;
         const h = s.h ?? BOX.h;
-        mesh(new RoundedBoxGeometry(w, h, d, 3, 0.02), pad, s.x ?? 0, h / 2, s.z ?? 0);
+        mesh(new RoundedBoxGeometry(w, h, d, s.soft ? 5 : 3, s.soft ? Math.min(0.07, h / 2.2) : 0.02), s.soft ? padTop : pad, s.x ?? 0, h / 2, s.z ?? 0);
         pt((s.x ?? 0) - w / 2, h, (s.z ?? 0) - d / 2);
         pt((s.x ?? 0) + w / 2, h, (s.z ?? 0) + d / 2);
         break;
@@ -306,11 +403,68 @@ export function buildProps(specs: PropSpec[], accent: THREE.Color, t0 = 0): Prop
             plate.quaternion.setFromUnitVectors(Y, _ax);
           });
         } else if (s.type === 'backpack') {
-          const pack = add(new RoundedBoxGeometry(0.3, 0.38, 0.13, 3, 0.04), fabric);
+          // worn close to the back, a strap over each shoulder and down the front to the ribs
+          const pack = new THREE.Group();
+          group.add(pack);
+          add(new RoundedBoxGeometry(0.3, 0.38, 0.13, 3, 0.04), fabric, pack).position.set(0, 0.03, -0.152);
+          add(new RoundedBoxGeometry(0.22, 0.18, 0.04, 3, 0.015), rubber, pack).position.set(0, -0.03, -0.215);
+          for (const x of [-0.105, 0.105]) {
+            add(new RoundedBoxGeometry(0.045, 0.02, 0.215, 3, 0.008), strap, pack).position.set(x, 0.185, -0.002);
+            const down = add(new RoundedBoxGeometry(0.045, 0.2, 0.018, 3, 0.008), strap, pack);
+            down.position.set(x, 0.09, 0.108);
+          }
           live.push((rig) => {
-            const C = rig.bones.chest;
-            pack.position.set(0, 0.07, -0.178).applyMatrix4(C.matrixWorld);
-            C.getWorldQuaternion(pack.quaternion);
+            pack.position.setFromMatrixPosition(rig.bones.chest.matrixWorld);
+            rig.bones.chest.getWorldQuaternion(pack.quaternion);
+          });
+        } else if (s.type === 'lap') {
+          // a plate lying across both thighs, close to the hips
+          const plate = add(new THREE.CylinderGeometry(0.15, 0.15, 0.035, 32), iron);
+          add(new THREE.CylinderGeometry(0.03, 0.03, 0.04, 14), steel, plate);
+          live.push((rig) => {
+            rig.bones.thighL.getWorldPosition(_a);
+            rig.bones.thighR.getWorldPosition(_b);
+            _c.addVectors(_a, _b).multiplyScalar(0.5);
+            _ax.subVectors(_a, _b).normalize();
+            attachPoint(rig, 'kL', _e);
+            attachPoint(rig, 'kR', _g);
+            _e.add(_g).multiplyScalar(0.5).sub(_c).normalize();
+            _g.crossVectors(_e, _ax).normalize();
+            // along the thighs toward the knees, resting on their front
+            plate.position.copy(_c).addScaledVector(_e, 0.21).addScaledVector(_g, 0.1);
+            plate.quaternion.setFromUnitVectors(Y, _g);
+          });
+        } else if (s.type === 'vest') {
+          const vest = new THREE.Group();
+          group.add(vest);
+          const front = add(new RoundedBoxGeometry(0.27, 0.27, 0.045, 3, 0.02), fabric, vest);
+          front.position.set(0, 0.03, 0.122);
+          const back = add(new RoundedBoxGeometry(0.29, 0.3, 0.045, 3, 0.02), fabric, vest);
+          back.position.set(0, 0.04, -0.112);
+          for (const x of [-0.105, 0.105]) {
+            const over = add(new RoundedBoxGeometry(0.055, 0.025, 0.24, 3, 0.01), strap, vest);
+            over.position.set(x, 0.185, 0);
+          }
+          for (const x of [-0.06, 0.06]) for (const y of [-0.03, 0.06]) add(new RoundedBoxGeometry(0.09, 0.07, 0.02, 2, 0.008), rubber, front).position.set(x, y, 0.024);
+          live.push((rig) => {
+            vest.position.setFromMatrixPosition(rig.bones.chest.matrixWorld);
+            rig.bones.chest.getWorldQuaternion(vest.quaternion);
+          });
+        } else if (s.type === 'bag') {
+          // a loaded backpack hanging from its top handle in one hand
+          const pack = add(new RoundedBoxGeometry(0.16, 0.4, 0.3, 3, 0.05), fabric);
+          add(new RoundedBoxGeometry(0.05, 0.2, 0.22, 3, 0.02), rubber, pack).position.set(0.08, -0.05, 0);
+          const handle = add(new THREE.TorusGeometry(0.05, 0.008, 8, 24), strap, pack);
+          handle.position.set(0, 0.205, 0);
+          handle.rotation.y = Math.PI / 2;
+          const hand = s.on === 'hL' ? 'hL' : 'hR';
+          live.push((rig) => {
+            attachPoint(rig, hand, _a);
+            rig.bones.hips.getWorldQuaternion(_q);
+            _ax.set(0, 0, 1).applyQuaternion(_q);
+            _ax.y = 0;
+            pack.rotation.set(0, _ax.lengthSq() > 1e-4 ? Math.atan2(_ax.x, _ax.z) : 0, 0);
+            pack.position.copy(_a).addScaledVector(Y, -0.27);
           });
         } else if (s.type === 'dumbbell') {
           const hands = s.on === 'hL' ? (['L'] as const) : s.on === 'hands' ? (['L', 'R'] as const) : (['R'] as const);

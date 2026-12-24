@@ -40,9 +40,11 @@ export const LAYOUT: Record<Chan, readonly [number, number]> = {
   toR: [47, 1],
   evL: [48, 1],
   evR: [49, 1],
+  ixL: [50, 1],
+  ixR: [51, 1],
 };
 /** channels a motion can set */
-export const NPOSE = 50;
+export const NPOSE = 52;
 /**
  * Hidden channels after the authored ones: each upper arm's and thigh's [elevation, plane] swing as a
  * 2D vector (elevation·cos plane, elevation·sin plane). Near hanging, the plane angle means little and
@@ -51,12 +53,12 @@ export const NPOSE = 50;
  * a sweep from front to side at shoulder height) keep the angle interpolation, which follows the arc.
  */
 const SWING: [number, number][] = [
-  [LAYOUT.shL[0], 50],
-  [LAYOUT.shR[0], 52],
-  [LAYOUT.hpL[0], 54],
-  [LAYOUT.hpR[0], 56],
+  [LAYOUT.shL[0], 52],
+  [LAYOUT.shR[0], 54],
+  [LAYOUT.hpL[0], 56],
+  [LAYOUT.hpR[0], 58],
 ];
-export const NCH = 58;
+export const NCH = 60;
 const POS_Y = 1;
 const D2R = Math.PI / 180;
 /** below this elevation (degrees) a swing moves straight; above SWING_HI it follows the angles; blended between */
@@ -97,6 +99,8 @@ export const REST: Required<Pose> = {
   toR: 0,
   evL: 0,
   evR: 0,
+  ixL: 0,
+  ixR: 0,
 };
 
 /** fill the hidden swing-vector channels from a vector's [elevation, plane] values */

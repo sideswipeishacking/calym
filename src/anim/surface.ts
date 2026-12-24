@@ -10,15 +10,38 @@ export const MAT = { w: 1.3, d: 2, h: 0.2 };
 export const BOX = { w: 0.5, d: 0.45, h: 0.45 };
 export const WEDGE = { w: 1.0, d: 1.6, h: 0.35 };
 export const BENCH = { h: 0.45, w: 0.3, d: 1.2, pad: 0.07 };
+export const ROLL = { r: 0.2, len: 1.2 };
+/** trampoline bed radius, and how far it may stretch down */
+export const BED = { r: 1.35, give: 0.32 };
 export const BOSU = { r: 0.32, base: 0.025, dome: 0.22 };
 
-/** height of a wedge's sloping top at z (h at the back edge, 0 at the front) */
-function wedgeTop(s: Extract<PropSpec, { kind: 'wedge' }>, z: number) {
+/** height of a wedge's sloping top at (x, z), or −Infinity beside it (h at the high edge, 0 at the opposite one) */
+function wedgeTop(s: Extract<PropSpec, { kind: 'wedge' }>, x: number, z: number) {
   const d = s.d ?? WEDGE.d;
+  const w = s.w ?? WEDGE.w;
   const h = s.h ?? WEDGE.h;
-  const u = (z - ((s.z ?? 0) - d / 2)) / d;
-  return h * (1 - Math.min(Math.max(u, 0), 1));
+  const high = s.high ?? '-z';
+  const dx = x - (s.x ?? 0);
+  const dz = z - (s.z ?? 0);
+  // distance from the middle toward the low edge, and across the slope
+  const along = (high[1] === 'z' ? dz : dx) * (high[0] === '-' ? 1 : -1);
+  const across = high[1] === 'z' ? dx : dz;
+  if (Math.abs(along) > d / 2 || Math.abs(across) > w / 2) return -Infinity;
+  return h * (0.5 - along / d);
 }
+
+/** height of the top of a roll lying on the floor at (x, z), or −Infinity beside it */
+function rollTop(s: Extract<PropSpec, { kind: 'roll' }>, x: number, z: number) {
+  const r = s.r ?? ROLL.r;
+  const dx = x - (s.x ?? 0);
+  const dz = z - (s.z ?? 0);
+  const across = s.along === 'z' ? dx : dz;
+  const along = s.along === 'z' ? dz : dx;
+  if (Math.abs(across) > r || Math.abs(along) > (s.len ?? ROLL.len) / 2) return -Infinity;
+  return r + Math.sqrt(r * r - across * across);
+}
+
+const onBed = (s: Extract<PropSpec, { kind: 'trampoline' }>, x: number, z: number) => Math.hypot(x - (s.x ?? 0), z - (s.z ?? 0)) < BED.r;
 
 function bosuTop(s: Extract<PropSpec, { kind: 'bosu' }>, x: number, z: number) {
   const r = Math.hypot(x - (s.x ?? 0), z - (s.z ?? 0));
@@ -36,7 +59,7 @@ export function benchBox(s: Extract<PropSpec, { kind: 'bench' }>) {
 
 const inside = (x: number, z: number, cx: number, cz: number, hx: number, hz: number) => Math.abs(x - cx) <= hx && Math.abs(z - cz) <= hz;
 
-/** top of whatever supports a point at (x, z): the floor (0) or a mat, box, bench, wedge or bosu */
+/** top of whatever supports a point at (x, z): the floor (0) or a mat, box, bench, wedge, roll or bosu */
 export function supportTop(props: PropSpec[], x: number, z: number): number {
   let top = 0;
   for (const s of props) {
@@ -53,7 +76,10 @@ export function supportTop(props: PropSpec[], x: number, z: number): number {
         break;
       }
       case 'wedge':
-        if (inside(x, z, s.x ?? 0, s.z ?? 0, (s.w ?? WEDGE.w) / 2, (s.d ?? WEDGE.d) / 2)) top = Math.max(top, wedgeTop(s, z));
+        top = Math.max(top, wedgeTop(s, x, z));
+        break;
+      case 'roll':
+        top = Math.max(top, rollTop(s, x, z));
         break;
       case 'bosu':
         top = Math.max(top, bosuTop(s, x, z));
@@ -65,10 +91,12 @@ export function supportTop(props: PropSpec[], x: number, z: number): number {
 
 /**
  * How deep a body point is inside the floor or a prop (metres, ≤ 0 = clear), and what it is in.
- * Mats are soft: the first part of their thickness (up to 4 cm) gives without counting.
+ * Mats are soft: the first part of their thickness (up to 4 cm) gives without counting; soft boxes and rolls give
+ * 6 cm, and a trampoline's bed stretches.
  */
 export function sink(props: PropSpec[], x: number, y: number, z: number): { d: number; into: string } {
-  let d = -y;
+  const bed = props.some((s) => s.kind === 'trampoline' && onBed(s, x, z));
+  let d = bed ? -y - BED.give : -y;
   let into = 'the floor';
   const take = (depth: number, what: string) => {
     if (depth > d) {
@@ -89,7 +117,7 @@ export function sink(props: PropSpec[], x: number, y: number, z: number): { d: n
         const h = s.h ?? BOX.h;
         const dx = hx - Math.abs(x - (s.x ?? 0));
         const dz = hz - Math.abs(z - (s.z ?? 0));
-        if (dx > 0 && dz > 0 && y < h && y > 0) take(Math.min(dx, dz, h - y), 'the box');
+        if (dx > 0 && dz > 0 && y < h && y > 0) take(Math.min(dx, dz, h - y) - (s.soft ? 0.06 : 0), 'the box');
         break;
       }
       case 'bench': {
@@ -101,10 +129,15 @@ export function sink(props: PropSpec[], x: number, y: number, z: number): { d: n
         break;
       }
       case 'wedge': {
-        if (inside(x, z, s.x ?? 0, s.z ?? 0, (s.w ?? WEDGE.w) / 2, (s.d ?? WEDGE.d) / 2)) {
-          const top = wedgeTop(s, z);
-          if (y < top) take(top - y - Math.min(0.15 * top, 0.03), 'the wedge');
-        }
+        const top = wedgeTop(s, x, z);
+        if (y < top) take(top - y - Math.min(0.15 * top, 0.03), 'the wedge');
+        break;
+      }
+      case 'roll': {
+        const r = s.r ?? ROLL.r;
+        if (rollTop(s, x, z) === -Infinity) break;
+        const across = s.along === 'z' ? x - (s.x ?? 0) : z - (s.z ?? 0);
+        take(r - Math.hypot(across, y - r) - 0.06, 'the roll');
         break;
       }
       case 'bosu': {

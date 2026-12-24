@@ -1,5 +1,5 @@
 /**
- * The Calym figure: a sculpted, skinned human mesh on a 23-bone skeleton, built in code (no model files).
+ * The Calym figure: a sculpted, skinned human mesh on a 25-bone skeleton, built in code (no model files).
  * Each body part is lofted from anatomical cross-sections and skinned with smooth weights across the joints.
  * Every vertex also carries a muscle region so the working muscles can glow.
  *
@@ -33,6 +33,8 @@ export const BONES = [
   'shinR',
   'footR',
   'toesR',
+  'indexL',
+  'indexR',
 ] as const;
 export type BoneName = (typeof BONES)[number];
 const BI = Object.fromEntries(BONES.map((b, i) => [b, i])) as Record<BoneName, number>;
@@ -61,6 +63,8 @@ const PARENT: Record<BoneName, BoneName | null> = {
   shinR: 'thighR',
   footR: 'shinR',
   toesR: 'footR',
+  indexL: 'handL',
+  indexR: 'handR',
 };
 
 type V3 = [number, number, number];
@@ -76,6 +80,7 @@ const JOINT: Record<string, V3> = {
   fore: [0.185, 1.15, -0.005],
   hand: [0.185, 0.895, -0.005],
   fing: [0.185, 0.8, -0.005],
+  index: [0.185, 0.8, -0.005],
   thigh: [0.092, 0.925, 0],
   shin: [0.092, 0.495, 0],
   foot: [0.092, 0.08, 0],
@@ -530,9 +535,17 @@ function head(b: Builder) {
   for (const s of [1, -1]) b.ellipsoid([0.077 * s, 1.672, -0.004], [0.012, 0.03, 0.02], BI.head, 12, 8);
 }
 
+/** fingers from index to little finger: offset across the palm (+z = thumb side), length, thickness */
+const FINGERS: [number, number, number][] = [
+  [0.0285, 0.089, 1],
+  [0.0095, 0.097, 1.02],
+  [-0.0095, 0.091, 0.99],
+  [-0.0275, 0.074, 0.88],
+];
+
 function arm(b: Builder, side: 1 | -1) {
   const L = side > 0;
-  const [ARM, FORE, HAND, FING] = L ? [BI.armL, BI.foreL, BI.handL, BI.fingL] : [BI.armR, BI.foreR, BI.handR, BI.fingR];
+  const [ARM, FORE, HAND, FING, INDEX] = L ? [BI.armL, BI.foreL, BI.handL, BI.fingL, BI.indexL] : [BI.armR, BI.foreR, BI.handR, BI.fingR, BI.indexR];
   const u = new THREE.Vector3(side, 0, 0);
   const base = restOf(L ? 'armL' : 'armR');
   const rings: Ring[] = [
@@ -610,36 +623,35 @@ function arm(b: Builder, side: 1 | -1) {
     v: Z,
     weight: () => [[HAND, 1]],
   });
+  // four fingers side by side, index next to the thumb (+z): [offset across the palm, length, thickness]
   const knuckle = restOf(L ? 'fingL' : 'fingR');
-  b.add({
-    rings: [
-      ring(-0.012, 0.013, 0.041, 0.038),
-      ring(0.01, 0.0125, 0.04, 0.037),
-      ring(0.04, 0.0115, 0.038, 0.035),
-      ring(0.065, 0.0105, 0.034, 0.031),
-      ring(0.082, 0.009, 0.028, 0.026),
-      ring(0.093, 0.006, 0.018, 0.017),
-      ring(0.098, 0.002, 0.006, 0.006),
-    ],
-    seg: 32,
-    o: new THREE.Vector3(...knuckle),
-    ax: NY,
-    u,
-    v: Z,
-    weight: (s) => {
-      const f = ss(-0.01, 0.006, s);
-      return [
-        [HAND, 1 - f],
-        [FING, f],
-      ];
-    },
-    detail: (s, lx, lz) => {
-      if (s < 0.004) return 1;
-      let m = 1;
-      for (const zc of [-0.019, 0, 0.019]) m -= 0.22 * gauss(lz - zc, 0.0035) * gauss(Math.abs(lx) / 0.012 - 1, 0.5);
-      return m;
-    },
-  });
+  for (const [i, [z, len, k]] of FINGERS.entries()) {
+    const bone = i === 0 ? INDEX : FING;
+    b.add({
+      rings: [
+        ring(-0.022, 0.0105 * k, 0.0085 * k, 0.0085 * k),
+        ring(-0.006, 0.0128 * k, 0.0108 * k, 0.0108 * k),
+        ring(len * 0.22, 0.0118 * k, 0.0102 * k, 0.0102 * k),
+        ring(len * 0.44, 0.0115 * k, 0.0103 * k, 0.0103 * k),
+        ring(len * 0.7, 0.0102 * k, 0.0094 * k, 0.0094 * k),
+        ring(len * 0.88, 0.0086 * k, 0.0082 * k, 0.0082 * k),
+        ring(len * 0.97, 0.005 * k, 0.005 * k, 0.005 * k),
+        ring(len, 0.0018, 0.0018, 0.0018),
+      ],
+      seg: 14,
+      o: new THREE.Vector3(knuckle[0], knuckle[1], knuckle[2] + z),
+      ax: NY,
+      u,
+      v: Z,
+      weight: (s) => {
+        const f = ss(-0.012, 0.008, s);
+        return [
+          [HAND, 1 - f],
+          [bone, f],
+        ];
+      },
+    }, 2);
+  }
   const tAx = new THREE.Vector3(-0.32 * side, -0.74, 0.58).normalize();
   const tU = new THREE.Vector3().crossVectors(tAx, Z).normalize();
   const tV = new THREE.Vector3().crossVectors(tU, tAx).normalize();
@@ -931,7 +943,9 @@ export function applyPose(rig: Rig, v: Float64Array, breath = 0, t = 0) {
     swing(B[`arm${s}` as BoneName].quaternion, elev, at(ch('sh'), 1), at(ch('sh'), 2), side);
     mulInto(B[`fore${s}` as BoneName].quaternion, q('x', -at(ch('el')), qa), q('y', -at(ch('pr')) * side, qb));
     mulInto(B[`hand${s}` as BoneName].quaternion, q('z', at(ch('wr')) * side, qa), q('x', -at(ch('wr'), 1), qb));
-    q('z', -at(ch('hd')) * 95 * side, B[`fing${s}` as BoneName].quaternion);
+    const curl = at(ch('hd')) * 95;
+    q('z', -curl * side, B[`fing${s}` as BoneName].quaternion);
+    q('z', -curl * (1 - at(ch('ix'))) * side, B[`index${s}` as BoneName].quaternion);
     swing(B[`thigh${s}` as BoneName].quaternion, at(ch('hp')), at(ch('hp'), 1), at(ch('hp'), 2), side);
     q('x', at(ch('kn')), B[`shin${s}` as BoneName].quaternion);
     // ankle pitch, then the foot rolls about its own length (inversion turns the sole in)
@@ -1195,6 +1209,8 @@ export function untwistWrist(rig: Rig, limb: 'hL' | 'hR'): number {
 const PT = {
   /** fingertips of the middle finger (fingers straight) */
   tips: new THREE.Vector3(0, -0.095, 0),
+  /** tip of the index finger */
+  index: new THREE.Vector3(0, -0.087, 0.0285),
   /** underside of the heel */
   heel: new THREE.Vector3(0, -0.075, -0.05),
   /** the crown of the head, toward the hairline: where a headstand rests (its place on the floor; the height comes from the head's underside) */
@@ -1203,6 +1219,10 @@ const PT = {
 /** fingertip world position */
 export function tipPoint(rig: Rig, limb: 'hL' | 'hR', out = new THREE.Vector3()) {
   return out.copy(PT.tips).applyMatrix4(rig.bones[limb === 'hL' ? 'fingL' : 'fingR'].matrixWorld);
+}
+/** tip of the index finger, world position */
+export function indexPoint(rig: Rig, limb: 'hL' | 'hR', out = new THREE.Vector3()) {
+  return out.copy(PT.index).applyMatrix4(rig.bones[limb === 'hL' ? 'indexL' : 'indexR'].matrixWorld);
 }
 /** heel world position */
 export function heelPoint(rig: Rig, limb: 'fL' | 'fR', out = new THREE.Vector3()) {

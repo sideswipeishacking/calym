@@ -11,9 +11,20 @@ import { LEGS } from './legs.ts';
 import { MOBILITY } from './mobility.ts';
 import { PULL } from './pull.ts';
 import { PUSH } from './push.ts';
+import { STEPS_BALANCE } from './steps-balance.ts';
+import { STEPS_FLIP } from './steps-flip.ts';
+import { STEPS_FULL } from './steps-full.ts';
+import { STEPS_GROUND } from './steps-ground.ts';
+import { STEPS_KICK } from './steps-kick.ts';
+import { STEPS_SPRING } from './steps-spring.ts';
+import { STEPS_STRENGTH } from './steps-strength.ts';
+import { STEPS_TWIST } from './steps-twist.ts';
 import { TWISTS } from './twists.ts';
 
-const ALL: Motion[] = [...BASIC, ...PUSH, ...PULL, ...LEGS, ...CORE, ...FLIPS, ...TWISTS, ...GROUND, ...MOBILITY];
+const ALL: Motion[] = [
+  ...BASIC, ...PUSH, ...PULL, ...LEGS, ...CORE, ...FLIPS, ...TWISTS, ...GROUND, ...MOBILITY,
+  ...STEPS_FLIP, ...STEPS_KICK, ...STEPS_TWIST, ...STEPS_FULL, ...STEPS_GROUND, ...STEPS_SPRING, ...STEPS_BALANCE, ...STEPS_STRENGTH,
+];
 
 export const MOTIONS: Record<string, Motion> = {};
 for (const m of ALL) {

@@ -16,6 +16,7 @@ import {
   flatten,
   headFloor,
   heelPoint,
+  indexPoint,
   holdWorld,
   levelToes,
   untwistWrist,
@@ -43,7 +44,7 @@ function restHeight(limb: Limb, on: Contact['on'] | null): number {
   if (limb[0] === 'e') return 0.04;
   if (on === 'toes') return 0.022;
   if (on === 'heel') return 0.004;
-  if (on === 'fingers') return 0.006;
+  if (on === 'fingers' || on === 'finger') return 0.006;
   if (limb[0] === 'h') return 0.03;
   return 0.08;
 }
@@ -137,6 +138,9 @@ export class Performer {
   heading = 0;
   readonly bounds = new THREE.Box3();
   private pins: Pin[] = [];
+  /** the trampoline bed's depth over time, and its depth in the current frame */
+  private bedPath: Path | null = null;
+  private bed = 0;
   private vec = new Float64Array(NCH);
   private target = new THREE.Vector3();
   private jt = new THREE.Vector3();
@@ -164,12 +168,19 @@ export class Performer {
   load(m: Motion, extraFrame: THREE.Vector3[] = []) {
     this.motion = m;
     this.tl = compile(m);
+    this.bedPath = m.bed?.length ? makePath(m.bed.map(([t, d]) => [t, [0, d, 0]]), m.keys.reduce((a, k) => Math.min(a, k.t), Infinity)) : null;
     this.resolvePins(m.contacts ?? []);
     this.measure(extraFrame);
   }
 
-  /** where a pin's target is at time t */
+  /** where a pin's target is at time t; pins on a trampoline sink with its bed (a wall's do not) */
   private pinTarget(p: Pin, t: number, out: THREE.Vector3) {
+    this.pathTarget(p, t, out);
+    if (!p.face) out.y -= this.bed;
+    return out;
+  }
+
+  private pathTarget(p: Pin, t: number, out: THREE.Vector3) {
     if (!p.path) return out.copy(p.target);
     // cycles: a moving pin carried across the loop point reads its path a loop earlier or later (pinWeight); its
     // own fade at the far end still reads the path as it is
@@ -186,6 +197,8 @@ export class Performer {
     const out: [Limb, number][] = [];
     if (!this.tl) return out;
     const breath = sample(this.tl, t, this.vec);
+    this.bed = this.bedPath ? pathAt(this.bedPath, t, this.tmp).y : 0;
+    this.vec[1] -= this.bed;
     applyPose(this.rig, this.vec, breath, t);
     const heading = (this.heading = this.vec[3]);
     const B = this.rig.bones;
@@ -264,6 +277,7 @@ export class Performer {
         if (p.on === 'toes') ankleForBall(this.rig, limb as 'fL' | 'fR', at, at);
         else if (p.on === 'heel') effectorFor(this.rig, limb, heelPoint(this.rig, limb as 'fL' | 'fR', this.tmp2), at, at);
         else if (p.on === 'fingers') effectorFor(this.rig, limb, tipPoint(this.rig, limb as 'hL' | 'hR', this.tmp2), at, at);
+        else if (p.on === 'finger') effectorFor(this.rig, limb, indexPoint(this.rig, limb as 'hL' | 'hR', this.tmp2), at, at);
         this.target.addScaledVector(at, w);
         sum += w;
         top = Math.max(top, w);
@@ -476,6 +490,7 @@ export class Performer {
     if (on === 'toes') return toePoint(this.rig, limb as 'fL' | 'fR', out);
     if (on === 'heel') return heelPoint(this.rig, limb as 'fL' | 'fR', out);
     if (on === 'fingers') return tipPoint(this.rig, limb as 'hL' | 'hR', out);
+    if (on === 'finger') return indexPoint(this.rig, limb as 'hL' | 'hR', out);
     return effector(this.rig, limb as HandFoot, out);
   }
 
@@ -489,7 +504,7 @@ export class Performer {
       for (const limb of Array.isArray(c.limb) ? c.limb : [c.limb]) {
         const from = c.from - t0;
         const handFoot = limb[0] === 'h' || limb[0] === 'f';
-        const on = (c.on === 'toes' || c.on === 'heel') && limb[0] === 'f' ? c.on : c.on === 'fingers' && limb[0] === 'h' ? c.on : null;
+        const on = (c.on === 'toes' || c.on === 'heel') && limb[0] === 'f' ? c.on : (c.on === 'fingers' || c.on === 'finger') && limb[0] === 'h' ? c.on : null;
         const resting = c.y === 'floor' || c.y === 'surface';
         const flat = handFoot && !on && (c.flat ?? resting);
         const snap = (v: THREE.Vector3) => {

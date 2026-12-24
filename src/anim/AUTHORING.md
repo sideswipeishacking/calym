@@ -44,6 +44,7 @@ from the relaxed standing `REST`). The signs below were measured on the rig.
 | `prL`, `prR` | forearm turn. 0 = palm faces the thigh. + pronates (hanging: palm faces back; arms overhead: palm faces forward = overhand pull-up grip, about 85). − supinates (arms overhead −85 = chin-up grip) |
 | `wrL`, `wrR` | wrist `[extension, radial deviation]` |
 | `hdL`, `hdR` | fingers, 0 flat hand, 1 closed grip (bars, rings) |
+| `ixL`, `ixR` | index finger: 0 = curls with the others, 1 = stays straight while they curl (one-finger touch: `hd: 0.9, ix: 1`) |
 | `hpL`, `hpR` | thigh `[elevation, plane, rotation]`, same scheme as the arm: `[90, 0, 0]` thigh forward horizontal (L-sit), `[45, 90, 0]` out to the side, `[25, 180, 0]` leg behind (lunge back leg, arabesque). rotation + = internal, **− = external: use it to point knees and toes out** (squats, straddles, the lead leg of a cartwheel) |
 | `knL`, `knR` | knee bend, 0 straight |
 | `anL`, `anR` | ankle, + toes up, − pointed (gymnastics lines: about −35 to −45) |
@@ -141,6 +142,7 @@ Heights:
   `face` (balls of the feet on a wall, as in a chest-to-wall handstand) they lie flat against the wall instead.
 - `on: 'heel'` (feet): the heel, toes free (heel taps, toes pulled up, heels on the floor in a pistol on the box).
 - `on: 'fingers'` (hands): the fingertips with the palm lifted (fingertip push-ups and handstands, the helper hand of a one-arm handstand).
+- `on: 'finger'` (hands): the tip of the index finger alone, the others curled (pose `hd: 0.9, ix: 1`).
 
 Moving pins: `moves: [[t, [x, y, z]], …]` makes the pin glide through waypoints on a smooth path,
 resting at each end (sliding hands on a floor, an ab wheel rolling out, split slides, frog slides, a
@@ -206,7 +208,9 @@ Surfaces the body can rest on (`y: 'surface'` finds their tops; sizes in `surfac
 | `mat {x?, z?, w?, d?, h?}` | 1.3 × 2 × 0.2 by default; gives a little (a body may press up to 4 cm in) |
 | `box {x?, z?, w?, d?, h?}` | 0.5 × 0.45 × 0.45 plyo box: box jumps, step-ups, elevated feet, dragon flags (grip its edge) |
 | `bench {x?, z?, w?, d?, h?, along?}` | padded bench 0.45 high, 0.3 wide, 1.2 long along z (or x): bench dips, Nordic anchors, dragon flags |
-| `wedge {x?, z?, w?, d?, h?}` | incline mat 1.0 × 1.6, 0.35 high at the back edge (−z), sloping to the floor at the front: downhill rolls |
+| `box {…, soft: true}` | padded barrier or stack of cushions: rounded, gives 6 cm when a body rolls over it |
+| `roll {x?, z?, r?, len?, along?}` | soft barrel or rolled-up mat lying on the floor (radius 0.2, length 1.2, along x): things to roll or dive over, a barrel under the back |
+| `wedge {x?, z?, w?, d?, h?, high?}` | incline mat 1.0 wide × 1.6 long, 0.35 high at the `high` edge (`'-z'` default, `'+z'`, `'-x'`, `'+x'`), sloping to the floor at the opposite edge: downhill rolls, ramps, a mattress leaning against a wall |
 | `bosu {x?, z?, flip?}` | half ball, dome up (0.32 radius) or flat side up with `flip`: balance and handstand drills |
 | `wall {z?}` or `wall {x?}` | across the path (z, negative = behind the figure) or beside it (x, positive = its left). Pin hands and feet on it with `face` |
 
@@ -217,13 +221,35 @@ hips chest back head`, or `hands` / `feet` for the midpoint of both):
 | --- | --- |
 | `band {from, to, loop?}` | resistance band; stretches as its ends move. Anchor one end to a bar or the floor and the other to the body: band-assisted pull-ups (`from: [0, 2.25, 0], to: 'kL'` or `'feet'`), band rows and pull-aparts (`'hL'` to `'hR'`), lateral raises (`'fL'` to `'hL'`), assisted Nordics (`'chest'`). `loop` draws a doubled loop |
 | `towel {from, to}` | towel or sheet hanging between two anchors: towel hangs and pull-ups, door rows |
-| `weight {type, on?}` | `belt` (plate on a chain from the hips: weighted dips and pull-ups), `backpack` (on the back), `dumbbell` (in a hand, `on: 'hL'`), `ankle` (cuff on a shin, `on: 'fL'`) |
+| `weight {type, on?}` | `belt` (plate on a chain from the hips: weighted dips and pull-ups), `backpack` (on the back), `dumbbell` (in a hand, `on: 'hL'`), `ankle` (cuff on a shin, `on: 'fL'`), `lap` (plate lying on the thighs), `vest` (weight vest), `bag` (loaded backpack held by its handle, `on: 'hL'` or `'hR'`) |
 | `stick {w?, rope?}` | stick held between the palms (dowel, wrist roller); `rope` hangs a cord of that length with a small weight from its middle |
 | `wheel` | ab wheel under both hands; it rolls as the hands move: give the hands a `moves` pin |
 | `ball {at?, on?, moves?, r?}` | medicine ball: rests at `at`, is held with `on` (`'hands'`), or flies through `moves` waypoints. With `on` and `moves` it stays in the hands until the first waypoint's time, then flies (chest throws) |
 
 Common heights: pull-up bar 2.3, rings 2.4 (hanging) or 0.9 (support), dip bars 1.2, parallettes
 0.13, box 0.45. Pin hands to the prop where they hold it, and props never pass through the body.
+
+### Trampoline
+
+The bed is level with the floor and stretches down under the body. Write the motion as if the bed were a floor at
+y = 0, then add the bounce with the motion's `bed`: `[time, depth]` waypoints on a smooth path, 0 while in the air.
+It lowers the body and every pin on the bed together (wall pins stay).
+
+```ts
+props: [{ kind: 'trampoline' }],
+bed: [[0, 0.03], [0.62, 0.16], [0.95, 0], [1.72, 0], [1.96, 0.18], [2.5, 0.03]],   // press down, fly, catch
+```
+
+Depths: 0.03 standing, 0.12–0.2 at the bottom of a take-off or landing (0.3 at most). The depth must be back to 0 at
+the take-off key and only start again at the landing key. Trampoline flights are higher and slower than on the floor
+(`air` 0.7–1.1). Use `tilt: 14–18` so the camera looks into the bed.
+
+### Variants of a finished skill
+
+A step often is a finished skill in another setting. Don't copy keys; derive them (`kit.ts`):
+
+- `raised(MOTION, { id, name, land, h, props })` lands on something h high (mattress, crash mat, mat stack);
+- `mirrored(MOTION, { id, name })`, `mirrorKeys(keys, dt)`, `mirrorContacts(contacts, dt)` for the other side.
 
 ## Camera
 
@@ -266,6 +292,7 @@ angle that shows the movement best:
    - loop seams (the last key of a cycle differs from the first);
    - a wrist twisted more than 30° (the hand points where the forearm cannot turn: see Contacts);
    - keys out of order, a bad `still` index, remaining placeholders.
+   `--file=steps-flip` checks one library file without loading the others; `--part=1/6` one sixth of the library.
    `--json` prints the detail (lowest point, deepest sink and into what, misses, snap time and body part,
    wrist twist).
 2. **Look at it:** the dev server runs at `http://localhost:5173` (don't start or stop it).

@@ -12,7 +12,7 @@
         "name": "Rocking ball",
         "how": "Sit on a mat, hug your shins and tuck your chin. Rock back onto your shoulder blades and forward onto your feet in one smooth motion, staying round the whole time.",
         "benchmark": { "kind": "reps", "target": 10, "sets": 2, "from": "calym", "note": "on a mat, chin tucked on every rock" },
-        "pose": "rock-to-stand"
+        "pose": "rocking-ball"
       },
       {
         "id": "forward-roll/2",
@@ -33,7 +33,7 @@
         "name": "Forward roll from standing",
         "how": "Stand tall with arms up, bend down to place the hands, tuck and roll, and come back up to standing in one flowing movement with no pause on your back.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat mat" },
-        "pose": "forward-roll"
+        "pose": "standing-forward-roll"
       },
       {
         "id": "forward-roll/5",
@@ -47,7 +47,7 @@
         "name": "Two rolls into a straight jump",
         "how": "Do two forward rolls back to back without stopping, then rise straight into a tall jump with arms overhead and land softly. It shows you control the roll instead of tumbling through it.",
         "benchmark": { "kind": "clean", "target": 3, "sets": 1, "from": "calym", "note": "flat mat, both rolls straight" },
-        "pose": "forward-roll"
+        "pose": "double-roll-jump"
       }
     ],
     "faults": [
@@ -111,7 +111,7 @@
       { "name": "Rock to stand", "dose": "3x8", "muscles": ["abs", "quads", "hip-flexors"], "why": "Builds the tuck and the stand-up at the end of every roll.", "pose": "rock-to-stand" },
       { "name": "Hollow body hold", "dose": "3x20 s", "muscles": ["abs", "deep-core"], "why": "Teaches you to stay round and tight while upside down.", "pose": "hollow" },
       { "name": "Deep squat hold", "dose": "3x30 s", "muscles": ["quads", "glutes", "calves"], "why": "A comfortable deep squat is where the roll starts and finishes.", "pose": "squat-hold" },
-      { "name": "Gentle neck range of motion", "dose": "5 slow turns each way, side to side and up and down", "muscles": ["neck"], "why": "A mobile, warmed-up neck copes better with rolls and the odd bad landing.", "pose": "neck-rolls" }
+      { "name": "Gentle neck range of motion", "dose": "5 slow turns each way, side to side and up and down", "muscles": ["neck"], "why": "A mobile, warmed-up neck copes better with rolls and the odd bad landing.", "pose": "neck-turns-nods" }
     ],
     "cues": [
       "Chin to chest before you tip over",
@@ -152,14 +152,14 @@
         "name": "Rocking with roll hands",
         "how": "Sit in a tight tuck with your palms up beside your ears, fingers pointing back over your shoulders. Rock back until your hands touch the mat by your head, then rock forward to your feet.",
         "benchmark": { "kind": "reps", "target": 10, "sets": 2, "from": "calym", "note": "on a mat, hands touch on every rock" },
-        "pose": "rock-to-stand"
+        "pose": "roll-hands-rock"
       },
       {
         "id": "backward-roll/2",
         "name": "Back shoulder roll",
         "how": "Pick a side and roll back over that shoulder rather than straight over your head, turning your head the other way. Keep the hand of the rolling side out in front and push with it as you come over to your knees, then your feet. Start from sitting, then from a squat; this sideways roll is also the starting drill for several backward tricks later on.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "perSide": true, "from": "calym", "note": "on a mat" },
-        "pose": "back-shoulder-roll"
+        "pose": "back-shoulder-roll-to-knees"
       },
       {
         "id": "backward-roll/3",
@@ -180,14 +180,14 @@
         "name": "Back roll from standing to standing",
         "how": "Stand, bend down and sit back, roll and push, arrive in a deep squat, then stand up without help. Owning several ways back to your feet is what lets you recover from a bad landing later.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat mat" },
-        "pose": "backward-roll"
+        "pose": "standing-back-roll"
       },
       {
         "id": "backward-roll/6",
         "name": "Power back rolls",
         "how": "Warm up with about 10 seconds of slow rolls and 10 seconds of quick ones, then roll powerfully for 30 seconds, driving the legs up and over each time. Spread the rolls evenly over both sides.",
         "benchmark": { "kind": "hold", "target": 30, "sets": 1, "from": "creator", "note": "continuous rolling, both sides equally" },
-        "pose": "backward-roll"
+        "pose": "power-back-rolls"
       }
     ],
     "faults": [
@@ -247,7 +247,7 @@
       }
     ],
     "conditioning": [
-      { "name": "Rocking with roll hands", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Builds the tuck and rhythm of the roll.", "pose": "rock-to-stand" },
+      { "name": "Rocking with roll hands", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Builds the tuck and rhythm of the roll.", "pose": "roll-hands-rock" },
       { "name": "Pike push-up", "dose": "3x8", "muscles": ["front-delts", "triceps"], "why": "The roll finishes with an overhead push.", "pose": "pike-pushup" },
       { "name": "Reverse crunch", "dose": "3x10", "muscles": ["abs", "hip-flexors"], "why": "Lifts the hips over the head the way the roll needs.", "pose": "reverse-crunch" },
       { "name": "Kneeling palm rocks", "dose": "2x10", "muscles": ["forearms", "wrist-flexors"], "why": "Prepares the wrists for the push.", "pose": "wrist-rocks" }
@@ -313,14 +313,14 @@
         "name": "Side fall to the floor",
         "how": "Do the same curve on a mattress or mat: first from all fours, letting hand, arm, shoulder and back meet the mat in one continuous curve, then walking into it, then from a small jump with the legs bending to cushion.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "perSide": true, "from": "calym", "note": "on a mattress or thick mat" },
-        "pose": "side-fall"
+        "pose": "fall-from-all-fours"
       },
       {
         "id": "safe-falling/5",
         "name": "Backward fall over one shoulder",
         "how": "Drill the arm path against the wall first. Then tip backward over one shoulder and catch yourself on an arm that is already a little bent and keeps giving like a spring, fingers turned in to scoop the ground, while the other hand steers you through into a back shoulder roll.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "perSide": true, "from": "calym", "note": "on a mat first" },
-        "pose": "back-shoulder-roll"
+        "pose": "back-fall-over-shoulder"
       },
       {
         "id": "safe-falling/6",
@@ -334,7 +334,7 @@
         "name": "Falls from every direction",
         "how": "On a mat, mix it up: tip forward into a shoulder roll, fall back over a shoulder, drop to each side. Let a partner call the direction at the last second so the right exit becomes automatic.",
         "benchmark": { "kind": "clean", "target": 8, "sets": 1, "from": "calym", "note": "two each: forward, backward, left, right" },
-        "pose": "shoulder-roll"
+        "pose": "falls-mix"
       }
     ],
     "faults": [
@@ -471,14 +471,14 @@
         "name": "Full bridge, feet far",
         "how": "From the head-supported position, press your head off the floor to straight arms. Start with your feet well away from your hands, which asks less of your flexibility, and walk them closer over the weeks. Come down by tucking your chin onto the upper back, then curl into a ball before sitting up.",
         "benchmark": { "kind": "hold", "target": 20, "sets": 3, "from": "creator", "note": "start wide and close the gap over time" },
-        "pose": "bridge"
+        "pose": "bridge-feet-far"
       },
       {
         "id": "bridge/6",
         "name": "Straight-arm bridge",
         "how": "Feet closer to your hands and hip width apart, arms locked, push your shoulders out toward or past your wrists so the curve spreads from your hands to your toes.",
         "benchmark": { "kind": "hold", "target": 30, "sets": 3, "from": "calym", "note": "arms straight, shoulders over or past the wrists" },
-        "pose": "bridge"
+        "pose": "bridge-shoulders-past"
       }
     ],
     "faults": [
@@ -544,7 +544,7 @@
       { "name": "Glute bridge with top pause", "dose": "3x12, 2 s pause", "muscles": ["glutes", "hamstrings"], "why": "Strong glutes lift the hips without cranking the lower back.", "pose": "glute-bridge" },
       { "name": "Arch hold", "dose": "3x20 s", "muscles": ["lower-back", "glutes"], "why": "Strengthens the back muscles that hold the arch.", "pose": "arch-hold" },
       { "name": "Pike push-up", "dose": "3x8", "muscles": ["front-delts", "triceps"], "why": "The bridge is an overhead push.", "pose": "pike-pushup" },
-      { "name": "Wall shoulder opener", "dose": "2x30 s", "muscles": ["lats", "pecs"], "why": "Opens the shoulders so the chest can travel over the hands.", "pose": "chest-wall-stretch" },
+      { "name": "Wall shoulder opener", "dose": "2x30 s", "muscles": ["lats", "pecs"], "why": "Opens the shoulders so the chest can travel over the hands.", "pose": "wall-shoulder-opener" },
       { "name": "Kneeling hip flexor stretch", "dose": "2x30 s per side", "muscles": ["hip-flexors", "quads"], "why": "Opens the front of the hips.", "pose": "hip-flexor-stretch" }
     ],
     "cues": [
@@ -585,42 +585,42 @@
         "name": "Hands-down leg swings",
         "how": "Fold forward with your hands flat on the floor and swing your kicking leg up behind you, then step back down. You get used to loading the hands while the leg does the lifting.",
         "benchmark": { "kind": "reps", "target": 10, "sets": 1, "from": "creator", "note": "on your kicking leg" },
-        "pose": "pike-pushup"
+        "pose": "hands-down-leg-swing"
       },
       {
         "id": "handstand-kickup/2",
         "name": "Half kick-ups",
         "how": "From a lunge with arms by your ears, reach long, place your hands and kick lightly so your hips rise over your shoulders for a moment while your legs stay split. Come back down on the push foot.",
         "benchmark": { "kind": "clean", "target": 6, "sets": 1, "from": "creator", "note": "legs stay split, soft landing on the push foot" },
-        "pose": "handstand"
+        "pose": "half-kickup"
       },
       {
         "id": "handstand-kickup/3",
         "name": "Kick-up to the wall",
         "how": "Hands about a hand's length from the wall, kick up and let your heels arrive on the wall quietly. If they slam, kick softer; if they don't reach, aim your hips higher rather than throwing your feet.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "creator", "note": "in a row, heels touch the wall quietly" },
-        "pose": "wall-handstand"
+        "pose": "wall-kickup"
       },
       {
         "id": "handstand-kickup/4",
         "name": "Bail-outs",
         "how": "Learn your exits before you kick high. Move one hand forward and pivot out sideways so you come down like a cartwheel, and practise tucking the chin and rolling forward out of an overbalance. Start from half kick-ups and raise the height bit by bit.",
         "benchmark": { "kind": "clean", "target": 10, "sets": 1, "from": "creator", "note": "from full handstand height, on a mat" },
-        "pose": "cartwheel"
+        "pose": "kickup-pivot-bail"
       },
       {
         "id": "handstand-kickup/5",
         "name": "Kick and push back",
         "how": "Away from the wall, kick a little harder each time until you pass straight up, then press your fingertips into the floor to bring yourself back down to the push foot. You are learning where the balance point is from both sides.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "land on the push foot or bail on purpose" },
-        "pose": "handstand"
+        "pose": "kick-push-back"
       },
       {
         "id": "handstand-kickup/6",
         "name": "Kick-up to handstand",
         "how": "Kick from the lunge, arrive with your hips over your hands and catch a moment of balance in a split, then bring the legs together. Step down or bail as needed; what counts is arriving stacked every time.",
         "benchmark": { "kind": "clean", "target": 8, "sets": 1, "from": "creator", "note": "hips over hands on every kick-up" },
-        "pose": "handstand"
+        "pose": "handstand-kickup"
       }
     ],
     "faults": [
@@ -740,14 +740,14 @@
         "name": "Reaching forward roll",
         "how": "From standing, place your hands well in front of your feet before you tuck and roll, so your body travels forward instead of dropping straight down. Finish on your feet.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat" },
-        "pose": "forward-roll"
+        "pose": "reaching-forward-roll"
       },
       {
         "id": "dive-roll/2",
         "name": "Low shoulder dive",
         "how": "From a crouch, pick a shoulder, put that hand down first and let the arm bend, then roll diagonally across the back to the opposite hip. Keep it low and slow until it flows.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "perSide": true, "from": "calym", "note": "on a mattress or thick mat" },
-        "pose": "dive-roll"
+        "pose": "low-shoulder-dive"
       },
       {
         "id": "dive-roll/3",
@@ -761,14 +761,14 @@
         "name": "Dive over a low object",
         "how": "Roll over a small ramp first, then remove the ramp and dive over a rolled-up mat or soft barrier, tossing your arms out as you jump. Keep the roll quick and continuous, never stalling anywhere along your back.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "soft barrier at knee height or lower" },
-        "pose": "dive-roll"
+        "pose": "dive-roll-over-mat"
       },
       {
         "id": "dive-roll/5",
         "name": "Running dive roll",
         "how": "Take two or three steps, jump off both feet and dive forward with your hips only a little above your shoulders. Catch on bending arms, tuck and roll out to standing, reaching forward as you come up.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mat; on harder ground use the shoulder version only" },
-        "pose": "dive-roll"
+        "pose": "running-dive-roll"
       }
     ],
     "faults": [
@@ -857,28 +857,28 @@
         "name": "Wheel rocks with wide hands",
         "how": "Sit and rock back along your spine from seat to upper back, curving like the rim of a wheel, palms landing flat beside your ears and a little wider than usual, then rock forward again. Wider hands give your head more room.",
         "benchmark": { "kind": "reps", "target": 10, "sets": 2, "from": "calym", "note": "on a mat" },
-        "pose": "rock-to-stand"
+        "pose": "wheel-rocks"
       },
       {
         "id": "back-roll-handstand/2",
         "name": "Back roll to straight arms",
         "how": "Roll back faster and push hard as your hips pass over, finishing in a pike on straight arms with your feet on the floor behind your head instead of tucking to your feet.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "arms locked at the finish" },
-        "pose": "backward-roll"
+        "pose": "back-roll-to-pike"
       },
       {
         "id": "back-roll-handstand/3",
         "name": "Hip pop toward the ceiling",
         "how": "Roll a little higher each time and add a small pop of the hips upward as the arms push, going for a split or tuck shape above your hands before stepping down. If you miss, come down forward or to the side. A soft slope makes this easier.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat mat or down a soft slope" },
-        "pose": "back-extension-roll"
+        "pose": "back-roll-hip-pop"
       },
       {
         "id": "back-roll-handstand/4",
         "name": "Handstand roll-down and back up",
         "how": "Kick to a handstand, tuck your chin and roll down smoothly onto your seat with your back curved, then use that rebound to pop the hips and push the arms straight back up to handstand.",
         "benchmark": { "kind": "clean", "target": 3, "sets": 1, "from": "calym", "note": "on a mat" },
-        "pose": "handstand"
+        "pose": "handstand-roll-down-up"
       },
       {
         "id": "back-roll-handstand/5",
@@ -947,7 +947,7 @@
       { "name": "Pike push-up", "dose": "3x8", "muscles": ["front-delts", "triceps"], "why": "The push to handstand is an overhead press.", "pose": "pike-pushup" },
       { "name": "Hollow rocks", "dose": "3x15", "muscles": ["abs", "deep-core"], "why": "A tight, curved trunk rolls smoothly.", "pose": "hollow-rocks" },
       { "name": "Wall handstand hold", "dose": "3x30 s", "muscles": ["front-delts", "upper-traps", "triceps"], "why": "Strength and comfort at the finish position.", "pose": "wall-handstand" },
-      { "name": "Candlestick lifts", "dose": "3x8", "muscles": ["abs", "hip-flexors"], "why": "Lying on your back, lift the hips and legs straight up to vertical; trains the hip pop.", "pose": "candlestick-hold" },
+      { "name": "Candlestick lifts", "dose": "3x8", "muscles": ["abs", "hip-flexors"], "why": "Lying on your back, lift the hips and legs straight up to vertical; trains the hip pop.", "pose": "candlestick-lifts" },
       { "name": "Kneeling leg kip", "dose": "3x5", "muscles": ["hip-flexors", "abs", "glutes"], "why": "Teaches the legs to drive the lift.", "pose": "kneeling-leg-kip" }
     ],
     "cues": [
@@ -981,28 +981,28 @@
         "name": "Hand set and crab hip pop",
         "how": "Choose a side and squat. Set that hand on the floor behind your hips, fingers turned back toward you, never out to the side, then drive your hips up into a one-hand arch while the free arm reaches over your head.",
         "benchmark": { "kind": "reps", "target": 8, "sets": 2, "from": "calym", "note": "on your chosen side" },
-        "pose": "macaco"
+        "pose": "macaco-hip-pop"
       },
       {
         "id": "macaco/2",
         "name": "Jump around the hand",
         "how": "With the hand planted, jump into that arm and swing your legs around to the side so your feet land beside the hand. You are not upside down yet; this is about trusting the arm.",
         "benchmark": { "kind": "clean", "target": 8, "sets": 1, "from": "calym", "note": "low, feet land beside the hand" },
-        "pose": "macaco"
+        "pose": "jump-around-hand"
       },
       {
         "id": "macaco/3",
         "name": "More curve and arch",
         "how": "Throw yourself over the side with more energy, hips higher and back more arched, so your path starts to curve over the hand rather than around it.",
         "benchmark": { "kind": "clean", "target": 6, "sets": 1, "from": "calym", "note": "on a mat" },
-        "pose": "macaco"
+        "pose": "macaco-curve"
       },
       {
         "id": "macaco/4",
         "name": "Far leg kicks over",
         "how": "Kick the leg on the other side from your planted hand up and over the opposite shoulder, with the second leg following. A raised, soft mattress lets you do many more reps without worry.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "on a mattress or soft mat" },
-        "pose": "macaco"
+        "pose": "macaco-onto-mattress"
       },
       {
         "id": "macaco/5",
@@ -1016,7 +1016,7 @@
         "name": "Macaco from standing",
         "how": "Start standing, drop into the crouch as you set the hand, and flow straight into the macaco with a small hop for height. The hand stays down; taking it away belongs to the flip branch.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "flat mat, hand stays down" },
-        "pose": "macaco"
+        "pose": "macaco-from-standing"
       }
     ],
     "faults": [
@@ -1077,7 +1077,7 @@
     ],
     "conditioning": [
       { "name": "Bridge hold", "dose": "3x20 s", "muscles": ["lower-back", "front-delts", "glutes"], "why": "The macaco travels through an arch.", "pose": "bridge" },
-      { "name": "Reverse tabletop hold", "dose": "3x20 s", "muscles": ["triceps", "front-delts", "glutes"], "why": "Strength for the hand behind the body.", "pose": "rear-support" },
+      { "name": "Reverse tabletop hold", "dose": "3x20 s", "muscles": ["triceps", "front-delts", "glutes"], "why": "Strength for the hand behind the body.", "pose": "tabletop-hold" },
       { "name": "Side plank with hip lifts", "dose": "3x10 per side", "muscles": ["obliques", "glutes"], "why": "Powers the sideways swing over the hand.", "pose": "side-plank-dips" },
       { "name": "Jump squat", "dose": "3x8", "muscles": ["quads", "glutes", "calves"], "why": "A sharper pop from the crouch.", "pose": "jump-squat" }
     ],
