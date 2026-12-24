@@ -1,9 +1,14 @@
 .panel {
+  --pad: var(--s-5);
   position: relative;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
+  /* a column, not a grid: a sticky grid item could not leave its own row */
+  display: flex;
+  flex-direction: column;
   gap: var(--s-5);
-  padding: var(--s-5) var(--s-5) var(--s-7);
+  padding: var(--s-5) var(--pad) var(--s-7);
+}
+.panel > * {
+  min-width: 0;
 }
 
 /* ---------- head ---------- */
@@ -103,6 +108,136 @@
   gap: var(--s-3);
   align-items: stretch;
 }
+/* a clip chosen further down keeps the figure in view… */
+.panel__viz.is-held {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  background: rgb(8 13 28);
+  /* text sliding underneath fades out instead of being cut off */
+  box-shadow: 0 8px 10px rgb(8 13 28);
+}
+/* …and once the full-size box has scrolled past, in a smaller, full-width dock */
+.panel__viz.is-docked {
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: 44px minmax(0, 1fr);
+  gap: var(--s-1);
+  margin-inline: calc(-1 * var(--pad));
+  padding: var(--s-2) var(--pad);
+  border-bottom: 1px solid var(--line-2);
+  box-shadow: 0 18px 30px -18px rgb(0 0 0 / 0.9);
+}
+.panel__viz.is-docked .panel__body,
+.panel__viz.is-docked .panel__pick {
+  display: none;
+}
+.panel__viz.is-docked .panel__figure {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.panel__viz.is-docked .clip {
+  min-height: 0;
+}
+
+/* tabbing or scrolling to something further down stops below the dock, not under it */
+.panel__viz ~ * :is(button, a, input, summary) {
+  scroll-margin-top: var(--dock, 0px);
+}
+
+/* what the figure is showing */
+.panel__now {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-3);
+  min-width: 0;
+  min-height: 44px;
+}
+.panel__now p {
+  display: grid;
+  min-width: 0;
+}
+.panel__now-name,
+.panel__now-meta {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.panel__now-name {
+  font-weight: 600;
+  line-height: 1.35;
+}
+.panel__now-meta {
+  font-size: var(--t-xs);
+  color: var(--ink-3);
+}
+.panel__stop {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin-right: -10px;
+  border: 0;
+  background: none;
+  color: var(--ink-2);
+}
+.panel__stop:hover {
+  color: var(--ink);
+}
+.panel__stop svg {
+  width: 14px;
+  height: 14px;
+  stroke: currentColor;
+  stroke-width: 1.6;
+}
+
+/* one segment per step, and the finished skill */
+.panel__pick {
+  grid-column: 1 / -1;
+  display: flex;
+  border: 1px solid var(--line-2);
+  border-radius: var(--r-control);
+  background: var(--space-1);
+}
+.panel__pick button {
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 40px;
+  padding: 0;
+  border: 0;
+  border-left: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink-2);
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: var(--t-sm);
+  font-variant-numeric: tabular-nums;
+  transition:
+    background var(--dur-fast),
+    color var(--dur-fast);
+}
+.panel__pick button:first-child {
+  border-left: 0;
+}
+.panel__pick .panel__pick-full {
+  flex: 0 0 auto;
+  padding: 0 14px;
+}
+.panel__pick button:hover {
+  color: var(--ink);
+  background: color-mix(in srgb, var(--path) 8%, transparent);
+}
+.panel__pick button[aria-pressed='true'] {
+  background: color-mix(in srgb, var(--path) 20%, transparent);
+  box-shadow: inset 0 -2px 0 var(--path);
+  color: var(--ink);
+}
+.panel__pick button.is-current {
+  color: var(--ready);
+}
 .panel__figure svg,
 .panel__body svg {
   max-width: 100%;
@@ -120,13 +255,6 @@
   display: grid;
   place-items: center;
   padding: var(--s-2);
-}
-.panel__figure-cap {
-  position: absolute;
-  left: 8px;
-  top: 6px;
-  font-size: 10.5px;
-  color: var(--ink-3);
 }
 .panel__body {
   align-content: center;
@@ -204,6 +332,44 @@
   gap: 6px;
 }
 
+/* the play button on steps and drills */
+.playclip {
+  position: relative;
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--line-2);
+  border-radius: var(--r-control);
+  background: var(--glass);
+  color: var(--ink-2);
+  transition:
+    background var(--dur-fast),
+    border-color var(--dur-fast),
+    color var(--dur-fast);
+}
+/* a 44px target around the 36px button */
+.playclip::after {
+  content: '';
+  position: absolute;
+  inset: -5px;
+}
+.playclip svg {
+  width: 13px;
+  height: 13px;
+  fill: currentColor;
+}
+.playclip:hover {
+  border-color: var(--path);
+  color: var(--path);
+}
+.playclip[aria-pressed='true'] {
+  border-color: var(--path);
+  background: var(--path);
+  color: var(--space-0);
+}
+
 /* ladder */
 .ladder {
   list-style: none;
@@ -276,6 +442,14 @@
 }
 .ladder__step:not(.is-current):not(.is-done) .ladder__row h4 {
   color: var(--ink-2);
+}
+.ladder__row h4 {
+  flex: 1;
+}
+/* centred on the first line of the name without making the row taller */
+.ladder__row .playclip {
+  align-self: flex-start;
+  margin-block: -8px -6px;
 }
 .ladder__goal {
   flex-shrink: 0;
@@ -414,12 +588,17 @@
   transition: border-color var(--dur-fast);
 }
 .drill:hover,
-.drill:focus-visible {
+.drill.is-playing {
   border-color: var(--path);
 }
 .drill__row {
   display: grid;
-  gap: 2px;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 2px var(--s-3);
+}
+.drill__row .playclip {
+  grid-area: 1 / 2 / span 2;
+  align-self: center;
 }
 .drill__name {
   font-weight: 500;
@@ -583,7 +762,8 @@
 
 @media (max-width: 520px) {
   .panel {
-    padding: var(--s-4) var(--s-4) var(--s-7);
+    --pad: var(--s-4);
+    padding-top: var(--s-4);
   }
   .panel__title {
     font-size: var(--t-2xl);

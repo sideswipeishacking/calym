@@ -23,6 +23,8 @@ interface Props {
   paused?: boolean;
   /** show the play/speed/scrub bar (default true) */
   controls?: boolean;
+  /** raise it when someone picks a clip to watch: it starts from the beginning, even if the last one was paused */
+  replay?: number;
   className?: string;
 }
 
@@ -32,13 +34,14 @@ const reducedMotion = () => typeof window !== 'undefined' && window.matchMedia?.
  * A looping slow-motion 3D clip of one exercise: a sculpted figure on a holo floor,
  * with the working muscles glowing in the path colour.
  */
-export function Mannequin({ motion, muscles, size = 260, label, paused = false, controls = true, className = '' }: Props) {
+export function Mannequin({ motion, muscles, size = 260, label, paused = false, controls = true, replay = 0, className = '' }: Props) {
   const wrap = useRef<HTMLDivElement>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
   const bar = useRef<HTMLSpanElement>(null);
   const scrub = useRef<HTMLInputElement>(null);
   const viewer = useRef<Viewer | null>(null);
   const rt = useRef<Runtime | null>(null);
+  const replayed = useRef(replay);
   const [state, setState] = useState<'loading' | 'ready' | 'failed'>('loading');
   const [userPaused, setUserPaused] = useState(reducedMotion);
   const [speed, setSpeed] = useState(0.5);
@@ -69,7 +72,8 @@ export function Mannequin({ motion, muscles, size = 260, label, paused = false, 
         const el = wrap.current;
         ro = new ResizeObserver(([e]) => v?.resize(e.contentRect.width, e.contentRect.height));
         ro.observe(el);
-        io = new IntersectionObserver(([e]) => v?.setVisible(e.isIntersecting), { rootMargin: '120px' });
+        // several reports can arrive together (scrolled away and docked again): only the latest counts
+        io = new IntersectionObserver((es) => v?.setVisible(es[es.length - 1].isIntersecting), { rootMargin: '120px' });
         io.observe(el);
         setState('ready');
       })
@@ -96,10 +100,14 @@ export function Mannequin({ motion, muscles, size = 260, label, paused = false, 
     v.load(m);
     setSpeed(v.rate);
     v.setMuscles((primary ? primary.split(',') : []) as MuscleId[], (secondary ? secondary.split(',') : []) as MuscleId[]);
-    if (!playing) v.seek(m.still !== undefined ? v.stillTime() / Math.max(v.duration, 1e-6) : 0.5);
-    // playing is handled below; reloading only follows the motion and muscles
+    // with reduced motion a picked clip still waits for the play button
+    const start = replay !== replayed.current && !reducedMotion();
+    replayed.current = replay;
+    if (start) setUserPaused(false);
+    else if (!playing) v.seek(m.still !== undefined ? v.stillTime() / Math.max(v.duration, 1e-6) : 0.5);
+    // playing is handled below; reloading only follows the motion, the muscles and new picks
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [state, motion, primary, secondary]);
+  }, [state, motion, primary, secondary, replay]);
 
   useEffect(() => {
     const v = viewer.current;

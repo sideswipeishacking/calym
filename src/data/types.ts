@@ -89,7 +89,7 @@ export interface Drill {
   dose: string;
   muscles: MuscleId[];
   why?: string;
-  /** motion id (src/anim/motions) shown when the drill plays in a workout */
+  /** motion id (src/anim/motions) for its clip on the skill page and in workouts */
   pose?: string;
 }
 

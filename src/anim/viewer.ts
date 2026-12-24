@@ -200,6 +200,8 @@ export class Viewer {
     this.aspect = w / Math.max(h, 1);
     this.camera.aspect = this.aspect;
     this.frameCamera();
+    // a new size clears the canvas, so draw now rather than leave it blank for a frame
+    if (this.perf.tl) this.renderAt(this.t);
     this.requestRender();
   }
 
@@ -332,7 +334,8 @@ export class Viewer {
   private tick = (now: number) => {
     this.raf = 0;
     if (!this.visible || !this.perf.tl) return;
-    const dt = Math.min((now - (this.last || now)) / 1000, 0.1);
+    // never backwards: a frame can carry a timestamp from before play() was called
+    const dt = Math.min(Math.max((now - (this.last || now)) / 1000, 0), 0.1);
     this.last = now;
     const moving = this.playing;
     if (moving) {

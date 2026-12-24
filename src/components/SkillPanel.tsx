@@ -1,4 +1,4 @@
-import { useMemo, useState, useId, type FormEvent } from 'react';
+import { useMemo, useRef, useState, useId, type FormEvent } from 'react';
 import { Link } from 'react-router-dom';
 import { AnimatePresence, motion } from 'motion/react';
 import { branchById, TIERS } from '../data/paths';
@@ -7,9 +7,9 @@ import { CREATORS, sourceUrl } from '../data/creators';
 import { skillById, SKILLS } from '../data/skills';
 import type { MuscleId, Skill, Step } from '../data/types';
 import { benchmarkLabel, currentStep, isMastered, skillState, stepsDone, stepXp, masteryXp, unlocksOf } from '../lib/progression';
+import { clipOf, samePick, type ClipPick } from '../lib/clips';
 import { useProgress } from '../store/progress';
-import { Mannequin } from './Mannequin';
-import { BodyMap } from './BodyMap';
+import { PlayClip, SkillClip } from './SkillClip';
 import './SkillPanel.css';
 
 interface Props {
@@ -44,7 +44,29 @@ export function SkillPanel({ skill, onClose, onSelect }: Props) {
   const [celebrate, setCelebrate] = useState<null | { unlocked: Skill[] }>(null);
   const formId = useId();
 
-  const motionId = cur?.pose ?? skill.pose ?? 'stand';
+  // what the 3D figure shows: null follows your progress. A clip chosen in the lists below stays in view (held).
+  const [pick, setPick] = useState<ClipPick | null>(null);
+  const [held, setHeld] = useState(false);
+  const [replay, setReplay] = useState(0);
+  const playedFrom = useRef<HTMLButtonElement | null>(null);
+  const watch = (p: ClipPick | null, hold = false) => {
+    setPick(p);
+    setHeld(hold);
+    setReplay((n) => n + 1);
+  };
+  const followProgress = () => {
+    setPick(null);
+    setHeld(false);
+  };
+  const isPlaying = (p: ClipPick) => held && samePick(pick, p);
+  const toggleClip = (p: ClipPick, button: HTMLButtonElement) => {
+    if (isPlaying(p)) return followProgress();
+    playedFrom.current = button;
+    watch(p, true);
+    // the docked figure may cover the row that was tapped
+    requestAnimationFrame(() => button.scrollIntoView({ block: 'nearest' }));
+  };
+
   const branch = branchById(skill.branch);
   const missing = skill.prereqs.map((id) => skillById(id)).filter((s): s is Skill => !!s && !isMastered(s, progress));
   const unlocks = unlocksOf(skill.id);
@@ -71,6 +93,7 @@ export function SkillPanel({ skill, onClose, onSelect }: Props) {
       return;
     }
     setResult({ ok: true, text: `Step passed · +${stepXp(skill)} XP` });
+    followProgress();
     // did that finish the skill?
     const st = useProgress.getState();
     const after = { passed: st.passed, credited: st.credited };
@@ -104,25 +127,19 @@ export function SkillPanel({ skill, onClose, onSelect }: Props) {
         </button>
       </header>
 
-      <div className="panel__viz">
-        <div className="panel__figure">
-          <Mannequin motion={motionId} muscles={skill.muscles} size={270} label={cur ? `Step ${skill.steps.indexOf(cur) + 1}: ${cur.name}` : skill.name} />
-          <span className="panel__figure-cap mono">{cur ? `Step ${skill.steps.indexOf(cur) + 1} of ${skill.steps.length}` : 'Full skill'}</span>
-        </div>
-        <div className="panel__body">
-          <BodyMap primary={skill.muscles.primary} secondary={skill.muscles.secondary} focus={focus} compact />
-          <ul className="panel__muscles" aria-label="Muscles used">
-            {skill.muscles.primary.map((m) => (
-              <li key={m} className="is-primary">
-                {MUSCLES[m]?.name ?? m}
-              </li>
-            ))}
-            {skill.muscles.secondary.map((m) => (
-              <li key={m}>{MUSCLES[m]?.name ?? m}</li>
-            ))}
-          </ul>
-        </div>
-      </div>
+      <SkillClip
+        skill={skill}
+        current={cur ? skill.steps.indexOf(cur) : -1}
+        pick={pick}
+        held={held}
+        replay={replay}
+        focus={focus}
+        onPick={(p) => watch(p)}
+        onStop={() => {
+          followProgress();
+          playedFrom.current?.focus({ preventScroll: true });
+        }}
+      />
 
       {skill.summary && <p className="panel__summary">{skill.summary}</p>}
 
@@ -155,6 +172,7 @@ export function SkillPanel({ skill, onClose, onSelect }: Props) {
             const isDone = !!passed[st.id] || credited.includes(skill.id);
             const isCur = cur?.id === st.id;
             const u = unitFor(st);
+            const clip: ClipPick = { kind: 'step', index: i };
             return (
               <li key={st.id} className={`ladder__step${isDone ? ' is-done' : ''}${isCur ? ' is-current' : ''}`}>
                 <span className="ladder__dot mono" aria-hidden="true">
@@ -166,6 +184,7 @@ export function SkillPanel({ skill, onClose, onSelect }: Props) {
                     <span className="ladder__goal mono" title={st.benchmark.from === 'creator' ? "The creator's number" : 'Calym standard'}>
                       {benchmarkLabel(st.benchmark)}
                     </span>
+                    <PlayClip label={clipOf(skill, clip).label} playing={isPlaying(clip)} onToggle={(e) => toggleClip(clip, e.currentTarget)} />
                   </div>
                   <p className="ladder__how">{st.how}</p>
                   {st.benchmark.note && <p className="ladder__note">{st.benchmark.note}</p>}
@@ -258,26 +277,29 @@ export function SkillPanel({ skill, onClose, onSelect }: Props) {
         <section className="panel__sec" aria-labelledby={`${formId}-cond`}>
           <h3 id={`${formId}-cond`}>Build the strength</h3>
           <ul className="drills">
-            {skill.conditioning.map((d, i) => (
-              <li
-                key={i}
-                className="drill"
-                onMouseEnter={() => setFocus(d.muscles[0] ?? null)}
-                onMouseLeave={() => setFocus(null)}
-                onFocus={() => setFocus(d.muscles[0] ?? null)}
-                onBlur={() => setFocus(null)}
-                tabIndex={0}
-              >
-                <div className="drill__row">
-                  <span className="drill__name">{d.name}</span>
-                  <span className="mono drill__dose">{d.dose}</span>
-                </div>
-                {d.why && <p className="drill__why">{d.why}</p>}
-                {d.muscles.length > 0 && (
-                  <p className="drill__muscles">{d.muscles.map((m) => MUSCLES[m]?.name ?? m).join(', ')}</p>
-                )}
-              </li>
-            ))}
+            {skill.conditioning.map((d, i) => {
+              const clip: ClipPick = { kind: 'drill', index: i };
+              return (
+                <li
+                  key={i}
+                  className={`drill${isPlaying(clip) ? ' is-playing' : ''}`}
+                  onMouseEnter={() => setFocus(d.muscles[0] ?? null)}
+                  onMouseLeave={() => setFocus(null)}
+                  onFocus={() => setFocus(d.muscles[0] ?? null)}
+                  onBlur={() => setFocus(null)}
+                >
+                  <div className="drill__row">
+                    <span className="drill__name">{d.name}</span>
+                    <span className="mono drill__dose">{d.dose}</span>
+                    {d.pose && <PlayClip label={clipOf(skill, clip).label} playing={isPlaying(clip)} onToggle={(e) => toggleClip(clip, e.currentTarget)} />}
+                  </div>
+                  {d.why && <p className="drill__why">{d.why}</p>}
+                  {d.muscles.length > 0 && (
+                    <p className="drill__muscles">{d.muscles.map((m) => MUSCLES[m]?.name ?? m).join(', ')}</p>
+                  )}
+                </li>
+              );
+            })}
           </ul>
         </section>
       )}
@@ -379,11 +401,25 @@ export function SkillPanel({ skill, onClose, onSelect }: Props) {
 
       <footer className="panel__foot">
         {credited.includes(skill.id) ? (
-          <button type="button" className="btn btn--ghost" onClick={() => uncredit(skill.id)}>
+          <button
+            type="button"
+            className="btn btn--ghost"
+            onClick={() => {
+              uncredit(skill.id);
+              followProgress();
+            }}
+          >
             Undo "I can already do this"
           </button>
         ) : state !== 'mastered' ? (
-          <button type="button" className="btn btn--ghost" onClick={() => credit([skill.id])}>
+          <button
+            type="button"
+            className="btn btn--ghost"
+            onClick={() => {
+              credit([skill.id]);
+              followProgress();
+            }}
+          >
             I can already do this
           </button>
         ) : null}
