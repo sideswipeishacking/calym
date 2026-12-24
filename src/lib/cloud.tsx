@@ -1,10 +1,11 @@
 import { useEffect, useRef, type ReactNode } from 'react';
 import { create } from 'zustand';
-import { ConvexReactClient, useConvexAuth, useMutation, useQuery } from 'convex/react';
+import { ConvexReactClient, useConvexAuth, useConvexConnectionState, useMutation, useQuery } from 'convex/react';
 import { ConvexAuthProvider } from '@convex-dev/auth/react';
 import { api } from '../../convex/_generated/api';
-import { progressData, useProgress, type ProgressData } from '../store/progress';
+import { progressData, readProgress, useProgress, type ProgressData } from '../store/progress';
 import { useWorkouts, type WorkoutLog } from '../store/workouts';
+import { deviceStore, isApp } from './native';
 import type { Workout } from './workout';
 
 /**
@@ -13,7 +14,8 @@ import type { Workout } from './workout';
  *
  * Sync: the first time an account meets a device, the two are merged so nothing is lost. After that
  * the newest copy wins: a change on this device is pushed a moment later, and a change from another
- * device replaces this one (or is merged, if this device has changes it has not sent yet).
+ * device replaces this one (or is merged, if this device has changes it has not sent yet). A change
+ * counts as sent only when the server says so: made offline, it waits here, even if the app is closed.
  */
 const URL_ = import.meta.env.VITE_CONVEX_URL as string | undefined;
 export const cloudEnabled = Boolean(URL_);
@@ -29,6 +31,8 @@ export function CloudProvider({ children }: { children: ReactNode }) {
       client={client}
       api={{ refreshSession: api.auth.refreshSession, signOut: api.auth.signOut, isAuthenticated: api.auth.isAuthenticated }}
       ambientSignIns={[]}
+      // in the app the sign-in is kept in the phone's keychain instead of the web view
+      storage={isApp ? deviceStore() : undefined}
     >
       <CloudSync />
       {children}
@@ -60,7 +64,7 @@ interface SyncState {
   /** account copy this device is level with (server stamps, ms) */
   progressAt: number;
   workoutsAt: number;
-  /** changed here since the last successful push */
+  /** changed here and not yet confirmed by the server */
   dirtyP: boolean;
   dirtyW: boolean;
 }
@@ -68,7 +72,7 @@ const SYNC_KEY = 'calym:sync:v1';
 
 function loadSync(): SyncState {
   try {
-    const d = JSON.parse(localStorage.getItem(SYNC_KEY) ?? 'null');
+    const d = JSON.parse(deviceStore().getItem(SYNC_KEY) ?? 'null');
     if (d && typeof d.user === 'string') return d as SyncState;
   } catch {
     /* fall through */
@@ -76,11 +80,11 @@ function loadSync(): SyncState {
   return { user: '', progressAt: 0, workoutsAt: 0, dirtyP: true, dirtyW: true };
 }
 function saveSync(s: SyncState) {
-  localStorage.setItem(SYNC_KEY, JSON.stringify(s));
+  deviceStore().setItem(SYNC_KEY, JSON.stringify(s));
 }
 /** forget the account on this device (after sign-out with clearing, or deletion) */
 export function forgetSync() {
-  localStorage.removeItem(SYNC_KEY);
+  deviceStore().removeItem(SYNC_KEY);
 }
 
 /* ---------- merging ---------- */
@@ -121,20 +125,14 @@ export function mergeWorkouts(a: WorkoutsData, b: WorkoutsData): WorkoutsData {
   return { saved, log };
 }
 
-function parse<T>(json: string, ok: (d: unknown) => boolean): T | null {
-  if (!json) return null;
+function readWorkouts(json: string): WorkoutsData | null {
   try {
-    const d = JSON.parse(json);
-    return ok(d) ? (d as T) : null;
+    const d = JSON.parse(json) as WorkoutsData | null;
+    return Array.isArray(d?.saved) && Array.isArray(d.log) ? { saved: d.saved, log: d.log } : null;
   } catch {
     return null;
   }
 }
-const isProgress = (d: unknown) => {
-  const p = d as ProgressData;
-  return p?.version === 1 && typeof p.passed === 'object' && Array.isArray(p.attempts);
-};
-const isWorkouts = (d: unknown) => Array.isArray((d as WorkoutsData)?.saved) && Array.isArray((d as WorkoutsData)?.log);
 
 const workoutsData = (): WorkoutsData => {
   const s = useWorkouts.getState();
@@ -162,85 +160,114 @@ function applyWorkouts(d: WorkoutsData) {
 
 /* ---------- the sync loop ---------- */
 
+/** the account holds two separate copies, progress and workouts; this is how each is read, merged and written */
+interface Part<T> {
+  copy: 'progress' | 'workouts';
+  at: 'progressAt' | 'workoutsAt';
+  dirty: 'dirtyP' | 'dirtyW';
+  read: (json: string) => T | null;
+  here: () => T;
+  merge: (here: T, cloud: T) => T;
+  apply: (d: T) => void;
+}
+const PROGRESS: Part<ProgressData> = {
+  copy: 'progress',
+  at: 'progressAt',
+  dirty: 'dirtyP',
+  read: readProgress,
+  here: progressData,
+  merge: mergeProgress,
+  apply: applyProgress,
+};
+const WORKOUTS: Part<WorkoutsData> = {
+  copy: 'workouts',
+  at: 'workoutsAt',
+  dirty: 'dirtyW',
+  read: readWorkouts,
+  here: workoutsData,
+  merge: mergeWorkouts,
+  apply: applyWorkouts,
+};
+type AccountCopy = Record<Part<unknown>['copy'], string> & Record<Part<unknown>['at'], number>;
+
+/** take over a newer account copy */
+function pull<T>(p: Part<T>, m: AccountCopy, st: SyncState) {
+  if (m[p.at] <= st[p.at]) return;
+  const cloud = p.read(m[p.copy]);
+  if (cloud) {
+    const next = st[p.dirty] ? p.merge(p.here(), cloud) : cloud;
+    p.apply(next);
+    st[p.dirty] = st[p.dirty] && JSON.stringify(next) !== JSON.stringify(cloud);
+  }
+  st[p.at] = m[p.at];
+}
+
 function CloudSync() {
   const { isAuthenticated } = useConvexAuth();
+  const { isWebSocketConnected: connected } = useConvexConnectionState();
   const me = useQuery(api.profile.me, isAuthenticated ? {} : 'skip');
   const saveProgress = useMutation(api.profile.saveProgress);
   const saveWorkouts = useMutation(api.profile.saveWorkouts);
   const setStatus = useCloudStatus((s) => s.set);
   const timer = useRef<number | undefined>(undefined);
-  const meRef = useRef(me);
-  meRef.current = me;
+  const sending = useRef(new Set<string>());
+  const now = useRef({ me, connected });
+  now.current = { me, connected };
 
   // reconcile this device with the account copy; called when either side changes
   const reconcile = useRef(() => {});
+  const later = useRef(() => {
+    window.clearTimeout(timer.current);
+    timer.current = window.setTimeout(() => reconcile.current(), 1200);
+  }).current;
+
+  const push = <T,>(p: Part<T>, st: SyncState, send: (json: string, at: number) => Promise<boolean>) => {
+    const json = JSON.stringify(p.here());
+    const at = Math.max(Date.now(), st[p.at] + 1);
+    sending.current.add(p.copy);
+    setStatus('saving');
+    send(json, at).then(
+      (saved) => {
+        sending.current.delete(p.copy);
+        const s = loadSync();
+        if (s.user !== st.user) return;
+        // not saved: another device was faster, and its copy is merged in on the next round
+        if (saved) {
+          s[p.at] = Math.max(s[p.at], at);
+          if (JSON.stringify(p.here()) === json) s[p.dirty] = false;
+          saveSync(s);
+        }
+        if (!s.dirtyP && !s.dirtyW) setStatus('saved');
+        later();
+      },
+      () => {
+        sending.current.delete(p.copy);
+        setStatus('error');
+      },
+    );
+  };
+
   reconcile.current = () => {
-    const m = meRef.current;
+    const m = now.current.me;
     if (!m) return;
     let st = loadSync();
     // first meeting of this account and this device: merge whatever is here into it
     if (st.user !== m.id) st = { user: m.id, progressAt: 0, workoutsAt: 0, dirtyP: true, dirtyW: true };
 
-    const pushes: Promise<unknown>[] = [];
-
-    if (m.progressAt > st.progressAt) {
-      const cloud = parse<ProgressData>(m.progress, isProgress);
-      if (cloud) {
-        const next = st.dirtyP ? mergeProgress(progressData(), cloud) : cloud;
-        applyProgress(next);
-        st.dirtyP = st.dirtyP && JSON.stringify(next) !== JSON.stringify(cloud);
-      }
-      st.progressAt = m.progressAt;
-    }
-    if (st.dirtyP) {
-      const at = Math.max(Date.now(), st.progressAt + 1);
-      st.progressAt = at;
-      st.dirtyP = false;
-      pushes.push(
-        saveProgress({ progress: JSON.stringify(progressData()), at }).catch((e) => {
-          saveSync({ ...loadSync(), dirtyP: true });
-          throw e;
-        }),
-      );
-    }
-
-    if (m.workoutsAt > st.workoutsAt) {
-      const cloud = parse<WorkoutsData>(m.workouts, isWorkouts);
-      if (cloud) {
-        const next = st.dirtyW ? mergeWorkouts(workoutsData(), cloud) : cloud;
-        applyWorkouts(next);
-        st.dirtyW = st.dirtyW && JSON.stringify(next) !== JSON.stringify({ saved: cloud.saved, log: cloud.log });
-      }
-      st.workoutsAt = m.workoutsAt;
-    }
-    if (st.dirtyW) {
-      const at = Math.max(Date.now(), st.workoutsAt + 1);
-      st.workoutsAt = at;
-      st.dirtyW = false;
-      pushes.push(
-        saveWorkouts({ workouts: JSON.stringify(workoutsData()), at }).catch((e) => {
-          saveSync({ ...loadSync(), dirtyW: true });
-          throw e;
-        }),
-      );
-    }
-
+    // a copy on its way to the server is settled first
+    const free = (p: { copy: string }) => !sending.current.has(p.copy);
+    if (free(PROGRESS)) pull(PROGRESS, m, st);
+    if (free(WORKOUTS)) pull(WORKOUTS, m, st);
     saveSync(st);
-    if (pushes.length) {
-      setStatus('saving');
-      Promise.all(pushes).then(
-        () => setStatus('saved'),
-        () => setStatus('error'),
-      );
-    }
+
+    // offline, changes wait: sent blindly later, they could replace what another device saved meanwhile
+    if (!now.current.connected) return;
+    if (st.dirtyP && free(PROGRESS)) push(PROGRESS, st, (progress, at) => saveProgress({ progress, at }));
+    if (st.dirtyW && free(WORKOUTS)) push(WORKOUTS, st, (workouts, at) => saveWorkouts({ workouts, at }));
   };
 
   // local changes: mark dirty, push shortly after the last one
   useEffect(() => {
-    const later = () => {
-      window.clearTimeout(timer.current);
-      timer.current = window.setTimeout(() => reconcile.current(), 1200);
-    };
     const unP = useProgress.subscribe((s, p) => {
       if (applying) return;
       if (s.attempts === p.attempts && s.passed === p.passed && s.credited === p.credited && s.test === p.test && s.warmups === p.warmups && s.stretches === p.stretches) return;
@@ -258,7 +285,12 @@ function CloudSync() {
       unW();
       window.clearTimeout(timer.current);
     };
-  }, []);
+  }, [later]);
+
+  // back online: the account copy arrives first, then the changes that waited here are sent
+  useEffect(() => {
+    if (connected) later();
+  }, [connected, later]);
 
   // the account copy changed (sign-in, or another device saved)
   useEffect(() => {

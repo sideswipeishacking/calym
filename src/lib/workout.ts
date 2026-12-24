@@ -1,12 +1,14 @@
-import type { RoutineItem } from '../components/RoutinePlayer';
+import { ALTERNATING, DRILL_NEEDS } from '../data/exercises';
 import { SKILLS, skillById } from '../data/skills';
 import type { Drill, MuscleId, PathId, Skill, Step } from '../data/types';
+import { planSecs, SWITCH_SECS, type RoutineItem, type Turn } from './beats';
 import { currentStep, isMastered, skillState, type ProgressView } from './progression';
 import { stretchItems, warmupItems } from './routines';
 
 /**
  * The workout builder: a warm-up, a skill block (the steps you are working on), a strength
- * block (conditioning drills for the same muscles) and a cool-down, sized to the time you have.
+ * block (drills and steps you have for the same muscles) and a cool-down, sized to the time you have.
+ * It only uses exercises you have learned: steps you passed, the step you are on, and drills of open skills.
  */
 
 export type GroupId = 'chest' | 'back' | 'shoulders' | 'arms' | 'core' | 'legs' | 'mobility';
@@ -43,6 +45,8 @@ export interface WorkoutExercise {
   how?: string;
   /** the dose as the course writes it */
   dose?: string;
+  /** a step you have already passed, used as strength work */
+  known?: boolean;
 }
 
 export interface Workout {
@@ -53,7 +57,6 @@ export interface Workout {
   goal: Goal;
   /** tier 0–6 */
   level: number;
-  warmup: 'full' | 'short';
   /** number of after-training stretches */
   cooldown: number;
   blocks: { title: 'Skill' | 'Strength'; exercises: WorkoutExercise[] }[];
@@ -77,7 +80,7 @@ const pickRange = (lo: number, hi: number | undefined, high: boolean) => (hi ===
 /** read "3 x 20-30 s", "3x12 per side", "1-2 min before…", "30 taps", "3 max hangs" into sets and amounts */
 export function parseDose(dose: string, high = false, name = ''): Dose {
   const d = dose.toLowerCase();
-  const perSide = /\b(per|each) (side|leg|arm|way|direction)\b|\beach\b(?! session)/.test(d);
+  const perSide = /\b(per|each) (side|leg|arm|way|direction)\b/.test(d);
   const sxa = d.match(/(\d+)(?:\s*-\s*(\d+))?\s*[x×]\s*(\d+)(?:\s*-\s*(\d+))?\s*(s|sec|secs|seconds|min|minutes?)?\b/);
   if (sxa) {
     const sets = Math.min(5, pickRange(+sxa[1], sxa[2] ? +sxa[2] : undefined, high));
@@ -103,12 +106,75 @@ export function parseDose(dose: string, high = false, name = ''): Dose {
   return { sets: 3, amount: 8, unit: 'reps', perSide };
 }
 
-/** seconds one exercise takes: work, rests between sets, and the change to the next exercise */
-export function exerciseSecs(e: Pick<WorkoutExercise, 'sets' | 'amount' | 'unit' | 'perSide' | 'restSecs'> & { tempo?: number }): number {
+/** the set stops in the middle to change sides (in alternating exercises every rep changes them) */
+const splits = (e: Pick<WorkoutExercise, 'perSide' | 'pose'>) => e.perSide && !ALTERNATING.has(e.pose);
+
+/** seconds of one set, both sides and the switch included */
+function setSecs(e: WorkoutExercise): number {
   const n = e.amount === 'max' ? (e.unit === 's' ? 30 : 10) : e.amount;
-  const work = (e.unit === 's' ? n : n * (e.tempo ?? 3) + 5) * (e.perSide ? 2 : 1);
-  // the rest after the last set doubles as the change to the next exercise, at most a minute
-  return e.sets * work + (e.sets - 1) * e.restSecs + Math.min(60, e.restSecs);
+  // technique reps are slower: walk back, reset
+  const tempo = e.unit === 'reps' && e.restSecs === 60 ? 10 : 3;
+  return (e.unit === 's' ? n : n * tempo + 5) * (e.perSide ? 2 : 1);
+}
+
+/** the rest after the last set doubles as the change to the next exercise, at most a minute */
+const changeSecs = (e: WorkoutExercise) => Math.min(60, e.restSecs);
+
+/** seconds an exercise takes in the workout: work, switches, rests between sets and the change to the next one */
+export const exerciseTime = (e: WorkoutExercise) =>
+  e.sets * (setSecs(e) + (splits(e) ? SWITCH_SECS : 0)) + (e.sets - 1) * e.restSecs + changeSecs(e);
+
+// ------------------------------------------------------------------ what you have learned
+
+/** this step is yours, or the one you are learning right now */
+function hasStep(s: Skill, index: number, p: ProgressView): boolean {
+  const st = s.steps[index];
+  if (!st) return false;
+  if (isMastered(s, p) || p.passed[st.id]) return true;
+  return skillState(s, p) !== 'locked' && currentStep(s, p) === st;
+}
+
+/** motion id → the steps of the tree that use it */
+const STEPS_OF_CLIP = new Map<string, { skill: Skill; index: number }[]>();
+for (const skill of SKILLS)
+  skill.steps.forEach((st, index) => {
+    if (st.pose) STEPS_OF_CLIP.set(st.pose, [...(STEPS_OF_CLIP.get(st.pose) ?? []), { skill, index }]);
+  });
+
+/** a drill is open when its skill is, and when it does not ask for another skill you do not have yet */
+function hasDrill(s: Skill, d: Drill, p: ProgressView): boolean {
+  if (skillState(s, p) === 'locked') return false;
+  if (!d.pose) return true;
+  const [id, step] = (DRILL_NEEDS[d.pose] ?? '').split('#');
+  const need = skillById(id);
+  if (!need) {
+    const steps = STEPS_OF_CLIP.get(d.pose);
+    return !steps || steps.some((x) => hasStep(x.skill, x.index, p));
+  }
+  return step ? hasStep(need, Number(step) - 1, p) : isMastered(need, p);
+}
+
+/** the hardest level with open skills; higher ones open as you go */
+export const openLevel = (path: PathId, p: ProgressView) =>
+  SKILLS.reduce((t, s) => (s.path === path && skillState(s, p) !== 'locked' ? Math.max(t, s.tier) : t), 0);
+
+/** what to train for a locked skill: the open skills that lead to it, the closest first */
+function wayTo(s: Skill, p: ProgressView): Skill[] {
+  const found: Skill[] = [];
+  let row = [s];
+  const seen = new Set([s.id]);
+  while (row.length) {
+    const next: Skill[] = [];
+    for (const id of row.flatMap((x) => x.prereqs)) {
+      const pre = skillById(id);
+      if (!pre || seen.has(id) || isMastered(pre, p)) continue;
+      seen.add(id);
+      if (skillState(pre, p) === 'locked') next.push(pre);
+      else found.push(pre);
+    }
+    row = next;
+  }
+  return found;
 }
 
 // ------------------------------------------------------------------ building
@@ -125,7 +191,7 @@ const norm = (s: string) => s.toLowerCase().replace(/[^a-z]+/g, ' ').trim();
 // motion ids are checked by research/tools/validate.ts; the player falls back to a standing figure
 const fallbackPose = (s: Skill) => s.pose ?? 'stand';
 
-function stepExercise(s: Skill, st: Step): WorkoutExercise {
+function stepExercise(s: Skill, st: Step, known = false): WorkoutExercise {
   const b = st.benchmark;
   const unit = b.kind === 'hold' ? 's' : 'reps';
   return {
@@ -144,6 +210,7 @@ function stepExercise(s: Skill, st: Step): WorkoutExercise {
     pose: st.pose ?? fallbackPose(s),
     muscles: s.muscles.primary,
     how: st.how,
+    known,
   };
 }
 
@@ -167,10 +234,6 @@ function drillExercise(s: Skill, d: Drill, i: number, high: boolean): WorkoutExe
   };
 }
 
-/** seconds an exercise takes in the workout (technique reps are slower: walk back, reset) */
-export const exerciseTime = (e: WorkoutExercise) => exerciseSecs({ ...e, tempo: e.unit === 'reps' && e.restSecs === 60 ? 10 : 3 });
-const secsOf = exerciseTime;
-
 export interface BuildInput {
   minutes: number;
   goal: Goal;
@@ -178,25 +241,28 @@ export interface BuildInput {
   progress: ProgressView;
   /** change it to get a different mix of exercises */
   seed?: number;
+  /** the break before each new move, as set in the player */
+  breakSecs?: number;
 }
 
-export function buildWorkout({ minutes, goal, level, progress, seed = 1 }: BuildInput): Workout {
+const cooldownFor = (minutes: number) => (minutes >= 45 ? 5 : minutes >= 30 ? 4 : minutes >= 20 ? 3 : 2);
+const listNames = (skills: Skill[]) => skills.map((s) => s.name).join(', ');
+
+export function buildWorkout({ minutes, goal, level, progress, seed = 1, breakSecs = 15 }: BuildInput): Workout {
   const notes: string[] = [];
-  const warm = minutes >= 20 ? 'full' : 'short';
-  const warmSecs = warm === 'full' ? 300 : 150;
-  const cooldown = minutes >= 30 ? 5 : minutes >= 20 ? 3 : 2;
-  const coolSecs = stretchItems('after', undefined, cooldown).reduce((t, i) => t + (i.secs ?? 0), 0) || cooldown * 45;
-  let budget = minutes * 60 - warmSecs - coolSecs;
+  const cooldown = cooldownFor(minutes);
+  // the first exercise needs its own break; the later ones are counted with the exercise before
+  let budget = minutes * 60 - planSecs(warmupItems(undefined, minutes), breakSecs) - planSecs(stretchItems('after', undefined, cooldown), breakSecs);
 
   const used = new Set<string>();
+  const seen = (e: WorkoutExercise) => used.has(norm(e.name)) || used.has(e.pose);
   const skillBlock: WorkoutExercise[] = [];
   const strength: WorkoutExercise[] = [];
   const take = (e: WorkoutExercise, into: WorkoutExercise[], force = false) => {
-    const id = norm(e.name);
-    if (used.has(id)) return false;
-    const t = secsOf(e);
+    if (seen(e)) return false;
+    const t = exerciseTime(e);
     if (!force && t > budget + 45) return false;
-    used.add(id);
+    used.add(norm(e.name)).add(e.pose);
     into.push(e);
     budget -= t;
     return true;
@@ -213,9 +279,9 @@ export function buildWorkout({ minutes, goal, level, progress, seed = 1 }: Build
     const state = skillState(focus, progress);
     const order: Skill[] = [];
     if (state === 'locked') {
-      const missing = focus.prereqs.map((id) => skillById(id)).filter((s): s is Skill => !!s && !isMastered(s, progress));
-      notes.push(`${focus.name} is still locked. This workout trains what unlocks it: ${missing.map((s) => s.name).join(', ')}.`);
-      order.push(...missing);
+      const way = wayTo(focus, progress);
+      notes.push(`${focus.name} is still locked, so this workout trains what leads to it: ${listNames(way.slice(0, 3))}.`);
+      order.push(...way);
     } else order.push(focus);
     if (state === 'mastered') notes.push(`You have ${focus.name} already. This workout keeps it sharp with its last step.`);
     for (const s of order.slice(0, 2)) {
@@ -223,7 +289,10 @@ export function buildWorkout({ minutes, goal, level, progress, seed = 1 }: Build
       if (st) take(stepExercise(s, st), skillBlock, skillBlock.length === 0);
     }
     // the focus skill's own drills first, in the order the course lists them
-    for (const s of order) s.conditioning.forEach((d, i) => take(drillExercise(s, d, i, level >= s.tier), strength));
+    for (const s of order.slice(0, 3))
+      s.conditioning.forEach((d, i) => {
+        if (hasDrill(s, d, progress)) take(drillExercise(s, d, i, level >= s.tier), strength);
+      });
   } else {
     const groups = goal.groups.length ? goal.groups : (['chest', 'back', 'core', 'legs'] as GroupId[]);
     mobility = groups.includes('mobility');
@@ -247,20 +316,24 @@ export function buildWorkout({ minutes, goal, level, progress, seed = 1 }: Build
     if (goal.kind === 'muscles' && mobBranch && !mobility) continue;
     if (path && s.path !== path && !MOBILITY_BRANCHES.includes(s.branch)) continue;
     const state = skillState(s, progress);
-    if (s.tier > level + 1) continue;
+    if (state === 'locked' || s.tier > level + 1) continue;
     const mob = mobility && MOBILITY_BRANCHES.includes(s.branch);
     const prim = s.muscles.primary.filter((m) => targets.has(m)).length;
     const sec = s.muscles.secondary.filter((m) => targets.has(m)).length;
     const fit = prim * 2 + sec + (mob ? 4 : 0);
     if (fit === 0) continue;
     const near = -Math.abs(s.tier - level) * 1.5;
-    if (state !== 'locked' && state !== 'mastered' && goal.kind === 'muscles') {
+    if ((s.risk ?? 'low') !== 'high') {
       const st = currentStep(s, progress);
-      if (st && (s.risk ?? 'low') !== 'high') {
+      if (st && goal.kind === 'muscles') {
         cands.push({ e: stepExercise(s, st), score: fit * 1.5 + near + (state === 'active' ? 3 : 1) + jitter(seed, st.id) * 3, groups: groupsOf(s.muscles.primary, s) });
       }
+      // the last step you passed is good strength work
+      const known = s.steps.filter((x) => progress.passed[x.id] || state === 'mastered').at(-1);
+      if (known) cands.push({ e: stepExercise(s, known, true), score: fit * 1.2 + near + 1 + jitter(seed, `known:${known.id}`) * 3, groups: groupsOf(s.muscles.primary, s) });
     }
     s.conditioning.forEach((d, i) => {
+      if (!hasDrill(s, d, progress)) return;
       const hit = d.muscles.filter((m) => targets.has(m)).length + (mob ? 2 : 0);
       if (hit === 0) return;
       // added load is for people past the basics
@@ -275,25 +348,34 @@ export function buildWorkout({ minutes, goal, level, progress, seed = 1 }: Build
     const branches = new Set<string>();
     for (const c of cands) {
       if (skillBlock.length >= (minutes >= 30 ? 2 : 1)) break;
-      if (c.e.kind !== 'step') continue;
+      if (c.e.kind !== 'step' || c.e.known) continue;
       const br = skillById(c.e.skillId)?.branch ?? '';
       if (branches.has(br)) continue;
       if (take(c.e, skillBlock)) branches.add(br);
     }
   }
 
-  // then drills, taking turns between the target groups so every group gets work
+  // then drills and steps you have, taking turns between the target groups so every group gets work
   const wanted: GroupId[] = goal.kind === 'muscles' ? (goal.groups.length ? goal.groups : ['chest', 'back', 'core', 'legs']) : [];
   let turn = 0;
   for (let guard = 0; budget > 60 && guard < 400; guard++) {
     const g = wanted.length ? wanted[turn++ % wanted.length] : null;
-    const pick = cands.find((c) => c.e.kind === 'drill' && !used.has(norm(c.e.name)) && (!g || c.groups.includes(g)) && secsOf(c.e) <= budget + 45);
-    const any = pick ?? cands.find((c) => c.e.kind === 'drill' && !used.has(norm(c.e.name)) && secsOf(c.e) <= budget + 45);
-    if (!any) break;
-    take(any.e, strength);
+    const fits = (c: Cand) => (c.e.kind === 'drill' || c.e.known) && !seen(c.e) && exerciseTime(c.e) <= budget + 45;
+    const pick = cands.find((c) => fits(c) && (!g || c.groups.includes(g))) ?? cands.find(fits);
+    if (!pick) break;
+    take(pick.e, strength);
+  }
+  // early on there are few exercises to choose from: more sets of the same ones fill the time
+  const all = [...skillBlock, ...strength];
+  for (let guard = 0; budget > 60 && guard < 40; guard++) {
+    const e = all.filter((x) => x.sets < 5 && setSecs(x) + x.restSecs <= budget + 30).sort((a, b) => a.sets - b.sets)[0];
+    if (!e) break;
+    e.sets += 1;
+    budget -= setSecs(e) + e.restSecs;
   }
 
-  if (skillBlock.length + strength.length === 0) notes.push('Nothing at this level matches. Try a higher level or other muscle groups.');
+  if (all.length === 0) notes.push('You have not unlocked an exercise for this yet. Pick other muscle groups or a skill.');
+  else if (budget > 300) notes.push('This is everything you have unlocked for this goal, so it is shorter than you asked for. Passing steps adds more exercises.');
 
   const goalName =
     goal.kind === 'skill'
@@ -308,7 +390,6 @@ export function buildWorkout({ minutes, goal, level, progress, seed = 1 }: Build
     minutes,
     goal,
     level,
-    warmup: warm,
     cooldown,
     blocks: [
       ...(skillBlock.length ? [{ title: 'Skill' as const, exercises: skillBlock }] : []),
@@ -319,32 +400,80 @@ export function buildWorkout({ minutes, goal, level, progress, seed = 1 }: Build
 }
 
 function emptyWorkout(minutes: number, goal: Goal, level: number): Workout {
-  return { id: 'empty', createdAt: new Date().toISOString(), name: 'Workout', minutes, goal, level, warmup: 'full', cooldown: 3, blocks: [], notes: [] };
+  return { id: 'empty', createdAt: new Date().toISOString(), name: 'Workout', minutes, goal, level, cooldown: 3, blocks: [], notes: [] };
 }
 
-/** the workout as one list for the routine player: warm-up, every set and rest, cool-down */
+const DIRECTION = /\b(direction|way)\b/;
+function turnOf(e: WorkoutExercise): Turn | undefined {
+  if (!splits(e)) return undefined;
+  const way = DIRECTION.test(e.dose?.toLowerCase() ?? '');
+  return { say: way ? 'Other direction' : 'Switch sides', names: way ? ['One way', 'The other way'] : ['First side', 'Other side'], play: 'mirror' };
+}
+
+/** the workout as one list for the player: warm-up, every set with its rest, cool-down */
 export function workoutItems(w: Workout): RoutineItem[] {
-  const items: RoutineItem[] = [...warmupItems('Warm-up', w.warmup === 'full' ? 1 : 0.5)];
-  const all = w.blocks.flatMap((b) => b.exercises.map((e) => ({ e, block: b.title })));
-  all.forEach(({ e, block }, ei) => {
-    for (let s = 1; s <= e.sets; s++) {
-      const side = e.perSide ? ' each side' : '';
-      const amount = e.amount === 'max' ? (e.unit === 's' ? 'max hold' : 'max reps') : e.unit === 's' ? `${e.amount} s` : `${e.amount} reps`;
-      const target = `Set ${s} of ${e.sets} · ${amount}${side}`;
-      const base = { name: e.name, target, how: e.how, why: e.kind === 'step' ? `Step of ${e.skillName}` : `Drill for ${e.skillName}`, pose: e.pose, muscles: e.muscles, block };
-      if (e.unit === 's' && e.amount !== 'max') {
-        const secs = e.amount * (e.perSide ? 2 : 1);
-        items.push({ ...base, key: `${e.key}#${s}`, secs, switchAt: e.perSide ? e.amount : undefined });
-      } else {
-        const n = e.amount === 'max' ? 'max' : e.amount;
-        items.push({ ...base, key: `${e.key}#${s}`, count: { n, unit: e.unit === 's' ? 'hold' : e.perSide ? 'each side' : 'reps' }, est: exerciseTime({ ...e, sets: 1, restSecs: 0 }) });
+  const items = warmupItems('Warm-up', w.minutes);
+  // the rest before the next set; the first exercise follows the warm-up after a normal break
+  let rest: number | undefined;
+  for (const b of w.blocks)
+    for (const e of b.exercises) {
+      const turn = turnOf(e);
+      for (let s = 1; s <= e.sets; s++) {
+        const from = e.kind === 'drill' ? `Drill for ${e.skillName}` : e.known ? `You have this step of ${e.skillName}` : `The step you are on in ${e.skillName}`;
+        const base = { key: `${e.key}#${s}`, move: e.key, name: e.name, how: e.how, why: `${from}.`, pose: e.pose, muscles: e.muscles, block: b.title, turn, rest };
+        const alternate = e.perSide && !turn;
+        const secs = e.unit === 's' && e.amount !== 'max' ? e.amount * (e.perSide ? 2 : 1) : undefined;
+        const each = turn ? ' each side' : '';
+        const amount =
+          e.amount === 'max' ? (e.unit === 's' ? 'as long as your form holds' : 'as many good reps as you can') : `${e.amount} ${e.unit === 's' ? 's' : e.amount === 1 ? 'rep' : 'reps'}${each}`;
+        const target = `Set ${s} of ${e.sets}, ${alternate && e.unit === 'reps' ? `${e.amount === 'max' ? 'max' : e.amount} each side, alternating` : amount}`;
+        items.push(
+          secs !== undefined
+            ? { ...base, target, secs }
+            : {
+                ...base,
+                target,
+                est: setSecs(e),
+                count:
+                  e.amount === 'max'
+                    ? { n: 'Max', unit: e.unit === 's' ? 'hold' : 'reps' }
+                    : { n: alternate ? e.amount * 2 : e.amount, unit: alternate ? 'in turn' : e.amount === 1 ? 'rep' : 'reps' },
+              },
+        );
+        rest = s === e.sets ? changeSecs(e) : e.restSecs;
       }
-      const lastOfAll = ei === all.length - 1 && s === e.sets;
-      if (!lastOfAll) items.push({ key: `${e.key}#${s}-rest`, name: 'Rest', secs: s === e.sets ? Math.min(60, e.restSecs) : e.restSecs, rest: true, pose: 'stand', muscles: [], block });
     }
-  });
-  items.push(...stretchItems('after', 'Cool-down', w.cooldown));
-  return items;
+  const cool = stretchItems('after', 'Cool-down', w.cooldown);
+  return [...items, ...cool.map((c, i) => (i === 0 ? { ...c, rest } : c))];
+}
+
+/**
+ * A saved workout brought up to date: exercises you have not learned (or that left the course) are taken out,
+ * and clips and instructions are the current ones.
+ */
+export function refreshWorkout(w: Workout, progress: ProgressView): { workout: Workout; removed: string[] } {
+  const removed: string[] = [];
+  const blocks = w.blocks
+    .map((b) => ({
+      ...b,
+      exercises: b.exercises.flatMap((e): WorkoutExercise[] => {
+        const s = skillById(e.skillId);
+        if (e.kind === 'step') {
+          const index = s?.steps.findIndex((x) => x.id === e.stepId) ?? -1;
+          if (s && index >= 0 && hasStep(s, index, progress)) {
+            const st = s.steps[index];
+            return [{ ...e, name: st.name, how: st.how, pose: st.pose ?? e.pose, muscles: s.muscles.primary }];
+          }
+        } else {
+          const d = s?.conditioning.find((x) => x.name === e.name);
+          if (s && d && hasDrill(s, d, progress)) return [{ ...e, how: d.why, pose: d.pose ?? e.pose, muscles: d.muscles }];
+        }
+        removed.push(e.name);
+        return [];
+      }),
+    }))
+    .filter((b) => b.exercises.length > 0);
+  return { workout: { ...w, blocks }, removed };
 }
 
 export const workoutExercises = (w: Workout) => w.blocks.flatMap((b) => b.exercises);

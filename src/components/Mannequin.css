@@ -96,10 +96,12 @@
   padding: 0 var(--s-2);
   font: 500 var(--t-xs) / 1 var(--font-mono);
 }
-.clip__btn:not(:disabled):hover,
-.clip__speed:hover {
-  color: var(--path);
-  border-color: color-mix(in srgb, var(--path) 50%, transparent);
+@media (hover: hover) and (pointer: fine) {
+  .clip__btn:not(:disabled):hover,
+  .clip__speed:hover {
+    color: var(--path);
+    border-color: color-mix(in srgb, var(--path) 50%, transparent);
+  }
 }
 
 .clip__track {

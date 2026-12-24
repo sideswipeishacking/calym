@@ -56,9 +56,11 @@
   color: var(--ink);
   min-height: 32px;
 }
-.chip--link:hover {
-  border-color: var(--path);
-  color: var(--path);
+@media (hover: hover) and (pointer: fine) {
+  .chip--link:hover {
+    border-color: var(--path);
+    color: var(--path);
+  }
 }
 .chip--link.is-done {
   border-color: color-mix(in srgb, var(--path) 50%, transparent);
@@ -90,9 +92,11 @@
   background: var(--space-1);
   color: var(--ink-2);
 }
-.panel__close:hover {
-  color: var(--ink);
-  border-color: var(--ink-3);
+@media (hover: hover) and (pointer: fine) {
+  .panel__close:hover {
+    color: var(--ink);
+    border-color: var(--ink-3);
+  }
 }
 .panel__close svg {
   width: 14px;
@@ -108,54 +112,9 @@
   gap: var(--s-3);
   align-items: stretch;
 }
-/* a clip chosen further down keeps the figure in view… */
-.panel__viz.is-held {
-  position: sticky;
-  top: 0;
-  z-index: 3;
-  background: rgb(8 13 28);
-  /* text sliding underneath fades out instead of being cut off */
-  box-shadow: 0 8px 10px rgb(8 13 28);
-}
-/* …and once the full-size box has scrolled past, in a smaller, full-width dock */
-.panel__viz.is-docked {
-  grid-template-columns: minmax(0, 1fr);
-  grid-template-rows: 44px minmax(0, 1fr);
-  gap: var(--s-1);
-  margin-inline: calc(-1 * var(--pad));
-  padding: var(--s-2) var(--pad);
-  border-bottom: 1px solid var(--line-2);
-  box-shadow: 0 18px 30px -18px rgb(0 0 0 / 0.9);
-}
-.panel__viz.is-docked .panel__body,
-.panel__viz.is-docked .panel__pick {
-  display: none;
-}
-.panel__viz.is-docked .panel__figure {
-  padding: 0;
-  border: 0;
-  background: none;
-}
-.panel__viz.is-docked .clip {
-  min-height: 0;
-}
-
-/* tabbing or scrolling to something further down stops below the dock, not under it */
-.panel__viz ~ * :is(button, a, input, summary) {
-  scroll-margin-top: var(--dock, 0px);
-}
-
 /* what the figure is showing */
 .panel__now {
   grid-column: 1 / -1;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--s-3);
-  min-width: 0;
-  min-height: 44px;
-}
-.panel__now p {
   display: grid;
   min-width: 0;
 }
@@ -173,25 +132,16 @@
   font-size: var(--t-xs);
   color: var(--ink-3);
 }
-.panel__stop {
-  flex: none;
-  display: grid;
-  place-items: center;
-  width: 44px;
-  height: 44px;
-  margin-right: -10px;
+/* the picture itself opens the full-screen view */
+.panel__tap {
+  position: absolute;
+  inset: 0;
   border: 0;
   background: none;
-  color: var(--ink-2);
 }
-.panel__stop:hover {
-  color: var(--ink);
-}
-.panel__stop svg {
-  width: 14px;
-  height: 14px;
-  stroke: currentColor;
-  stroke-width: 1.6;
+.panel__watch {
+  grid-column: 1 / -1;
+  justify-content: center;
 }
 
 /* one segment per step, and the finished skill */
@@ -226,9 +176,11 @@
   flex: 0 0 auto;
   padding: 0 14px;
 }
-.panel__pick button:hover {
-  color: var(--ink);
-  background: color-mix(in srgb, var(--path) 8%, transparent);
+@media (hover: hover) and (pointer: fine) {
+  .panel__pick button:hover {
+    color: var(--ink);
+    background: color-mix(in srgb, var(--path) 8%, transparent);
+  }
 }
 .panel__pick button[aria-pressed='true'] {
   background: color-mix(in srgb, var(--path) 20%, transparent);
@@ -356,18 +308,14 @@
   inset: -5px;
 }
 .playclip svg {
-  width: 13px;
-  height: 13px;
-  fill: currentColor;
+  width: 16px;
+  height: 16px;
 }
-.playclip:hover {
-  border-color: var(--path);
-  color: var(--path);
-}
-.playclip[aria-pressed='true'] {
-  border-color: var(--path);
-  background: var(--path);
-  color: var(--space-0);
+@media (hover: hover) and (pointer: fine) {
+  .playclip:hover {
+    border-color: var(--path);
+    color: var(--path);
+  }
 }
 
 /* ladder */
@@ -587,9 +535,10 @@
   border-radius: var(--r-panel);
   transition: border-color var(--dur-fast);
 }
-.drill:hover,
-.drill.is-playing {
-  border-color: var(--path);
+@media (hover: hover) and (pointer: fine) {
+  .drill:hover {
+    border-color: var(--path);
+  }
 }
 .drill__row {
   display: grid;
@@ -674,8 +623,10 @@
   border-radius: var(--r-panel);
   text-decoration: none;
 }
-.sources a:hover {
-  border-color: var(--path);
+@media (hover: hover) and (pointer: fine) {
+  .sources a:hover {
+    border-color: var(--path);
+  }
 }
 .sources__who {
   font-size: var(--t-xs);

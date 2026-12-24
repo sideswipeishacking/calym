@@ -1,10 +1,14 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { RoutinePlayer } from '../components/RoutinePlayer';
+import { Player } from '../components/Player';
+import { RoutineIntro } from '../components/RoutineIntro';
 import { TrainTabs } from '../components/TrainTabs';
 import { STRETCH_ROUTINES, STRETCH_SOURCES, type StretchRoutine } from '../data/stretches';
 import { CREATORS, sourceUrl } from '../data/creators';
-import { routineMinutes, stretchItems } from '../lib/routines';
+import { planSecs } from '../lib/beats';
+import { useFullView } from '../lib/full';
+import { stretchItems } from '../lib/routines';
+import { usePlayer } from '../store/player';
 import { useProgress } from '../store/progress';
 import './Train.css';
 import './Stretch.css';
@@ -22,6 +26,9 @@ export function Stretch() {
   const stretches = useProgress((s) => s.stretches);
   const items = useMemo(() => stretchItems(id), [id]);
   const routine = STRETCH_ROUTINES.find((r) => r.id === id);
+  const breakSecs = usePlayer((s) => s.breakSecs);
+  const view = useFullView('go');
+  const [from, setFrom] = useState(0);
 
   useEffect(() => {
     document.title = 'Stretching · Calym';
@@ -42,18 +49,31 @@ export function Stretch() {
         {STRETCH_ROUTINES.map((r) => (
           <button key={r.id} type="button" className={`stretch__opt${r.id === id ? ' is-on' : ''}`} aria-pressed={r.id === id} onClick={() => setId(r.id)}>
             <span className="stretch__name">{r.name}</span>
-            <span className="stretch__mins mono">{routineMinutes(r.id)} min</span>
+            <span className="stretch__mins mono">{Math.round(planSecs(stretchItems(r.id), breakSecs) / 60)} min</span>
             <span className="stretch__sum">{r.summary}</span>
           </button>
         ))}
       </div>
 
-      {items.length > 0 ? (
-        <RoutinePlayer
-          key={id}
+      <RoutineIntro
+        key={id}
+        items={items}
+        accent="var(--pass)"
+        start="Start stretching"
+        listTitle={routine ? `${routine.name}: the stretches` : 'The stretches'}
+        onStart={(at = 0) => {
+          setFrom(at);
+          view.open();
+        }}
+      />
+      {view.isOpen && (
+        <Player
+          title="Stretching"
           items={items}
+          startAt={from}
+          autoStart={view.pressed}
           accent="var(--pass)"
-          listTitle={routine ? `${routine.name}: the stretches` : 'The stretches'}
+          onClose={view.close}
           onFinish={logStretch}
           finished={
             <>
@@ -62,18 +82,16 @@ export function Stretch() {
                 {stretches.length} stretching session{stretches.length === 1 ? '' : 's'} logged on this device.
               </p>
               <div className="train__go">
-                <Link to="/train" className="btn btn--solid">
+                <Link to="/train" replace className="btn btn--solid">
                   Build a workout
                 </Link>
-                <Link to="/warmup" className="btn btn--ghost">
-                  Warm-up
-                </Link>
+                <button type="button" className="btn btn--ghost" onClick={view.close}>
+                  Back to stretching
+                </button>
               </div>
             </>
           }
         />
-      ) : (
-        <p className="stretch__empty">This routine has no stretches yet.</p>
       )}
 
       <section className="stretch__rules" aria-labelledby="sr-title">

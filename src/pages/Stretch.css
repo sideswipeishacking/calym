@@ -18,9 +18,11 @@
     border-color var(--dur-fast) var(--ease-out),
     background var(--dur-fast) var(--ease-out);
 }
-.stretch__opt:hover {
-  border-color: var(--ink-3);
-  color: var(--ink);
+@media (hover: hover) and (pointer: fine) {
+  .stretch__opt:hover {
+    border-color: var(--ink-3);
+    color: var(--ink);
+  }
 }
 .stretch__opt.is-on {
   border-color: var(--pass);

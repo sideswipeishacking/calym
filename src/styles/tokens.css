@@ -73,8 +73,18 @@
   --dur: 260ms;
   --dur-slow: 620ms;
 
-  --nav-h: 60px;
+  /* room kept clear of the notch and the home bar; the app sets these itself */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --nav-h: calc(60px + var(--safe-top));
+  /* height of the bottom tab bar, where there is one */
+  --tab-h: 0px;
   color-scheme: dark;
+}
+@media (max-width: 760px) {
+  :root {
+    --tab-h: calc(64px + var(--safe-bottom));
+  }
 }
 
 [data-path='gym'] {

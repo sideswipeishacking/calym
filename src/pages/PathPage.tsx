@@ -1,14 +1,18 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
-import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
+import { AnimatePresence, motion, useDragControls, useReducedMotion } from 'motion/react';
 import { SkillMap } from '../components/SkillMap';
 import { SkillPanel } from '../components/SkillPanel';
 import { branchesOf, PATHS, TIERS } from '../data/paths';
 import { skillById, skillsOf } from '../data/skills';
 import type { PathId } from '../data/types';
+import { fullOpen } from '../lib/full';
 import { levelFromXp, pathXp, rankFor, skillState, stepsDone } from '../lib/progression';
 import { useProgress } from '../store/progress';
 import './PathPage.css';
+
+/** map or list: kept while you look at other pages */
+let lastView: 'map' | 'list' = 'map';
 
 export function PathPage({ path }: { path: PathId }) {
   const { skillId } = useParams();
@@ -17,9 +21,11 @@ export function PathPage({ path }: { path: PathId }) {
   const passed = useProgress((s) => s.passed);
   const credited = useProgress((s) => s.credited);
   const progress = useMemo(() => ({ passed, credited }), [passed, credited]);
-  const [view, setView] = useState<'map' | 'list'>('map');
+  const [view, setView] = useState(lastView);
   // switching views starts at the top instead of wherever the toggle button ended up
   useEffect(() => {
+    if (view === lastView) return;
+    lastView = view;
     window.scrollTo(0, 0);
   }, [view]);
   const [wide, setWide] = useState(() => window.matchMedia('(min-width: 900px)').matches);
@@ -51,11 +57,27 @@ export function PathPage({ path }: { path: PathId }) {
 
   useEffect(() => {
     if (!open) return;
-    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && close();
+    // the full-screen view handles its own Escape
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && !fullOpen() && close();
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [open]);
+
+  // the sheet follows a drag on its handle and closes when pulled or flicked down
+  const grip = useDragControls();
+  const sheet = wide
+    ? {}
+    : {
+        drag: 'y' as const,
+        dragControls: grip,
+        dragListener: false,
+        dragConstraints: { top: 0, bottom: 0 },
+        dragElastic: { top: 0, bottom: 1 },
+        onDragEnd: (_: unknown, info: { offset: { y: number }; velocity: { y: number } }) => {
+          if (info.offset.y > 140 || info.velocity.y > 500) close();
+        },
+      };
 
   const drawer = wide
     ? { initial: { x: reduce ? 0 : 40, opacity: 0 }, animate: { x: 0, opacity: 1 }, exit: { x: reduce ? 0 : 40, opacity: 0 } }
@@ -157,9 +179,10 @@ export function PathPage({ path }: { path: PathId }) {
               className="drawer"
               aria-label={`${open.name} details`}
               {...drawer}
+              {...sheet}
               transition={{ type: 'spring', stiffness: 320, damping: 34 }}
             >
-              {!wide && <div className="drawer__grip" aria-hidden="true" />}
+              {!wide && <div className="drawer__grip" aria-hidden="true" onPointerDown={(e) => grip.start(e)} />}
               <SkillPanel key={open.id} skill={open} onClose={close} onSelect={select} />
             </motion.aside>
           </>

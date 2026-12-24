@@ -6,6 +6,7 @@ import { SKILLS, skillById } from '../data/skills';
 import { TIERS } from '../data/paths';
 import { skillState } from '../lib/progression';
 import { useProgress } from '../store/progress';
+import { HERE, useAppBack } from '../lib/native';
 import './LevelTest.css';
 
 const levelName = (l: number) => TIERS[levelTier(l)];
@@ -79,6 +80,8 @@ export function LevelTest() {
   const [step, setStep] = useState<number>(test ? 3 : -1); // -1 intro, 0..2 sections, 3 result
   const [chosen, setChosen] = useState<Set<string> | null>(null);
   const [applied, setApplied] = useState(false);
+  // the phone's back button goes back one section, like the Back button on the page
+  useAppBack(step > 0 && step < 3 ? () => setStep(step - 1) : null);
 
   useEffect(() => {
     document.title = 'Level test · Calym';
@@ -132,7 +135,7 @@ export function LevelTest() {
           </ol>
           <p className="ltest__note">
             Do the <Link to="/warmup">5-minute warm-up</Link> before the strength tests. Rest a couple of minutes between
-            max-effort sets. Everything stays in this browser.
+            max-effort sets. Everything stays {HERE}.
           </p>
           <button type="button" className="btn btn--solid" onClick={() => setStep(0)}>
             Start the test

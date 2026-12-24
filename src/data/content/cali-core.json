@@ -1,6 +1,6 @@
 {
   "plank": {
-    "pose": "plank",
+    "pose": "plank-to-side-plank",
     "summary": "A straight-body hold on the forearms, plus its sideways version on one forearm. It teaches you to brace the trunk as one rigid piece, the same tension push-ups, handstands and levers need.",
     "aka": ["Front plank", "Side bridge"],
     "equipment": ["none", "floor-mat"],
@@ -24,7 +24,7 @@
       {
         "id": "plank/3",
         "name": "Hollow plank",
-        "how": "Tuck the tailbone under so the lower back flattens, keep the ribs pulled down and the glutes hard. If a partner lays two fingers on your lower back, they should not sink into a dip.",
+        "how": "Hold the push-up position on straight arms. Tuck the tailbone under so the lower back flattens, keep the ribs pulled down and the glutes hard. If a partner lays two fingers on your lower back, they should not sink into a dip.",
         "benchmark": { "kind": "hold", "target": 30, "sets": 3, "from": "creator" },
         "pose": "hollow-plank"
       },
@@ -151,7 +151,7 @@
   },
 
   "hollow-body": {
-    "pose": "hollow",
+    "pose": "hollow-arch-roll",
     "summary": "On your back with the lower back pressed flat and shoulders and legs lifted (hollow), and the mirror shape face down (arch). Together they build the midline control that handstands, levers, L-sits and flips all rely on.",
     "aka": ["Hollow hold", "Superman hold"],
     "equipment": ["floor-mat"],
@@ -198,7 +198,7 @@
         "name": "Hollow rocks and log rolls",
         "how": "Once a 30 s full hollow is easy, rock forward and back without the shape changing; the whole body is the rocker. Add log rolls: roll from the hollow onto your stomach into the arch, and back again.",
         "benchmark": { "kind": "reps", "target": 20, "sets": 2, "from": "calym", "note": "20 rocks, then 2 log rolls each way" },
-        "pose": "hollow-rocks"
+        "pose": "hollow-rocks-log-roll"
       }
     ],
     "faults": [

@@ -93,7 +93,7 @@
       { "name": "Plank hold", "dose": "3 x 20-30 s", "muscles": ["abs", "deep-core", "glutes"], "why": "Teaches you to hold the straight line you press in.", "pose": "plank" },
       { "name": "Scapula push-up", "dose": "3x12", "muscles": ["serratus", "rhomboids"], "why": "Trains the shoulder blades to move and stay controlled under load.", "pose": "scapula-pushup" },
       { "name": "Shoulder taps", "dose": "3 x 15 taps, on the knees if needed", "muscles": ["abs", "obliques", "deep-core", "front-delts"], "why": "Builds shoulder stability and a trunk that does not twist.", "pose": "plank-shoulder-taps" },
-      { "name": "Wrist circles and palm rocks", "dose": "1-2 min before every session", "muscles": ["wrist-flexors", "forearms"], "why": "Gets the wrists ready for bearing weight.", "pose": "wrist-circles" }
+      { "name": "Wrist circles and palm rocks", "dose": "1-2 min before every session", "muscles": ["wrist-flexors", "forearms"], "why": "Gets the wrists ready for bearing weight.", "pose": "wrist-circles-palm-rocks" }
     ],
     "cues": [
       "Hands under the shoulders, fingers spread.",
@@ -840,7 +840,7 @@
       { "name": "Explosive incline push-up", "dose": "3 x 6", "muscles": ["pecs", "triceps", "front-delts"], "why": "Speed practice with less load.", "pose": "explosive-incline-pushup" },
       { "name": "Strict push-up sets", "dose": "3 x 12", "muscles": ["pecs", "triceps", "front-delts"], "why": "Power is built on a solid strength base.", "pose": "pushup" },
       { "name": "Hollow body hold", "dose": "3 x 20-30 s", "muscles": ["abs", "deep-core"], "why": "Keeps the body rigid in the air and on landing.", "pose": "hollow" },
-      { "name": "Wrist circles and palm rocks", "dose": "1-2 min before each session", "muscles": ["wrist-flexors", "forearms"], "why": "Prepares the wrists for repeated landings.", "pose": "wrist-circles" }
+      { "name": "Wrist circles and palm rocks", "dose": "1-2 min before each session", "muscles": ["wrist-flexors", "forearms"], "why": "Prepares the wrists for repeated landings.", "pose": "wrist-circles-palm-rocks" }
     ],
     "cues": [
       "Brace first, lower smoothly, then push the floor away hard.",
@@ -1116,7 +1116,7 @@
       { "name": "Clap push-up", "dose": "3 x 5", "muscles": ["pecs", "triceps", "front-delts"], "why": "Keeps the basic power pattern sharp.", "pose": "clap-pushup" },
       { "name": "Hollow body hold", "dose": "3 x 30 s", "muscles": ["abs", "deep-core", "hip-flexors"], "why": "A rigid body in the air and on landing.", "pose": "hollow" },
       { "name": "Side plank", "dose": "3 x 30 s per side", "muscles": ["obliques", "deep-core"], "why": "Control for the side-on part of the 360 turn.", "pose": "side-plank" },
-      { "name": "Wrist circles and palm rocks", "dose": "1-2 min before each session", "muscles": ["wrist-flexors", "forearms"], "why": "Prepares the wrists for repeated landings.", "pose": "wrist-circles" }
+      { "name": "Wrist circles and palm rocks", "dose": "1-2 min before each session", "muscles": ["wrist-flexors", "forearms"], "why": "Prepares the wrists for repeated landings.", "pose": "wrist-circles-palm-rocks" }
     ],
     "cues": [
       "Brace hollow before every launch.",

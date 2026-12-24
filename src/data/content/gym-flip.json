@@ -961,7 +961,7 @@
 
   "cheat-gainer": {
     "pose": "cheat-gainer",
-    "summary": "A backward flip taken off one leg from a stepping entry: the free leg kicks up over the opposite shoulder, the body turns over on a slanted axis and you land facing the way you came. It is a core tricking flip and the base for the corkscrew and other gainer-style tricks.",
+    "summary": "A backward flip taken off one leg from a stepping entry: the free leg kicks up over the opposite shoulder, the body turns over on a slanted axis and you land facing the way you started. It is a core tricking flip and the base for the corkscrew and other gainer-style tricks.",
     "equipment": ["floor-mat", "crash-mat", "trampoline"],
     "muscles": { "primary": ["quads", "hip-flexors", "glutes", "obliques"], "secondary": ["calves", "abs", "hamstrings", "adductors"] },
     "risk": "high",

@@ -1,12 +1,14 @@
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
+import { bakedMotions } from './vite.motions.ts'
 
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [react()],
+  plugins: [react(), bakedMotions()],
   build: {
     // the course text (src/data/content) is one large data chunk by design; it is cached separately from the code
-    chunkSizeWarningLimit: 900,
+    // and the finished 3D motions (see vite.motions.ts) are another, loaded only when a figure is on screen
+    chunkSizeWarningLimit: 2000,
     rolldownOptions: {
       output: {
         codeSplitting: {

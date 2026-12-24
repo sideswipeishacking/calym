@@ -1,6 +1,6 @@
 {
   "wall-spin": {
-    "pose": "wall-spin",
+    "pose": "wall-spin-walk-in",
     "summary": "Moving toward a wall, you place both hands on it one above the other and swing your body sideways around them in a full turn, landing on your feet facing the wall. It joins the 360 turn with cartwheel hand placement and is the gentlest of the wall tricks.",
     "aka": ["Palm spin"],
     "equipment": ["wall", "floor-mat", "crash-mat"],
@@ -47,7 +47,7 @@
         "name": "Wall spin",
         "how": "From a walk-in or a short run, place the lower hand then the upper hand on the wall, jump high, pull over your hands and spin round to land on your feet facing the wall.",
         "benchmark": { "kind": "clean", "target": 5, "sets": 1, "from": "calym", "note": "solid, dry, non-slip wall; shoes with grip" },
-        "pose": "wall-spin"
+        "pose": "wall-spin-walk-in"
       }
     ],
     "faults": [

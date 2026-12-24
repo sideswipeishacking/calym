@@ -1,5 +1,7 @@
 import { NavLink, Outlet, useLocation, Link } from 'react-router-dom';
 import { useEffect, type ReactNode } from 'react';
+import { isApp } from '../lib/native';
+import { scrollFor } from '../lib/appNav';
 import './Shell.css';
 
 /** the training section covers the workout builder, the warm-up and the stretching guide */
@@ -77,17 +79,34 @@ export function Wordmark({ size = 'md' }: { size?: 'md' | 'xl' }) {
 
 export function Shell() {
   const { pathname } = useLocation();
+  const section = pathname.split('/')[1] ?? '';
   const path = pathname.startsWith('/gym') ? 'gym' : 'cali';
 
   useEffect(() => {
     document.documentElement.dataset.path = path;
   }, [path]);
 
-  // new page → top (but keep scroll when only the skill drawer changes)
-  const section = pathname.split('/')[1] ?? '';
+  // new page → top (but keep scroll when only the skill drawer or a full-screen view changes)
   useEffect(() => {
-    window.scrollTo({ top: 0 });
+    window.scrollTo({ top: isApp ? scrollFor(pathname) : 0 });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [section]);
+
+  // the app has its own tab bar, and keeps the credits and legal links on the profile page
+  if (isApp) {
+    return (
+      <div className="shell" data-path={path}>
+        <header className="topbar">
+          <Link to="/" className="topbar__home" aria-label="Calym home">
+            <Wordmark />
+          </Link>
+        </header>
+        <main id="main" className="shell__main">
+          <Outlet />
+        </main>
+      </div>
+    );
+  }
 
   return (
     <div className="shell" data-path={path}>
@@ -100,7 +119,7 @@ export function Shell() {
         </Link>
         <nav className="topnav" aria-label="Main">
           {NAV.map((n) => (
-            <NavLink key={n.to} to={n.to} className={({ isActive }) => `topnav__link${isActive || (n.to === '/train' && TRAIN.includes(pathname)) ? ' active' : ''}`}>
+            <NavLink key={n.to} to={n.to} className={({ isActive }) => `topnav__link${isActive || (n.to === '/train' && TRAIN.includes(`/${section}`)) ? ' active' : ''}`}>
               {n.label}
             </NavLink>
           ))}
@@ -130,7 +149,7 @@ export function Shell() {
           <NavLink
             key={n.to}
             to={n.to}
-            className={({ isActive }) => `tabbar__link${isActive || (n.to === '/train' && TRAIN.includes(pathname)) ? ' active' : ''}`}
+            className={({ isActive }) => `tabbar__link${isActive || (n.to === '/train' && TRAIN.includes(`/${section}`)) ? ' active' : ''}`}
             data-p={n.to === '/gym' ? 'gym' : n.to === '/cali' ? 'cali' : undefined}
           >
             {n.icon}

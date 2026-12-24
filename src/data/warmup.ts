@@ -1,3 +1,4 @@
+import type { Turn } from '../lib/beats';
 import type { MuscleId, SourceRef } from './types';
 
 export interface WarmupMove {
@@ -8,12 +9,12 @@ export interface WarmupMove {
   why: string;
   pose: string;
   muscles: MuscleId[];
-  /** switch sides / directions halfway */
-  switchAt?: number;
+  /** what changes halfway */
+  turn?: Turn;
 }
 
 /**
- * The universal 5-minute warm-up: pulse up, then joints top to bottom, then spine and hips,
+ * The universal warm-up, five minutes of movement: pulse up, then joints top to bottom, then spine and hips,
  * then switch on the shoulders and core. Built from what the creators do before training
  * (light cardio, arm and wrist circles, neck rolls, crunch-and-arch, leg kicks, calf prep).
  */
@@ -31,18 +32,18 @@ export const WARMUP: WarmupMove[] = [
     id: 'arms',
     name: 'Arm circles, small to big',
     secs: 30,
-    switchAt: 15,
-    how: 'Start with small circles and let them grow until your arms brush your ears. Switch direction halfway.',
+    turn: { say: 'Other direction', names: ['Backward circles', 'Forward circles'], play: 'reverse' },
+    how: 'Start with small circles and let them grow until your arms brush your ears.',
     why: 'Takes the shoulder through its whole range before you hang, push or land on your hands.',
-    pose: 'arm-circles',
+    pose: 'arm-circles-grow',
     muscles: ['front-delts', 'side-delts', 'rear-delts', 'rotator-cuff'],
   },
   {
     id: 'neck',
     name: 'Slow neck rolls',
     secs: 30,
-    switchAt: 15,
-    how: 'Tuck the chin, roll the ear toward the shoulder and around, slowly. Never force the back of the neck. Switch direction halfway.',
+    turn: { say: 'Other direction', names: ['One way round', 'The other way'], play: 'reverse' },
+    how: 'Tuck the chin, roll the ear toward the shoulder and around, slowly. Never force the back of the neck.',
     why: 'Headstands, rolls and flips all load the neck; it should never be the cold part.',
     pose: 'neck-rolls',
     muscles: ['neck', 'upper-traps'],
@@ -51,8 +52,8 @@ export const WARMUP: WarmupMove[] = [
     id: 'wrist-circles',
     name: 'Wrist circles',
     secs: 30,
-    switchAt: 15,
-    how: 'Interlace or hold your hands out and circle the wrists, first with fingers spread, then with closed fists. Both directions.',
+    turn: { say: 'Other direction', names: ['One way round', 'The other way'], play: 'reverse' },
+    how: 'Hold your hands out and circle the wrists, first with fingers spread, then with closed fists.',
     why: 'Every handstand, planche and handspring puts your full weight through the wrists.',
     pose: 'wrist-circles',
     muscles: ['wrist-flexors', 'forearms'],
@@ -61,8 +62,13 @@ export const WARMUP: WarmupMove[] = [
     id: 'wrist-rocks',
     name: 'Wrist rocks on all fours',
     secs: 30,
-    switchAt: 15,
-    how: 'Hands flat under the shoulders, fingers forward: rock your shoulders past your wrists and back. Halfway, turn the fingers to face your knees and rock gently.',
+    turn: {
+      say: 'Turn your hands',
+      names: ['Fingers forward', 'Fingers to your knees'],
+      pose: 'wrist-rocks-fingers-back',
+      how: 'Hands flat, fingers pointing at your knees: ease your weight back a little and return. Gently, this one is felt quickly.',
+    },
+    how: 'Hands flat under the shoulders, fingers forward: rock your shoulders past your wrists and back.',
     why: 'Loads the wrist in the bent position it meets in handstands and lean work, gradually.',
     pose: 'wrist-rocks',
     muscles: ['wrist-flexors', 'forearms', 'front-delts'],
@@ -104,14 +110,22 @@ export const WARMUP: WarmupMove[] = [
     muscles: ['quads', 'glutes', 'calves', 'adductors'],
   },
   {
-    id: 'scap-hollow',
-    name: 'Scap push-ups into a hollow hold',
-    secs: 30,
-    switchAt: 15,
-    how: 'In a plank, keep the arms straight and let the chest sink between the shoulders, then push the floor away; 15 seconds. Roll onto your back and hold a hollow body for the rest.',
-    why: 'Switches on the shoulder blades and the core so the first real set feels solid, and teaches the tight body you need before any flip.',
-    pose: 'scap-hollow',
-    muscles: ['serratus', 'abs', 'deep-core', 'front-delts'],
+    id: 'scap',
+    name: 'Scap push-ups',
+    secs: 20,
+    how: 'In a plank with straight arms, let the chest sink between your shoulders, then push the floor away until your upper back rounds. The elbows never bend.',
+    why: 'Switches on the shoulder blades, which carry every push, hang and handstand.',
+    pose: 'scapula-pushup',
+    muscles: ['serratus', 'front-delts', 'abs'],
+  },
+  {
+    id: 'hollow',
+    name: 'Hollow hold',
+    secs: 20,
+    how: 'Lie on your back, press the lower back into the floor and lift the legs and shoulders, arms overhead. Bend the knees if your back comes up.',
+    why: 'Teaches the tight body line you need for handstands, levers and flips.',
+    pose: 'hollow',
+    muscles: ['abs', 'deep-core', 'hip-flexors'],
   },
 ];
 
@@ -125,3 +139,10 @@ export const WARMUP_SOURCES: SourceRef[] = [
 ];
 
 export const WARMUP_TOTAL = WARMUP.reduce((s, m) => s + m.secs, 0);
+
+/** the moves that matter most when there is little time */
+const SHORT = ['jog', 'arms', 'wrist-rocks', 'squat-calf'];
+const MIDDLE = ['jog', 'arms', 'wrist-rocks', 'cat-cow', 'kicks', 'squat-calf', 'scap'];
+/** the warm-up inside a workout of this length: fewer moves, never shorter ones */
+export const warmupFor = (minutes: number) =>
+  minutes >= 45 ? WARMUP : WARMUP.filter((m) => (minutes >= 30 ? MIDDLE : SHORT).includes(m.id));

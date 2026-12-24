@@ -226,6 +226,12 @@ export const DEAD: Pose = pose(ARMS_UP, sym({ sc: [16, 2], hp: [6, 0, 0], kn: 6,
 /** active hang: shoulder blades pulled down and back, ribs down, legs together, toes pointed */
 const ACTIVE: Pose = pose(DEAD, sym({ sc: [-8, -6], hp: [9, 0, 0], kn: 0, an: -40 }), { sp: [5, 0, 0], ch: [2, 0, 0], nk: [4, 0, 0] });
 
+/** the two ends of an active hang, clearly apart: hanging loose with the ears buried, and set with a long neck */
+const HANG_LOOSE: Pose = pose(DEAD, sym({ sc: [20, 3], hp: [5, 0, 0], kn: 14, an: -18 }), { nk: [5, 0, 0] });
+const HANG_SET: Pose = pose(ACTIVE, sym({ sc: [-14, -8] }), { ch: [-2, 0, 0], nk: [0, 0, 0] });
+/** close-up for shoulder-blade moves in the hang: hands to waist */
+const UPPER: Motion['frame'] = { min: [-0.36, 1.15, -0.2], max: [0.36, 2.4, 0.2] };
+
 /** blend two poses channel by channel (f = 0 gives a, 1 gives b) */
 function lerpPose(a: Pose, b: Pose, f: number): Pose {
   const out: Record<string, number | number[]> = {};
@@ -395,7 +401,7 @@ const BL_TUCK: Pose = pose(BL_FULL, sym({ hp: [126, 0, 0], kn: 138, an: -30 }), 
 /** German hang: tucked, arms stretched behind, chest facing down and forward */
 const GERMAN: Pose = pose(BL_TUCK, sym({ sc: [6, 8], hp: [112, 0, 0], kn: 128 }), { sp: [10, 0, 0], ch: [4, 0, 0], nk: [-4, 0, 0] });
 /** hanging leg raises */
-const KNEE_RAISE: Pose = pose(ACTIVE, sym({ hp: [102, 0, 0], kn: 108, an: -34 }), { sp: [14, 0, 0], ch: [6, 0, 0], nk: [8, 0, 0] });
+const KNEE_RAISE: Pose = pose(ACTIVE, sym({ hp: [122, 0, 0], kn: 126, an: -34 }), { sp: [22, 0, 0], ch: [10, 0, 0], nk: [12, 0, 0] });
 const TUCK_HOLD: Pose = pose(ACTIVE, sym({ hp: [56, 0, 0], kn: 86, an: -34 }), { sp: [9, 0, 0], ch: [4, 0, 0], nk: [6, 0, 0] });
 const LEG_RAISE: Pose = pose(ACTIVE, sym({ hp: [96, 0, 0], kn: 0, an: -40 }), { sp: [14, 0, 0], ch: [6, 0, 0], nk: [8, 0, 0] });
 const LEG_HALF: Pose = pose(ACTIVE, sym({ hp: [52, 0, 0], kn: 0, an: -40 }), { sp: [9, 0, 0], ch: [4, 0, 0], nk: [6, 0, 0] });
@@ -527,6 +533,31 @@ const rowMotion = (id: string, name: string, r: RowSpec, times: { up: number; ho
   ...rowKeys(r, times),
   ...o,
 });
+
+/** bent-knee row: hanging under the bar with the hips low, the hips lift until knees, hips and shoulders line up, then the pull */
+function bentKneeRow(): Motion {
+  const r = BK_ROW;
+  const { pivot, ax } = rowSolve(r);
+  const row = rowMotion('bent-knee-row', 'Bent-knee row', r, { up: 1.0, hold: 0.4, down: 1.4 });
+  // hips low: arms still straight, so the trunk angle follows from the reach to the bar
+  const shape = pose(r.body, sym({ hp: [52, 0, 0], kn: 104 }), { nk: [10, 0, 0] });
+  let low = pivotPose(shape, -40, pivot, r.flat);
+  for (let s = -40; s > -100; s -= 0.1) {
+    const p = pivotPose(shape, r1(s), pivot, r.flat);
+    const sh = shoulderL(p);
+    if (Math.hypot(sh[0] - r.gx, sh[1] - (r.h - 0.055), sh[2]) > 0.5445) break;
+    low = p;
+  }
+  const dt = 1.0;
+  const last = row.keys[row.keys.length - 1];
+  const end = r3(last.t + dt + 0.9);
+  return {
+    ...row,
+    still: 3,
+    keys: [key(0, low, { hold: 0.35 }), ...row.keys.slice(0, -1).map((k) => ({ ...k, t: r3(k.t + dt) })), { ...last, t: r3(last.t + dt), hold: 0.1 }, key(end, low)],
+    contacts: (row.contacts ?? []).map((c) => (c.limb === 'fL' || c.limb === 'fR' ? { ...c, to: end, at: [c.limb === 'fL' ? ax : -ax, pivot[1], pivot[2]] } : { ...c, to: end })),
+  };
+}
 
 // ---------------------------------------------------------------- free placement: one arm, uneven arms, support
 
@@ -677,8 +708,9 @@ function muStages(h: number, gx: number, legs: Record<string, Pose> = {}) {
     turn: on('turn', MU_TURN, 24, -180, 0.19, -0.06, true),
     dip: on('dip', MU_DIP, 38, -255, 0.34, -0.04, true),
     support: on('support', MU_SUPPORT, 20, -270, 0.542, -0.06, true),
-    flick: on('flick', pose(MU_PULL, sym({ hd: 0.45, sh: [6, 40, 10], el: 138 })), -10, -140, 0.22, -0.08),
-    catch: on('catch', pose(MU_PULL, sym({ sh: [8, 40, 10], el: 136 })), -10, -155, 0.23, -0.08),
+    // the hands open and roll forward around the bar, then close with the wrists on top of it
+    flick: on('flick', pose(MU_PULL, sym({ hd: 0.1, sh: [-30, 36, 10], el: 138 })), -8, -150, 0.22, -0.08, true),
+    catch: on('catch', pose(MU_PULL, sym({ sh: [-34, 34, 10], el: 140 })), -4, -205, 0.2, -0.08, true),
     low: swing('low', pose(DEAD, sym({ sc: [6, -2], hp: [8, 0, 0], an: -34 })), 0, 0, 0.53, sym({ sh: [170, 35, 4], el: 18 })),
   };
 }
@@ -886,47 +918,63 @@ const PRONE_B: Pose = pose(REST, sym({ hp: [0, 0, 0], kn: 2, an: -55, sc: [0, 0]
   nk: [-8, 0, 0],
 });
 const PR_Y = pose(PRONE_B, sym({ sh: [146, 82, 0] }));
-const PR_Y_UP = pose(PRONE_B, sym({ sh: [146, 88, 0], sc: [-3, -8], pr: -40 }), { ch: [-2, 0, 0] });
+const PR_Y_UP = pose(PRONE_B, sym({ sh: [146, 106, 0], sc: [-3, -10], pr: -40 }), { ch: [-7, 0, 0] });
 const PR_T = pose(PRONE_B, sym({ sh: [90, 86, 0], pr: -60 }));
-const PR_T_UP = pose(PRONE_B, sym({ sh: [90, 91, 0], sc: [-3, -9], pr: -70 }), { ch: [-2, 0, 0] });
+const PR_T_UP = pose(PRONE_B, sym({ sh: [90, 104, 0], sc: [-3, -12], pr: -70 }), { ch: [-7, 0, 0] });
 const PR_T_SPIN = pose(PRONE_B, sym({ sh: [86, 86, -90], el: 8, pr: -40 }));
 const PR_W_OPEN = pose(PRONE_B, sym({ sh: [104, 86, -90], el: 24, pr: -40 }));
 const PR_W = pose(PRONE_B, sym({ sh: [56, 86, -90], el: 95, pr: -40 }));
-const PR_W_UP = pose(PRONE_B, sym({ sh: [54, 92, -90], el: 98, sc: [-4, -10], pr: -50 }), { ch: [-2, 0, 0] });
+const PR_W_UP = pose(PRONE_B, sym({ sh: [54, 106, -90], el: 98, sc: [-4, -14], pr: -50 }), { ch: [-7, 0, 0] });
 
-/** feet-supported German hang on low rings: a standing pike with the arms behind, sinking into the stretch */
+/** hip and knee angles that put the ankle at `ankle` (knees forward) for a pelvis at `pos` leaning `s` degrees forward */
+function legsTo(pos: V3, s: number, ankle: V3): Pose {
+  const v = add(rx(sub(ankle, pos), -s), [0, 0.055, 0]);
+  const d = Math.min(Math.hypot(v[1], v[2]), 0.843);
+  const kn = 180 - Math.acos((0.43 ** 2 + 0.415 ** 2 - d * d) / (2 * 0.43 * 0.415)) / RAD;
+  const hp = (Math.atan2(v[2], -v[1]) + Math.acos((0.43 ** 2 + d * d - 0.415 ** 2) / (2 * 0.43 * d))) / RAD;
+  return sym({ hp: [r1(hp), 0, 0], kn: r1(kn), an: r1(s - hp + kn) });
+}
+/**
+ * feet-supported German hang on low rings: the back to the rings, arms straight behind; the feet walk forward under the
+ * body while it sinks, so the arms come up behind the back and the shoulders open; hold, then walk back out
+ */
 function germanFeet(): Motion {
-  const h = 1.12;
   const gx = 0.25;
-  const w: V3 = [gx, h - 0.045, 0];
-  const ankle: V3 = [0, 0.08, 0.42];
-  const at = (shape: Pose) => {
-    const f = bodyFrame({ ...REST, ...shape } as Required<Pose>);
-    for (let s = 40; s < 170; s += 0.1) {
-      const p = pivotPose(shape, s, ankle, 0);
-      const sh = add(p.pos as V3, rotBody(f.sL, p.rot as Rot));
-      if (Math.hypot(sh[0] - w[0], sh[1] - w[1], sh[2] - w[2]) >= 0.546) return p;
-    }
-    return pivotPose(shape, 100, ankle, 0);
+  const w: V3 = [gx, 1.22, 0];
+  const FAR = 0.38;
+  const NEAR = 0.24;
+  /** trunk leaning `s` forward, the wrists `alpha` degrees above the shoulders as seen from the side, mid-feet at z */
+  const at = (shape: Pose, s: number, alpha: number, z: number): Pose => {
+    const p = pose(GRIP, sym({ el: 0, pr: 85, sc: [6, 4] }), shape);
+    const f = bodyFrame({ ...REST, ...p } as Required<Pose>);
+    const R = Math.sqrt(0.546 ** 2 - (gx - f.sL[0]) ** 2);
+    const up = R * Math.sin(alpha * RAD);
+    const fwd = R * Math.cos(alpha * RAD);
+    const pos = sub([0, w[1] - up, fwd], rotBody([0, f.sL[1], f.sL[2]], [0, s, 0, 0])).map(r3) as V3;
+    const u = rx([0, up, -fwd], -s);
+    return { ...p, ...legsTo(pos, s, [0, 0.08, z]), pos, rot: [0, s, 0, 0], ...sym({ sh: [r1(Math.atan2(u[2], -u[1]) / RAD), 0, 0] }) };
   };
-  const arms = sym({ sh: [-150, 6, 0], el: 0, pr: 85, sc: [10, 6] });
-  const light = at(pose(GRIP, arms, sym({ hp: [112, 0, 0], kn: 14 }), { sp: [10, 0, 0], ch: [6, 0, 0], nk: [-6, 0, 0] }));
-  const deep = at(pose(GRIP, arms, sym({ hp: [96, 0, 0], kn: 46, sc: [16, 10] }), { sp: [16, 0, 0], ch: [10, 0, 0], nk: [-10, 0, 0] }));
+  const light = at({ sp: [6, 0, 0], ch: [2, 0, 0], nk: [-10, 0, 0] }, 50, 2, NEAR);
+  const half = at({ sp: [6, 0, 0], ch: [2, 0, 0], nk: [-12, 0, 0] }, 48, 14, (NEAR + FAR) / 2);
+  const deep = at({ ...sym({ sc: [12, 6] }), sp: [6, 0, 0], ch: [0, 0, 0], nk: [-14, 0, 0] }, 42, 40, FAR);
+  const step = (x: number, t: number, a: number, b: number): [number, V3][] => [[t, [x, 0.08, a]], [t + 0.25, [x, 0.14, (a + b) / 2]], [t + 0.5, [x, 0.08, b]]];
+  const end = 6.9;
+  const foot = (limb: 'fL' | 'fR', x: number, dt: number): Contact => ({ limb, from: 0, to: end, flat: true, moves: [...step(x, 0.5 + dt, NEAR, FAR), ...step(x, 5.2 + dt, FAR, NEAR)] });
   return {
     id: 'feet-supported-german-hang',
     name: 'Feet-supported German hang',
-    view: 84,
+    view: 78,
     tilt: 8,
     loop: 'cycle',
     speed: 0.6,
     still: 2,
-    props: [{ kind: 'rings', h: h - 0.02, gap: 2 * gx }],
-    keys: [key(0, light, { hold: 0.6 }), key(2.0, deep, { hold: 1.6 }), key(4.6, light)],
+    props: [{ kind: 'rings', h: r3(w[1] + 0.025), gap: 2 * gx }],
+    keys: [key(0, light, { hold: 0.4 }), key(1.2, half), key(2.4, deep, { hold: 2.2 }), key(5.6, half), key(end, light)],
     contacts: [
-      { limb: 'hL', from: 0, to: 4.6, at: w },
-      { limb: 'hR', from: 0, to: 4.6, at: [-gx, w[1], w[2]] },
-      { limb: 'fL', from: 0, to: 4.6, at: [0.092, ankle[1], ankle[2]] },
-      { limb: 'fR', from: 0, to: 4.6, at: [-0.092, ankle[1], ankle[2]] },
+      { limb: 'hL', from: 0, to: end, at: w },
+      { limb: 'hR', from: 0, to: end, at: [-gx, w[1], w[2]] },
+      foot('fL', 0.092, 0),
+      foot('fR', -0.092, 0.55),
     ],
   };
 }
@@ -962,6 +1010,39 @@ function feetAssistedHang(): Motion {
     ],
   };
 }
+/** into the dead hang under a bar at arm's reach: standing under it, the feet lift off the floor and the whole weight sinks into the hands */
+function deadHangLiftOff(): Motion {
+  const g: Grip = { h: 2.085, z: 0, gx: GX };
+  const wy = r3(g.h - 0.055);
+  const foot: V3 = [0.092, 0.08, 0];
+  const stood = lever(pose(DEAD, sym({ sc: [6, 0], hp: [4, 0, 0], kn: 6, an: 2 })), 0, g).pose;
+  const stand = pose(stood, legsTo(stood.pos as V3, (stood.rot as Rot)[1], [0, foot[1], foot[2]]));
+  const legs = (hp: number, kn: number) => sym({ hp: [hp, 0, 0], kn, an: -22 });
+  const at = (shape: Pose) => lever(shape, 0, g).pose;
+  const lift = at(pose(DEAD, sym({ sc: [14, 1] }), legs(36, 74), sym({ an: 6 })));
+  const loose = at(pose(HANG_LOOSE, legs(12, 78)));
+  const sway = at(pose(HANG_LOOSE, legs(8, 72)));
+  const end = 6.6;
+  return {
+    id: 'dead-hang-lift-off',
+    name: 'Lift the feet into a dead hang',
+    view: 62,
+    tilt: 6,
+    loop: 'cycle',
+    speed: 0.6,
+    still: 2,
+    props: [{ kind: 'bar', h: g.h }],
+    keys: [key(0, stand, { hold: 0.7 }), key(1.35, lift), key(2.0, loose, { hold: 1.2 }), key(4.1, sway), key(5.1, loose, { hold: 0.2 }), key(5.9, lift), key(end, stand)],
+    contacts: [
+      { limb: 'hL', from: 0, to: end, at: [GX, wy, 0] },
+      { limb: 'hR', from: 0, to: end, at: [-GX, wy, 0] },
+      { limb: 'fL', from: 0, to: 0.78, at: foot, flat: true },
+      { limb: 'fR', from: 0, to: 0.78, at: [-foot[0], foot[1], foot[2]], flat: true },
+      { limb: 'fL', from: 6.5, to: end, at: foot, flat: true },
+      { limb: 'fR', from: 6.5, to: end, at: [-foot[0], foot[1], foot[2]], flat: true },
+    ],
+  };
+}
 /** towels looped over the bar, a neutral grip on the hanging ends */
 const TOWEL_BAR = 2.62;
 const TOWEL: Grip = { h: TOWEL_BAR - 0.34, z: 0, gx: 0.18, palm: 0.05 };
@@ -976,10 +1057,11 @@ const TOWELS: Motion['props'] = [
 ];
 const T_DEAD: Pose = pose(DEAD, sym({ pr: 0 }));
 const T_ACTIVE: Pose = pose(ACTIVE, sym({ pr: 0 }));
-/** false grip on rings: the heel of the hand over the ring, wrist bent */
+/** false grip on rings: the ring lies in the crease of the bent wrist, the hand folded in over the top of it */
 const RINGS_H = 2.3;
-const FALSE: Grip = { h: RINGS_H, z: 0, gx: 0.25, palm: -0.012 };
-const FG: Pose = pose(ACTIVE, sym({ pr: 15, wr: [62, 0] }));
+const FALSE: Grip = { h: RINGS_H, z: 0, gx: 0.25, palm: -0.02 };
+const FG: Pose = pose(ACTIVE, sym({ pr: 5, wr: [-72, 0], hd: 1 }));
+const FG_LOOSE: Pose = pose(FG, sym({ sc: [14, 0], hp: [6, 0, 0], kn: 8 }), { sp: [2, 0, 0] });
 /** top of the pull-up, standing on a box with the knees bent; the ankle keeps the foot flat (an = kn − hp) */
 const TOP_STAND: Pose = pose(PULL_TOP, sym({ hp: [30, 0, 0], kn: 40, an: 10 }));
 /** the feet lift straight up off the box: knees bend and rise, toes only starting to point */
@@ -1012,13 +1094,32 @@ function topHold(): Motion {
   };
 }
 /** explosive pull: the bar reaches the stomach, the grip relaxes for an instant */
-const HIGH_TOP: Pose = place(pose(C2B_TOP, sym({ sc: [-10, -16], sh: [-6, 50, 10], el: 118, hp: [24, 0, 0], kn: 10 })), [0, -16, 0, 0], [
-  { side: 'L', w: [GX, WY, 0], d: 0.25 },
-  { side: 'R', w: [-GX, WY, 0], d: 0.25 },
-], { z: -0.07 });
+const HIGH_TOP: Pose = place(pose(C2B_TOP, sym({ sc: [-10, -16], sh: [-30, 40, 10], el: 100, hp: [26, 0, 0], kn: 12 })), [0, -14, 0, 0], [
+  { side: 'L', w: [GX, WY, 0], d: 0.34 },
+  { side: 'R', w: [-GX, WY, 0], d: 0.34 },
+], { z: -0.1 }, [0, 1.98, -0.12]);
 
 // ---------------------------------------------------------------- one-arm and uneven-arm motions
 
+/** one-arm active hang: from a loose hang the working shoulder pulls down away from the ear and holds; the other hand waits by the bar */
+function oneArmActiveHang(): Motion {
+  const spare: Pose = { scR: [2, 0], shR: [150, 60, 0], elR: 30, prR: 60, hdR: 0.35, wrR: [0, 0] };
+  const dead = oneArm(pose(OA_DEAD, spare, { scL: [18, 2] }), 0.549, -11);
+  const active = oneArm(pose(OA_ACTIVE, spare, { scL: [-14, -8] }), 0.549, -7);
+  return {
+    id: 'one-arm-active-hang',
+    name: 'One-arm active hang',
+    view: 22,
+    tilt: 5,
+    frame: { min: [-0.42, 0.95, -0.2], max: [0.42, 2.4, 0.2] },
+    loop: 'cycle',
+    speed: 0.6,
+    still: 1,
+    props: [{ kind: 'bar', h: BAR }],
+    keys: [key(0, dead, { hold: 0.7 }), key(1.7, active, { hold: 2.8 }), key(5.5, dead)],
+    contacts: [{ limb: 'hL', from: 0, to: 5.5, at: OA_W }, { limb: 'hR', from: 0, to: 5.5, at: [-0.24, 2.12, 0.07] }],
+  };
+}
 function oneArmPull(id: string, name: string, assist: boolean): Motion {
   const towelX = -0.36;
   const towel: V3 = [towelX, 1.85, 0.02];
@@ -1111,7 +1212,8 @@ function oneArmNegative(): Motion {
     ],
   };
 }
-function unevenPull(id: string, name: string, gx: number, top: Pose, midP: Pose, dLong: number, dMid: number): Motion {
+/** a wide-grip pull toward one hand; `bothSides` adds the rep toward the other hand */
+function unevenPull(id: string, name: string, gx: number, top: Pose, midP: Pose, dLong: number, dMid: number, bothSides = false): Motion {
   const g: PullGrip = { gx, pr: 85, plane: 70 };
   const tL = uneven(top, gx, 0.22, dLong);
   const mL = uneven(midP, gx, 0.38, dMid);
@@ -1133,15 +1235,19 @@ function unevenPull(id: string, name: string, gx: number, top: Pose, midP: Pose,
       key(2.3, tL, { hold: 0.35 }),
       key(3.5, mL),
       key(4.3, lowOf(g)),
-      key(4.8, bottomOf(g), { hold: 0.4 }),
-      key(5.55, setOf(g)),
-      key(6.4, mR),
-      key(7.1, tR, { hold: 0.35 }),
-      key(8.3, mR),
-      key(9.1, lowOf(g)),
-      key(9.6, bottomOf(g)),
+      ...(bothSides
+        ? [
+            key(4.8, bottomOf(g), { hold: 0.4 }),
+            key(5.55, setOf(g)),
+            key(6.4, mR),
+            key(7.1, tR, { hold: 0.35 }),
+            key(8.3, mR),
+            key(9.1, lowOf(g)),
+            key(9.6, bottomOf(g)),
+          ]
+        : [key(4.8, bottomOf(g))]),
     ],
-    contacts: PIN_BAR(0, 9.6, gx),
+    contacts: PIN_BAR(0, bothSides ? 9.6 : 4.8, gx),
   };
 }
 function archerNegative(): Motion {
@@ -1224,6 +1330,46 @@ function lowBarTransition(): Motion {
       { limb: 'fR', from: 0, to: 0.62, at: foot(-0.1), flat: true },
       { limb: 'fL', from: 4.05, to: 4.75, at: foot(0.1), flat: true },
       { limb: 'fR', from: 4.05, to: 4.75, at: foot(-0.1), flat: true },
+    ],
+  };
+}
+
+/** eccentric muscle-up: a hop from a high box behind the bar into the support, then slowly down through the dip and the transition to a hang */
+function eccentricMuscleUp(): Motion {
+  const gx = 0.24;
+  const dt = 1.75;
+  const m = muSeq('eccentric-muscle-up', 'Eccentric muscle-up', MU_BAR, gx, [
+    [0, 'support', 0.8],
+    [1.7, 'dip'],
+    [2.6, 'turn'],
+    [3.4, 'pull'],
+    [4.7, 'mid'],
+    [5.7, 'low'],
+    [6.3, 'hang', 0.6],
+  ]);
+  const boxH = 1.1;
+  const ankle: V3 = [0, boxH + 0.08, -0.46];
+  const arms = (sh: number, el: number) => sym({ sh: [sh, 18, 0], el, sc: [2, 6] });
+  const stand = pivotPose(pose(MU_SUPPORT, arms(-40, 120), sym({ hp: [16, 0, 0], kn: 14 })), 14, ankle, 0);
+  const dip = pivotPose(pose(MU_SUPPORT, arms(-50, 140), sym({ hp: [58, 0, 0], kn: 62 }), { nk: [-8, 0, 0] }), 26, ankle, 0);
+  const push = pivotPose(pose(MU_SUPPORT, arms(-34, 96), sym({ hp: [22, 0, 0], kn: 30, an: -20 })), 20, [0, ankle[1] + 0.13, ankle[2] + 0.03]);
+  const ax = r3(anklesOf(stand)[0][0]);
+  const total = m.keys[m.keys.length - 1].t + 0.6 + dt;
+  const wrist = barWrist(gx, -270, MU_BAR);
+  return {
+    ...m,
+    loop: 'fade',
+    view: 80,
+    tilt: 5,
+    still: 3,
+    props: [{ kind: 'bar', h: MU_BAR }, { kind: 'box', z: ankle[2] - 0.08, w: 0.6, d: 0.5, h: boxH }],
+    keys: [key(0, stand, { hold: 0.45 }), key(0.95, dip), key(1.25, push), ...m.keys.map((k) => ({ ...k, t: r3(k.t + dt) }))],
+    contacts: [
+      { limb: 'hL', from: 0, to: dt, at: wrist },
+      { limb: 'hR', from: 0, to: dt, at: [-gx, wrist[1], wrist[2]] },
+      ...(m.contacts ?? []).map((c) => ({ ...c, from: r3(c.from + dt), to: Math.min(r3(c.to + dt), total) })),
+      { limb: 'fL', from: 0, to: 1.1, at: [ax, ankle[1], ankle[2]], flat: true },
+      { limb: 'fR', from: 0, to: 1.1, at: [-ax, ankle[1], ankle[2]], flat: true },
     ],
   };
 }
@@ -1351,7 +1497,7 @@ function fingertipPushup(): Motion {
   };
 }
 
-/** rice bucket: kneeling over the bucket, both hands buried to the wrists; squeeze and open, dig with the wrists, twist */
+/** rice bucket: kneeling over the bucket; both hands dig in and turn, come back to the surface, squeeze and open */
 function riceBucket(): Motion {
   const s = 50;
   const body = pose(sym({ hp: [s + 10, 0, 0], kn: 101, an: -55, to: -20, sc: [4, 6], sh: [56, 10, 0], el: 22, pr: 0, wr: [0, 0], hd: 0.1 }), {
@@ -1364,43 +1510,44 @@ function riceBucket(): Motion {
   const pv = sub([0, FLOOR.knee, 0], rotBody(mid(f.kneeL, f.kneeR), rot));
   const base: Pose = { ...body, rot, pos: [r3(pv[0]), r3(pv[1]), r3(pv[2])] };
   const sL = add(pv, rotBody(f.sL, rot));
-  // wrists just under the rice, inside the bucket, straight below the shoulders
-  const wy = 0.26;
+  // the hands work straight below the shoulders: above the rice, buried to the wrist, and half out of it
   const wz = r3(sL[2] + 0.02);
-  const wL: V3 = [0.075, wy, wz];
-  const wR: V3 = [-0.075, wy, wz];
-  const hands = (p: Pose) => pose(base, p);
-  const OPEN = sym({ hd: 0, wr: [0, 0], pr: 0 });
-  const FIST = sym({ hd: 1, wr: [0, 0], pr: 0 });
-  const end = 6.4;
+  const OUT = 0.52;
+  const IN = 0.29;
+  const HALF = 0.43;
+  const hands = (p: Pose, sh: V3 = [56, 10, 0], el = 22) => pose(base, sym({ sh, el }), p);
+  const up = (hd: number) => hands(sym({ hd, wr: [0, 0], pr: 0 }), [34, 22, 0], 62);
+  const half = (hd: number, wr = 0) => hands(sym({ hd, wr: [wr, 0], pr: 0 }), [42, 18, 0], 46);
+  const end = 6.6;
+  const path = (x: number): [number, V3][] => [[0.2, [x, OUT, wz]], [0.95, [x, IN, wz]], [2.95, [x, IN, wz]], [3.6, [x, HALF, wz]], [5.9, [x, HALF, wz]], [end, [x, OUT, wz]]];
   return {
     id: 'rice-bucket',
     name: 'Rice bucket drills',
-    view: 38,
-    tilt: 22,
+    view: 26,
+    tilt: 26,
+    frame: { min: [-0.3, 0.06, wz - 0.25], max: [0.3, 0.98, wz + 0.2] },
     loop: 'cycle',
     speed: 0.6,
-    still: 2,
+    still: 5,
     props: [{ kind: 'bucket', x: 0, z: wz }],
     keys: [
-      key(0, hands(OPEN), { hold: 0.25 }),
-      key(0.6, hands(FIST), { hold: 0.2 }),
-      key(1.15, hands(OPEN), { hold: 0.1 }),
-      key(1.65, hands(FIST), { hold: 0.2 }),
-      // dig: fists curl the wrists down and back up through the rice
-      key(2.35, hands(sym({ hd: 1, wr: [-38, 0], pr: 0 }))),
-      key(3.0, hands(sym({ hd: 1, wr: [32, 0], pr: 0 }))),
-      key(3.65, hands(sym({ hd: 1, wr: [-38, 0], pr: 0 }))),
-      // twist: the forearms turn the fists one way and the other
-      key(4.3, hands(sym({ hd: 1, wr: [0, 0], pr: 45 }))),
-      key(5.0, hands(sym({ hd: 1, wr: [0, 0], pr: -40 }))),
-      key(5.7, hands(sym({ hd: 0.7, wr: [0, 0], pr: 0 }))),
-      key(end, hands(OPEN)),
+      // dig: open hands plunge into the rice and turn one way and the other
+      key(0, up(0), { hold: 0.2 }),
+      key(0.95, hands(sym({ hd: 0, wr: [0, 0], pr: 0 })), { hold: 0.1 }),
+      key(1.65, hands(sym({ hd: 0.6, wr: [0, 0], pr: 55 }))),
+      key(2.35, hands(sym({ hd: 0.6, wr: [0, 0], pr: -45 }))),
+      key(2.95, hands(sym({ hd: 0.8, wr: [0, 0], pr: 0 }))),
+      // squeeze a fistful at the surface, spread the fingers wide, squeeze again
+      key(3.6, half(1), { hold: 0.35 }),
+      key(4.35, half(0, 12), { hold: 0.25 }),
+      key(5.0, half(1), { hold: 0.35 }),
+      key(5.9, half(0, 12)),
+      key(end, up(0)),
     ],
     contacts: [
       { limb: ['kL', 'kR'], from: 0, to: end, y: 'floor' },
-      { limb: 'hL', from: 0, to: end, at: wL },
-      { limb: 'hR', from: 0, to: end, at: wR },
+      { limb: 'hL', from: 0, to: end, moves: path(0.075) },
+      { limb: 'hR', from: 0, to: end, moves: path(-0.075) },
     ],
   };
 }
@@ -1466,6 +1613,14 @@ function benchShoulderStretch(): Motion {
   };
 }
 
+/** cameras for straddled legs: three-quarter from above the feet, so the open legs show (a pure side view hides them) */
+const FL_WIDE = { view: 68, tilt: 20 };
+const BL_WIDE = { view: 112, tilt: 20 };
+
+/** closer cameras for clips that never leave the lever and only move the legs: the bar and the body, without the floor below */
+const LEVER_TUCK: Motion['frame'] = { min: [-0.3, 1.45, -0.6], max: [0.3, 2.4, 0.6] };
+const LEVER_LONG: Motion['frame'] = { min: [-0.3, 1.4, -0.75], max: [0.3, 2.4, 1.1] };
+
 /** a straight-arm motion on the pull-up bar, seen from the side */
 const bar = (id: string, name: string, steps: Step[], o: Partial<Motion> = {}): Motion => ({
   id,
@@ -1501,33 +1656,56 @@ export const PULL: Motion[] = [
   {
     id: 'active-hang',
     name: 'Active hang',
-    view: 62,
-    tilt: 6,
+    view: 32,
+    tilt: 4,
+    frame: UPPER,
     loop: 'cycle',
     speed: 0.6,
     still: 1,
     props: [{ kind: 'bar', h: BAR }],
     ...hangSeq(ON_BAR, [
-      [0, DEAD, 0, { hold: 0.6 }],
+      [0, HANG_LOOSE, 0, { hold: 0.6 }],
       // shoulder blades slide down and back, the body rises with locked elbows, then holds
-      [1.5, ACTIVE, 0, { hold: 2.8 }],
-      [5.6, DEAD, 0],
+      [1.5, HANG_SET, 0, { hold: 2.8 }],
+      [5.6, HANG_LOOSE, 0],
+    ]),
+  },
+  deadHangLiftOff(),
+  {
+    id: 'dead-to-active-hang',
+    name: 'Dead hang to active hang',
+    view: 32,
+    tilt: 4,
+    frame: { min: [-0.36, 0.62, -0.2], max: [0.36, 2.4, 0.2] },
+    loop: 'cycle',
+    speed: 0.6,
+    still: 1,
+    props: [{ kind: 'bar', h: BAR }],
+    ...hangSeq(ON_BAR, [
+      // relaxed: shoulders up by the ears, knees soft, a slight sway
+      [0, HANG_LOOSE, 0, { hold: 0.8 }],
+      [1.5, pose(HANG_LOOSE, sym({ hp: [2, 0, 0], kn: 18 })), 1, { comZ: -0.016 }],
+      [2.3, HANG_LOOSE, 0, { hold: 0.3 }],
+      // active: shoulders drawn down, legs together and tight
+      [3.6, HANG_SET, 0, { hold: 2.6 }],
+      [7.2, HANG_LOOSE, 0],
     ]),
   },
   {
     id: 'scapular-pullup',
     name: 'Scapular pull-up',
-    view: 62,
-    tilt: 6,
+    view: 32,
+    tilt: 4,
+    frame: UPPER,
     loop: 'cycle',
     speed: 0.6,
     still: 1,
     props: [{ kind: 'bar', h: BAR }],
     ...hangSeq(ON_BAR, [
-      [0, DEAD, 0, { hold: 0.4 }],
+      [0, pose(DEAD, sym({ sc: [20, 3] })), 0, { hold: 0.4 }],
       // chest lifts toward the bar, shoulders away from the ears, elbows locked; pause at the top
-      [1.15, pose(ACTIVE, sym({ sc: [-12, -10] }), { ch: [-6, 0, 0], nk: [-8, 0, 0] }), -2, { hold: 1.4 }],
-      [3.7, DEAD, 0],
+      [1.15, pose(ACTIVE, sym({ sc: [-16, -12] }), { ch: [-8, 0, 0], nk: [-10, 0, 0] }), -3, { hold: 1.0 }],
+      [3.3, pose(DEAD, sym({ sc: [20, 3] })), 0],
     ]),
   },
   // ------------------------------------------------------------ hanging core
@@ -1538,7 +1716,7 @@ export const PULL: Motion[] = [
   ], { view: 70, still: 1 }),
   bar('hanging-knee-raise', 'Hanging knee raise', [
     [0, ACTIVE, 0, { hold: 0.35 }],
-    [1.15, KNEE_RAISE, -8, { hold: 0.4 }],
+    [1.15, KNEE_RAISE, -14, { hold: 0.4 }],
     [2.6, TUCK_HOLD, -3],
     [3.3, ACTIVE, 0],
   ], { view: 70, still: 1 }),
@@ -1592,7 +1770,7 @@ export const PULL: Motion[] = [
     [0, TUCK_H, -90, { hold: 0.7 }],
     [1.6, FL_HALF, -90, { hold: 1.4 }],
     [3.8, TUCK_H, -90],
-  ], { still: 1 }),
+  ], { still: 1, frame: LEVER_TUCK }),
   bar('adv-tuck-front-lever', 'Advanced tuck front lever', [
     [0, ACTIVE, 0, { hold: 0.4 }],
     [0.95, KNEES_UP, -22],
@@ -1621,7 +1799,7 @@ export const PULL: Motion[] = [
     [2.9, FL_ADV, -90, { hold: 0.5 }],
     [4.3, mirror(FL_ONE), -90, { hold: 0.6 }],
     [5.8, FL_ADV, -90],
-  ], { still: 1 }),
+  ], { still: 1, frame: LEVER_LONG }),
   bar('one-leg-front-lever', 'One-leg front lever', [
     [0, ACTIVE, 0, { hold: 0.4 }],
     [0.95, KNEES_UP, -22],
@@ -1639,12 +1817,12 @@ export const PULL: Motion[] = [
     [2.95, FL_STRADDLE, -90, { hold: 3.0 }],
     [6.75, FL_STRADDLE, -52],
     [7.6, ACTIVE, 0],
-  ], { still: 4 }),
+  ], { still: 4, ...FL_WIDE }),
   bar('straddle-front-lever-raise', 'Straddle front lever raise, partial range', [
     [0, FL_STRADDLE, -90, { hold: 0.5 }],
     [1.45, FL_STRADDLE, -60, { hold: 0.25 }],
     [2.95, FL_STRADDLE, -90],
-  ], { still: 0 }),
+  ], { still: 0, ...FL_WIDE }),
   bar('straddle-front-lever-negative', 'Straddle front lever negative', [
     [0, ACTIVE, 0, { hold: 0.3 }],
     [0.85, KNEES_UP, -24],
@@ -1655,12 +1833,12 @@ export const PULL: Motion[] = [
     [5.6, FL_STRADDLE, -92],
     [6.65, FL_STRADDLE, -52],
     [7.5, ACTIVE, 0],
-  ], { still: 6 }),
+  ], { still: 6, ...FL_WIDE }),
   bar('band-straddle-front-lever', 'Band-assisted straddle front lever', [
     [0, FL_STRADDLE, -90, { hold: 1.8 }],
     [2.6, FL_STRADDLE, -88.6, { hold: 1.0 }],
     [4.3, FL_STRADDLE, -90],
-  ], { still: 0, props: [{ kind: 'bar', h: BAR }, WAIST_BAND] }),
+  ], { still: 0, ...FL_WIDE, frame: LEVER_LONG, props: [{ kind: 'bar', h: BAR }, WAIST_BAND] }),
   bar('front-lever', 'Front lever', [
     [0, ACTIVE, 0, { hold: 0.4 }],
     [0.95, KNEES_UP, -22],
@@ -1694,7 +1872,7 @@ export const PULL: Motion[] = [
     [0, FL_STRADDLE, -90, { hold: 0.8 }],
     [1.6, FL_FULL, -90, { hold: 0.6 }],
     [3.2, FL_STRADDLE, -90],
-  ], { still: 1 }),
+  ], { still: 1, ...FL_WIDE, frame: LEVER_LONG }),
   bar('band-back-lever', 'Band-assisted back lever', [
     [0, BL_FULL, -270, { hold: 1.8 }],
     [2.6, BL_FULL, -271.4, { hold: 1.0 }],
@@ -1772,7 +1950,7 @@ export const PULL: Motion[] = [
     [0, BL_TUCK, -270, { hold: 0.6 }],
     [1.7, BL_STRADDLE, -270, { hold: 0.8 }],
     [3.4, BL_TUCK, -270],
-  ], { still: 1 }),
+  ], { still: 1, ...BL_WIDE, frame: { min: [-0.3, 1.4, -1.1], max: [0.3, 2.4, 0.75] } }),
   bar('adv-tuck-back-lever', 'Advanced tuck back lever', [
     [0, TUCK_H, -180, { hold: 0.35 }],
     [1.35, BL_TUCK, -252],
@@ -1786,7 +1964,7 @@ export const PULL: Motion[] = [
     [2.05, BL_STRADDLE, -270, { hold: 3.0 }],
     [5.85, BL_TUCK, -238],
     [6.7, TUCK_H, -180],
-  ], { still: 2 }),
+  ], { still: 2, ...BL_WIDE }),
   bar('straddle-back-lever-negative', 'Straddle back lever negative', [
     [0, TUCK_H, -180, { hold: 0.3 }],
     [1.0, BL_STRADDLE, -196],
@@ -1794,7 +1972,7 @@ export const PULL: Motion[] = [
     [4.3, BL_STRADDLE, -268, { hold: 0.35 }],
     [5.55, BL_TUCK, -236],
     [6.4, TUCK_H, -180],
-  ], { still: 3 }),
+  ], { still: 3, ...BL_WIDE }),
   bar('back-lever', 'Back lever', [
     [0, TUCK_H, -180, { hold: 0.35 }],
     [1.25, BL_TUCK, -246],
@@ -1803,16 +1981,18 @@ export const PULL: Motion[] = [
     [6.75, TUCK_H, -180],
   ], { still: 2 }),
   bar('back-lever-negative', 'Back lever negative', [
+    // from the tuck into the straddle, then the legs close into one line and the body lowers through horizontal
     [0, TUCK_H, -180, { hold: 0.3 }],
-    [1.0, BL_FULL, -192],
-    [2.7, BL_FULL, -238],
-    [4.3, BL_FULL, -270],
-    [5.3, GERMAN, -296],
-    [6.5, BL_TUCK, -242],
-    [7.35, TUCK_H, -180],
-  ], { still: 3 }),
+    [1.1, BL_STRADDLE, -198, { hold: 0.4 }],
+    [2.4, BL_FULL, -204, { hold: 0.3 }],
+    [4.3, BL_FULL, -240],
+    [5.8, BL_FULL, -270],
+    [6.8, GERMAN, -296],
+    [7.8, BL_TUCK, -242],
+    [8.6, TUCK_H, -180],
+  ], { still: 4, view: 112, tilt: 14 }),
   rowMotion('australian-row', 'Australian row', AUS_ROW, { up: 1.1, hold: 0.5, down: 1.5 }),
-  rowMotion('bent-knee-row', 'Bent-knee row', BK_ROW, { up: 1.0, hold: 0.4, down: 1.4 }),
+  bentKneeRow(),
   rowMotion('incline-row', 'Steep-angle row', STEEP_ROW, { up: 1.0, hold: 0.4, down: 1.4 }, { view: 68, tilt: 8 }),
   // seen from a little behind the side, so the door stays behind the athlete instead of between them and the camera
   rowMotion('sheet-door-row', 'Bed-sheet door row', SHEET_ROW, { up: 1.0, hold: 0.4, down: 1.4 }, {
@@ -1839,29 +2019,14 @@ export const PULL: Motion[] = [
   muSeq('grip-switch-hop', 'Grip-switch hops', BAR, 0.24, [
     [0, 'hang', 0.3],
     [0.8, 'hollow'],
-    [1.25, 'pull'],
-    [1.45, 'flick'],
-    [1.65, 'catch', 0.25],
-    [2.7, 'mid'],
-    [3.4, 'low'],
-    [3.9, 'hang'],
-  ]),
-  muSeq(
-    'eccentric-muscle-up',
-    'Eccentric muscle-up',
-    MU_BAR,
-    0.24,
-    [
-      [0, 'support', 0.8],
-      [1.7, 'dip'],
-      [2.6, 'turn'],
-      [3.4, 'pull'],
-      [4.7, 'mid'],
-      [5.7, 'low'],
-      [6.3, 'hang', 0.6],
-    ],
-    { loop: 'fade', view: 84, tilt: 5 },
-  ),
+    [1.3, 'pull'],
+    [1.55, 'flick'],
+    [1.85, 'catch', 0.6],
+    [3.4, 'mid'],
+    [4.1, 'low'],
+    [4.6, 'hang'],
+  ], { frame: { min: [-0.36, 1.45, -0.4], max: [0.36, 2.66, 0.2] }, speed: 0.5, still: 4, view: 68 }),
+  eccentricMuscleUp(),
   lowBarTransition(),
   feetAssistedHang(),
   {
@@ -1874,13 +2039,15 @@ export const PULL: Motion[] = [
     still: 1,
     props: [{ kind: 'bar', h: BAR }],
     keys: [
-      key(0, oneArm(OA_ACTIVE, 0.549, -8, 0)),
-      key(1.8, oneArm(OA_ACTIVE, 0.549, -9, 7)),
-      key(3.6, oneArm(OA_ACTIVE, 0.549, -7, -5)),
-      key(5.2, oneArm(OA_ACTIVE, 0.549, -8, 0)),
+      // relaxed: the shoulder up by the ear, a small drift left and right
+      key(0, oneArm(OA_DEAD, 0.549, -8, 0)),
+      key(1.8, oneArm(OA_DEAD, 0.549, -9, 7)),
+      key(3.6, oneArm(OA_DEAD, 0.549, -7, -5)),
+      key(5.2, oneArm(OA_DEAD, 0.549, -8, 0)),
     ],
     contacts: [{ limb: 'hL', from: 0, to: 5.2, at: OA_W }],
   },
+  oneArmActiveHang(),
   {
     id: 'towel-hang',
     name: 'Towel hang',
@@ -1909,16 +2076,17 @@ export const PULL: Motion[] = [
   {
     id: 'false-grip-hang',
     name: 'False-grip hang',
-    view: 60,
-    tilt: 6,
+    view: 24,
+    tilt: 4,
+    frame: { min: [-0.36, 1.55, -0.16], max: [0.36, 2.44, 0.16] },
     loop: 'cycle',
     speed: 0.6,
     still: 2,
-    props: [{ kind: 'rings', h: RINGS_H, gap: 0.5 }],
+    props: [{ kind: 'rings', h: RINGS_H, gap: 0.43 }],
     ...hangSeq(FALSE, [
-      [0, FG, 0, { hold: 1.2 }],
-      [2.0, pose(FG, sym({ sc: [-12, -10] }), { ch: [-3, 0, 0] }), -1, { hold: 1.4 }],
-      [4.6, FG, 0],
+      [0, FG_LOOSE, 0, { hold: 0.6 }],
+      [1.6, pose(FG, sym({ sc: [-12, -10] }), { ch: [-3, 0, 0] }), -1, { hold: 2.2 }],
+      [5.0, FG_LOOSE, 0],
     ]),
   },
   germanFeet(),
@@ -1932,8 +2100,9 @@ export const PULL: Motion[] = [
   {
     id: 'prone-ytw-raise',
     name: 'Prone Y-T-W raises',
-    view: 30,
-    tilt: 30,
+    view: 34,
+    tilt: 24,
+    frame: { min: [-0.62, 0, -0.3], max: [0.62, 0.3, 0.86] },
     loop: 'cycle',
     speed: 0.6,
     still: 1,
@@ -1959,7 +2128,7 @@ export const PULL: Motion[] = [
   lockOff(),
   oneArmNegative(),
   unevenPull('archer-pullup', 'Archer pull-up', ARCHER.gx, ARCH_TOP_L, ARCH_MID_L, 0.543, 0.543),
-  unevenPull('side-to-side-pullup', 'Side-to-side pull-up', 0.38, SIDE_TOP_L, SIDE_MID_L, 0.36, 0.46),
+  unevenPull('side-to-side-pullup', 'Side-to-side pull-up', 0.38, SIDE_TOP_L, SIDE_MID_L, 0.36, 0.46, true),
   archerNegative(),
   typewriter(),
   pullRep('pullup', 'Pull-up', { grip: OVERHAND, mid: PULL_MID, top: PULL_TOP }),

@@ -56,11 +56,13 @@
   font-size: var(--t-lg);
   font-weight: 600;
 }
-.wk__seg button:hover,
-.wk__chips button:hover,
-.wk__tiers button:hover {
-  border-color: var(--ink-3);
-  color: var(--ink);
+@media (hover: hover) and (pointer: fine) {
+  .wk__seg button:hover,
+  .wk__chips button:hover,
+  .wk__tiers button:not(:disabled):hover {
+    border-color: var(--ink-3);
+    color: var(--ink);
+  }
 }
 .wk__seg button.is-on,
 .wk__chips button.is-on,
@@ -97,6 +99,12 @@
 }
 .wk__tiers button {
   padding: 0;
+}
+.wk__tiers button:disabled {
+  border-color: var(--line);
+  background: none;
+  color: var(--ink-3);
+  opacity: 0.55;
 }
 .wk__tiers .num {
   font-size: var(--t-lg);
@@ -274,18 +282,21 @@
   font-size: var(--t-xs);
   color: var(--ink-3);
 }
+.wk__savedout {
+  display: block;
+  color: var(--ink-2);
+}
 .wk__savedact {
   grid-column: 2;
   grid-row: 1 / span 2;
   display: flex;
   gap: var(--s-2);
 }
-.wk__del:hover {
-  color: var(--warn);
-  border-color: var(--warn);
-}
-.wk__runhead {
-  justify-items: start;
+@media (hover: hover) and (pointer: fine) {
+  .wk__del:hover {
+    color: var(--warn);
+    border-color: var(--warn);
+  }
 }
 
 @media (max-width: 900px) {

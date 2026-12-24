@@ -1,14 +1,14 @@
-import type { RoutineItem } from '../components/RoutinePlayer';
-import { WARMUP } from '../data/warmup';
+import type { RoutineItem } from './beats';
+import { WARMUP, warmupFor } from '../data/warmup';
 import { STRETCHES, STRETCH_ROUTINES, type StretchRoutine } from '../data/stretches';
 
-/** the warm-up as routine items; `scale` shortens every move (0.5 = the 2.5-minute version) */
-export const warmupItems = (block?: string, scale = 1): RoutineItem[] =>
-  WARMUP.map((m) => ({
+/** the warm-up as routine items; `minutes` picks the version that fits a workout of that length */
+export const warmupItems = (block?: string, minutes?: number): RoutineItem[] =>
+  (minutes === undefined ? WARMUP : warmupFor(minutes)).map((m) => ({
     key: `warmup-${m.id}`,
     name: m.name,
-    secs: Math.round(m.secs * scale),
-    switchAt: m.switchAt !== undefined ? Math.round(m.switchAt * scale) : undefined,
+    secs: m.secs,
+    turn: m.turn,
     how: m.how,
     why: m.why,
     pose: m.pose,
@@ -17,7 +17,6 @@ export const warmupItems = (block?: string, scale = 1): RoutineItem[] =>
   }));
 
 const STRETCH_BY_ID = new Map(STRETCHES.map((s) => [s.id, s]));
-export const stretchById = (id: string) => STRETCH_BY_ID.get(id);
 export const routineById = (id: StretchRoutine['id']) => STRETCH_ROUTINES.find((r) => r.id === id);
 
 /** a stretch routine as routine items; `only` keeps the first n stretches (short cool-downs) */
@@ -32,15 +31,11 @@ export function stretchItems(id: StretchRoutine['id'], block?: string, only?: nu
       key: `stretch-${id}-${s.id}`,
       name: s.name,
       secs: s.secs,
-      switchAt: s.perSide ? Math.round(s.secs / 2) : undefined,
-      target: s.perSide ? `${Math.round(s.secs / 2)} s each side` : `${s.secs} s`,
+      turn: s.perSide ? { say: 'Switch sides', names: s.sides, play: 'mirror' as const } : undefined,
       how: s.how,
-      why: `Feel it: ${s.feel}`,
+      why: `Feel it: ${s.feel.charAt(0).toLowerCase()}${s.feel.slice(1)}`,
       pose: s.pose,
       muscles: s.muscles,
       block,
     }));
 }
-
-export const routineMinutes = (id: StretchRoutine['id']) =>
-  Math.round((routineById(id)?.moves.reduce((t, sid) => t + (STRETCH_BY_ID.get(sid)?.secs ?? 0), 0) ?? 0) / 60);

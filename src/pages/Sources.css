@@ -77,8 +77,10 @@
 .credits__in a {
   color: var(--ink-3);
 }
-.credits__in a:hover {
-  color: var(--ink);
+@media (hover: hover) and (pointer: fine) {
+  .credits__in a:hover {
+    color: var(--ink);
+  }
 }
 .credits__sub {
   color: var(--ink-3);

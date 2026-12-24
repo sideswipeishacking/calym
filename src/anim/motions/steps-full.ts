@@ -182,26 +182,99 @@ function full(m: Motion, k: Key): Key {
   return acc;
 }
 
+/** kneeling on the bed, the tops of the feet down behind */
+const KNEEL: Pose = pose(TALL_KNEEL, sym({ an: -58, to: 0 }));
+const kneesDown = (from: number, to: number): Contact[] => [{ limb: ['kL', 'kR'], from, to, y: 'floor' }];
+
+/** landing flat on the back at 2.32 and thrown by the bed onto the feet at 3.42; `turn` = heading, `back` = 360 if the body tipped backward instead of rolling forward */
+const offTheBack = (turn = 0, back = 0, dz = 0): Key[] => [
+    // flat on the rounded back, chin in, legs over the hips
+    key(2.32, sym({ hp: [104, 6, 0], kn: 84, an: -24, to: 0, sh: [70, 14, 0], el: 14, hd: 0.2 }), { pos: [0, 0.14, 0.22 + dz], rot: [turn, 262 - back, 0, 0], sp: [14, 0, 0], ch: [10, 0, 0], nk: [24, 0, 0], land: true }),
+    key(2.5, sym({ hp: [116, 6, 0], kn: 96, an: -24, sh: [64, 16, 0], el: 14 }), { pos: [0, 0.14, 0.26 + dz], rot: [turn, 264 - back, 0, 0], sp: [16, 0, 0], ch: [12, 0, 0], nk: [26, 0, 0] }),
+    // the bed throws back: the legs kick out and down, the chest follows the arms up
+    key(2.72, sym({ hp: [72, 6, 0], kn: 46, an: -24, sh: [84, 14, 0], el: 10 }), { pos: [0, 0.2, 0.28 + dz], rot: [turn, 278 - back, 0, 0], sp: [10, 0, 0], ch: [6, 0, 0], nk: [14, 0, 0], air: 0.2 }),
+    key(2.98, sym({ hp: [64, 4, 0], kn: 66, an: -20, sh: [100, 12, 0], el: 14 }), { rot: [turn, 312 - back, 0, 0], sp: [8, 0, 0], ch: [4, 0, 0], nk: [4, 0, 0] }),
+    key(3.22, sym({ hp: [40, 2, 0], kn: 46, an: -12, sh: [100, 14, 0], el: 16 }), { rot: [turn, 344 - back, 0, 0], sp: [4, 0, 0], ch: [0, 0, 0], nk: [-6, 0, 0] }),
+    key(3.42, sym({ hp: [28, 0, 0], kn: 32, an: 6, to: 0, sh: [92, 14, 0], el: 14, hd: 0.25 }), { pos: [0, 0.93, 0.44 + dz], rot: [turn, 364 - back, 0, 0], sp: [4, 0, 0], ch: [0, 0, 0], nk: [-6, 0, 0], land: true }),
+];
+
+/** the easier version of a trampoline skill, shown first: its keys, pins and bed up to the feet landing at `land` */
+interface Lead {
+  keys: Key[];
+  contacts: Contact[];
+  bed: [number, number][];
+  land: number;
+  /** turns already done when the skill starts: heading, somersault, 0, twist */
+  spun: [number, number, number, number];
+}
+/** `lead`, and straight out of its landing the skill itself, joined at the skill's key at `cut` (the bottom of a bounce) */
+function withLead(m: Motion, lead: Lead, cut: number): Motion {
+  const dt = lead.land + 0.18 - cut;
+  const rest = m.keys.filter((k) => k.t >= cut);
+  return {
+    ...m,
+    still: lead.keys.length + (m.still ?? 0) - (m.keys.length - rest.length),
+    bed: [...lead.bed, ...m.bed!.filter(([t]) => t >= cut).map(([t, d]): [number, number] => [t + dt, d])],
+    keys: [...lead.keys, ...rest.map((k): Key => ({ ...k, t: k.t + dt, ...(k.rot ? { rot: k.rot.map((r, i) => r + lead.spun[i]) as Pose['rot'] } : {}) }))],
+    contacts: [...lead.contacts, ...(m.contacts ?? []).filter((c) => c.to > cut).map((c) => ({ ...c, from: Math.max(c.from + dt, lead.land + 0.05), to: c.to + dt }))],
+  };
+}
+
+/** back full: a 360 that drops onto the back, the bed throws the body on up to the feet */
+const BACK_DROP_360: Lead = {
+  land: 3.42,
+  spun: [360, 0, 0, 0],
+  bed: [[0, 0.03], [0.42, 0.12], [0.62, 0], [BOUNCE, 0], [1.25, 0.18], [SPRING, 0], [2.32, 0], [2.5, 0.26], [2.72, 0], [3.42, 0]],
+  keys: [
+    ...bounceIn(0.15),
+    key(SPRING, LIFT, sym({ sh: [160, 0, 0] }), { pos: [0, 1.1, 0.17], rot: [12, -4, 0, 0], ch: [-2, 0, 8], air: 0.52 }),
+    key(1.66, LIFT, WRAP, { rot: [92, -12, 0, 0], ch: [0, 0, 6] }),
+    key(1.88, LIFT, WRAP, sym({ hp: [10, 0, 0], kn: 6 }), { rot: [226, -34, 0, 0], ch: [0, 0, 0], nk: [8, 0, 0] }),
+    // the arms open, the hips fold: seat and back come down together
+    key(2.1, LIFT, sym({ hp: [58, 4, 0], kn: 40, an: -24, to: 0, sh: [66, 40, 0], el: 50 }), { rot: [336, -66, 0, 0], sp: [10, 0, 0], ch: [8, 0, 0], nk: [20, 0, 0] }),
+    ...offTheBack(360, 360, -0.35),
+  ],
+  contacts: [...bounceInContacts(0.15), { limb: 'trunk', from: 2.32, to: 2.66, y: 'floor' }, ...feetToes(3.42, 3.46, 0.15)],
+};
+
+/** front full: from the knees, tucked, onto the feet */
+const KNEES_UP = 0.7;
+const KNEES_LAND = 1.44;
+const KNEES_TO_FEET: Lead = {
+  land: KNEES_LAND,
+  spun: [0, 360, 0, 360],
+  bed: [[0, 0.03], [0.5, 0.17], [KNEES_UP, 0], [KNEES_LAND, 0]],
+  keys: [
+    key(0, KNEEL, { pos: [0, 0.52, -0.57], hold: 0.25 }),
+    key(0.5, KNEEL, sym({ hp: [46, 4, 0], kn: 132, sh: [-34, 10, 0], el: 12 }), { pos: [0, 0.485, -0.78], rot: [0, 16, 0, 0], sp: [5, 0, 0] }),
+    // the hips snap up, arms thrown high
+    key(KNEES_UP, KNEEL, sym({ hp: [2, 4, 0], kn: 88, sh: [164, 4, 0], el: 8 }), { pos: [0, 0.6, -0.51], rot: [0, 12, 0, 0], air: 0.8 }),
+    key(0.86, sym({ hp: [84, 4, 0], kn: 116, an: -36, to: 0, sh: [96, 14, 0], el: 50, hd: 0.5 }), { rot: [0, 88, 0, 6], sp: [18, 0, 0], ch: [12, 0, 6], nk: [14, 0, 0] }),
+    key(1.02, BALL, WRAP, sym({ hp: [108, 4, 0], kn: 122 }), { rot: [0, 184, 0, 86], sp: [16, 0, 0], ch: [10, 0, 0], nk: [8, 0, 0] }),
+    key(1.16, BALL, WRAP, sym({ hp: [104, 4, 0], kn: 118 }), { rot: [0, 266, 0, 232], sp: [16, 0, 0], ch: [10, 0, 0], nk: [2, 0, 0] }),
+    key(1.29, sym({ hp: [70, 6, 0], kn: 82, an: -14, sh: [60, 20, 20], el: 80, hd: 0.4 }), { rot: [0, 328, 0, 332], sp: [10, 0, 0], ch: [4, 0, 0], nk: [-6, 0, 0] }),
+    key(KNEES_LAND, STAND, sym({ hp: [52, 6, -2], kn: 54, an: 14, sh: [84, 10, 0], el: 14, hd: 0.3 }), { pos: [0, 0.87, -0.19], rot: [0, 380, 0, 360], sp: [6, 0, 0], ch: [2, 0, 0], nk: [-14, 0, 0], land: true }),
+  ],
+  contacts: [...kneesDown(0, 0.5), ...feetFlat(KNEES_LAND, KNEES_LAND + 0.08, -0.2)],
+};
+
 const TRAMPOLINE: Motion[] = [
   // one small bounce, body thrown up first, then the wrap
   offTheBed(STANDING_FULL, { id: 'trampoline-standing-full', name: 'Standing full on a trampoline', land: 1.95, air: 0.95, dz: -0.2, start: 0.15, still: 11 }),
-  // the same bounce, twisting in a tight tuck
-  offTheBed(BACK_FULL, {
+  // first a 360 that drops onto the back, then the whole turn in the air, twisting in a tight tuck, onto the feet
+  withLead(offTheBed(BACK_FULL, {
     id: 'trampoline-back-full',
-    name: 'Back full on a trampoline',
+    name: '360 to the back, then the back full, on a trampoline',
     land: 1.74,
     air: 0.95,
     dz: -0.2,
     start: 0.15,
     shape: (_, f) => (f > 0.15 && f < 0.7 ? pose(BALL, WRAP, sym({ hp: [108, 4, 0], kn: 122 })) : {}),
     still: 10,
-  }),
-  offTheBed(FRONT_FULL, { id: 'trampoline-front-full', name: 'Front full on a trampoline', land: 2.06, air: 0.95, dz: 0.2, start: -0.2, still: 11 }),
+  }), BACK_DROP_360, 1.24),
+  // first from the knees to the feet, then feet to feet
+  withLead(offTheBed(FRONT_FULL, { id: 'trampoline-front-full', name: 'Front full on a trampoline: from the knees, then from the feet', land: 2.06, air: 0.95, dz: 0.2, start: -0.2, still: 11 }), KNEES_TO_FEET, 1.24),
 ];
-
-/** kneeling on the bed, the tops of the feet down behind */
-const KNEEL: Pose = pose(TALL_KNEEL, sym({ an: -58, to: 0 }));
-const kneesDown = (from: number, to: number): Contact[] => [{ limb: ['kL', 'kR'], from, to, y: 'floor' }];
 
 TRAMPOLINE.push(
   {
@@ -222,14 +295,7 @@ TRAMPOLINE.push(
       key(1.68, sym({ hp: [84, 4, 0], kn: 80, an: -30, to: 0, hd: 0.4 }), { rot: [0, 74, 4, 6], shL: [70, 20, 0], shR: [96, -14, 20], elL: 50, elR: 40, sp: [16, 0, 4], ch: [12, 0, 12], nk: [16, 0, 10] }),
       key(1.9, BALL, { rot: [0, 158, 8, 12], sp: [24, 0, 4], ch: [16, 0, 8], nk: [18, 0, 8] }),
       key(2.1, BALL, { rot: [0, 218, 6, 10], sp: [22, 0, 0], ch: [14, 0, 0], nk: [22, 0, 0] }),
-      // flat on the rounded back, chin in, legs over the hips
-      key(2.32, sym({ hp: [104, 6, 0], kn: 84, an: -24, to: 0, sh: [70, 14, 0], el: 14, hd: 0.2 }), { pos: [0, 0.14, 0.22], rot: [0, 262, 0, 0], sp: [14, 0, 0], ch: [10, 0, 0], nk: [24, 0, 0], land: true }),
-      key(2.5, sym({ hp: [116, 6, 0], kn: 96, an: -24, sh: [64, 16, 0], el: 14 }), { pos: [0, 0.14, 0.26], rot: [0, 264, 0, 0], sp: [16, 0, 0], ch: [12, 0, 0], nk: [26, 0, 0] }),
-      // the bed throws back: the legs kick out and down, the chest follows the arms up
-      key(2.72, sym({ hp: [72, 6, 0], kn: 46, an: -24, sh: [84, 14, 0], el: 10 }), { pos: [0, 0.2, 0.28], rot: [0, 278, 0, 0], sp: [10, 0, 0], ch: [6, 0, 0], nk: [14, 0, 0], air: 0.2 }),
-      key(2.98, sym({ hp: [64, 4, 0], kn: 66, an: -20, sh: [100, 12, 0], el: 14 }), { rot: [0, 312, 0, 0], sp: [8, 0, 0], ch: [4, 0, 0], nk: [4, 0, 0] }),
-      key(3.22, sym({ hp: [40, 2, 0], kn: 46, an: -12, sh: [100, 14, 0], el: 16 }), { rot: [0, 344, 0, 0], sp: [4, 0, 0], ch: [0, 0, 0], nk: [-6, 0, 0] }),
-      key(3.42, sym({ hp: [28, 0, 0], kn: 32, an: 6, to: 0, sh: [92, 14, 0], el: 14, hd: 0.25 }), { pos: [0, 0.93, 0.44], rot: [0, 364, 0, 0], sp: [4, 0, 0], ch: [0, 0, 0], nk: [-6, 0, 0], land: true }),
+      ...offTheBack(),
       key(3.64, sym({ hp: [62, 0, 0], kn: 74, an: 20, sh: [80, 14, 0], el: 14 }), { pos: [0, 0.78, 0.4], rot: [0, 374, 0, 0], sp: [8, 0, 0], nk: [-10, 0, 0] }),
       key(4.2, STAND, { pos: [0, 0.98, 0.5], rot: [0, 360, 0, 0], hold: 0.3 }),
     ],
@@ -342,6 +408,40 @@ function spin(o: Spin): Motion {
 const PIVOT: V3 = [0.24, 0, 0.296];
 const afterPivot = (p: Pose, deg: number): Pose => shift(turned(p, deg), PIVOT[0], 0, PIVOT[2]);
 
+/** a clip that goes on into the shoulder roll of the ground library: squat down where it stands, roll over the right shoulder, stand up */
+function intoShoulderRoll(m: Motion, view: number): Motion {
+  const roll = GROUND.find((r) => r.id === 'shoulder-roll')!;
+  const last = m.keys.at(-1)!;
+  // here the roll's 5 cm mat starts just ahead of the toes: the feet push off the floor, hands and back land on the mat
+  const dy = -0.05;
+  const dz = 0.039;
+  const sit = last.t + (last.hold ?? 0) + 0.75;
+  const spun = last.rot![0];
+  const keys = roll.keys.map((k): Key => ({
+    ...k,
+    t: sit + k.t - (k.t > 0 ? 0.15 : 0),
+    ...(k.t === 0 ? { hold: 0.15 } : {}),
+    ...(k.pos ? { pos: [k.pos[0], k.pos[1] + (k.t < 0.5 ? dy : 0), k.pos[2] + dz] as V3 } : {}),
+    ...(k.rot ? { rot: [k.rot[0] + spun, k.rot[1], k.rot[2], k.rot[3]] as Pose['rot'] } : {}),
+  }));
+  const contacts = (roll.contacts ?? [])
+    .filter((c) => c.from > 0)
+    .map((c): Contact => ({
+      ...c,
+      from: sit + c.from - 0.15,
+      to: sit + c.to - 0.15,
+      ...(typeof c.y === 'number' && c.from < 1 ? { y: c.y + dy } : {}),
+      ...(c.at ? { at: [c.at[0], c.at[1], c.at[2] + dz] as V3 } : {}),
+    }));
+  return {
+    ...m,
+    view,
+    props: [{ kind: 'mat', z: 1.28, w: 1.3, d: 2.06, h: 0.05 }],
+    keys: [...m.keys, ...keys],
+    contacts: [...(m.contacts ?? []).map((c) => (c.to > last.t ? { ...c, to: sit + 0.35 } : c)), ...contacts],
+  };
+}
+
 const SETS: Motion[] = [
   // the half turn on the left foot runs straight into the dip and on into the jump
   spin({
@@ -400,10 +500,11 @@ const SETS: Motion[] = [
     to: [0, 0, -0.42],
     flight: 0.58,
   }),
-  // the front-full set: right arm high, left arm a little low, kept there through the dip and the push
-  spin({
+  // the front-full set: right arm high, left arm a little low, kept there through the dip and the push; then the roll the
+  // set leads into, the right shoulder driving across toward the left leg
+  intoShoulderRoll(spin({
     id: 'set-arm-360',
-    name: '360 with one arm high and one low',
+    name: 'Set-arm 360, then a shoulder roll',
     view: 20,
     still: 8,
     entry: [
@@ -421,7 +522,7 @@ const SETS: Motion[] = [
     from: [0, 0, 0.08],
     to: [0, 0, 0],
     flight: 0.58,
-  }),
+  }), 34),
   {
     // jump as high as possible with the arms by the ears, tuck only at the top, land almost on the take-off spot
     id: 'high-backflip',
@@ -641,10 +742,27 @@ J_STEPS.push({
 const HOP_SPOT: V3 = [0, 0, 0.2];
 const onHop = (p: Pose, deg: number): Pose => shift(turned(p, deg), 0, 0, HOP_SPOT[2]);
 const bedCork = corkFlight({ heading: 60, up: SPRING, flight: 0.9, to: [0.2, 0, -0.05], twoFeet: true });
-J_STEPS.push({
-  // both arms go up and over the left shoulder, the right leg follows them, the feet land together
+/** corkscrew: a fast 360 on the spot */
+const FAST_360: Lead = {
+  land: 1.23,
+  spun: [360, 0, 0, 0],
+  bed: [[0, 0.03], [0.42, 0.14], [0.62, 0], [1.23, 0]],
+  keys: [
+    key(0, shift(STAND, 0, 0, -0.4), { hold: 0.2 }),
+    key(0.42, shift(DIP, 0, 0, -0.4), sym({ hp: [42, 0, 0], kn: 52, an: 14, sh: [10, 50, 0], el: 10 }), { pos: [0, 0.87, -0.45], rot: [-6, 9, 0, 0], sp: [4, 0, 0], ch: [0, 0, -12] }),
+    key(0.56, PUSH, sym({ sh: [100, 40, 0], el: 14 }), { pos: [0, 1.03, -0.38], rot: [6, 2, 0, 0], ch: [-2, 0, 6] }),
+    key(0.62, LIFT, sym({ sh: [130, 20, 0], el: 20 }), { pos: [0, 1.08, -0.38], rot: [16, 0, 0, 0], ch: [-2, 0, 10], air: 0.42 }),
+    key(0.76, LIFT, WRAP, { rot: [76, 0, 0, 0], ch: [0, 0, 4] }),
+    key(0.93, LIFT, WRAP, { rot: [204, 0, 0, 0], ch: [0, 0, 0] }),
+    key(1.08, LIFT, WRAP, { rot: [312, 0, 0, 0], ch: [0, 0, -2] }),
+    key(1.23, TOUCH, sym({ sh: [40, 40, 0], el: 30 }), { pos: [0, 1.0, -0.43], rot: [358, 2, 0, 0], land: true }),
+  ],
+  contacts: [...feetFlat(0, 0.44, -0.4), ...feetToes(0.44, 0.54, -0.4), ...feetToes(1.23, 1.27, -0.4)],
+};
+J_STEPS.push(withLead({
+  // first a fast 360; then both arms go up and over the left shoulder, the right leg follows them, the feet land together
   id: 'trampoline-corkscrew',
-  name: 'Corkscrew on a trampoline',
+  name: 'Fast 360, then the corkscrew, on a trampoline',
   view: -30,
   tilt: 14,
   speed: 0.45,
@@ -672,7 +790,7 @@ J_STEPS.push({
     ...moved(feetTurned(1.28, 1.38, 50, true), 0, HOP_SPOT[2]),
     ...bedCork.contacts,
   ],
-});
+}, FAST_360, 0.42));
 
 // ---------------------------------------------------------------- cart full off the cartwheel
 /** where the feet land out of the left-hand-first cartwheel, and which way the figure faces there */

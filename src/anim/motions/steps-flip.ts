@@ -923,11 +923,27 @@ STEPS_FLIP.push({
   // the finished shoulder roll, mirrored to the left shoulder, from the moment the hips pass over the hands
   const dt = 0.32;
   const roll = mirrorKeys(GROUND.find((m) => m.id === 'shoulder-roll')!.keys.slice(3), dt);
+  /** hips over the hands, the lead leg pushing off, the back leg swinging up: the way into the roll */
+  const over = key(1.04, { pos: [0, 0.8, 0.1], rot: [0, 102, -6, 8], sp: [26, 0, 0], ch: [24, 0, 0], nk: [40, -12, -30], hpL: [112, 4, 0], knL: 66, anL: -4, toL: 46, hpR: [62, 6, 0], knR: 48, anR: -20, toR: 0, shL: [100, -12, -4], elL: 60, prL: 68, wrL: [78, 26], shR: [100, 0, 8], elR: 58, prR: 68, wrR: [78, 26] });
+  const rollOn: Key[] = [over, { ...roll[0], knR: 122 }, ...roll.slice(1)];
+  const rollPins: Contact[] = [
+    { limb: 'fL', from: 0.86, to: 1.1, at: [0.1, 0, 0.168], y: 'surface', on: 'toes' },
+    { limb: 'hR', from: 0.77, to: 1.14 + dt, at: [-0.19, 0.08, 0.3], flat: false },
+    { limb: 'hL', from: 0.84, to: 1.1 + dt, at: [0.04, 0.08, 0.32], flat: true, yaw: 22 },
+    { limb: 'trunk', from: 1.2 + dt, to: 1.76 + dt, y: 'surface' },
+  ];
+  /** the second roll, one full turn over already, goes back the other way: `later` seconds after the first, over a spot BACK metres down the mat */
+  const later = 4.42;
+  const BACK = 0.95;
+  const there = (p: V3): V3 => [-p[0], p[1], BACK - p[2]];
+  const back = (k: Key): Key => ({ ...k, t: k.t + later, ...(k.pos ? { pos: there(k.pos) } : {}), ...(k.rot ? { rot: [k.rot[0] + 180, k.rot[1] + 360, k.rot[2], k.rot[3]] as Pose['rot'] } : {}) });
+  const backPin = (c: Contact): Contact => ({ ...c, from: c.from + later, to: c.to + later, ...(c.at ? { at: there(c.at) } : {}), ...(c.yaw !== undefined ? { yaw: c.yaw + 180 } : {}) });
   STEPS_FLIP.push({
     // from one knee, left foot in front: the left arm threads in beside the lead foot, the left shoulder goes down and
-    // the roll runs across the back to the right hip, up onto the feet
+    // the roll runs across the back to the right hip, up onto the feet; then turn round and the same roll back again
+    // from standing, the left foot stepped in front
     id: 'kneeling-side-shoulder-roll',
-    name: 'Side shoulder roll from one knee',
+    name: 'Side shoulder roll, kneeling, then standing',
     view: 296,
     tilt: 12,
     speed: 0.5,
@@ -938,19 +954,32 @@ STEPS_FLIP.push({
       // chest down over the lead thigh, right hand flat ahead, the left hand reaching in past the lead foot
       key(0.72, { pos: [0, 0.62, -0.2], rot: [0, 58, -2, 0], sp: [22, 0, 4], ch: [20, 0, 6], nk: [26, -6, -14], hpL: [128, 4, 0], knL: 100, anL: 24, hpR: [48, 4, 0], knR: 80, anR: -50, toR: 0, shL: [80, -10, -4], elL: 30, prL: 66, wrL: [80, 20], hdL: 0, shR: [78, 4, 8], elR: 30, prR: 66, wrR: [80, 20], hdR: 0 }),
       // the lead leg pushes, the hips rise over the hands, the back leg swings up behind
-      key(1.04, { pos: [0, 0.8, 0.1], rot: [0, 102, -6, 8], sp: [26, 0, 0], ch: [24, 0, 0], nk: [40, -12, -30], hpL: [112, 4, 0], knL: 66, anL: -4, toL: 46, hpR: [62, 6, 0], knR: 48, anR: -20, toR: 0, shL: [100, -12, -4], elL: 60, prL: 68, wrL: [78, 26], shR: [100, 0, 8], elR: 58, prR: 68, wrR: [78, 26] }),
-      { ...roll[0], knR: 122 },
-      ...roll.slice(1),
+      ...rollOn.slice(0, -1),
+      { ...rollOn[rollOn.length - 1], hold: 0.1 },
+      // turn round to the left in three steps: left foot, right foot, left foot into a stride
+      key(3.52, STAND, { pos: [-0.05, 1.01, 1.38], rot: [36, 360, 0, 0], hpL: [24, 20, 0], knL: 58, anL: 8, hpR: [4, 0, 0], knR: 6, anR: 2, shL: [14, 50, 0], shR: [14, 50, 0], elL: 14, elR: 14 }),
+      key(3.76, STAND, { pos: [-0.01, 1.0, 1.27], rot: [84, 360, 0, 0], hpL: [6, 10, 0], knL: 10, anL: 4, hpR: [20, 0, 0], knR: 52, anR: 6, toR: 0, shL: [16, 50, 0], shR: [16, 50, 0], elL: 14, elR: 14 }),
+      key(3.98, STAND, { pos: [0.03, 1.01, 1.22], rot: [132, 360, 0, 0], hpL: [4, 0, 0], knL: 8, anL: 4, hpR: [20, 20, 0], knR: 60, anR: 8, toR: 0, shL: [16, 40, 0], shR: [16, 40, 0], elL: 14, elR: 14 }),
+      key(4.2, STAND, { pos: [0.05, 1.0, 1.3], rot: [170, 360, 0, 0], hpL: [10, 0, 0], knL: 24, anL: 0, hpR: [2, 6, 0], knR: 8, anR: 4, shL: [24, 24, 0], shR: [20, 24, 0], elL: 18, elR: 18 }),
+      key(4.4, STAND, { pos: [0.04, 0.98, 1.24], rot: [178, 362, 0, 0], hpL: [40, 0, 0], knL: 60, anL: 8, hpR: [-4, 6, 0], knR: 10, anR: 8, shL: [34, 16, 0], shR: [22, 18, 0], elL: 22, elR: 22 }),
+      // the stride: left foot in front, standing
+      back(key(0.24, STAND, { pos: [0, 0.93, -0.2], rot: [0, 6, 0, 0], hpL: [34, 4, 0], knL: 30, anL: 4, hpR: [-20, 4, 0], knR: 18, anR: 10, shL: [44, 14, 0], elL: 26, shR: [30, 16, 0], elR: 26, hold: 0.12 })),
+      back(key(0.76, { pos: [0, 0.655, -0.13], rot: [0, 64, -2, 0], sp: [24, 0, 4], ch: [22, 0, 6], nk: [26, -6, -14], hpL: [124, 4, 0], knL: 82, anL: 20, toL: 0, hpR: [52, 4, 0], knR: 44, anR: -14, toR: 30, shL: [88, -10, -4], elL: 30, prL: 66, wrL: [80, 20], hdL: 0, shR: [86, 4, 8], elR: 30, prR: 66, wrR: [80, 20], hdR: 0 })),
+      ...rollOn.map(back),
     ],
     contacts: [
       { limb: 'fL', from: 0, to: 0.86, at: [0.1, 0, 0.02], y: 'surface', flat: true },
-      { limb: 'fL', from: 0.86, to: 1.1, at: [0.1, 0, 0.168], y: 'surface', on: 'toes' },
       { limb: 'kR', from: 0, to: 0.5, at: [-0.1, 0, -0.5], y: 'surface' },
       { limb: 'fR', from: 0, to: 0.54, at: [-0.1, 0.112, -0.915] },
-      { limb: 'hR', from: 0.77, to: 1.14 + dt, at: [-0.19, 0.08, 0.3], flat: false },
-      { limb: 'hL', from: 0.84, to: 1.1 + dt, at: [0.04, 0.08, 0.32], flat: true, yaw: 22 },
-      { limb: 'trunk', from: 1.2 + dt, to: 1.76 + dt, y: 'surface' },
-      { limb: ['fL', 'fR'], from: 1.84 + dt, to: 3.2 + dt, y: 'surface', flat: true },
+      ...rollPins,
+      { limb: 'fL', from: 1.84 + dt, to: 3.3, y: 'surface', flat: true },
+      { limb: 'fR', from: 1.84 + dt, to: 3.7, y: 'surface', flat: true },
+      { limb: 'fL', from: 3.76, to: 4.24, at: [0.04, 0, 1.16], y: 'surface', flat: true, yaw: 100 },
+      { limb: 'fR', from: 4.18, to: 4.9, at: [0.1, 0, 1.46], y: 'surface', flat: true, yaw: 164 },
+      { limb: 'fR', from: 4.9, to: 5.32, at: [0.141, 0, 1.318], y: 'surface', on: 'toes' },
+      backPin({ limb: 'fL', from: 0.24, to: 0.84, at: [0.1, 0, 0.02], y: 'surface', flat: true, yaw: 0 }),
+      ...rollPins.map(backPin),
+      backPin({ limb: ['fL', 'fR'], from: 1.84 + dt, to: 3.2 + dt, y: 'surface', flat: true }),
     ],
   });
 }

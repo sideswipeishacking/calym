@@ -1,0 +1,108 @@
+.intro {
+  --stage-c: var(--ready);
+  display: grid;
+  gap: var(--s-6);
+}
+.intro__card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: var(--s-5);
+  padding: var(--s-5);
+}
+.intro__figure {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.intro__go {
+  display: grid;
+  gap: var(--s-4);
+}
+.intro__time {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0 var(--s-2);
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: var(--t-xl);
+}
+.intro__time .num {
+  font-size: var(--t-4xl);
+  line-height: 0.9;
+}
+.intro__of {
+  font: 400 var(--t-md) / 1.4 var(--font-body);
+  color: var(--ink-3);
+}
+.intro__start {
+  --btn-c: var(--stage-c);
+  min-height: 60px;
+  justify-content: center;
+  font-size: var(--t-lg);
+}
+.intro__note {
+  font-size: var(--t-sm);
+  color: var(--ink-3);
+}
+
+.intro__moves h2 {
+  font-size: var(--t-xl);
+}
+.intro__moves ol {
+  list-style: none;
+  margin: var(--s-3) 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 var(--s-6);
+}
+.intro__moves button {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: 30px minmax(0, 1fr) auto;
+  gap: 2px var(--s-2);
+  align-content: start;
+  align-items: baseline;
+  padding: var(--s-3) 0;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: none;
+  text-align: left;
+}
+.intro__moves .num {
+  color: var(--ink-3);
+}
+.intro__moves .mono {
+  font-size: var(--t-xs);
+  color: var(--ink-3);
+}
+.intro__name {
+  font-weight: 500;
+}
+.intro__how {
+  grid-column: 2 / -1;
+  font-size: var(--t-sm);
+  color: var(--ink-3);
+}
+@media (hover: hover) and (pointer: fine) {
+  .intro__moves button:hover .intro__name {
+    color: var(--stage-c);
+  }
+}
+
+@media (max-width: 760px) {
+  .intro__card {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--s-3);
+    padding: var(--s-4);
+  }
+  .intro__figure .clip {
+    height: 230px !important;
+  }
+  .intro__moves ol {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

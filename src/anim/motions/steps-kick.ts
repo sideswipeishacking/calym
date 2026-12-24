@@ -560,8 +560,8 @@ const DROP = flip('stomach-drop');
 const DROP_WARP: [number, number][] = [[0, 0], [0.72, 0.72], [1.3, 1.46], [1.42, 1.74]];
 /** bounce and front drop, up to the moment the bed throws the body back (1.74 s) */
 const dropKeys = (last: Pose = {}): PKey[] => {
-  const m = bouncy({ ...DROP, keys: DROP.keys.slice(0, 7).map((k) => (k.air && k.t > 1 ? { ...k, air: undefined } : k)) }, { id: '', name: '', warp: DROP_WARP, bed: [] });
-  return m.keys.map((k, i) => (i === 6 ? { ...k, ...last, air: 0.5 } : k));
+  const m = bouncy({ ...DROP, keys: DROP.keys.filter((k) => k.t < 1.43).map((k) => (k.air && k.t > 1 ? { ...k, air: undefined } : k)) }, { id: '', name: '', warp: DROP_WARP, bed: [] });
+  return m.keys.map((k, i) => (i === m.keys.length - 1 ? { ...k, ...last, air: 0.5 } : k));
 };
 const DROP_PINS: Contact[] = [...feetFlat(0, 0.48), ...feetToes(0.48, 0.64), { limb: 'trunk', from: 1.46, to: 1.66, y: 'floor' }];
 /** the bed under a bounce, a front drop and a landing at T, standing still at E */
@@ -574,6 +574,34 @@ const fromFront = (o: { id: string; name: string; last?: Pose; T: number; bed?: 
 };
 /** back drop: on the back, legs up at a right angle, chin in, arms ahead */
 const BACK_DROP: Pose = pose(sym({ hp: [92, 5, 0], kn: 12, an: -24, to: 0, sh: [66, 14, 0], el: 12, pr: 0, wr: [0, 0], hd: 0.2 }), { rot: [0, -88, 0, 0], sp: [14, 0, 0], ch: [10, 0, 0], nk: [24, 0, 0] });
+
+/** thrown by the bed: the feet leave first, one flat turn, the feet come under and land */
+const SPIN_KEYS: PKey[] = [
+  at(1.94, sym({ hp: [30, 6, 0], kn: 92, an: -30, to: 0, sh: [76, 14, 0], el: 110, hd: 0.6, pr: 0 }), { rot: [82, 82, 0, 0], sp: [4, 0, 4], ch: [-2, 0, 8], nk: [-12, 0, 14] }),
+  at(2.14, sym({ hp: [44, 6, 0], kn: 100, an: -30, sh: [70, 14, 0], el: 112, hd: 0.6 }), { rot: [180, 76, 0, 0], sp: [8, 0, 0], ch: [0, 0, 4], nk: [-12, 0, 10] }),
+  at(2.36, sym({ hp: [66, 6, 0], kn: 96, an: -24, sh: [84, 24, 0], el: 70, hd: 0.4 }), { rot: [274, 54, 0, 0], sp: [8, 0, 0], ch: [2, 0, 0], nk: [-10, 0, 4] }),
+  at(2.56, sym({ hp: [54, 2, 0], kn: 66, an: -14, sh: [92, 26, 0], el: 26, hd: 0.25 }), { rot: [334, 26, 0, 0], sp: [6, 0, 0], ch: [0, 0, 0], nk: [-10, 0, 0] }),
+  at(2.74, sym({ sh: [92, 24, 0], el: 16, wr: [0, 0] }), { pos: [0, 0.93, 0.14], rot: [356, 6, 0, 0], sp: [4, 0, 0], ch: [0, 0, 0], nk: [-8, 0, 0], land: true, on: landAt(0, 0.18) }),
+  at(2.96, sym({ sh: [80, 18, 0], el: 14 }), { pos: [0, 0.79, 0.08], rot: [360, 13, 0, 0], sp: [8, 0, 0], nk: [-10, 0, 0], on: landAt(0, 0.18) }),
+  at(3.6, STAND, { pos: [0, 0.98, 0.18], rot: [360, 0, 0, 0], hold: 0.3, on: landAt(0, 0.18) }),
+];
+/** a flat full spin from the stomach drop */
+const SPIN_FRONT = fromFront({ id: '', name: '', T: 2.74, view: 60, tilt: 22, last: pose(sym({ hp: [-14, 4, 0], kn: 50, an: -34, sh: [96, 40, 0], el: 96, pr: 60, wr: [0, 0] }), { pos: [0, 0.18, 0.14], rot: [10, 84, 0, 0], ch: [-10, 0, 14], nk: [-22, 0, 14] }) }, SPIN_KEYS);
+/** down on the knees and forearms: elbows under the shoulders, hips over the knees */
+const KNEES_FOREARMS: Pose = pose(sym({ hp: [102, 4, 0], kn: 90, an: -50, to: 0, sh: [76, 6, 0], el: 100, pr: 70, wr: [0, 0], hd: 0, sc: [0, 6] }), { pos: [0, 0.462, -0.2], rot: [0, 105, 0, 0], sp: [0, 0, 0], ch: [0, 0, 0], nk: [-18, 0, 0] });
+/** the same spin from a bounce on the knees and forearms */
+const SPIN_KNEES: Motion = (() => {
+  const m = fromFront({ id: '', name: '', T: 2.74, view: 60, tilt: 22, last: KNEES_FOREARMS }, SPIN_KEYS);
+  const soft = (k: Key): Key[] => {
+    // resting on the bed from the landing to the throw, sinking and rising with it
+    if (k.t > 1.45 && k.t < 1.5) return [{ ...k, ...KNEES_FOREARMS }, ...[1.5, 1.6, 1.7].map((t) => key(t, KNEES_FOREARMS))];
+    if (k.t > 1.7 && k.t < 1.75) return [{ ...k, ...KNEES_FOREARMS }];
+    if (k.t > 0.9 && k.t < 1.1) return [{ ...k, ...sym({ hp: [30, 4, 0], kn: 50, sh: [120, 14, 0], el: 40 }), rot: [0, 40, 0, 0], sp: [2, 0, 0], ch: [0, 0, 0] }];
+    if (k.t > 1.1 && k.t < 1.4) return [{ ...k, ...sym({ hp: [84, 4, 0], kn: 88, an: -40, sh: [96, 8, 0], el: 80, pr: 50 }), rot: [0, 86, 0, 0], sp: [2, 0, 0], ch: [0, 0, 0] }];
+    return [k];
+  };
+  return { ...m, keys: m.keys.flatMap(soft), contacts: m.contacts!.filter((c) => c.limb !== 'trunk') };
+})();
 
 STEPS_KICK.push(
   // the front drop to the feet with the bed working under it
@@ -594,16 +622,28 @@ STEPS_KICK.push(
     at(3.46, sym({ sh: [80, 14, 0], el: 14 }), { pos: [0, 0.79, 0.16], rot: [0, 13, 0, 0], sp: [8, 0, 0], nk: [-10, 0, 0], on: landAt(0, 0.26) }),
     at(4.1, STAND, { pos: [0, 0.98, 0.26], hold: 0.3, on: landAt(0, 0.26) }),
   ]),
-  // front drop, the feet leave the bed first and the body spins flat once around before the feet come under
-  fromFront({ id: 'stomach-drop-spin', name: 'Stomach drop with a flat full spin to feet', T: 2.74, view: 60, tilt: 22, still: 9, last: pose(sym({ hp: [-14, 4, 0], kn: 50, an: -34, sh: [96, 40, 0], el: 96, pr: 60, wr: [0, 0] }), { pos: [0, 0.18, 0.14], rot: [10, 84, 0, 0], ch: [-10, 0, 14], nk: [-22, 0, 14] }) }, [
-    at(1.94, sym({ hp: [30, 6, 0], kn: 92, an: -30, to: 0, sh: [76, 14, 0], el: 110, hd: 0.6, pr: 0 }), { rot: [82, 82, 0, 0], sp: [4, 0, 4], ch: [-2, 0, 8], nk: [-12, 0, 14] }),
-    at(2.14, sym({ hp: [44, 6, 0], kn: 100, an: -30, sh: [70, 14, 0], el: 112, hd: 0.6 }), { rot: [180, 76, 0, 0], sp: [8, 0, 0], ch: [0, 0, 4], nk: [-12, 0, 10] }),
-    at(2.36, sym({ hp: [66, 6, 0], kn: 96, an: -24, sh: [84, 24, 0], el: 70, hd: 0.4 }), { rot: [274, 54, 0, 0], sp: [8, 0, 0], ch: [2, 0, 0], nk: [-10, 0, 4] }),
-    at(2.56, sym({ hp: [54, 2, 0], kn: 66, an: -14, sh: [92, 26, 0], el: 26, hd: 0.25 }), { rot: [334, 26, 0, 0], sp: [6, 0, 0], ch: [0, 0, 0], nk: [-10, 0, 0] }),
-    at(2.74, sym({ sh: [92, 24, 0], el: 16, wr: [0, 0] }), { pos: [0, 0.93, 0.14], rot: [356, 6, 0, 0], sp: [4, 0, 0], ch: [0, 0, 0], nk: [-8, 0, 0], land: true, on: landAt(0, 0.18) }),
-    at(2.96, sym({ sh: [80, 18, 0], el: 14 }), { pos: [0, 0.79, 0.08], rot: [360, 13, 0, 0], sp: [8, 0, 0], nk: [-10, 0, 0], on: landAt(0, 0.18) }),
-    at(3.6, STAND, { pos: [0, 0.98, 0.18], rot: [360, 0, 0, 0], hold: 0.3, on: landAt(0, 0.18) }),
-  ]),
+  // two bounces, one after the other: from the knees and forearms, then from the stomach; both times the feet leave the bed
+  // first and the body spins flat once around before the feet come under
+  (() => {
+    const T2 = 3.61; // the second bounce starts where the first one stands
+    const a = bouncy(SPIN_KNEES, { id: '', name: '', warp: [[0, 0], [1.74, 1.74], [2.74, 2.6], [3.9, 3.76]], bed: dropBed(2.6, 3.46) });
+    const back = (p: V3): V3 => [p[0], p[1], p[2] - 0.18];
+    return {
+      ...SPIN_FRONT,
+      id: 'stomach-drop-spin',
+      name: 'Stomach drop with a flat full spin to feet',
+      still: 26,
+      bed: [...a.bed!, ...SPIN_FRONT.bed!.slice(1).map(([t, d]): [number, number] => [t + T2, d])],
+      keys: [
+        ...a.keys.map((k) => ({ ...k, ...(k.pos ? { pos: back(k.pos) } : {}), ...(k.t > 3.2 ? { hold: 0.15 } : {}) })),
+        ...SPIN_FRONT.keys.slice(1).map((k) => ({ ...k, t: k.t + T2, ...(k.rot ? { rot: [k.rot[0] + 360, k.rot[1], k.rot[2], k.rot[3]] as R4 } : {}) })),
+      ],
+      contacts: [
+        ...a.contacts!.map((c) => ({ ...c, to: Math.min(c.to, T2), ...(c.at ? { at: back(c.at) } : {}) })),
+        ...SPIN_FRONT.contacts!.map((c) => ({ ...c, from: c.from + T2, to: c.to + T2 })),
+      ],
+    };
+  })(),
   // the Cody taken back over the left shoulder: a small flick of the feet, the head looks over the shoulder for the bed
   fromFront({ id: 'over-shoulder-cody', name: 'Over-the-shoulder Cody', T: 2.66, view: 40, still: 9, last: pose(sym({ hp: [-8, 4, 0], kn: 22, an: -36, sh: [120, 30, 0], el: 70 }), { pos: [0, 0.17, 0.12], rot: [0, 80, 0, 0], ch: [-8, 4, 4], nk: [-22, 4, 10] }) }, [
     at(1.92, sym({ hp: [70, 4, 0], kn: 100, an: -30, to: 0, sh: [106, 20, 0], el: 50, hd: 0.5, pr: 0, wr: [0, 0] }), { rot: [-22, 34, 0, 22], sp: [10, 4, 0], ch: [4, 6, 4], nk: [-10, 10, 20] }),
@@ -1165,8 +1205,19 @@ const leaning = (a: number, el: number, more: Pose = {}): Pose & Pick<PKey, 'on'
 });
 const palms = (y: number): PKey['on'] => ({ hL: { hand: [0.2, y, FALL_AT - 0.03], face: [0, 0, -1], bend: [0.7, -1, -0.4] }, hR: { hand: [-0.2, y, FALL_AT - 0.03], face: [0, 0, -1], bend: [-0.7, -1, -0.4] } });
 const reachOut = sym({ sh: [84, 0, 0], hd: 0, wr: [70, 0] });
+const HOP_BACK = -0.22; // where the second rep's small hop starts
+/** the fall onto the palms and the shove back to standing, the feet staying at z = 0; t is when the fall starts */
+const wallRep = (t: number): PKey[] => [
+  at(t, leaning(7, 16, pose(reachOut, { wrL: [60, 0], wrR: [60, 0] }))),
+  ...([[0.23, 16, 20], [0.41, 23, 70], [0.55, 16, 12]] as const).map(([d, a, el]): PKey => {
+    const k = at(t + d, leaning(a, el, reachOut));
+    return { ...k, on: { ...k.on, ...palms(1.36) } };
+  }),
+  at(t + 0.79, leaning(2, 20, sym({ sh: [70, 10, 0], hd: 0.2, wr: [30, 0] }))),
+];
 STEPS_KICK.push({
-  // straight body, a fall forward onto both palms, elbows give, and a fast shove back to standing
+  // straight body, a fall forward onto both palms, elbows give, and a fast shove back to standing; then a step back and
+  // the same again out of a small two-foot hop toward the wall
   id: 'wall-fall-push-off',
   name: 'Wall push-off',
   view: 90,
@@ -1175,15 +1226,27 @@ STEPS_KICK.push({
   speed: 0.6,
   still: 3,
   props: [{ kind: 'wall', z: FALL_AT }],
-  ...planted([
-    at(0, leaning(0, 8), { hold: 0.15 }),
-    at(0.45, leaning(7, 16, pose(reachOut, { wrL: [60, 0], wrR: [60, 0] }))),
-    ((k) => ({ ...k, on: { ...k.on, ...palms(1.36) } }))(at(0.68, leaning(16, 20, reachOut))),
-    ((k) => ({ ...k, on: { ...k.on, ...palms(1.36) } }))(at(0.86, leaning(23, 70, reachOut))),
-    ((k) => ({ ...k, on: { ...k.on, ...palms(1.36) } }))(at(1.0, leaning(16, 12, reachOut))),
-    at(1.24, leaning(2, 20, sym({ sh: [70, 10, 0], hd: 0.2, wr: [30, 0] }))),
-    at(1.7, leaning(0, 8)),
-  ]),
+  ...(() => {
+    const p = planted([
+      at(0, leaning(0, 8), { hold: 0.15 }),
+      ...wallRep(0.45),
+      at(1.7, leaning(0, 8)),
+      // a step back, one foot after the other
+      at(1.92, STAND, { pos: [-0.02, 0.965, -0.06], hpL: [20, 2, 0], knL: 48, anL: 14, on: { fR: flatAt(-0.1, 0) } }),
+      at(2.12, STAND, { pos: [0, 0.96, -0.12], on: { fL: flatAt(0.1, HOP_BACK), fR: ballAt(-0.1, 0, 20) } }),
+      at(2.3, STAND, { pos: [0.02, 0.965, -0.18], hpR: [20, 2, 0], knR: 48, anR: 14, toR: 0, on: { fL: flatAt(0.1, HOP_BACK) } }),
+      at(2.5, STAND, { pos: [0, 0.972, HOP_BACK], on: landAt(0, HOP_BACK, 0.1) }),
+      // a small dip and a hop forward off both feet, the hands already up
+      at(2.74, STAND, sym({ sh: [30, 6, 0], el: 40 }), { pos: [0, 0.9, HOP_BACK - 0.02], rot: [0, 10, 0, 0], sp: [4, 0, 0], on: landAt(0, HOP_BACK, 0.1) }),
+      at(2.88, STAND, reachOut, sym({ el: 24 }), { pos: [0, 1.01, HOP_BACK + 0.08], rot: [0, 6, 0, 0], air: 0.04, on: { fL: ballAt(0.1, HOP_BACK, 30), fR: ballAt(-0.1, HOP_BACK, 30) } }),
+      at(2.98, reachOut, sym({ hp: [18, 3, 0], kn: 30, an: -12, to: 0, el: 18, wr: [60, 0] }), { rot: [0, 7, 0, 0], sp: [2, 0, 0] }),
+      at(3.08, leaning(7, 18, pose(reachOut, { wrL: [60, 0], wrR: [60, 0] })), { pos: [0, 0.95, 0.09], land: true }),
+      at(3.2, leaning(11, 34, reachOut), { pos: [0, 0.95, 0.165] }),
+      ...wallRep(3.12).slice(1),
+      at(4.35, leaning(0, 8)),
+    ]);
+    return { ...p, keys: ballistic(p.keys) };
+  })(),
 });
 
 STEPS_KICK.push({

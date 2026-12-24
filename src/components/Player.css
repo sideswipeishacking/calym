@@ -1,0 +1,332 @@
+/* the routine player inside a full-screen view */
+
+/* one segment per exercise, wider gaps between blocks */
+.play__line {
+  display: flex;
+  gap: 3px;
+  margin-bottom: var(--s-2);
+}
+.play__line > span {
+  flex: 1;
+  height: 4px;
+  overflow: hidden;
+  border-radius: 1px;
+  background: var(--space-3);
+}
+.play__line > .is-block {
+  margin-left: 7px;
+}
+.play__line > .is-past,
+.play__line > span > span {
+  background: var(--stage-c);
+}
+.play__line > span > span {
+  display: block;
+  height: 100%;
+  transform-origin: left;
+  transform: scaleX(0);
+}
+
+.play__break,
+.play__work,
+.play__leave,
+.play__done {
+  display: grid;
+  gap: var(--s-3);
+  animation: play-in 240ms var(--ease-out);
+}
+@keyframes play-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+.play__secs {
+  flex: none;
+  min-width: 1.12em;
+  font-size: clamp(4.4rem, 22vw, 9rem);
+  font-weight: 600;
+  line-height: 0.84;
+  color: var(--stage-c);
+}
+.play__secs.is-break {
+  color: var(--ink-2);
+}
+.play__secs.is-last {
+  animation: play-beat 1s var(--ease-out) infinite;
+}
+@keyframes play-beat {
+  0% {
+    transform: scale(1.12);
+  }
+  40% {
+    transform: none;
+  }
+}
+.play__count {
+  flex: none;
+  display: grid;
+  justify-items: center;
+  font-size: var(--t-lg);
+  color: var(--stage-c);
+}
+.play__count .play__secs {
+  min-width: 0;
+}
+.play__work .stage__how {
+  color: var(--ink-2);
+}
+.play.is-paused .play__secs {
+  opacity: 0.45;
+}
+
+/* which side you are on: two halves of one bar */
+.play__sides {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3px;
+}
+.play__sides li {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  min-height: 40px;
+  padding: 4px var(--s-3);
+  border: 1px solid var(--line-2);
+  background: rgb(10 16 34 / 0.6);
+  color: var(--ink-3);
+  font-weight: 500;
+  line-height: 1.2;
+}
+.play__sides li:first-child {
+  border-radius: var(--r-control) 0 0 var(--r-control);
+}
+.play__sides li:last-child {
+  border-radius: 0 var(--r-control) var(--r-control) 0;
+}
+.play__sides .num {
+  font-size: var(--t-lg);
+  font-weight: 600;
+}
+.play__sides .is-on {
+  border-color: var(--stage-c);
+  background: var(--stage-c);
+  color: var(--space-0);
+}
+.play__sides .is-soon {
+  border-color: var(--ready);
+  color: var(--ready);
+  animation: play-soon 500ms ease-in-out infinite alternate;
+}
+@keyframes play-soon {
+  to {
+    background: color-mix(in srgb, var(--ready) 34%, var(--space-1));
+  }
+}
+
+
+/* ---------- switch sides: a slab of light nobody can miss ---------- */
+.play.is-switch::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border: 8px solid var(--ready);
+  animation: play-flash 420ms ease-in-out 3 alternate;
+}
+@keyframes play-flash {
+  from {
+    opacity: 0.2;
+  }
+}
+.play.is-switch .stage__info {
+  padding: 0;
+  max-height: none;
+}
+.play.is-switch .iconbtn {
+  background: var(--space-0);
+}
+.play.is-switch .stage__shade {
+  display: none;
+}
+.play__switch {
+  display: grid;
+  gap: var(--s-2);
+  padding: var(--s-5) var(--edge) calc(var(--safe-bottom) + var(--s-5));
+  background: var(--ready);
+  color: var(--space-0);
+  animation: play-slab 320ms var(--ease-out);
+}
+@keyframes play-slab {
+  from {
+    transform: translateY(100%);
+  }
+}
+.stage__info .play__switch h2 {
+  font-size: clamp(3.3rem, 17.5vw, 8.5rem);
+  font-weight: 700;
+  font-variation-settings: 'wdth' 84;
+  line-height: 0.86;
+  letter-spacing: -0.025em;
+}
+.play__switchto {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 6vw, 2.6rem);
+  font-weight: 600;
+  line-height: 1.1;
+}
+.play__switchrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: var(--s-2);
+}
+.play__switchsecs {
+  font-size: clamp(4rem, 18vw, 7rem);
+  font-weight: 700;
+  line-height: 0.85;
+}
+.play__switchgo {
+  --btn-c: var(--space-0);
+  min-height: 52px;
+}
+@media (hover: hover) and (pointer: fine) {
+  .play__switchgo:hover {
+    box-shadow: none;
+  }
+}
+.play__turn {
+  width: 84px;
+  height: 52px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 5;
+  stroke-linecap: square;
+}
+.play__turn path:first-child {
+  animation: play-arrow 620ms var(--ease-in-out) infinite alternate;
+}
+.play__turn path:last-child {
+  animation: play-arrow 620ms var(--ease-in-out) infinite alternate-reverse;
+}
+@keyframes play-arrow {
+  from {
+    transform: translateX(-4px);
+  }
+  to {
+    transform: translateX(6px);
+  }
+}
+
+/* ---------- the end ---------- */
+.play__done h2 {
+  font-size: clamp(2.2rem, 10vw, 4rem);
+}
+.play__done p {
+  color: var(--ink-2);
+}
+.play__leave p {
+  color: var(--ink-2);
+}
+.play__leave .stage__main {
+  flex: 0 1 220px;
+}
+
+/* ---------- how long the breaks are ---------- */
+.breaks {
+  display: grid;
+  grid-template-columns: repeat(var(--n), 1fr);
+  gap: 4px;
+}
+.breaks__label {
+  grid-column: 1 / -1;
+  font-size: var(--t-sm);
+  color: var(--ink-2);
+}
+.breaks button {
+  min-height: 44px;
+  border: 1px solid var(--line-2);
+  border-radius: var(--r-control);
+  background: var(--space-1);
+  color: var(--ink-2);
+  font-size: var(--t-sm);
+}
+.breaks button[aria-checked='true'] {
+  border-color: var(--ready);
+  background: color-mix(in srgb, var(--ready) 10%, var(--space-1));
+  color: var(--ink);
+}
+
+@media (min-aspect-ratio: 11/10) {
+  .play__secs {
+    font-size: clamp(4rem, 11vw, 10rem);
+  }
+  .play__break .stage__row,
+  .play__work .stage__row {
+    flex-wrap: wrap;
+  }
+  .stage__names {
+    flex: 1 1 100%;
+  }
+  .play__break,
+  .play__work {
+    gap: var(--s-4);
+  }
+  .play.is-switch .stage__info {
+    inset-block: 0;
+    background: var(--ready);
+    animation: play-slab-side 320ms var(--ease-out);
+  }
+  .play.is-switch .stage__top {
+    /* the bar stays usable on the slab */
+    z-index: 1;
+  }
+  .play.is-switch .stage__where,
+  .play.is-switch .stage__where .mono {
+    color: var(--space-0);
+  }
+  /* the progress line stays beside the slab, where it can be read */
+  .play.is-switch .play__line {
+    margin-left: calc(var(--info-w, 38%) - var(--edge) + var(--s-3));
+  }
+  .play__switch {
+    animation: none;
+  }
+  @keyframes play-slab-side {
+    from {
+      transform: translateX(-100%);
+    }
+  }
+  .stage__info .play__switch h2 {
+    font-size: clamp(3rem, 8.4vw, 8rem);
+  }
+  .play__switchto {
+    font-size: clamp(1.4rem, 2.8vw, 2.4rem);
+  }
+}
+/* a phone on its side: everything a size smaller */
+@media (min-aspect-ratio: 11/10) and (max-height: 480px) {
+  .play__break .stage__row,
+  .play__work .stage__row {
+    flex-wrap: nowrap;
+  }
+  .stage__names {
+    flex: 1;
+  }
+  .play__secs {
+    font-size: 3.6rem;
+  }
+  .play__break,
+  .play__work {
+    gap: var(--s-2);
+  }
+  .stage__info .play__switch h2 {
+    font-size: 3rem;
+  }
+  .play__turn {
+    display: none;
+  }
+}

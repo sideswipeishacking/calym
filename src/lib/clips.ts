@@ -21,6 +21,13 @@ export function samePick(a: ClipPick | null, b: ClipPick | null): boolean {
   return a.kind === b.kind && a.index === b.index;
 }
 
+/** everything on a skill page you can watch, in order: the steps, the finished skill, the strength drills */
+export const picksOf = (skill: Skill): ClipPick[] => [
+  ...skill.steps.map((_, index): ClipPick => ({ kind: 'step', index })),
+  { kind: 'full' },
+  ...skill.conditioning.flatMap((d, index): ClipPick[] => (d.pose ? [{ kind: 'drill', index }] : [])),
+];
+
 /** The clip to show for a pick, and how to describe it. */
 export function clipOf(skill: Skill, pick: ClipPick): Clip {
   const full: Clip = {

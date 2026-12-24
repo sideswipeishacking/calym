@@ -1,8 +1,10 @@
-import { useEffect, useMemo } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { RoutinePlayer } from '../components/RoutinePlayer';
+import { Player } from '../components/Player';
+import { RoutineIntro } from '../components/RoutineIntro';
 import { TrainTabs } from '../components/TrainTabs';
 import { WARMUP_SOURCES } from '../data/warmup';
+import { useFullView } from '../lib/full';
 import { warmupItems } from '../lib/routines';
 import { CREATORS, sourceUrl } from '../data/creators';
 import { useProgress } from '../store/progress';
@@ -12,6 +14,8 @@ export function Warmup() {
   const logWarmup = useProgress((s) => s.logWarmup);
   const warmups = useProgress((s) => s.warmups);
   const items = useMemo(() => warmupItems(), []);
+  const view = useFullView('go');
+  const [from, setFrom] = useState(0);
 
   useEffect(() => {
     document.title = 'Warm-up · Calym';
@@ -26,36 +30,51 @@ export function Warmup() {
       <header className="train__head">
         <h1>The 5-minute warm-up</h1>
         <p>
-          Ten moves, thirty seconds each, the same before every calisthenics or gymnastics session. It raises your temperature,
-          takes every joint you are about to load through its range, and switches on the shoulders and core.
+          Eleven moves, the same before every calisthenics or gymnastics session. It raises your temperature, takes every joint
+          you are about to load through its range, and switches on the shoulders and core. Five minutes of movement, plus short
+          breaks to see the next one.
         </p>
         {doneToday && <p className="train__note">You already warmed up today on this device.</p>}
       </header>
 
-      <RoutinePlayer
+      <RoutineIntro
         items={items}
-        listTitle="The ten moves"
-        onFinish={logWarmup}
-        finished={
-          <>
-            <h2>Warm. Go train.</h2>
-            <p>
-              {warmups.length} warm-up{warmups.length === 1 ? '' : 's'} logged on this device.
-            </p>
-            <div className="train__go">
-              <Link to="/train" className="btn btn--solid">
-                Build a workout
-              </Link>
-              <Link to="/cali" className="btn btn--ghost">
-                Calisthenics tree
-              </Link>
-              <Link to="/gym" className="btn btn--ghost">
-                Gymnastics tree
-              </Link>
-            </div>
-          </>
-        }
+        start="Start the warm-up"
+        listTitle="The eleven moves"
+        onStart={(at = 0) => {
+          setFrom(at);
+          view.open();
+        }}
       />
+      {view.isOpen && (
+        <Player
+          title="Warm-up"
+          items={items}
+          startAt={from}
+          autoStart={view.pressed}
+          onClose={view.close}
+          onFinish={logWarmup}
+          finished={
+            <>
+              <h2>Warm. Go train.</h2>
+              <p>
+                {warmups.length} warm-up{warmups.length === 1 ? '' : 's'} logged on this device.
+              </p>
+              <div className="train__go">
+                <Link to="/train" replace className="btn btn--solid">
+                  Build a workout
+                </Link>
+                <Link to="/cali" replace className="btn btn--ghost">
+                  Calisthenics tree
+                </Link>
+                <Link to="/gym" replace className="btn btn--ghost">
+                  Gymnastics tree
+                </Link>
+              </div>
+            </>
+          }
+        />
+      )}
 
       <section className="train__src" aria-labelledby="ws-title">
         <h2 id="ws-title">Where it comes from</h2>

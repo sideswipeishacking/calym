@@ -1,6 +1,7 @@
 import { create } from 'zustand';
-import { persist } from 'zustand/middleware';
+import { createJSONStorage, persist } from 'zustand/middleware';
 import type { Benchmark } from '../data/types';
+import { deviceStore } from '../lib/native';
 
 export interface Attempt {
   skillId: string;
@@ -79,25 +80,13 @@ export const useProgress = create<ProgressState>()(
       logStretch: () => set((s) => ({ stretches: [...(s.stretches ?? []), new Date().toISOString()].slice(-500) })),
       setLastUnlock: (id) => set({ lastUnlock: id }),
       importData: (json) => {
-        try {
-          const d = JSON.parse(json);
-          if (d?.version !== 1 || typeof d.passed !== 'object') return false;
-          set({
-            attempts: Array.isArray(d.attempts) ? d.attempts : [],
-            passed: d.passed ?? {},
-            credited: Array.isArray(d.credited) ? d.credited : [],
-            test: d.test ?? null,
-            warmups: Array.isArray(d.warmups) ? d.warmups : [],
-            stretches: Array.isArray(d.stretches) ? d.stretches : [],
-          });
-          return true;
-        } catch {
-          return false;
-        }
+        const d = readProgress(json);
+        if (d) set(d);
+        return d !== null;
       },
       reset: () => set({ ...empty }),
     }),
-    { name: 'calym:v1', version: 1 },
+    { name: 'calym:v1', version: 1, storage: createJSONStorage(deviceStore) },
   ),
 );
 
@@ -110,6 +99,50 @@ export interface ProgressData {
   test: TestResult | null;
   warmups: string[];
   stretches: string[];
+}
+
+const isObject = (x: unknown): x is Record<string, unknown> => typeof x === 'object' && x !== null && !Array.isArray(x);
+const isText = (x: unknown): x is string => typeof x === 'string';
+const isDate = (x: unknown): x is string => isText(x) && !Number.isNaN(Date.parse(x));
+const isAnswer = (x: unknown) => isText(x) || typeof x === 'boolean' || Number.isFinite(x) || (Array.isArray(x) && x.every(isText));
+const list = <T>(x: unknown, ok: (e: unknown) => e is T): T[] => (Array.isArray(x) ? x.filter(ok) : []);
+const record = <T>(x: unknown, ok: (e: unknown) => boolean) =>
+  Object.fromEntries(Object.entries(isObject(x) ? x : {}).filter(([, v]) => ok(v))) as Record<string, T>;
+
+const isAttempt = (x: unknown): x is Attempt =>
+  isObject(x) && isText(x.skillId) && isText(x.stepId) && Number.isFinite(x.value) && Number.isFinite(x.sets) && typeof x.passed === 'boolean' && isDate(x.at);
+
+function readTest(x: unknown): TestResult | null {
+  if (!isObject(x) || !isDate(x.takenAt) || !isObject(x.levels)) return null;
+  const { cali, gym } = x.levels;
+  if (!Number.isFinite(cali) || !Number.isFinite(gym)) return null;
+  return {
+    takenAt: x.takenAt,
+    answers: record(x.answers, isAnswer),
+    scores: record(x.scores, Number.isFinite),
+    levels: { cali: cali as number, gym: gym as number },
+    credited: list(x.credited, isText),
+  };
+}
+
+/** saved progress from a file or the account, without entries the screens could not show; null if it is something else */
+export function readProgress(json: string): ProgressData | null {
+  let d: unknown;
+  try {
+    d = JSON.parse(json);
+  } catch {
+    return null;
+  }
+  if (!isObject(d) || d.version !== 1 || !isObject(d.passed)) return null;
+  return {
+    version: 1,
+    attempts: list(d.attempts, isAttempt).slice(-2000),
+    passed: record(d.passed, isDate),
+    credited: list(d.credited, isText),
+    test: readTest(d.test),
+    warmups: list(d.warmups, isDate).slice(-500),
+    stretches: list(d.stretches, isDate).slice(-500),
+  };
 }
 
 export function progressData(): ProgressData {

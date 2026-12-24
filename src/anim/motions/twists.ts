@@ -4,7 +4,7 @@
  */
 import { key, mirror, pose, STAND, sym } from '../kit.ts';
 import type { Contact, Key, Motion, Pose, V3 } from '../types';
-import { ABSORB, BALL, CATCH, DIP, DRIVE, LIFT, PUSH, TOUCH, feetFlat, feetToes, hurdle, hurdleContacts, blockContacts, BLOCK_Z, RO_CONTACTS, RO_KEYS, STAND_STEP } from './flips.ts';
+import { ABSORB, BALL, CATCH, DIP, DRIVE, LIFT, PUSH, TOUCH, feetFlat, feetToes, hurdle, hurdleContacts, blockContacts, BLOCK_Z, lean, RO_CONTACTS, RO_KEYS, slant, STAND_STEP } from './flips.ts';
 
 /** rotate a point about the vertical axis through the origin (heading + turns left) */
 export const turnPt = (p: V3, deg: number): V3 => {
@@ -235,6 +235,79 @@ const backContacts = (land: number, end: number, twist: number): Contact[] => [
 ];
 const offset = (p: V3, dx: number, dz: number): V3 => [p[0] + dx, p[1], p[2] + dz];
 
+// ---------------------------------------------------------------- corkscrew
+/** the way the J-step comes in, from the figure's left and behind, so that the take-off faces the front */
+const J_IN = -54;
+const J_SPOT: V3 = [0.15, 0, 1.0];
+/** a point of the J-step (stepped off along +z, taking off over J_SPOT) placed so that the take-off is at the origin */
+const jPt = (p: V3): V3 => {
+  const q = turnPt([p[0] - J_SPOT[0], p[1], p[2] - J_SPOT[2]], J_IN);
+  return [q[0], q[1], q[2] + 0.06];
+};
+const jKey = (t: number, p: Pose, more: Partial<Key>): Key => {
+  const k = key(t, p, more);
+  const r = k.rot ?? [0, 0, 0, 0];
+  return { ...k, pos: jPt(k.pos ?? [0, 0.98, 0]), rot: [r[0] + J_IN, r[1], r[2], r[3]] };
+};
+/** the tilt of the body's path: at most 2 x 56 degrees from upright, flat rather than upside down */
+const CORK_B = 56;
+/** `theta` of the way round the slanted axis with `turn` of the full twist done */
+const cork = (theta: number, turn: number): [number, number, number, number] => {
+  const r = slant(theta, CORK_B, 0);
+  return [r[0], r[1], r[2], r[3] + turn];
+};
+/**
+ * Corkscrew: a J-step curves in, the left foot plants turned out, the right leg kicks up across toward the left
+ * shoulder, the body lays out flat and twists a full turn on the way round; the jump (left) foot lands first.
+ * steps-full.ts reuses everything from the take-off (0.8) to the landing (1.46) and after.
+ */
+function corkscrew(): Motion {
+  return {
+    id: 'corkscrew',
+    name: 'Corkscrew',
+    view: 80,
+    tilt: 10,
+    speed: 0.42,
+    still: 9,
+    keys: [
+      jKey(0, STAND_STEP, { hold: 0.08 }),
+      // step out onto the right (kicking) leg, arms forward
+      jKey(0.22, STAND, { pos: [0, 0.965, 0.13], rot: [0, 4, 0, 0], hpR: [32, 0, 0], knR: 42, anR: 4, hpL: [-7, 0, 0], knL: 4, anL: 6, shL: [50, 6, 0], shR: [50, 6, 0], elL: 12, elR: 12 }),
+      jKey(0.33, STAND, { pos: [-0.02, 0.945, 0.33], rot: [2, 2, 0, 0], hpR: [16, 0, 0], knR: 6, anR: 8, hpL: [-12, 0, 0], knL: 30, anL: -24, toL: 46, shL: [84, 8, 0], shR: [84, 8, 0], elL: 8, elR: 8 }),
+      jKey(0.44, STAND, { pos: [-0.02, 0.94, 0.58], rot: [12, 4, 0, 0], hpR: [-4, 0, 0], knR: 8, anR: 12, hpL: [38, 0, -10], knL: 70, anL: 10, toL: 0, shL: [44, 8, 0], shR: [44, 8, 0], elL: 10, elR: 10 }),
+      // the left foot plants turned out, arms swung back, chest a little behind the hips
+      jKey(0.55, STAND, { pos: [0.02, 0.915, 0.83], rot: [30, -2, 0, 0], hpL: [24, 0, -14], knL: 12, anL: 6, hpR: [-14, 0, 0], knR: 30, anR: -24, toR: 46, shL: [-48, 4, 0], shR: [-48, 4, 0], elL: 8, elR: 8, ch: [0, 0, -4] }),
+      // the left knee loads as the right leg starts through
+      jKey(0.68, STAND, { pos: [0.1, 0.875, 0.95], rot: [44, -2, 0, 0], hpL: [26, 0, 0], knL: 44, anL: 20, hpR: [30, 0, 0], knR: 96, anR: 0, toR: 0, shL: [56, 10, 0], shR: [56, 6, 0], elL: 10, elR: 10, ch: [0, 0, 0] }),
+      jKey(0.745, STAND, { pos: [0.13, 0.94, 0.98], rot: [50, -8, 0, 2], hpL: [18, 0, 0], knL: 38, anL: -6, toL: 24, hpR: [74, -10, 0], knR: 36, anR: -20, shL: [116, 14, 0], shR: [114, -8, 0], elL: 8, elR: 8, ch: [-4, 0, 4], nk: [-6, 0, 4] }),
+      // take-off: the right leg kicks up across the body, arms drive up and over to the left
+      key(0.8, STAND, { pos: [0.0, 1.0, 0.06], rot: cork(22, 0), hpL: [4, 0, 0], knL: 22, anL: -32, toL: 30, hpR: [110, -16, 0], knR: 6, anR: -30, shL: [150, 18, 0], shR: [148, -14, 0], elL: 8, elR: 10, sp: [0, 0, 0], ch: [-10, 0, 6], nk: [-14, 0, 6], air: 0.5 }),
+      // laid out flat on the way round, the twist starting
+      key(0.95, sym({ sh: [140, 20, 0], el: 12, hd: 0.3 }), { rot: cork(96, 46), hpR: [92, -10, 0], knR: 8, anR: -36, hpL: [26, 0, 0], knL: 18, anL: -30, sp: [2, 0, 0], ch: [-4, 0, 0], nk: [-12, 0, 0] }),
+      key(1.08, TWIST_BODY, { rot: cork(162, 150), sp: [0, 0, 0], ch: [-2, 0, 0] }),
+      key(1.14, { rot: cork(192, 202) }),
+      key(1.2, TWIST_BODY, { rot: cork(223, 254) }),
+      // opening: the left leg reaches for the floor
+      key(1.32, sym({ sh: [100, 30, 0], el: 20, hd: 0.3 }), { rot: cork(290, 330), hpL: [56, 0, 0], knL: 24, anL: -10, hpR: [40, 0, 0], knR: 70, anR: -20, sp: [8, 0, 0], ch: [4, 0, 0], nk: [-4, 0, 0] }),
+      key(1.46, STAND, { pos: [0, 0.9, -0.24], rot: cork(342, 360), hpL: [30, 0, 0], knL: 34, anL: 10, toL: 0, hpR: [70, 0, 0], knR: 96, anR: 12, shL: [86, 24, 0], shR: [86, 24, 0], elL: 14, elR: 14, sp: [4, 0, 0], ch: [0, 0, 0], nk: [-8, 0, 0], land: true }),
+      key(1.54, STAND, { pos: [0, 0.83, -0.28], rot: lean(180, 540, 12), hpL: [46, 0, 0], knL: 56, anL: 18, hpR: [44, 0, 0], knR: 56, anR: 14, toR: 0, shL: [80, 18, 0], shR: [80, 18, 0], elL: 14, elR: 14, sp: [8, 0, 0], nk: [-8, 0, 0] }),
+      key(1.9, sym({ hp: [70, 0, 0], kn: 84, an: 24, to: 0, sh: [76, 14, 0], el: 14 }), { pos: [0, 0.73, -0.36], rot: lean(180, 540, 16), sp: [10, 0, 0], ch: [0, 0, 0], nk: [-10, 0, 0] }),
+      key(2.55, STAND, { pos: [0, 0.98, -0.28], rot: [180, 0, 0, 540], hold: 0.3 }),
+    ],
+    contacts: [
+      { limb: 'fR', from: 0, to: 0.1, at: jPt([-0.12, 0.08, 0]), y: 'floor', flat: true, yaw: J_IN },
+      { limb: 'fL', from: 0, to: 0.23, at: jPt([0.12, 0.08, 0]), y: 'floor', flat: true, yaw: J_IN },
+      { limb: 'fL', from: 0.23, to: 0.34, at: jPt([0.12, 0.022, 0.148]), y: 'floor', on: 'toes' },
+      { limb: 'fR', from: 0.33, to: 0.48, at: jPt([-0.1, 0.08, 0.52]), y: 'floor', flat: true, yaw: J_IN },
+      { limb: 'fR', from: 0.48, to: 0.56, at: jPt([-0.1, 0.022, 0.668]), y: 'floor', on: 'toes' },
+      { limb: 'fL', from: 0.55, to: 0.69, at: jPt([0.16, 0.08, 1.0]), y: 'floor', flat: true, yaw: 45 + J_IN },
+      { limb: 'fL', from: 0.69, to: 0.785, at: jPt([0.265, 0.022, 1.105]), y: 'floor', on: 'toes' },
+      { limb: 'fL', from: 1.46, to: 2.85, y: 'floor', flat: true },
+      { limb: 'fR', from: 1.54, to: 2.85, y: 'floor', flat: true },
+    ],
+  };
+}
+
 export const TWISTS: Motion[] = [
   jumpTurn('jump-180', 'Half-turn jump', 180, 0.5, 6),
   jumpTurn('jump-360', '360 jump turn', 360, 0.58, 6),
@@ -399,43 +472,7 @@ TWISTS.push(
       { limb: 'fR', from: 1.95, to: 3.12, at: [-0.12, 0.08, -0.4], y: 'floor', flat: true },
     ],
   },
-  {
-    // corkscrew: the gainer off one leg, but the right leg kicks up across toward the left shoulder, the body
-    // lays out flat and twists a full turn on the way round; the jump (left) foot lands first
-    id: 'corkscrew',
-    name: 'Corkscrew',
-    view: 90,
-    tilt: 6,
-    speed: 0.42,
-    still: 5,
-    keys: [
-      key(0, STAND_STEP, { pos: [0, 0.98, -0.3], hold: 0.25 }),
-      key(0.5, STAND, { pos: [0.01, 0.94, -0.12], rot: [0, 4, 0, 0], hpL: [24, 0, 0], knL: 8, anL: 6, hpR: [-2, 0, 0], knR: 50, anR: -16, toR: 56, shL: [-40, 0, 0], shR: [-40, 0, 0], elL: 10, elR: 10 }),
-      key(0.66, STAND, { pos: [0.0, 0.9, 0.04], rot: [0, -2, 0, 0], hpL: [20, 0, 0], knL: 40, anL: 18, toL: 0, hpR: [46, 0, 0], knR: 90, anR: 0, toR: 0, shL: [60, 0, 0], shR: [60, 0, 0], elL: 10, elR: 10, sp: [2, 0, 0], ch: [0, 0, 0], nk: [0, 0, 0] }),
-      key(0.74, STAND, { pos: [0.0, 0.94, 0.06], rot: [0, -10, 0, 0], hpL: [20, 0, 0], knL: 48, anL: -6, toL: 26, hpR: [80, -10, 0], knR: 40, anR: -20, toR: 0, shL: [130, 10, 0], shR: [130, -10, 0], elL: 8, elR: 8, sp: [0, 0, 0], ch: [-6, 0, 0], nk: [-8, 0, 0] }),
-      // take-off: the right leg kicks up across the body, arms drive up and over to the left
-      key(0.8, STAND, { pos: [0.0, 1.0, 0.06], rot: [0, -16, 0, 4], hpL: [4, 0, 0], knL: 22, anL: -32, toL: 30, hpR: [110, -16, 0], knR: 6, anR: -30, shL: [170, 20, 0], shR: [160, -20, 0], elL: 6, elR: 10, sp: [0, 0, 0], ch: [-10, 0, 6], nk: [-14, 0, 6], air: 0.5 }),
-      // laid out flat on the way round, the twist starting
-      key(0.95, sym({ sh: [140, 20, 0], el: 12, hd: 0.3 }), { rot: [0, -84, -16, 50], hpR: [100, -10, 0], knR: 8, anR: -36, hpL: [30, 0, 0], knL: 20, anL: -30, sp: [2, 0, 0], ch: [-4, 0, 0], nk: [-12, 0, 0] }),
-      key(1.08, TWIST_BODY, { rot: [0, -160, -20, 170], sp: [0, 0, 0], ch: [-2, 0, 0] }),
-      key(1.2, TWIST_BODY, { rot: [0, -234, -16, 290] }),
-      // opening: the left leg reaches for the floor
-      key(1.32, sym({ sh: [100, 30, 0], el: 20, hd: 0.3 }), { rot: [0, -302, -6, 348], hpL: [56, 0, 0], knL: 24, anL: -10, hpR: [40, 0, 0], knR: 70, anR: -20, sp: [8, 0, 0], ch: [4, 0, 0], nk: [-4, 0, 0] }),
-      key(1.46, STAND, { pos: [0, 0.9, -0.24], rot: [0, -344, 0, 360], hpL: [30, 0, 0], knL: 34, anL: 10, toL: 0, hpR: [70, 0, 0], knR: 96, anR: 12, shL: [86, 24, 0], shR: [86, 24, 0], elL: 14, elR: 14, sp: [4, 0, 0], ch: [0, 0, 0], nk: [-8, 0, 0], land: true }),
-      key(1.54, STAND, { pos: [0, 0.83, -0.28], rot: [0, -349, 0, 360], hpL: [46, 0, 0], knL: 56, anL: 18, hpR: [44, 0, 0], knR: 56, anR: 14, toR: 0, shL: [80, 18, 0], shR: [80, 18, 0], elL: 14, elR: 14, sp: [8, 0, 0], nk: [-8, 0, 0] }),
-      key(1.9, sym({ hp: [70, 0, 0], kn: 84, an: 24, to: 0, sh: [76, 14, 0], el: 14 }), { pos: [0, 0.73, -0.36], rot: [0, -344, 0, 360], sp: [10, 0, 0], ch: [0, 0, 0], nk: [-10, 0, 0] }),
-      key(2.55, STAND, { pos: [0, 0.98, -0.3], rot: [0, -360, 0, 360], hold: 0.3 }),
-    ],
-    contacts: [
-      { limb: 'fL', from: 0, to: 0.24, at: [0.12, 0.08, -0.3], y: 'floor', flat: true },
-      { limb: 'fR', from: 0, to: 0.34, at: [-0.12, 0.08, -0.3], y: 'floor', flat: true },
-      { limb: 'fR', from: 0.34, to: 0.45, at: [-0.12, 0.022, -0.15], y: 'floor', on: 'toes' },
-      { limb: 'fL', from: 0.5, to: 0.66, at: [0.1, 0.08, 0.1], y: 'floor', flat: true },
-      { limb: 'fL', from: 0.66, to: 0.79, at: [0.1, 0.022, 0.25], y: 'floor', on: 'toes' },
-      { limb: 'fL', from: 1.46, to: 2.85, y: 'floor', flat: true },
-      { limb: 'fR', from: 1.54, to: 2.85, y: 'floor', flat: true },
-    ],
-  },
+  corkscrew(),
   {
     // b-twist: wind the arms to the right, pivot on the left foot as the chest dips down to horizontal, the right
     // leg kicks up behind and the left leg follows off the floor; the flat body sweeps round like a butterfly kick

@@ -1,6 +1,6 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import { createBrowserRouter, Link, RouterProvider, useRouteError } from 'react-router-dom';
+import { createBrowserRouter, createMemoryRouter, Link, RouterProvider, useRouteError, type RouteObject } from 'react-router-dom';
 import './styles/base.css';
 import { Shell, Wordmark } from './components/Shell';
 import { Home } from './pages/Home';
@@ -13,6 +13,8 @@ import { Profile } from './pages/Profile';
 import { Sources } from './pages/Sources';
 import { Legal } from './pages/Legal';
 import { CloudProvider } from './lib/cloud';
+import { prepareApp, startAppNav } from './lib/appNav';
+import { HERE, isApp, toApp } from './lib/native';
 
 function NotFound() {
   return (
@@ -39,23 +41,29 @@ function ErrorPage() {
       </Link>
       <h1>This page failed to load</h1>
       <p style={{ color: 'var(--ink-2)', maxWidth: '56ch' }}>
-        Something went wrong while showing it. Your progress is stored in this browser and is not affected. Reload the page, or
-        go back to the start.
+        Something went wrong while showing it. Your progress is stored {HERE} and is not affected. {isApp ? 'Reload the app' : 'Reload the page'}, or go
+        back to the start.
       </p>
       {import.meta.env.DEV && detail && <p className="mono" style={{ color: 'var(--warn)', fontSize: 13 }}>{detail}</p>}
       <p style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
-        <button type="button" className="btn btn--solid" onClick={() => window.location.reload()}>
-          Reload the page
+        <button type="button" className="btn btn--solid" onClick={() => (isApp ? toApp({ type: 'reload' }) : window.location.reload())}>
+          {isApp ? 'Reload the app' : 'Reload the page'}
         </button>
-        <a className="btn btn--ghost" href="/">
-          Go to the start
-        </a>
+        {isApp ? (
+          <Link className="btn btn--ghost" to="/">
+            Go to the start
+          </Link>
+        ) : (
+          <a className="btn btn--ghost" href="/">
+            Go to the start
+          </a>
+        )}
       </p>
     </div>
   );
 }
 
-const router = createBrowserRouter([
+const routes: RouteObject[] = [
   {
     element: <Shell />,
     errorElement: <ErrorPage />,
@@ -63,11 +71,17 @@ const router = createBrowserRouter([
       { path: '/', element: <Home /> },
       { path: '/cali', element: <PathPage path="cali" /> },
       { path: '/cali/:skillId', element: <PathPage path="cali" /> },
+      { path: '/cali/:skillId/watch', element: <PathPage path="cali" /> },
       { path: '/gym', element: <PathPage path="gym" /> },
       { path: '/gym/:skillId', element: <PathPage path="gym" /> },
+      { path: '/gym/:skillId/watch', element: <PathPage path="gym" /> },
+      // the player fills the screen on an address of its own, over the same page
       { path: '/train', element: <Workouts /> },
+      { path: '/train/go', element: <Workouts /> },
       { path: '/warmup', element: <Warmup /> },
+      { path: '/warmup/go', element: <Warmup /> },
       { path: '/stretch', element: <Stretch /> },
+      { path: '/stretch/go', element: <Stretch /> },
       { path: '/test', element: <LevelTest /> },
       { path: '/profile', element: <Profile /> },
       { path: '/sources', element: <Sources /> },
@@ -77,7 +91,11 @@ const router = createBrowserRouter([
       { path: '*', element: <NotFound /> },
     ],
   },
-]);
+];
+
+// the app has no address bar: it keeps the route in memory and its native bars drive it
+const router = isApp ? createMemoryRouter(routes, { initialEntries: [prepareApp()] }) : createBrowserRouter(routes);
+if (isApp) startAppNav(router);
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
@@ -86,3 +104,9 @@ createRoot(document.getElementById('root')!).render(
     </CloudProvider>
   </StrictMode>,
 );
+
+// the app lifts its splash screen once the first page is drawn in its own fonts
+if (isApp) {
+  const drawn = () => requestAnimationFrame(() => requestAnimationFrame(() => toApp({ type: 'ready' })));
+  void Promise.race([document.fonts.ready, new Promise((r) => setTimeout(r, 800))]).then(drawn);
+}

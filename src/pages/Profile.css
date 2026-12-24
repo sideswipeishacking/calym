@@ -175,6 +175,20 @@
   gap: var(--s-3);
   align-items: center;
 }
+.profile__about {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2) var(--s-5);
+  padding-top: var(--s-5);
+  border-top: 1px solid var(--line);
+}
+.profile__about a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--ink-2);
+  text-underline-offset: 3px;
+}
 .profile__danger {
   --btn-c: var(--warn);
   border-color: color-mix(in srgb, var(--warn) 50%, transparent);

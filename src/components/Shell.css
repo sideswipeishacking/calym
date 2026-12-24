@@ -69,7 +69,7 @@
   align-items: center;
   justify-content: space-between;
   gap: var(--s-5);
-  padding: 0 var(--s-5);
+  padding: var(--safe-top) var(--s-5) 0;
   background: linear-gradient(to bottom, rgb(3 5 12 / 0.92), rgb(3 5 12 / 0.7));
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--line);
@@ -93,8 +93,10 @@
   border-radius: var(--r-control);
   transition: color var(--dur-fast) var(--ease-out);
 }
-.topnav__link:hover {
-  color: var(--ink);
+@media (hover: hover) and (pointer: fine) {
+  .topnav__link:hover {
+    color: var(--ink);
+  }
 }
 .topnav__link.active {
   color: var(--path);
@@ -141,8 +143,10 @@
   color: var(--ink-2);
   text-underline-offset: 3px;
 }
-.footer__links a:hover {
-  color: var(--ink);
+@media (hover: hover) and (pointer: fine) {
+  .footer__links a:hover {
+    color: var(--ink);
+  }
 }
 
 /* ---------- mobile tab bar ---------- */
@@ -155,10 +159,10 @@
     display: none;
   }
   .topbar {
-    padding: 0 var(--s-4);
+    padding-inline: var(--s-4);
   }
   .footer {
-    margin-bottom: calc(64px + env(safe-area-inset-bottom));
+    margin-bottom: var(--tab-h);
   }
   .footer__inner {
     grid-template-columns: 1fr;
@@ -172,7 +176,7 @@
     z-index: 50;
     display: grid;
     grid-template-columns: repeat(5, 1fr);
-    padding-bottom: env(safe-area-inset-bottom);
+    padding-bottom: var(--safe-bottom);
     background: var(--glass-strong);
     backdrop-filter: blur(14px);
     border-top: 1px solid var(--line-2);

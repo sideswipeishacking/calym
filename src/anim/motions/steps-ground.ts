@@ -905,6 +905,63 @@ STEPS_GROUND.push({
   ],
 });
 
+// ---------------------------------------------------------------- both ways out of a kick-up
+
+/** keys and pins lifted onto the mat */
+const liftToMat = (keys: Key[]): Key[] => keys.map((k) => ({ ...k, pos: [k.pos![0], k.pos![1] + MAT, k.pos![2]] as V3 }));
+/** keys that travel along +z turned round to travel along -z, moved to x0 and z0 (no roll or twist in them) */
+const turned = (keys: Key[], x0: number, z0: number): Key[] =>
+  keys.map((k) => ({ ...k, pos: [x0 - k.pos![0], k.pos![1], z0 - k.pos![2]] as V3, rot: [0, 360 - (((k.rot![1] % 360) + 360) % 360), 0, -180] as Pose['rot'] }));
+const BAIL = of(STEPS_GROUND, 'kickup-pivot-bail');
+const HRD = full(of(STEPS_GROUND, 'handstand-roll-down-up').keys);
+/** where the second kick-up puts its hands: a reach in front of the foot the pivot ends on */
+const OUT = { x: 0.215, z: 0.38 };
+const KU_BACK = liftToMat(turned(mirrorKeys(KU), OUT.x, OUT.z));
+/** the roll-out of a handstand whose hands are down there: arms bend, chin tucks, down the round back … */
+const OUT_ROLL = turned(HRD, OUT.x, OUT.z - 1.22);
+/** … and up over the feet */
+const OUT_RISE = turned(FR, OUT.x, OUT.z + 0.37).map((k): Key => ({ ...k, rot: [0, k.rot![1] > 300 ? k.rot![1] - 360 : k.rot![1], 0, -180] }));
+
+STEPS_GROUND.push({
+  // the two exits from a kick-up that goes too far, one after the other: step a hand forward and pivot out sideways onto
+  // the feet, then kick up again, tuck the chin and roll out forward
+  id: 'handstand-bail-outs',
+  name: 'Bail-outs: pivot and roll-out',
+  view: 60,
+  tilt: 10,
+  speed: 0.55,
+  still: 8,
+  props: [{ kind: 'mat', x: 0.1, z: 0.15, w: 1.7, d: 3.9, h: MAT }],
+  keys: [
+    ...liftToMat(BAIL.keys.slice(0, -1)),
+    { ...liftToMat(BAIL.keys.slice(-1))[0], hold: 0.1 },
+    at(KU_BACK[1], 4.6),
+    at(KU_BACK[2], 5.1),
+    at(KU_BACK[3], 5.3),
+    at(KU_BACK[4], 5.49),
+    at(KU_BACK[5], 5.67),
+    at(KU_BACK[6], 5.87),
+    // tipping past the hands: feet together, the chin tucks
+    at(KU_BACK[7], 6.3, { nk: [14, 0, 0] }),
+    at(OUT_ROLL[1], 6.95),
+    at(OUT_ROLL[2], 7.17, { pos: [OUT_ROLL[2].pos![0], OUT_ROLL[2].pos![1] + 0.03, OUT_ROLL[2].pos![2]] }),
+    at(OUT_ROLL[3], 7.32),
+    at(OUT_ROLL[4], 7.5),
+    at(OUT_RISE[8], 7.72),
+    at(OUT_RISE[9], 7.94),
+    at(OUT_RISE[10], 8.22),
+    at(OUT_RISE[11], 8.95, { hold: 0.35 }),
+  ],
+  contacts: [
+    ...BAIL.contacts!.map((c) => ({ ...c, at: [c.at![0], c.at![1] + MAT, c.at![2]] as V3 })),
+    { limb: 'fR', from: 4.0, to: 5.18, at: [0.26, ON.foot, 1.16], flat: true },
+    { limb: 'hL', from: 5.1, to: 7.28, at: [OUT.x - 0.2, ON.hand, OUT.z], flat: true },
+    { limb: 'hR', from: 5.1, to: 7.28, at: [OUT.x + 0.2, ON.hand, OUT.z], flat: true },
+    { limb: 'trunk', from: 7.22, to: 7.92, y: 'surface' },
+    { limb: ['fL', 'fR'], from: 7.98, to: 9.3, y: ON.foot, flat: true },
+  ],
+});
+
 // ---------------------------------------------------------------- falls
 
 const SR = full(of(GROUND, 'shoulder-roll').keys);
@@ -921,9 +978,22 @@ const FOURS: Pose = pose(PALMS, sym({ hp: [88, 0, 0], kn: 90, an: -62, to: 0, sc
   nk: [-6, 0, 0],
 });
 
+/** falls-mix: the drop onto the right side from the squat the back roll ends in (squat at 0, seat down at 0.8, on the side at 1.1) */
+const DROP_SQUAT: Key = key(0, BSR[8], { pos: [0, 0.52, -0.267], rot: [0, 32, 0, 0] });
+const DROP: Key[] = [...later(SF.slice(1, 3), 0, -0.167), key(1.1, SF[3], { pos: [-0.06, 0.18, -0.587] })];
+/** the pins of that drop from the squat at `t` until `end` */
+const dropPins = (t: number, end: number): Contact[] => [
+  { limb: 'fL', from: t, to: end, at: [0.158, ON.foot, -0.206], flat: true },
+  { limb: 'fR', from: t, to: t + 0.3, at: [-0.158, ON.foot, -0.206], flat: true },
+  { limb: 'fR', from: t + 0.32, to: t + 0.62, y: 'surface', on: 'heel', moves: [[t + 0.32, [-0.158, 0, -0.167]], [t + 0.58, [0.05, 0, 0.413]]] },
+  { limb: 'trunk', from: t + 0.78, to: end, y: 'surface' },
+  { limb: 'hR', from: t + 1.0, to: end, y: 'surface' },
+];
+
 STEPS_GROUND.push(
   {
-    // forward over one shoulder, back over a shoulder, then down onto the side: three exits in one go
+    // forward over one shoulder, back over a shoulder, then down onto the right side, up again and down onto the left:
+    // an exit in every direction
     id: 'falls-mix',
     name: 'Falls from every direction',
     view: 60,
@@ -939,8 +1009,15 @@ STEPS_GROUND.push(
       ...later(BSR.slice(1, 8), 2.02, 1.443, 360),
       key(3.7, BSR[8], { pos: [0, 0.52, -0.267], rot: [0, 32, 0, 0], hold: 0.12 }),
       // the right leg slides through: down onto the right side
-      ...later(SF.slice(1, 3), 3.62, -0.167),
-      key(4.72, SF[3], { pos: [-0.06, 0.18, -0.587], hold: 0.9 }),
+      ...later(DROP.slice(0, 2), 3.62),
+      key(4.72, DROP[2], { hold: 0.6 }),
+      // rock back up onto the feet
+      key(5.72, DROP[1]),
+      key(6.08, DROP[0]),
+      key(6.42, DROP_SQUAT, { hold: 0.2 }),
+      // and the left leg slides through: down onto the left side
+      ...mirrorKeys(DROP.slice(0, 2), 6.46),
+      { ...mirrorKeys(DROP.slice(2), 6.46)[0], hold: 0.9 },
     ],
     contacts: [
       ...squatFeet(0, 0.45),
@@ -952,11 +1029,12 @@ STEPS_GROUND.push(
       { limb: 'trunk', from: 2.57, to: 3.02, y: 'surface' },
       { limb: ['hL', 'hR'], from: 3.0, to: 3.46, y: ON.hand, flat: false },
       { limb: ['fL', 'fR'], from: 3.4, to: 3.58, y: ON.ball, on: 'toes' },
-      { limb: 'fL', from: 3.6, to: 5.62, at: [0.158, ON.foot, -0.206], flat: true },
-      { limb: 'fR', from: 3.6, to: 3.92, at: [-0.158, ON.foot, -0.206], flat: true },
-      { limb: 'fR', from: 3.94, to: 4.24, y: 'surface', on: 'heel', moves: [[3.94, [-0.158, 0, -0.167]], [4.2, [0.05, 0, 0.413]]] },
-      { limb: 'trunk', from: 4.4, to: 5.62, y: 'surface' },
-      { limb: 'hR', from: 4.62, to: 5.62, y: 'surface' },
+      ...dropPins(3.62, 5.32),
+      { limb: 'trunk', from: 5.32, to: 5.7, y: 'surface' },
+      { limb: 'fL', from: 5.32, to: 6.46, at: [0.158, ON.foot, -0.206], flat: true },
+      { limb: 'fR', from: 5.98, to: 6.3, y: 'surface', on: 'heel', moves: [[6.02, [0.05, 0, 0.413]], [6.3, [-0.158, 0, -0.167]]] },
+      { limb: 'fR', from: 6.32, to: 6.46, at: [-0.158, ON.foot, -0.206], flat: true },
+      ...mirrorContacts(dropPins(6.46, 8.46)),
     ],
   },
   {
@@ -1033,6 +1111,8 @@ const bridgePins = (handsZ: number, feetZ: number, end: number): Contact[] => [
   { limb: 'fL', from: 0, to: end, at: [0.12, 0.08, feetZ], flat: true },
   { limb: 'fR', from: 0, to: end, at: [-0.12, 0.08, feetZ], flat: true },
 ];
+/** on the way into the ball: the palms are off the floor, elbows opening, knees coming up */
+const CURL_UP: Pose = sym({ hp: [70, 6, -4], kn: 104, sh: [146, 14, -10], el: 135, pr: 70, wr: [70, 15] });
 /** both hands high on the wall, the chest between the arms */
 const WALL_HANDS: Pose = pose(PALMS, sym({ hp: [36, 4, 0], kn: 4, an: 4, sc: [14, 0], sh: [134, 10, 0], el: 6, pr: 0, wr: [70, 0], hd: 0 }), { pos: [0, 0.965, 0.115], rot: [0, 34, 0, 0], sp: [0, 0, 0], ch: [0, 0, 0], nk: [-4, 0, 0] });
 const WALL_SUNK: Pose = pose(WALL_HANDS, sym({ hp: [80, 4, 0], an: -4, sh: [186, 12, 0], el: 2 }), { pos: [0, 0.95, -0.055], rot: [0, 72, 0, 0], sp: [-6, 0, 0], ch: [-12, 0, 0], nk: [4, 0, 0] });
@@ -1040,7 +1120,7 @@ const WALL_SUNK: Pose = pose(WALL_HANDS, sym({ hp: [80, 4, 0], an: -4, sh: [186,
 STEPS_GROUND.push(
   {
     // up onto the crown of the head, then the arms press straight; the feet stay far from the hands, so the arch is long
-    // and flat. Down with the chin tucked
+    // and flat. Down with the chin tucked, then the knees come to the chest and the back curls into a ball
     id: 'bridge-feet-far',
     name: 'Full bridge, feet far',
     view: 90,
@@ -1054,9 +1134,17 @@ STEPS_GROUND.push(
       key(1.15, BG[2], sym({ hp: [0, 8, -6], kn: 58 }), { pos: [0, 0.45, -0.06], hold: 0.35 }),
       key(2.2, BG[3], sym({ hp: [-14, 8, -6], kn: 40, an: 4 }), { pos: [0, 0.63, -0.02], rot: [0, -84, 0, 0], sp: [-24, 0, 0], ch: [-26, 0, 0], hold: 1.7 }),
       key(4.8, BG[4], sym({ hp: [16, 8, -6], kn: 66 }), { pos: [0, 0.32, 0] }),
-      key(5.5, BG[5], sym({ hp: [36, 6, -4], kn: 78 })),
+      key(5.5, BG[5], sym({ hp: [36, 6, -4], kn: 78 }), { hold: 0.1 }),
+      // hugging the shins, forehead toward the knees
+      key(5.85, BG[5], CURL_UP),
+      key(6.6, BALL, sym({ sh: [61, 41, 51], el: 83, pr: -8, wr: [-20, 20], hd: 0.4 }), { pos: [0, 0.13, 0.05], rot: [0, -92, 0, 0], sp: [18, 0, 0], ch: [20, 0, 0], nk: [34, 0, 0], hold: 0.8 }),
+      key(8.1, BG[5], CURL_UP),
+      key(8.5, BG[0], sym({ hp: [36, 6, -4], kn: 78 })),
     ],
-    contacts: bridgePins(-0.62, 0.62, 5.5),
+    contacts: [
+      ...bridgePins(-0.62, 0.62, 5.6).map((c) => (c.limb === 'trunk' && c.from > 0 ? { ...c, to: 8.5 } : c)),
+      ...bridgePins(-0.62, 0.62, 8.5).filter((c) => c.limb !== 'trunk').map((c) => ({ ...c, from: 8.45 })),
+    ],
   },
   {
     // feet close, arms locked: the legs push until the shoulders stand over the wrists and past them, one curve from
@@ -1110,6 +1198,8 @@ STEPS_GROUND.push(
     name: 'Neck turns and nods',
     view: 28,
     tilt: 6,
+    // head and shoulders only
+    frame: { min: [-0.26, 1.3, -0.2], max: [0.26, 1.84, 0.24] },
     loop: 'cycle',
     speed: 0.8,
     still: 1,

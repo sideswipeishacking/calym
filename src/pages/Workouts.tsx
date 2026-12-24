@@ -1,13 +1,31 @@
 import { useEffect, useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
-import { RoutinePlayer, fmtTime, routineSecs } from '../components/RoutinePlayer';
+import { Link, Navigate } from 'react-router-dom';
+import { BreakPicker, Player } from '../components/Player';
+import { Icon } from '../components/Stage';
 import { TrainTabs } from '../components/TrainTabs';
 import { SKILLS, skillById } from '../data/skills';
 import { PATHS, TIERS } from '../data/paths';
 import { levelTier } from '../data/levelTest';
 import type { PathId } from '../data/types';
-import { GROUPS, MINUTES, buildWorkout, exerciseTime, workoutExercises, workoutItems, type GroupId, type Goal, type Workout, type WorkoutExercise } from '../lib/workout';
+import { fmtTime, planSecs } from '../lib/beats';
+import { useFullView } from '../lib/full';
+import { warmupItems } from '../lib/routines';
+import {
+  GROUPS,
+  MINUTES,
+  buildWorkout,
+  exerciseTime,
+  openLevel,
+  refreshWorkout,
+  workoutExercises,
+  workoutItems,
+  type GroupId,
+  type Goal,
+  type Workout,
+  type WorkoutExercise,
+} from '../lib/workout';
 import { isMastered, skillState, type ProgressView } from '../lib/progression';
+import { usePlayer } from '../store/player';
 import { useProgress } from '../store/progress';
 import { useWorkouts } from '../store/workouts';
 import './Train.css';
@@ -50,70 +68,37 @@ export function Workouts() {
   const path: PathId = kind === 'skill' ? (skillById(skillId)?.path ?? 'cali') : 'cali';
   const suggested = suggestLevel(path, progress, test);
   const [levelPick, setLevelPick] = useState<number | null>(null);
-  const level = levelPick ?? suggested.level;
+  /** the hardest level you have open skills in */
+  const top = useMemo(() => openLevel(path, progress), [path, progress]);
+  const level = Math.min(levelPick ?? suggested.level, top);
   const [seed, setSeed] = useState(1);
   const [active, setActive] = useState<Workout | null>(null);
+  const view = useFullView('go');
+  const { breakSecs, setBreak } = usePlayer();
 
   useEffect(() => {
     document.title = 'Workouts · Calym';
   }, []);
-  useEffect(() => {
-    window.scrollTo({ top: 0 });
-  }, [active]);
 
   const goal: Goal = kind === 'skill' ? { kind, skillId } : { kind, groups };
-  const plan = useMemo(() => buildWorkout({ minutes, goal, level, progress, seed }), [minutes, kind, skillId, groups, level, progress, seed]); // eslint-disable-line react-hooks/exhaustive-deps
-  const planSecs = useMemo(() => routineSecs(workoutItems(plan)), [plan]);
+  const plan = useMemo(() => buildWorkout({ minutes, goal, level, progress, seed, breakSecs }), [minutes, kind, skillId, groups, level, progress, seed, breakSecs]); // eslint-disable-line react-hooks/exhaustive-deps
+  const total = useMemo(() => planSecs(workoutItems(plan), breakSecs), [plan, breakSecs]);
+  const warmup = useMemo(() => warmupItems(undefined, minutes), [minutes]);
   const items = useMemo(() => (active ? workoutItems(active) : []), [active]);
   const isSaved = saved.some((w) => w.id === plan.id);
+  /** saved plans as they would run today, without exercises you have not learned */
+  const savedNow = useMemo(() => saved.map((w) => refreshWorkout(w, progress)), [saved, progress]);
   const exercises = workoutExercises(plan);
 
   const toggleGroup = (g: GroupId) => setGroups((gs) => (gs.includes(g) ? gs.filter((x) => x !== g) : [...gs, g]));
 
-  if (active) {
-    return (
-      <div className="train page">
-        <TrainTabs />
-        <header className="train__head wk__runhead">
-          <button type="button" className="btn btn--ghost" onClick={() => setActive(null)}>
-            ‹ Back to the plan
-          </button>
-          <h1>{active.name}</h1>
-        </header>
-        <RoutinePlayer
-          key={active.id}
-          items={items}
-          listTitle="This workout"
-          onFinish={() => logDone(active)}
-          finished={
-            <>
-              <h2>Workout done.</h2>
-              <p>
-                {log.length} workout{log.length === 1 ? '' : 's'} finished on this device. Log your best sets on the skill pages to
-                unlock the next steps.
-              </p>
-              <div className="train__go">
-                {workoutExercises(active)
-                  .filter((e) => e.kind === 'step')
-                  .slice(0, 2)
-                  .map((e) => {
-                    const s = skillById(e.skillId);
-                    return s ? (
-                      <Link key={e.key} to={`/${s.path}/${s.id}`} className="btn btn--solid">
-                        Log {s.name}
-                      </Link>
-                    ) : null;
-                  })}
-                <button type="button" className="btn btn--ghost" onClick={() => setActive(null)}>
-                  Back to the plan
-                </button>
-              </div>
-            </>
-          }
-        />
-      </div>
-    );
-  }
+  const start = (w: Workout) => {
+    setActive(w);
+    view.open();
+  };
+
+  // opened from a bookmark or after a reload: the plan is gone, so show the builder
+  if (view.isOpen && !active) return <Navigate to={view.page} replace />;
 
   return (
     <div className="train page">
@@ -121,8 +106,8 @@ export function Workouts() {
       <header className="train__head">
         <h1>Build a workout</h1>
         <p>
-          Tell it how long you have, what you are working toward and your level. You get a warm-up, the steps you are on, drills
-          for the same muscles, and a cool-down, timed to fit.
+          Tell it how long you have, what you are working toward and your level. You get a warm-up, the steps you are on, strength
+          work and a cool-down, timed to fit. It only uses exercises you have already unlocked.
         </p>
       </header>
 
@@ -184,7 +169,17 @@ export function Workouts() {
             <legend>Level</legend>
             <div className="wk__tiers" role="radiogroup" aria-label="Level">
               {TIERS.map((t, i) => (
-                <button key={t} type="button" role="radio" aria-checked={i === level} aria-label={`${i} ${t}`} className={i === level ? 'is-on' : ''} onClick={() => setLevelPick(i)} title={t}>
+                <button
+                  key={t}
+                  type="button"
+                  role="radio"
+                  aria-checked={i === level}
+                  aria-label={`${i} ${t}${i > top ? ', not unlocked yet' : ''}`}
+                  className={i === level ? 'is-on' : ''}
+                  disabled={i > top}
+                  onClick={() => setLevelPick(i)}
+                  title={i > top ? `${t}: unlock more skills first` : t}
+                >
                   <span className="num">{i}</span>
                 </button>
               ))}
@@ -197,21 +192,24 @@ export function Workouts() {
                   Use the suggestion
                 </button>
               )}
-              {!test && (
+              {top < TIERS.length - 1 && (
                 <>
                   {' '}
-                  <Link to="/test">Take the level test</Link> for a better guess.
+                  Higher levels open as you unlock skills. Already stronger than this?{' '}
+                  <Link to="/test">{test ? 'Take the level test again' : 'Take the level test'}</Link>.
                 </>
               )}
             </p>
           </fieldset>
+
+          <BreakPicker value={breakSecs} onPick={setBreak} />
         </form>
 
         <section className="wk__plan" aria-labelledby="wk-title" aria-live="polite">
           <div className="wk__planhead">
             <h2 id="wk-title">{plan.name}</h2>
             <p className="mono wk__meta">
-              about {Math.round(planSecs / 60)} min · {exercises.length} exercise{exercises.length === 1 ? '' : 's'} · {TIERS[level]}
+              about {Math.round(total / 60)} min with breaks, {exercises.length} exercise{exercises.length === 1 ? '' : 's'}, {TIERS[level]}
             </p>
           </div>
           {plan.notes.map((n) => (
@@ -223,9 +221,9 @@ export function Workouts() {
           <ol className="wk__timeline">
             <li className="wk__block">
               <h3>
-                Warm-up <span className="mono">{plan.warmup === 'full' ? '5:00' : '2:30'}</span>
+                Warm-up <span className="mono">{fmtTime(planSecs(warmup, breakSecs))}</span>
               </h3>
-              <p className="wk__sub">The ten warm-up moves{plan.warmup === 'short' ? ', 15 s each' : ''}.</p>
+              <p className="wk__sub">{warmup.map((m) => m.name).join(', ')}</p>
             </li>
             {plan.blocks.map((b) => (
               <li key={b.title} className={`wk__block wk__block--${b.title.toLowerCase()}`}>
@@ -241,7 +239,7 @@ export function Workouts() {
                         <span className="wk__exname">{e.name}</span>
                         <span className="wk__exdose mono">{amountLabel(e)}</span>
                         <span className="wk__exfrom">
-                          {e.kind === 'step' ? 'Step of ' : 'For '}
+                          {e.kind === 'drill' ? 'Drill for ' : e.known ? 'You have this step of ' : 'Your current step in '}
                           {s ? <Link to={`/${s.path}/${s.id}`}>{s.name}</Link> : e.skillName}
                         </span>
                       </li>
@@ -261,7 +259,8 @@ export function Workouts() {
           </ol>
 
           <div className="wk__actions">
-            <button type="button" className="btn btn--solid wk__start" onClick={() => setActive(plan)} disabled={exercises.length === 0}>
+            <button type="button" className="btn btn--solid wk__start" onClick={() => start(plan)} disabled={exercises.length === 0}>
+              <Icon name="play" />
               Start workout
             </button>
             <button type="button" className="btn btn--ghost" onClick={() => setSeed((s) => s + 1)}>
@@ -278,24 +277,68 @@ export function Workouts() {
         <section className="wk__saved" aria-labelledby="wk-saved">
           <h2 id="wk-saved">Saved workouts</h2>
           <ul>
-            {saved.map((w) => (
-              <li key={w.id}>
-                <span className="wk__savedname">{w.name}</span>
-                <span className="mono wk__savedmeta">
-                  {workoutExercises(w).length} exercises · {TIERS[w.level]} · saved {new Date(w.createdAt).toLocaleDateString()}
-                </span>
-                <span className="wk__savedact">
-                  <button type="button" className="btn btn--ghost" onClick={() => setActive(w)}>
-                    Start
-                  </button>
-                  <button type="button" className="btn btn--ghost wk__del" onClick={() => remove(w.id)} aria-label={`Delete ${w.name}`}>
-                    Delete
-                  </button>
-                </span>
-              </li>
-            ))}
+            {saved.map((w, i) => {
+              const { workout, removed } = savedNow[i];
+              const left = workoutExercises(workout).length;
+              return (
+                <li key={w.id}>
+                  <span className="wk__savedname">{w.name}</span>
+                  <span className="wk__savedmeta">
+                    {left} exercise{left === 1 ? '' : 's'}, {TIERS[w.level]}, saved {new Date(w.createdAt).toLocaleDateString()}
+                    {removed.length > 0 && (
+                      <span className="wk__savedout">
+                        Left out until you unlock {removed.length === 1 ? 'it' : 'them'}: {removed.join(', ')}
+                      </span>
+                    )}
+                  </span>
+                  <span className="wk__savedact">
+                    <button type="button" className="btn btn--ghost" onClick={() => start(workout)} disabled={left === 0}>
+                      Start
+                    </button>
+                    <button type="button" className="btn btn--ghost wk__del" onClick={() => remove(w.id)} aria-label={`Delete ${w.name}`}>
+                      Delete
+                    </button>
+                  </span>
+                </li>
+              );
+            })}
           </ul>
         </section>
+      )}
+
+      {view.isOpen && active && (
+        <Player
+          title="Workout"
+          items={items}
+          autoStart={view.pressed}
+          onClose={view.close}
+          onFinish={() => logDone(active)}
+          finished={
+            <>
+              <h2>Workout done.</h2>
+              <p>
+                {log.length} workout{log.length === 1 ? '' : 's'} finished on this device. Log your best sets on the skill pages to unlock
+                the next steps.
+              </p>
+              <div className="train__go">
+                {workoutExercises(active)
+                  .filter((e) => e.kind === 'step' && !e.known)
+                  .slice(0, 2)
+                  .map((e) => {
+                    const s = skillById(e.skillId);
+                    return s ? (
+                      <Link key={e.key} to={`/${s.path}/${s.id}`} replace className="btn btn--solid">
+                        Log {s.name}
+                      </Link>
+                    ) : null;
+                  })}
+                <button type="button" className="btn btn--ghost" onClick={view.close}>
+                  Back to the plan
+                </button>
+              </div>
+            </>
+          }
+        />
       )}
     </div>
   );

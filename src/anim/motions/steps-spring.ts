@@ -220,6 +220,9 @@ const earHands = (from: number, to: number, y: number, z: number, x = 0.18): Con
 const KNEES_WIDE: Pose = sym({ hp: [130, 26, -16], kn: 146, an: 0 });
 const KIP_MAT = { kind: 'mat' as const, z: -0.5, w: 1.3, d: 2.4, h: MAT };
 
+/** half-way through the rock, the middle of the back on the mat */
+const ROCK_HALF: Pose = { ...ROCK[3], pos: [0, 0.185, -0.563], rot: [0, -112, 0, 0], sp: [26, 0, 0], ch: [22, 0, 0], nk: [34, 0, 0] };
+
 /** from the wide squat: sit, roll back onto the upper shoulder blades and rock forward into the wide squat again */
 function rockWide(hands: boolean): Key[] {
   const arms = (far: Pose): Pose => (hands ? far : {});
@@ -227,10 +230,10 @@ function rockWide(hands: boolean): Key[] {
     key(0, by(WIDE_LOW, 0, MAT, 0), { hold: 0.3 }),
     key(0.55, ROCK[1], sym({ hp: [112, 34, -20], kn: 140, an: 20, sh: [78, 12, 0], el: 14 }), { pos: [0, 0.202, -0.3] }),
     key(0.82, ROCK[2], KNEES_WIDE, sym({ sh: [82, 14, 0], el: 14 }), arms(sym({ sh: [100, 20, -20], el: 100, pr: 40, wr: [40, 0], hd: 0 }))),
-    key(1.02, ROCK[3], KNEES_WIDE, sym({ sh: [74, 14, 0], el: 14 }), arms(sym({ sh: [120, 8, -10], el: 135, pr: 70, wr: [80, 10], hd: 0 }))),
+    key(1.02, ROCK_HALF, KNEES_WIDE, sym({ sh: [74, 14, 0], el: 14 }), arms(sym({ sh: [120, 8, -10], el: 135, pr: 70, wr: [80, 10], hd: 0 }))),
     // the far end of the rock: weight on the upper shoulder blades, knees to the face
     key(1.24, KIP[2], KNEES_WIDE, sym({ sh: [62, 14, 0], el: 14, pr: 0, wr: [0, 0], hd: 0.2 }), arms({ shL: KIP[2].shL, shR: KIP[2].shR, elL: 150, elR: 150, prL: 76, prR: 76, wrL: [68, 16], wrR: [68, 16], hdL: 0, hdR: 0 }), { pos: [0, 0.38, -0.66], rot: [0, -138, 0, 0], hold: 0.06 }),
-    key(1.5, ROCK[3], KNEES_WIDE, sym({ sh: [84, 14, 0], el: 14 }), arms(sym({ sh: [112, 14, -10], el: 110, pr: 40, wr: [40, 0], hd: 0.1 }))),
+    key(1.5, ROCK_HALF, KNEES_WIDE, sym({ sh: [84, 14, 0], el: 14 }), arms(sym({ sh: [112, 14, -10], el: 110, pr: 40, wr: [40, 0], hd: 0.1 }))),
     key(1.74, ROCK[4], sym({ hp: [128, 34, -20], kn: 146, an: 10, sh: [92, 12, 0], el: 10 })),
     key(1.96, ROCK[5], sym({ hp: [122, 38, -26], kn: 146, an: 28, sh: [100, 10, 0], el: 6 }), { pos: [0, 0.23, -0.26] }),
     key(2.26, by(WIDE_LOW, 0, MAT, 0), { hold: 0.25 }),
@@ -953,6 +956,9 @@ const BACK_HANDSPRINGS: Motion[] = [
 const FHS = poses(byId('front-handspring'));
 const FHS_T = byId('front-handspring').keys.map((k) => k.t);
 const WALL_HS = poses(byId('wall-push-off'))[0];
+/** the ends of a shoulder pop: grown tall through the shoulders, and sunk between them with straight arms */
+const WALL_TALL: Pose = pose(WALL_HS, sym({ sc: [24, 2] }), { pos: [0, 1.118, 0.079] });
+const WALL_SUNK: Pose = pose(WALL_HS, sym({ sc: [-12, 0] }), { pos: [0, 1.03, 0.084], nk: [-4, 0, 0] });
 const lungeStart: Contact[] = byId('front-handspring').contacts!.slice(0, 6);
 const landFeet = (from: number, to: number, y: number, z: number, x = 0.09): Contact[] => [
   { limb: 'fL', from, to: from + 0.1, at: [x + 0.004, y + 0.022, z + 0.148], on: 'toes', y: y || 'floor' },
@@ -973,24 +979,25 @@ const LIE_BRIDGE = poses(byId('bridge'));
 
 const FRONT_HANDSPRINGS: Motion[] = [
   {
-    // back to the wall, heels on it, arms locked: a quick sink through the shoulders, then a sharp shove that grows tall
+    // back to the wall, heels on it, elbows locked the whole time: the body sinks down between the shoulders, then a sharp
+    // shove of the floor grows it tall again; three pops, close on the arms and shoulders
     id: 'wall-shoulder-pops',
     name: 'Handstand shoulder pops',
-    view: 108,
+    view: 140,
     tilt: 6,
+    frame: { min: [-0.36, 0, -0.34], max: [0.36, 1.2, 0.36] },
     loop: 'cycle',
-    speed: 0.8,
+    speed: 0.7,
     still: 0,
     props: [{ kind: 'wall', z: 0.34 }],
     keys: [
-      key(0, WALL_HS, { hold: 0.3 }),
-      key(0.62, WALL_HS, sym({ sc: [0, 0] }), { pos: [0, 1.057, 0.081] }),
-      key(0.8, WALL_HS, sym({ sc: [22, 2] }), { pos: [0, 1.11, 0.078] }),
-      key(1.0, WALL_HS),
+      key(0, WALL_TALL, { hold: 0.3 }),
+      ...[0, 0.9, 1.8].flatMap((t) => [key(t + 0.65, WALL_SUNK), key(t + 0.82, WALL_TALL, { hold: 0.2 })]),
+      key(2.9, WALL_TALL),
     ],
     contacts: [
-      { limb: 'hL', from: 0, to: 1.0, at: [0.19, 0.03, 0], flat: true, turn: 4 },
-      { limb: 'hR', from: 0, to: 1.0, at: [-0.19, 0.03, 0], flat: true, turn: 4 },
+      { limb: 'hL', from: 0, to: 2.9, at: [0.19, 0.03, 0], flat: true, turn: 4 },
+      { limb: 'hR', from: 0, to: 2.9, at: [-0.19, 0.03, 0], flat: true, turn: 4 },
     ],
   },
   {

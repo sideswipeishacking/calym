@@ -823,15 +823,31 @@ export interface Rig {
   dispose: () => void;
 }
 
+/** the body's shape, built once: every figure has the same one and nothing changes it */
+let body: THREE.BufferGeometry | null = null;
+
+function bodyGeometry() {
+  if (!body) {
+    const b = new Builder();
+    torso(b);
+    head(b);
+    arm(b, 1);
+    arm(b, -1);
+    leg(b, 1);
+    leg(b, -1);
+    body = b.geometry();
+  }
+  // each figure gets its own handle on the shared data, so it can be released on its own
+  const g = new THREE.BufferGeometry();
+  for (const name in body.attributes) g.setAttribute(name, body.attributes[name]);
+  g.setIndex(body.index);
+  g.boundingBox = body.boundingBox;
+  g.boundingSphere = body.boundingSphere;
+  return g;
+}
+
 export function createRig(): Rig {
-  const b = new Builder();
-  torso(b);
-  head(b);
-  arm(b, 1);
-  arm(b, -1);
-  leg(b, 1);
-  leg(b, -1);
-  const geometry = b.geometry();
+  const geometry = bodyGeometry();
 
   const bones = {} as Record<BoneName, THREE.Bone>;
   for (const name of BONES) {

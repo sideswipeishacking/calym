@@ -210,6 +210,11 @@ export interface Motion {
   view?: 'side' | 'front' | 'back' | number;
   /** camera height tilt in degrees (default 8) */
   tilt?: number;
+  /**
+   * close-up: the camera frames this box (world metres) instead of the whole motion. For small movements that are hard
+   * to see on the full figure (wrists, neck, shoulder blades). The rest of the body may run out of the picture.
+   */
+  frame?: { min: V3; max: V3 };
   props?: PropSpec[];
   /** default playback rate, 0.5 = half speed slow motion */
   speed?: number;

@@ -1,0 +1,23 @@
+# What goes to Expo when the phone and tablet app is built: only mobile/ and the message types it shares.
+# (With this file present, Expo ignores .gitignore, so everything private is listed here again.)
+/*
+!/mobile
+!/src
+/src/*
+!/src/lib
+/src/lib/*
+!/src/lib/nativeMessages.ts
+
+mobile/node_modules
+mobile/android
+mobile/ios
+mobile/.expo
+mobile/dist
+.env
+.env.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.log

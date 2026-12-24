@@ -1,0 +1,112 @@
+/* a skill's motions in a full-screen view */
+.watch__info {
+  display: grid;
+  gap: var(--s-3);
+  animation: watch-in 240ms var(--ease-out);
+}
+@keyframes watch-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+.watch .stage__main {
+  flex: 1 1 auto;
+}
+
+/* one mark per step: passed, current, and the one on screen */
+.watch__steps {
+  display: flex;
+  gap: 4px;
+  margin-top: 6px;
+}
+.watch__steps i {
+  flex: 0 1 22px;
+  height: 4px;
+  border-radius: 1px;
+  background: var(--space-3);
+}
+.watch__steps .is-done {
+  background: color-mix(in srgb, var(--path) 55%, var(--space-1));
+}
+.watch__steps .is-current {
+  background: var(--ready);
+}
+.watch__steps .is-shown {
+  box-shadow: 0 3px 0 -1px var(--ink);
+}
+
+.watch__speed,
+.watch__menu {
+  min-height: 48px;
+  padding-inline: var(--s-3);
+  gap: var(--s-2);
+  white-space: nowrap;
+}
+.watch__menu[aria-expanded='true'] {
+  border-color: var(--path);
+  color: var(--path);
+}
+
+.watch__list .is-done .num {
+  color: var(--path);
+}
+.watch__list .is-now .num,
+.watch__now {
+  color: var(--ready);
+}
+.watch__now,
+.watch__dose {
+  display: block;
+  font-size: var(--t-xs);
+}
+.watch__dose {
+  color: var(--ink-3);
+}
+
+.watch__more {
+  border-top: 1px solid var(--line);
+}
+.watch__more summary {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--ink-2);
+  cursor: pointer;
+  list-style: none;
+}
+.watch__more summary::-webkit-details-marker {
+  display: none;
+}
+.watch__more summary::after {
+  content: '+';
+  font-size: var(--t-lg);
+  color: var(--ink-3);
+}
+.watch__more[open] summary::after {
+  content: '−';
+}
+.watch__more > :not(summary) {
+  margin-bottom: var(--s-4);
+}
+.watch__fault {
+  display: grid;
+  gap: 4px;
+}
+.watch__fault h3 {
+  font: 600 var(--t-md) / 1.35 var(--font-body);
+}
+.watch__fault p,
+.watch__fault ul,
+.watch__muscles {
+  font-size: var(--t-sm);
+  color: var(--ink-2);
+}
+.watch__fault ul {
+  margin: 0;
+  padding-left: 1.1em;
+}
+.watch__fault .mono {
+  color: var(--path);
+}

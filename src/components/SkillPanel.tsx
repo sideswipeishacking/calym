@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState, useId, type FormEvent } from 'react';
+import { useEffect, useMemo, useRef, useState, useId, type FormEvent } from 'react';
 import { Link } from 'react-router-dom';
 import { AnimatePresence, motion } from 'motion/react';
 import { branchById, TIERS } from '../data/paths';
@@ -7,9 +7,12 @@ import { CREATORS, sourceUrl } from '../data/creators';
 import { skillById, SKILLS } from '../data/skills';
 import type { MuscleId, Skill, Step } from '../data/types';
 import { benchmarkLabel, currentStep, isMastered, skillState, stepsDone, stepXp, masteryXp, unlocksOf } from '../lib/progression';
-import { clipOf, samePick, type ClipPick } from '../lib/clips';
+import { clipOf, type ClipPick } from '../lib/clips';
+import { useFullView } from '../lib/full';
 import { useProgress } from '../store/progress';
+import { haptic, useAppBack } from '../lib/native';
 import { PlayClip, SkillClip } from './SkillClip';
+import { SkillWatch } from './SkillWatch';
 import './SkillPanel.css';
 
 interface Props {
@@ -42,30 +45,26 @@ export function SkillPanel({ skill, onClose, onSelect }: Props) {
   const [focus, setFocus] = useState<MuscleId | null>(null);
   const [result, setResult] = useState<null | { ok: boolean; text: string }>(null);
   const [celebrate, setCelebrate] = useState<null | { unlocked: Skill[] }>(null);
+  useAppBack(celebrate ? () => setCelebrate(null) : null);
   const formId = useId();
 
-  // what the 3D figure shows: null follows your progress. A clip chosen in the lists below stays in view (held).
+  // what the 3D figure shows: the step you are on until you choose something else
   const [pick, setPick] = useState<ClipPick | null>(null);
-  const [held, setHeld] = useState(false);
-  const [replay, setReplay] = useState(0);
-  const playedFrom = useRef<HTMLButtonElement | null>(null);
-  const watch = (p: ClipPick | null, hold = false) => {
+  const showing: ClipPick = pick ?? (cur ? { kind: 'step', index: skill.steps.indexOf(cur) } : { kind: 'full' });
+  const view = useFullView('watch');
+  const watch = (p: ClipPick) => {
     setPick(p);
-    setHeld(hold);
-    setReplay((n) => n + 1);
+    view.open();
   };
-  const followProgress = () => {
-    setPick(null);
-    setHeld(false);
-  };
-  const isPlaying = (p: ClipPick) => held && samePick(pick, p);
-  const toggleClip = (p: ClipPick, button: HTMLButtonElement) => {
-    if (isPlaying(p)) return followProgress();
-    playedFrom.current = button;
-    watch(p, true);
-    // the docked figure may cover the row that was tapped
-    requestAnimationFrame(() => button.scrollIntoView({ block: 'nearest' }));
-  };
+  // "Log attempt" in the full-screen view: close it, then go to the form
+  const toForm = useRef(false);
+  const field = useRef<HTMLInputElement>(null);
+  useEffect(() => {
+    if (view.isOpen || !toForm.current) return;
+    toForm.current = false;
+    field.current?.scrollIntoView({ block: 'center' });
+    field.current?.focus({ preventScroll: true });
+  }, [view.isOpen]);
 
   const branch = branchById(skill.branch);
   const missing = skill.prereqs.map((id) => skillById(id)).filter((s): s is Skill => !!s && !isMastered(s, progress));
@@ -80,6 +79,7 @@ export function SkillPanel({ skill, onClose, onSelect }: Props) {
     if (!Number.isFinite(value) || value < 0) return;
     const before = SKILLS.filter((s) => skillState(s, progress) === 'locked').map((s) => s.id);
     const ok = logAttempt({ skillId: skill.id, stepId: step.id, value, sets }, step.benchmark);
+    haptic(ok ? 'success' : 'tick');
     if (!ok) {
       const b = step.benchmark;
       const gap = Math.max(0, b.target - value);
@@ -93,7 +93,7 @@ export function SkillPanel({ skill, onClose, onSelect }: Props) {
       return;
     }
     setResult({ ok: true, text: `Step passed · +${stepXp(skill)} XP` });
-    followProgress();
+    setPick(null);
     // did that finish the skill?
     const st = useProgress.getState();
     const after = { passed: st.passed, credited: st.credited };
@@ -130,15 +130,10 @@ export function SkillPanel({ skill, onClose, onSelect }: Props) {
       <SkillClip
         skill={skill}
         current={cur ? skill.steps.indexOf(cur) : -1}
-        pick={pick}
-        held={held}
-        replay={replay}
+        pick={showing}
         focus={focus}
-        onPick={(p) => watch(p)}
-        onStop={() => {
-          followProgress();
-          playedFrom.current?.focus({ preventScroll: true });
-        }}
+        onPick={setPick}
+        onWatch={view.open}
       />
 
       {skill.summary && <p className="panel__summary">{skill.summary}</p>}
@@ -184,7 +179,7 @@ export function SkillPanel({ skill, onClose, onSelect }: Props) {
                     <span className="ladder__goal mono" title={st.benchmark.from === 'creator' ? "The creator's number" : 'Calym standard'}>
                       {benchmarkLabel(st.benchmark)}
                     </span>
-                    <PlayClip label={clipOf(skill, clip).label} playing={isPlaying(clip)} onToggle={(e) => toggleClip(clip, e.currentTarget)} />
+                    <PlayClip label={clipOf(skill, clip).label} onClick={() => watch(clip)} />
                   </div>
                   <p className="ladder__how">{st.how}</p>
                   {st.benchmark.note && <p className="ladder__note">{st.benchmark.note}</p>}
@@ -193,6 +188,7 @@ export function SkillPanel({ skill, onClose, onSelect }: Props) {
                       <div className="field">
                         <label htmlFor={`${formId}-v`}>{u.label}</label>
                         <input
+                          ref={field}
                           id={`${formId}-v`}
                           name="value"
                           className="input"
@@ -282,7 +278,7 @@ export function SkillPanel({ skill, onClose, onSelect }: Props) {
               return (
                 <li
                   key={i}
-                  className={`drill${isPlaying(clip) ? ' is-playing' : ''}`}
+                  className="drill"
                   onMouseEnter={() => setFocus(d.muscles[0] ?? null)}
                   onMouseLeave={() => setFocus(null)}
                   onFocus={() => setFocus(d.muscles[0] ?? null)}
@@ -291,7 +287,7 @@ export function SkillPanel({ skill, onClose, onSelect }: Props) {
                   <div className="drill__row">
                     <span className="drill__name">{d.name}</span>
                     <span className="mono drill__dose">{d.dose}</span>
-                    {d.pose && <PlayClip label={clipOf(skill, clip).label} playing={isPlaying(clip)} onToggle={(e) => toggleClip(clip, e.currentTarget)} />}
+                    {d.pose && <PlayClip label={clipOf(skill, clip).label} onClick={() => watch(clip)} />}
                   </div>
                   {d.why && <p className="drill__why">{d.why}</p>}
                   {d.muscles.length > 0 && (
@@ -406,7 +402,7 @@ export function SkillPanel({ skill, onClose, onSelect }: Props) {
             className="btn btn--ghost"
             onClick={() => {
               uncredit(skill.id);
-              followProgress();
+              setPick(null);
             }}
           >
             Undo "I can already do this"
@@ -417,7 +413,7 @@ export function SkillPanel({ skill, onClose, onSelect }: Props) {
             className="btn btn--ghost"
             onClick={() => {
               credit([skill.id]);
-              followProgress();
+              setPick(null);
             }}
           >
             I can already do this
@@ -427,6 +423,20 @@ export function SkillPanel({ skill, onClose, onSelect }: Props) {
           Warm up first
         </Link>
       </footer>
+
+      {view.isOpen && (
+        <SkillWatch
+          skill={skill}
+          progress={progress}
+          pick={showing}
+          onPick={setPick}
+          onClose={view.close}
+          onLog={() => {
+            toForm.current = true;
+            view.close();
+          }}
+        />
+      )}
 
       <AnimatePresence>
         {celebrate && (

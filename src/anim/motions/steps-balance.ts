@@ -6,7 +6,7 @@ import {
   feetAt, fingersFwd, fit, fk, FLAT_SIT, flatHands, floorHand, FROG, FROG_LIFT, FS_UP, FS_WALK, FS_WALL, FS_WALL_Z, gripPins, handPins, handPinsOf,
   handSteps, handsX, HD_KNEES, HD_SET, HD_TUCK, HD_UP, HD_WALK, HEAD_Z, HELP_TIP, helperOn, HIGH_PLANK, HS_B, HS_K, HSPU_MID, HSPU_TOP, HX, KICK_A,
   KICK_B, KICK_C, KICK_CD, KICK_D, KICK_DE, KICK_E, KICK_FRONT, legsAt, levelFeet, lowerTo, mid2, OFFSET, offsetBody, offWall, onElbows, onFloor,
-  onHands, onTwo, PALM, PAR, PAR_WRIST, peel, pike, PIKE_BODY, pikeDown, pikeFeetPins, PR_HS, PR_HS_SET, pressOn, pt, seatedOn, SHIFT_L, shouldersAt,
+  onTwo, PALM, PAR, PAR_WRIST, peel, pike, PIKE_BODY, pikeDown, pikeFeetPins, PR_HS, PR_HS_SET, pressOn, pt, seatedOn, SHIFT_L, shouldersAt,
   splitLegs, STEEP, STEEP_LOW, STEEP_MID, steepFeet, STRADDLE_HS, supportOn, swing, tipOf, TP_FLOAT, TP_OPEN, TP_RISE, TP_TUCK, TRI_HAND, TUCK_BODY,
   tween, unwrap, V_PAR, V_SUPPORT, VS_BOX, VS_H, WALK_BODY, WALL_B, WALL_P,
 } from './core.ts';
@@ -86,7 +86,7 @@ const WALK_IN = (() => {
   return { keys, contacts: [...elbowPins(FS_WALK, 0, end), ...feet] };
 })();
 
-/** wall forearm stand: one heel, then both, a few centimetres off the wall, the weight over the pressing forearms */
+/** wall forearm stand: one heel, then both, a clear gap off the wall, the weight over the pressing forearms */
 const heelOff = (l: number, r: number): Pose => {
   const near = Math.min(l, r);
   const p = onElbows(FS_WALL, ['rot.1', 'sh.0'], (j) => [Math.max(j.heelL[2], j.heelR[2]) + 0.03 - FS_WALL_Z + near, mid2(j, 'sh', 2) - 0.02]);
@@ -94,8 +94,11 @@ const heelOff = (l: number, r: number): Pose => {
   const s = l > r ? 'L' : 'R';
   return fit(pose(p, { [`hp${s}`]: swing(10, -3) }), [`hp${s}.0`], (j) => [j[`heel${s}`][2] + 0.03 - FS_WALL_Z + Math.max(l, r)]);
 };
-const FS_OFF_ONE = heelOff(0.09, 0);
-const FS_OFF: Pose = heelOff(0.075, 0.075);
+const FS_OFF_ONE = heelOff(0.17, 0);
+const FS_OFF: Pose = heelOff(0.13, 0.13);
+/** coming down: the left leg lowers first, the right heel leaves the wall behind it, the feet land close to the elbows */
+const FS_DOWN_ONE: Pose = offWall(pose(FS_WALL, splitLegs(64, -4), { sp: [-4, 0, 0] }), 'R', FS_WALL_Z - 0.01);
+const FS_DOWN_HOP: Pose = onElbows(pose(FS_UP, { hpL: swing(150, -3), knL: 90, anL: -30, hpR: swing(110, -3), knR: 20, anR: -30 }, { sp: [6, 0, 0] }), ['rot.1', 'sh.0'], (j) => [comOf(j)[2] - 0.07, mid2(j, 'sh', 2)]);
 
 /** tripod on a cushion: the crown on a folded mat, the hands on the floor behind it */
 const CUSHION = 0.06;
@@ -104,6 +107,29 @@ const HD_UP_BY = (p: Pose, vars: string[] = [], res: (j: J) => number[] = () => 
     j.headTop[1] - 0.004 - CUSHION, j.headTop[2] - HEAD_Z, j.wrL[0] - TRI_HAND[0], mid2(j, 'wr', 1) - TRI_HAND[1], mid2(j, 'wr', 2) - TRI_HAND[2], mid2(j, 'el', 2) - mid2(j, 'wr', 2), ...fingersFwd(j), ...res(j),
   ]);
 const TC_WALK = levelFeet(HD_UP_BY(HD_WALK, ['hp.0', 'kn'], feetAt(pt(HD_WALK, 'ballL')[2] + 0.03)));
+/** the same tripod with the feet still further out at zL and zR, walked in one after the other */
+const TC_NEAR = pt(TC_WALK, 'ballL')[2];
+const tcFeet = (zL: number, zR: number): Pose => {
+  const near = zL > zR ? 'L' : 'R';
+  const base = pose(TC_WALK, sym({ hp: swing(125, -3), kn: 4 }), { rot: [0, TC_WALK.rot![1] - 14, 0, 0] });
+  if (zL === zR) return levelFeet(HD_UP_BY(base, ['rot.1', 'hp.0'], feetAt(zL)));
+  return levelFeet(
+    HD_UP_BY(pose(base, { [`kn${near}`]: 24 }), ['rot.1', 'hpL.0', 'hpR.0', `kn${near}`], (j) => [j.ballL[1] - 0.022, j.ballR[1] - 0.022, j.ballL[2] - zL, j.ballR[2] - zR]),
+  );
+};
+const TC_IN = (() => {
+  const [far, mid] = [TC_NEAR - 0.34, TC_NEAR - 0.15];
+  const x = pt(TC_WALK, 'ballL')[0];
+  const toe = (s: 'L' | 'R', z: number): V3 => [s === 'L' ? x : -x, 0.022, z];
+  const T = [0.5, 1.05, 1.6, 2.15];
+  return {
+    keys: [key(0, tcFeet(far, far), { hold: 0.5 }), key(T[1], tcFeet(mid, far)), key(T[2], tcFeet(mid, TC_NEAR)), key(T[3], TC_WALK, { hold: 0.4 })],
+    contacts: [
+      { limb: 'fL', from: 0, to: 2.8, moves: [[0, toe('L', far)], ...stepPath(T[0], 0.5, toe('L', far), toe('L', mid), 0.05), ...stepPath(T[2], 0.5, toe('L', mid), toe('L', TC_NEAR), 0.04)], on: 'toes' },
+      { limb: 'fR', from: 0, to: 2.8, moves: [[0, toe('R', far)], ...stepPath(T[1], 0.5, toe('R', far), toe('R', TC_NEAR), 0.05)], on: 'toes' },
+    ] as Contact[],
+  };
+})();
 /** knees resting on the backs of the elbows, feet off the floor */
 const TC_KNEES: Pose = HD_UP_BY(pose(HD_TUCK, sym({ hp: swing(125, 20), kn: 128 })), ['hp.0', 'hp.1'], (j) => [j.knL[1] - j.elL[1] - 0.085, j.knL[0] - j.elL[0]]);
 const TC_TUCK = HD_UP_BY(HD_TUCK);
@@ -116,21 +142,25 @@ const HEADS: Motion[] = [
   clip(
     'tripod-headstand-cushion', 'Tripod headstand on a cushion', 62,
     [
-      key(0, TC_WALK, { hold: 0.5 }), key(1.5, TC_KNEES, { hold: 1.0 }), key(3.4, TC_TUCK), key(4.5, TC_BENT), key(5.5, TC_UP, { hold: 0.6 }), key(6.8, TC_SET, { hold: 0.6 }),
-      key(8.0, TC_UP), key(9.0, TC_BENT), key(10.0, TC_TUCK), key(11.0, TC_KNEES, { hold: 0.4 }), key(12.4, TC_WALK),
+      ...TC_IN.keys, key(3.6, TC_KNEES, { hold: 0.9 }), key(5.4, TC_TUCK), key(6.4, TC_BENT), key(7.4, TC_UP, { hold: 0.4 }), key(8.5, TC_SET, { hold: 0.6 }),
+      key(9.8, TC_UP), key(10.7, TC_BENT), key(11.6, TC_TUCK), key(12.5, TC_KNEES, { hold: 0.2 }), key(13.8, TC_WALK, { hold: 0.4 }),
     ],
     [
-      { limb: 'head', from: 0, to: 12.4, at: [0, 0, HEAD_Z], y: 'surface' },
-      ...handPinsOf(TC_WALK, 0, 12.4, ['L', 'R'], 0),
-      ...(['L', 'R'] as const).flatMap((s) => [ballPin(TC_WALK, s, 0, 0.75), ballPin(TC_WALK, s, 12.2, 12.4)]),
+      { limb: 'head', from: 0, to: 14.2, at: [0, 0, HEAD_Z], y: 'surface' },
+      ...handPinsOf(TC_WALK, 0, 14.2, ['L', 'R'], 0),
+      ...TC_IN.contacts,
+      ballPin(TC_WALK, 'L', 13.6, 14.2), ballPin(TC_WALK, 'R', 13.6, 14.2),
     ],
-    { speed: 0.75, still: 1, props: [{ kind: 'mat', z: HEAD_Z + 0.06, w: 0.3, d: 0.3, h: CUSHION }] },
+    { loop: 'fade', speed: 0.8, still: 4, props: [{ kind: 'mat', z: HEAD_Z + 0.06, w: 0.3, d: 0.3, h: CUSHION }] },
   ),
   clip(
-    'forearm-stand-wall-float', 'Forearm stand, floating off the wall', 102,
-    [key(0, FS_WALL, { hold: 0.5 }), key(1.2, FS_OFF_ONE, { hold: 0.3 }), key(2.2, FS_OFF, { hold: 1.2 }), key(4.1, FS_OFF_ONE, { hold: 0.1 }), key(4.9, FS_WALL)],
-    elbowPins(FS_WALK, 0, 4.9),
-    { props: [{ kind: 'wall', z: FS_WALL_Z }], still: 2 },
+    'forearm-stand-wall-float', 'Forearm stand, floating off the wall', 90,
+    [
+      key(0, FS_WALL, { hold: 0.5 }), key(1.2, FS_OFF_ONE, { hold: 0.4 }), key(2.4, FS_OFF, { hold: 1.4 }), key(4.6, FS_WALL, { hold: 0.3 }),
+      key(5.9, FS_DOWN_ONE), key(6.9, FS_DOWN_HOP), key(7.9, FS_WALK, { hold: 0.6 }),
+    ],
+    [...elbowPins(FS_WALK, 0, 8.5), ballPin(FS_WALK, 'L', 7.7, 8.5), ballPin(FS_WALK, 'R', 7.7, 8.5)],
+    { loop: 'fade', props: [{ kind: 'wall', z: FS_WALL_Z }], still: 2 },
   ),
 ];
 
@@ -155,6 +185,9 @@ const KICK_LAND: Pose = onFloor(pose(HS_B, splitLegs(46, 16), { sp: [3, 0, 0] })
 /** heels resting on the wall with the shoulders let down, before the line is pushed tall */
 const BW_REST: Pose = onFloor(pose(BW, sym({ sc: [8, 0] }), { sp: [-2, 0, 0], ch: [-3, 0, 0] }), ['rot.1'], (j) => [Math.max(j.heelL[2], j.heelR[2]) + 0.006 - WALL_B]);
 
+/** the way up from the pike, up to the right heel on the wall; what follows starts at 3.3 s */
+const KICK_UP: Key[] = [key(0, SHORT, { hold: 0.4 }), key(1.1, LEG_UP, { hold: 0.2 }), key(1.75, LEG_DIP), key(2.1, KICK_OFF), key(2.4, KICK_HALF), key(2.75, KICK_LAND)];
+
 const WALLS: Motion[] = [
   clip(
     'wall-kickup-from-pike', 'Kick-up to the wall from a pike', 88,
@@ -169,10 +202,16 @@ const WALLS: Motion[] = [
     { props: [{ kind: 'wall', z: WALL_B }], still: 1 },
   ),
   clip(
-    'back-to-wall-handstand', 'Back-to-wall handstand hold', 102,
-    [key(0, BW_REST, { hold: 0.4 }), key(1.4, BW_LIGHT, { hold: 1.8 }), key(4.0, onHands(pose(HS_K, { sp: [3.2, 0, 0], ch: [0.4, 0, 0] }), 0.055), sym({ hd: 0.1 }), { hold: 0.3 }), key(5.0, BW_LIGHT, { hold: 0.4 }), key(6.4, BW_REST)],
-    handPins(0, 6.4, floorHand(BW, 'L'), floorHand(BW, 'R')),
-    { props: [{ kind: 'wall', z: WALL_B }], still: 1 },
+    'back-to-wall-handstand', 'Back-to-wall handstand hold', 94,
+    [
+      ...KICK_UP, key(3.3, BW_REST, { hold: 0.4 }), key(4.6, BW_LIGHT, { hold: 2.4 }),
+      key(7.7, KICK_LAND), key(8.15, KICK_HALF), key(8.6, KICK_OFF), key(9.1, LEG_UP), key(10.0, SHORT),
+    ],
+    [
+      ...handPins(0, 10, floorHand(BW, 'L'), floorHand(BW, 'R')),
+      ballPin(SHORT, 'L', 0, 1.88), ballPin(SHORT, 'L', 9.0, 10), ballPin(SHORT, 'R', 0, 0.45), ballPin(SHORT, 'R', 9.9, 10),
+    ],
+    { props: [{ kind: 'wall', z: WALL_B }], speed: 0.7, still: 7 },
   ),
 ];
 
@@ -196,6 +235,9 @@ const WN_FEET_Z = -0.6;
 const WN_TOE: Pose = lowerTo(pose(WN_SPLIT, { hpL: swing(128, -3), anL: 0, toL: 30, hpR: swing(52, -3), rot: [0, 160, 0, 0], sp: [6, 0, 0] }), WALL_HANDS, FOLD + 0.008, FOLD_Z, ['hpL.0'], (j) => [j.ballL[1] - 0.022, j.ballL[2] - WN_FEET_Z]);
 const WN_DOWN: Pose = levelFeet(lowerTo(pose(WN_TOE, sym({ hp: swing(128, -3), an: 0, to: 30 })), WALL_HANDS, FOLD + 0.008, FOLD_Z, ['hp.0'], feetAt(WN_FEET_Z)));
 
+/** the right heel arriving at the wall of the push-ups, a little further from the hands */
+const LAND_P: Pose = onFloor(pose(HS_B, splitLegs(46, 16), { sp: [3, 0, 0] }), ['rot.1', 'hpR.0'], (j) => [j.heelR[2] + 0.07 - WALL_P, comOf(j)[2]]);
+
 const PUSHES: Motion[] = [
   clip(
     'steep-pike-pushup', 'Steep pike push-up on a high box', 82,
@@ -205,9 +247,14 @@ const PUSHES: Motion[] = [
   ),
   clip(
     'wall-hspu-negative-mat', 'Wall handstand push-up negative to a mat', 86,
-    [key(0, HSPU_TOP, { hold: 0.5 }), key(2.2, HSPU_MID), key(3.7, WN_LOW, { hold: 0.9 }), key(5.4, WN_SPLIT), key(6.2, WN_TOE), key(6.9, WN_DOWN, { hold: 0.5 })],
-    [...handPins(0, 7.4, floorHand(HSPU_TOP, 'L'), floorHand(HSPU_TOP, 'R')), ballPin(WN_DOWN, 'L', 6.2, 7.4), ballPin(WN_DOWN, 'R', 6.9, 7.4)],
-    { loop: 'fade', props: [{ kind: 'wall', z: WALL_P }, { kind: 'mat', z: FOLD_Z + 0.04, w: 0.27, d: 0.32, h: FOLD }], still: 2 },
+    [
+      ...KICK_UP.slice(0, -1), key(2.75, LAND_P), key(3.3, HSPU_TOP, { hold: 0.5 }), key(5.7, HSPU_MID), key(7.3, WN_LOW, { hold: 0.9 }), key(9.0, WN_SPLIT), key(9.8, WN_TOE), key(10.5, WN_DOWN, { hold: 0.5 }),
+    ],
+    [
+      ...handPins(0, 11, floorHand(HSPU_TOP, 'L'), floorHand(HSPU_TOP, 'R')), ballPin(SHORT, 'L', 0, 1.88), ballPin(SHORT, 'R', 0, 0.45),
+      ballPin(WN_DOWN, 'L', 9.8, 11), ballPin(WN_DOWN, 'R', 10.5, 11),
+    ],
+    { loop: 'fade', speed: 0.7, props: [{ kind: 'wall', z: WALL_P }, { kind: 'mat', z: FOLD_Z + 0.04, w: 0.27, d: 0.32, h: FOLD }], still: 8 },
   ),
 ];
 
@@ -255,6 +302,9 @@ const lever = (salto: number, flex: number, arch = 2, more: Pose = {}): Pose =>
 const LV: Pose = lever(92, 0);
 const LV_DOWN: Pose = lever(88, 5.5);
 const LV_UP: Pose = lever(100, -11, -3);
+/** the two ends of the swing: the straight legs a clear arc below and above the level line, the belly on the elbow */
+const LV_LOW: Pose = lever(87, 8);
+const LV_HIGH: Pose = lever(101, -14, -5);
 /** feet still on the floor behind, before the lever */
 const LV_SET: Pose = (() => {
   let salto = 82;
@@ -277,6 +327,16 @@ const LV_BODY: Pose = pose(HS_K, sym({ el: 3 }), { shL: [146, 107, -90] });
 const LV_HS = onTwo(LV_BODY, LV_L, LV_R, -0.02, 0.035);
 const LV_HS_SET = onTwo(pose(LV_BODY, { sp: [4.5, 0, 0], ch: [0.5, 0, 0] }), LV_L, LV_R, -0.02, 0.045);
 
+/** a pose of the kick-up set on the lever's hands: the arms of that handstand, the shoulders where the kick-up has them */
+const onLvHands = (p: Pose): Pose => {
+  const arms: Pose = Object.fromEntries((['sc', 'sh', 'el', 'pr', 'wr', 'hd'] as const).flatMap((c) => (['L', 'R'] as const).map((s) => [c + s, LV_HS[`${c}${s}`]])));
+  const z = mid2(fk(p), 'sh', 2) + 0.02;
+  return fit(pose(p, arms, { pos: [LV_HS.pos![0], p.pos![1], p.pos![2] + 0.02], rot: [0, p.rot![1], LV_HS.rot![2], 0] }), ['pos.0', 'pos.1', 'pos.2', 'rot.2', 'shL.0', 'shL.1', 'shR.0', 'shR.1'], (j) => [
+    ...[0, 1, 2].flatMap((i) => [j.wrL[i] - LV_L[i], j.wrR[i] - LV_R[i]]), mid2(j, 'sh', 0) + 0.02, mid2(j, 'sh', 2) - z,
+  ]);
+};
+const LK_SHORT = levelFeet(onLvHands(SHORT));
+
 const LEVERS: Motion[] = [
   clip(
     'raised-forearm-to-handstand', 'Raised forearm stand push to handstand', 90,
@@ -289,9 +349,11 @@ const LEVERS: Motion[] = [
   ),
   clip(
     'elbow-lever-swings', 'Elbow lever swings', 86,
-    [key(0, LV, { hold: 0.4 }), key(1.1, LV_DOWN), key(1.8, LV_UP), key(2.5, LV_DOWN), key(3.2, LV_UP), key(3.9, LV_DOWN), key(4.7, LV)],
-    lvHands(0, 4.7),
-    { still: 2 },
+    [
+      key(0, LV_SET, { hold: 0.5 }), key(1.2, LV, { hold: 0.4 }), key(2.2, LV_LOW), key(2.95, LV_HIGH), key(3.7, LV_LOW), key(4.45, LV_HIGH), key(5.2, LV_LOW), key(5.9, LV, { hold: 0.2 }), key(7.0, LV_SET),
+    ],
+    [...lvHands(0, 7), ...(['L', 'R'] as const).flatMap((s) => [ballPin(LV_SET, s, 0, 0.55), ballPin(LV_SET, s, 6.95, 7)])],
+    { still: 3 },
   ),
   clip(
     'elbow-lever-punch', 'Elbow lever punch and return', 86,
@@ -301,9 +363,12 @@ const LEVERS: Motion[] = [
   ),
   clip(
     'handstand-to-elbow-lever', 'Handstand to elbow lever negative', 86,
-    [key(0, LV_HS, { hold: 0.7 }), key(1.6, LV_P3), key(2.6, LV_P2), key(3.6, LV_P1), key(4.4, LV_UP), key(5.1, LV, { hold: 1.4 })],
-    lvHands(0, 6.5),
-    { loop: 'fade', still: 2 },
+    [
+      key(0, LK_SHORT, { hold: 0.4 }), key(1.1, onLvHands(LEG_UP), { hold: 0.1 }), key(1.6, onLvHands(LEG_DIP)), key(1.95, onLvHands(KICK_OFF)), key(2.3, onLvHands(KICK_HALF)), key(2.7, onLvHands(KICK_LAND)),
+      key(3.3, LV_HS, { hold: 0.7 }), key(4.9, LV_P3), key(5.9, LV_P2), key(6.9, LV_P1), key(7.7, LV_UP), key(8.4, LV, { hold: 1.4 }),
+    ],
+    [...lvHands(0, 9.8), ballPin(LK_SHORT, 'L', 0, 1.72), ballPin(LK_SHORT, 'R', 0, 0.45)],
+    { loop: 'fade', still: 8 },
   ),
   clip(
     'elbow-lever-to-handstand', 'Elbow lever to handstand', 86,
@@ -414,8 +479,8 @@ const crowRock = (d: number, hd: number): Pose => {
   return pose(CROW, sym({ hd }), { pos: [x, y * c - z * n, y * n + z * c], rot: [0, CROW.rot![1] + d, 0, 0], nk: [-40 + d, 0, 0] });
 };
 const CROW_0 = crowRock(0, 0);
-const CROW_PRESS = crowRock(4.5, 0.18);
-const CROW_BACK = crowRock(-2.5, 0);
+const CROW_PRESS = crowRock(7, 0.24);
+const CROW_BACK = crowRock(-3.5, 0);
 
 /** frog stand on parallettes: fists round the bars, the feet still reach the floor to start */
 const PB = 0.15;
@@ -440,6 +505,7 @@ const WALKS: Motion[] = [
     'crow-finger-press', 'Frog stand with finger presses', 74,
     [key(0, CROW_0, { hold: 0.4 }), key(1.1, CROW_PRESS, { hold: 0.4 }), key(2.2, CROW_0, { hold: 0.1 }), key(3.0, CROW_BACK, { hold: 0.15 }), key(4.0, CROW_0)],
     handPinsAt(0.2, 0, 4.0),
+    { frame: { min: [-0.36, 0, -0.44], max: [0.36, 0.72, 0.42] } },
   ),
   clip(
     'crow-parallettes', 'Frog stand on parallettes', 66,
@@ -563,8 +629,10 @@ const oneFinger = (p: Pose): Pose => aimHand(pose(helperOn(p, 0.16, 0.525), { hd
 const OF_ON = oneFinger(offsetBody(0.9, 0.032, 53));
 const OF_SET = oneFinger(offsetBody(0.93, 0.026, 54));
 const OF_TIP = tipOf(OF_ON, 'R');
-/** the finger a few centimetres off the floor, the body still over the working hand */
-const OF_TAP: Pose = aimHand(armTo(pose(offsetBody(0.97, 0.03, 53), { shR: OF_ON.shR, elR: OF_ON.elR, prR: 80, wrR: OF_ON.wrR, hdR: 0.9, ixR: 1 }), 'R', up(pt(OF_ON, 'wrR'), 0.05), [0, 1, -0.3]), 'R', ONE_DIR);
+/** the finger a hand's width off the floor, the body still over the working hand */
+const OF_TAP: Pose = aimHand(armTo(pose(offsetBody(0.97, 0.03, 53), { shR: OF_ON.shR, elR: OF_ON.elR, prR: 80, wrR: OF_ON.wrR, hdR: 0.9, ixR: 1 }), 'R', up(pt(OF_ON, 'wrR'), 0.09), [0, 1, -0.3]), 'R', ONE_DIR);
+/** close-up of both hands, the arms and the shoulders above them */
+const HANDS_ONLY: Motion['frame'] = { min: [-0.62, 0, -0.15], max: [0.34, 0.86, 0.2] };
 /** halfway out, the fingers just leaving the floor */
 const OF_MOVE: Pose = aimHand(armTo(pose(offsetBody(0.94, 0.03, 53), { shR: OFFSET.shR, elR: OFFSET.elR, prR: 80, wrR: OFFSET.wrR, hdR: 0.7, ixR: 0.6 }), 'R', [(pt(OFFSET, 'wrR')[0] + pt(OF_ON, 'wrR')[0]) / 2, 0.19, pt(OFFSET, 'wrR')[2]], [0, 1, -0.3]), 'R', [-0.6, -0.8, -0.05]);
 const OFFSET_HOLD = helperOn(offsetBody(0.76, 0.028, 54));
@@ -584,13 +652,13 @@ const ONE_ARMS: Motion[] = [
     'three-fingers-to-one-handstand', 'Offset handstand, fingers then one finger', 4,
     [key(0, OFFSET, { hold: 1.6 }), key(2.2, OF_MOVE), key(2.9, OF_ON, { hold: 1.0 }), key(4.6, OF_SET, { hold: 0.8 }), key(6.0, OF_ON, { hold: 0.2 }), key(6.8, OF_MOVE), key(7.5, OFFSET)],
     [workHand(OFFSET, 0, 7.5), { limb: 'hR', from: 0, to: 1.7, at: HELP_TIP, on: 'fingers' }, { limb: 'hR', from: 2.9, to: 6.25, at: OF_TIP, on: 'finger' }, { limb: 'hR', from: 7.45, to: 7.5, at: HELP_TIP, on: 'fingers' }],
-    { still: 2 },
+    { still: 2, frame: HANDS_ONLY },
   ),
   clip(
     'one-finger-taps-handstand', 'One-arm handstand finger taps', 4,
     [key(0, OF_ON, { hold: 0.7 }), key(1.15, OF_TAP), key(1.6, OF_ON, { hold: 0.35 }), key(2.4, OF_TAP), key(2.85, OF_ON, { hold: 0.35 }), key(3.65, OF_TAP), key(4.1, OF_ON)],
     [workHand(OF_ON, 0, 4.1), { limb: 'hR', from: 0, to: 0.75, at: OF_TIP, on: 'finger' }, { limb: 'hR', from: 1.6, to: 2.0, at: OF_TIP, on: 'finger' }, { limb: 'hR', from: 2.85, to: 3.25, at: OF_TIP, on: 'finger' }, { limb: 'hR', from: 4.08, to: 4.1, at: OF_TIP, on: 'finger' }],
-    { still: 1 },
+    { still: 1, frame: HANDS_ONLY },
   ),
 ];
 

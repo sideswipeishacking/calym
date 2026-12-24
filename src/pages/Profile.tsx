@@ -7,6 +7,7 @@ import { levelFromXp, pathXp, rankFor, skillState } from '../lib/progression';
 import { exportProgress, useProgress } from '../store/progress';
 import { cloudEnabled, useCloudStatus } from '../lib/cloud';
 import { Account } from '../components/Account';
+import { isApp, pickFile, shareFile } from '../lib/native';
 import './Profile.css';
 
 function streak(dates: string[]) {
@@ -101,20 +102,32 @@ export function Profile() {
     );
   };
 
-  const download = () => {
+  const download = async () => {
+    const name = `calym-progress-${new Date().toISOString().slice(0, 10)}.json`;
+    if (isApp) {
+      const ok = await shareFile(name, exportProgress());
+      setMsg(ok ? null : 'The progress file could not be shared. Nothing was changed.');
+      return;
+    }
     const blob = new Blob([exportProgress()], { type: 'application/json' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `calym-progress-${new Date().toISOString().slice(0, 10)}.json`;
+    a.download = name;
     a.click();
     URL.revokeObjectURL(url);
     setMsg('Progress file saved. Open it on another device with "Load a progress file".');
   };
 
-  const load = async (f: File) => {
-    const ok = s.importData(await f.text());
+  const load = (text: string) => {
+    const ok = s.importData(text);
     setMsg(ok ? 'Progress loaded from the file.' : 'That file is not a Calym progress file. Nothing was changed.');
+  };
+
+  const openFile = async () => {
+    if (!isApp) return file.current?.click();
+    const text = await pickFile();
+    if (text !== null) load(text);
   };
 
   const recent = [...s.attempts].reverse().slice(0, 12);
@@ -195,14 +208,14 @@ export function Profile() {
         <h2 id="data-title">{cloudEnabled ? 'This device' : 'Your data'}</h2>
         <p>
           {cloudEnabled
-            ? 'This browser keeps its own copy of your progress, so the site works offline and without an account. Save it to a file to back it up or move it without signing in.'
-            : "Calym has no accounts. Your progress lives only in this browser's storage on this device. Save it to a file to back it up or to move it to another phone or computer."}
+            ? `${isApp ? 'The app' : 'This browser'} keeps its own copy of your progress, so ${isApp ? 'it' : 'the site'} works offline and without an account. Save it to a file to back it up or move it without signing in.`
+            : `Calym has no accounts. Your progress lives only in ${isApp ? "the app's" : "this browser's"} storage on this device. Save it to a file to back it up or to move it to another phone or computer.`}
         </p>
         <div className="profile__actions">
           <button type="button" className="btn btn--solid" onClick={download}>
             Save a progress file
           </button>
-          <button type="button" className="btn btn--ghost" onClick={() => file.current?.click()}>
+          <button type="button" className="btn btn--ghost" onClick={openFile}>
             Load a progress file
           </button>
           <input
@@ -212,7 +225,7 @@ export function Profile() {
             hidden
             onChange={(e) => {
               const f = e.target.files?.[0];
-              if (f) void load(f);
+              if (f) void f.text().then(load);
               e.target.value = '';
             }}
           />
@@ -246,6 +259,13 @@ export function Profile() {
           </p>
         )}
       </section>
+
+      {isApp && (
+        <nav className="profile__about" aria-label="About Calym">
+          <Link to="/sources">Sources & credits</Link>
+          <Link to="/legal">Legal & privacy</Link>
+        </nav>
+      )}
     </div>
   );
 }

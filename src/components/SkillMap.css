@@ -2,7 +2,9 @@
   position: relative;
   width: 100%;
   height: 100%;
+  /* clip, not hidden: reaching a star with the keyboard must not scroll the frame */
   overflow: hidden;
+  overflow: clip;
   touch-action: none;
   cursor: grab;
   user-select: none;
@@ -11,254 +13,38 @@
 .map:active {
   cursor: grabbing;
 }
-.map__svg {
-  display: block;
+
+/* The picture is drawn by lib/skillMap. Keep it out of the page's own layers: hundreds of animated SVG
+   parts used up the graphics memory of tablets, and whole pieces of the map went missing while zooming. */
+.map__canvas {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
+  pointer-events: none;
 }
 
-/* ---------- grid ---------- */
-.map__ring {
-  fill: none;
-  stroke: var(--line);
-  stroke-dasharray: 2 6;
-  animation: ring-in var(--dur-slow) var(--ease-out) both;
-  animation-delay: calc(var(--i) * 60ms);
+/* the buttons on top of the stars: they paint nothing, so moving them costs nothing */
+.map__links {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 0;
+  height: 0;
   transform-origin: 0 0;
 }
-.map__spoke {
-  stroke: var(--line);
-  stroke-width: 1;
-}
-.map__tier {
-  font-family: var(--font-mono);
-  font-size: 10px;
-  fill: var(--ink-4);
-  letter-spacing: 0.04em;
-}
-@keyframes ring-in {
-  from {
-    opacity: 0;
-    transform: scale(0.85);
-  }
-}
-
-/* ---------- core ---------- */
-.map__core-ring {
-  fill: var(--space-1);
-  stroke: var(--path);
-  stroke-width: 1.2;
-  filter: drop-shadow(0 0 12px var(--path-glow));
-}
-.map__core-orbit {
-  fill: none;
-  stroke: var(--path);
-  stroke-opacity: 0.35;
-  stroke-dasharray: 1 7;
-  animation: orbit 60s linear infinite;
-  transform-origin: 0 0;
-}
-@keyframes orbit {
-  to {
-    transform: rotate(360deg);
-  }
-}
-.map__core-title {
-  font-family: var(--font-display);
-  font-weight: 600;
-  font-size: 15px;
-  fill: var(--ink);
-  font-variation-settings: 'wdth' 110;
-}
-.map__core-line {
-  font-family: var(--font-mono);
-  font-size: 10.5px;
-  fill: var(--path);
-}
-
-/* ---------- branches ---------- */
-.map__branch-name {
-  font-family: var(--font-display);
-  font-weight: 600;
-  font-size: 17px;
-  fill: var(--ink-2);
-  font-variation-settings: 'wdth' 112;
-  letter-spacing: 0.02em;
-}
-.map__branch-count {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  fill: var(--ink-3);
-}
-
-/* ---------- edges ---------- */
-.map__edge {
-  fill: none;
-  stroke: var(--ink-4);
-  stroke-width: 1;
-  stroke-opacity: 0.7;
-  stroke-dasharray: 1;
-  animation: draw 700ms var(--ease-out) both;
-  animation-delay: 120ms;
-}
-.map__edge.is-cross {
-  stroke-dasharray: 0.012 0.012;
-  animation: none;
-  stroke-opacity: 0.45;
-}
-.map__edge.is-lit {
-  stroke: var(--path);
-  stroke-opacity: 0.55;
-}
-.map__edge.is-done {
-  stroke-opacity: 0.95;
-  stroke-width: 1.6;
-  filter: drop-shadow(0 0 3px var(--path));
-}
-@keyframes draw {
-  from {
-    stroke-dashoffset: 1;
-  }
-  to {
-    stroke-dashoffset: 0;
-  }
-}
-
-/* ---------- nodes ---------- */
 .node {
+  position: absolute;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
   cursor: pointer;
-  animation: node-in 420ms var(--ease-out) both;
-  animation-delay: calc(60ms + var(--i) * 45ms);
+  -webkit-touch-callout: none;
 }
-.node:focus {
+/* the ring around a star reached by keyboard is part of the picture */
+.node:focus-visible {
   outline: none;
-}
-@keyframes node-in {
-  from {
-    opacity: 0;
-  }
-}
-.node__hit {
-  fill: transparent;
-}
-.node__body {
-  fill: var(--space-1);
-  stroke: var(--ink-4);
-  stroke-width: 1.4;
-  transition:
-    stroke var(--dur-fast),
-    fill var(--dur-fast);
-}
-.node__glyph {
-  fill: none;
-  stroke: var(--ink-3);
-  stroke-width: 1.4;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-.node__tier {
-  font-family: var(--font-mono);
-  font-size: 10px;
-  fill: var(--ink-2);
-}
-/* zoomed far out: only the names you can act on stay, so the overview reads as a map, not noise */
-.map__world.is-far .node.is-locked .node__label,
-.map__world.is-far .node__tier,
-.map__world.is-far .map__tier {
-  opacity: 0;
-}
-.node__label {
-  font-family: var(--font-body);
-  font-size: 11.5px;
-  font-weight: 500;
-  fill: var(--ink-3);
-  paint-order: stroke;
-  stroke: var(--space-0);
-  stroke-width: 4px;
-  stroke-linejoin: round;
-}
-
-.node.is-locked .node__body {
-  stroke-dasharray: 3 3;
-}
-.node.is-locked .node__label {
-  fill: var(--ink-4);
-}
-
-.node.is-available .node__body {
-  stroke: var(--ready);
-}
-.node.is-available .node__tier {
-  fill: var(--ready);
-}
-.node.is-available .node__label {
-  fill: var(--ink);
-}
-.node__pulse {
-  fill: none;
-  stroke: var(--ready);
-  stroke-width: 1;
-  transform-origin: 0 0;
-  animation: pulse 2.4s var(--ease-out) infinite;
-}
-@keyframes pulse {
-  0% {
-    opacity: 0.8;
-    transform: scale(0.85);
-  }
-  70%,
-  100% {
-    opacity: 0;
-    transform: scale(1.35);
-  }
-}
-
-.node.is-active .node__body {
-  stroke: var(--path);
-  fill: color-mix(in srgb, var(--path) 12%, var(--space-1));
-}
-.node__arc {
-  fill: none;
-  stroke: var(--path);
-  stroke-width: 2.4;
-  stroke-linecap: round;
-}
-.node.is-active .node__tier,
-.node.is-active .node__label {
-  fill: var(--ink);
-}
-
-.node.is-mastered .node__body {
-  stroke: var(--path);
-  fill: var(--path);
-}
-.node.is-mastered .node__glyph {
-  stroke: var(--space-0);
-  stroke-width: 2;
-}
-.node.is-mastered .node__label {
-  fill: var(--path);
-}
-
-.node:hover .node__body,
-.node:focus-visible .node__body {
-  stroke: var(--ink);
-}
-.node:focus-visible .node__hit {
-  stroke: var(--ready);
-  stroke-width: 1.5;
-  stroke-dasharray: 3 3;
-}
-.node__sel {
-  fill: none;
-  stroke: var(--ink);
-  stroke-width: 1.2;
-  stroke-dasharray: 2 3;
-  transform-origin: 0 0;
-  animation: orbit 12s linear infinite;
-}
-.node.is-selected .node__label {
-  fill: var(--ink);
 }
 
 /* ---------- zoom controls ---------- */
@@ -283,9 +69,11 @@
   color: var(--ink-2);
   font-size: 18px;
 }
-.map__zbtn:hover {
-  color: var(--ink);
-  background: var(--space-2);
+@media (hover: hover) and (pointer: fine) {
+  .map__zbtn:hover {
+    color: var(--ink);
+    background: var(--space-2);
+  }
 }
 .map__zbtn svg {
   width: 15px;

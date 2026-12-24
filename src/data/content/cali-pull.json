@@ -1,6 +1,6 @@
 {
   "dead-hang": {
-    "pose": "dead-hang",
+    "pose": "dead-to-active-hang",
     "summary": "Hanging from a bar with straight arms, first relaxed (dead hang), then with the shoulders drawn down and the body tight (active hang). It builds the grip and shoulder control that every pulling skill starts from.",
     "aka": ["Passive hang", "Scapular depression hang"],
     "equipment": ["bar", "box"],
@@ -19,7 +19,7 @@
         "name": "Dead hang",
         "how": "Lift your feet and hang your full weight with straight arms and loose hips and legs. Close your whole hand and thumb around the bar and breathe slowly.",
         "benchmark": { "kind": "hold", "target": 30, "sets": 3, "from": "creator" },
-        "pose": "dead-hang"
+        "pose": "dead-hang-lift-off"
       },
       {
         "id": "dead-hang/3",
@@ -1179,7 +1179,7 @@
         "name": "One-arm active hang",
         "how": "Hang from one hand with the arm straight and pull that shoulder down so it doesn't sag toward your ear. Keep the body tight so you don't spin, and hold the other hand near the bar for safety.",
         "benchmark": { "kind": "hold", "target": 15, "sets": 3, "perSide": true, "from": "calym" },
-        "pose": "one-arm-hang"
+        "pose": "one-arm-active-hang"
       },
       {
         "id": "one-arm-pullup/2",

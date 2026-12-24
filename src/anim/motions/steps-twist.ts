@@ -732,6 +732,60 @@ function stanceSpin(o: { id: string; name: string; turn: number; flight: number;
 }
 
 /**
+ * Spins off the front foot that grow: 180, then 360, then 540. After each landing the left foot stays where it is and
+ * the right foot steps back out into the twist stance, facing whichever way the turn ended.
+ */
+function growingSpins(): Motion {
+  const keys: Key[] = [];
+  const contacts: Contact[] = [];
+  /** start time, heading and spot of the spin being added */
+  let [t0, facing, spot]: [number, number, V3] = [0, 0, [0, 0, 0]];
+  const spins = [[180, 0.4], [360, 0.46], [540, 0.58]] as const;
+  spins.forEach(([turn, flight], i) => {
+    const m = stanceSpin({ id: '', name: '', turn, flight, oneFoot: true, view: 0, still: 0 });
+    const land = 1.0 + flight;
+    const put = (p: V3): V3 => {
+      const q = turnPt(p, facing);
+      return [q[0] + spot[0], q[1], q[2] + spot[2]];
+    };
+    const place = (k: Key): Key => ({
+      ...k,
+      t: k.t + t0,
+      ...(k.pos ? { pos: put(k.pos) } : {}),
+      ...(k.rot ? { rot: [k.rot[0] + facing, k.rot[1], k.rot[2], k.rot[3]] as Pose['rot'] } : {}),
+    });
+    const more = i < spins.length - 1;
+    const own = m.keys.map((k, n) => (n === 0 && i > 0 ? { ...k, hold: 0.15 } : k));
+    if (more) {
+      own.pop();
+      // weight on the left foot, the right foot lifts to step back
+      const step = turned(pose(STAND, { pos: [0.06, 0.95, -0.03], rot: [-10, 2, 0, 0], hpL: [12, 8, 0], knL: 18, anL: 8, hpR: [14, 40, 0], knR: 84, anR: 14, shL: [34, 34, 0], shR: [34, 44, 0], elL: 18, elR: 18 }), turn);
+      own.push(key(land + 0.8, step, { pos: [step.pos![0], step.pos![1], step.pos![2] + 0.34] }));
+    }
+    keys.push(...own.map(place));
+    for (const c of m.contacts ?? []) {
+      const landing = c.from >= land;
+      const to = landing && more ? (c.limb === 'fR' ? land + 0.5 : land + 1.1) : c.to;
+      contacts.push({ ...c, from: c.from + t0 - (i > 0 && c.from === 0 && c.limb === 'fR' ? 0.1 : 0), to: to + t0, ...(c.at ? { at: put(c.at) } : {}), ...(c.on ? {} : { yaw: (c.yaw ?? turn) + facing }) });
+    }
+    spot = put([0, 0, 0.34]);
+    facing += turn;
+    spot = put([0.01, 0, -0.16]);
+    t0 += land + 1.12;
+  });
+  return {
+    id: 'one-foot-spin-360',
+    name: '180, 360 and 540 off the front foot',
+    view: 40,
+    tilt: 8,
+    speed: 0.55,
+    still: 13,
+    keys,
+    contacts,
+  };
+}
+
+/**
  * An h-twist key with its tilt in the air scaled by `f`; from the landing (time `land`) on, the chest comes forward
  * over the feet while the knees give.
  */
@@ -743,8 +797,9 @@ const hLand = (k: Key, land: number, f: number): Key => {
 };
 
 STEPS_TWIST.push(
-  // the dip left out: the right knee drives up and the body turns once, upright, off the front foot alone
-  stanceSpin({ id: 'one-foot-spin-360', name: '360 off the front foot', turn: 360, flight: 0.46, oneFoot: true, view: 40, still: 4 }),
+  // the dip left out: the right knee drives up and the body turns upright off the front foot alone, half a turn more
+  // each time
+  growingSpins(),
   // a 540 from the twist stance, landing facing back
   stanceSpin({ id: 'twist-stance-540', name: '540 from the twist stance', turn: 540, flight: 0.58, oneFoot: false, view: 40, still: 0 }),
   // front foot in the middle of the bed, more height and time for the same dip, kick and wrap

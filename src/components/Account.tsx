@@ -1,10 +1,11 @@
-import { useState, type FormEvent } from 'react';
-import { useConvexAuth, useMutation } from 'convex/react';
+import { useEffect, useState, type FormEvent } from 'react';
+import { useConvexAuth, useConvexConnectionState, useMutation } from 'convex/react';
 import { useAuthActions } from '@convex-dev/auth/react';
 import { useSignInWithUsernamePassword, useSignUpWithUsernamePassword } from '@convex-dev/auth/methods/username-password/react';
 import { authApi, forgetSync, profileApi, useCloudStatus } from '../lib/cloud';
 import { useProgress } from '../store/progress';
 import { useWorkouts } from '../store/workouts';
+import { HERE } from '../lib/native';
 import './Account.css';
 
 type Err = { error: string; minimumLength?: number; maximumLength?: number; retryAfterMs?: number };
@@ -47,7 +48,22 @@ function message(e: Err, signingIn = false): string {
   }
 }
 
-function SignedOut() {
+/** true once the account service has been out of reach for a few seconds; requests wait and go out once it is back */
+function useOffline() {
+  const { isWebSocketConnected: connected } = useConvexConnectionState();
+  const [late, setLate] = useState(false);
+  useEffect(() => {
+    if (connected) return;
+    const t = setTimeout(() => setLate(true), 4000);
+    return () => {
+      clearTimeout(t);
+      setLate(false);
+    };
+  }, [connected]);
+  return !connected && late;
+}
+
+function SignedOut({ offline }: { offline: boolean }) {
   const [mode, setMode] = useState<'in' | 'up'>('in');
   const [username, setUsername] = useState('');
   const [password, setPassword] = useState('');
@@ -130,6 +146,11 @@ function SignedOut() {
             {error}
           </p>
         )}
+        {pending && offline && (
+          <p className="acct__error" role="status">
+            No connection. This continues on its own once you are online.
+          </p>
+        )}
         <div className="acct__row">
           <button type="submit" className="btn btn--solid" disabled={pending}>
             {pending ? (mode === 'in' ? 'Signing in…' : 'Creating account…') : mode === 'in' ? 'Sign in' : 'Create account'}
@@ -141,7 +162,7 @@ function SignedOut() {
   );
 }
 
-function SignedIn() {
+function SignedIn({ offline }: { offline: boolean }) {
   const user = useCloudStatus((s) => s.user);
   const status = useCloudStatus((s) => s.status);
   const { signOut } = useAuthActions();
@@ -212,8 +233,9 @@ function SignedIn() {
     }
   };
 
-  const line =
-    status === 'saving'
+  const line = offline
+    ? `No connection. Your changes are saved ${HERE} and go to your account once you are online.`
+    : status === 'saving'
       ? 'Saving to your account…'
       : status === 'error'
         ? 'Could not save just now. Your changes stay on this device and are sent with the next change.'
@@ -222,7 +244,7 @@ function SignedIn() {
   return (
     <div className="acct__box hud">
       <div className="acct__who">
-        <span className={`acct__dot is-${status}`} aria-hidden="true" />
+        <span className={`acct__dot is-${offline ? 'error' : status}`} aria-hidden="true" />
         <div>
           <p className="acct__name">
             Signed in as <strong>{user}</strong>
@@ -321,19 +343,22 @@ function SignedIn() {
 export function Account() {
   const { isAuthenticated, isLoading } = useConvexAuth();
   const user = useCloudStatus((s) => s.user);
+  const offline = useOffline();
   return (
     <section className="acct" aria-labelledby="acct-title">
       <h2 id="acct-title">Account</h2>
       {isLoading || (isAuthenticated && !user) ? (
-        <p className="acct__hint">Checking your sign-in…</p>
+        <p className="acct__hint">
+          {offline ? `No connection. Your progress is saved ${HERE} and joins your account once you are online.` : 'Checking your sign-in…'}
+        </p>
       ) : isAuthenticated ? (
-        <SignedIn />
+        <SignedIn offline={offline} />
       ) : (
         <>
           <p className="acct__intro">
-            Sign in to keep your progress and workouts on every device. Without an account, everything stays in this browser only.
+            Sign in to keep your progress and workouts on every device. Without an account, everything stays only {HERE}.
           </p>
-          <SignedOut />
+          <SignedOut offline={offline} />
         </>
       )}
     </section>

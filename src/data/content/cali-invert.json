@@ -1,6 +1,6 @@
 {
   "headstand": {
-    "pose": "headstand",
+    "pose": "headstand-to-forearm-stand",
     "summary": "Balancing upside down on a wide base: first a tripod headstand on the head and hands, then a forearm stand with the head off the floor. It gets you used to being inverted and teaches you to stack the hips over the shoulders and correct with the fingers before your hands carry all the load.",
     "aka": ["Tripod headstand", "Forearm stand", "Elbow stand"],
     "equipment": ["floor-mat", "wall"],
@@ -243,7 +243,7 @@
       { "id": "freestanding-handstand/2", "name": "Back-to-wall push-offs", "how": "Kick up with your back to the wall and the hands about 15 cm from it, let a heel touch, then press the fingers into the floor to peel the feet off and balance for a moment before the wall catches you.", "benchmark": { "kind": "hold", "target": 5, "sets": 3, "from": "calym", "note": "both feet off the wall" }, "pose": "wall-push-off" },
       { "id": "freestanding-handstand/3", "name": "Bail-out practice", "how": "Kick up only halfway, where falling over is no risk. With the feet in the air, step one hand forward and turn the body out to the side so you land on your feet, and raise the kick a little each session until you can bail from full height.", "benchmark": { "kind": "clean", "target": 10, "sets": 1, "from": "creator", "note": "from full handstand height" }, "pose": "kickup-pivot-bail" },
       { "id": "freestanding-handstand/4", "name": "Split-leg balance", "how": "Away from the wall, kick up into a split with the front leg pointing down toward the floor as a safety. Lean very slightly toward the fingers and use finger pressure to find the point where you stay up.", "benchmark": { "kind": "hold", "target": 5, "sets": 3, "from": "creator" }, "pose": "handstand-split" },
-      { "id": "freestanding-handstand/5", "name": "Legs together, 10 seconds", "how": "Once the split holds, bring the legs together over the hips to cut the wobble. Keep the arms locked, look between the hands, and correct a fall toward your back with the fingertips and a fall back toward your feet with the heel of the hand.", "benchmark": { "kind": "hold", "target": 10, "sets": 3, "from": "creator", "note": "consistent, not a lucky one" }, "pose": "handstand" },
+      { "id": "freestanding-handstand/5", "name": "Legs together, 10 seconds", "how": "Once the split holds, bring the legs together over the hips to cut the wobble. Keep the arms locked, look between the hands, and correct a fall toward your back with the fingertips and a fall back toward your feet with the heel of the hand.", "benchmark": { "kind": "hold", "target": 10, "sets": 3, "from": "creator", "note": "consistent, not a lucky one" }, "pose": "split-to-handstand" },
       { "id": "freestanding-handstand/6", "name": "Freestanding handstand, 30 seconds", "how": "Build the hold a second or two at a time from 10 s toward 30 s, kicking up to the same clean line each time. Keep attempts short and fresh and spread them through the day rather than doing one long, tired session.", "benchmark": { "kind": "hold", "target": 30, "sets": 1, "from": "creator" }, "pose": "handstand" }
     ],
     "faults": [
@@ -413,7 +413,7 @@
   },
 
   "handstand-walk": {
-    "pose": "handstand-walk",
+    "pose": "handstand-walk-hops",
     "summary": "Moving on your hands: walking with small, controlled steps, and hopping on both hands with a pop from the hips. Walking teaches you to steer the balance with the fingers and shoulders, and hops are a step toward one-arm work.",
     "aka": ["Hand walking", "Hand hops", "Handstand skip"],
     "equipment": ["none", "floor-mat"],
@@ -755,7 +755,7 @@
     "muscles": { "primary": ["front-delts", "hip-flexors", "abs"], "secondary": ["triceps", "wrist-flexors", "serratus", "upper-traps", "adductors", "hamstrings"] },
     "risk": "low",
     "steps": [
-      { "id": "press-handstand/1", "name": "Compression leg lifts", "how": "Sit with straight legs and the hands on the floor beside the hips, then lift both legs off the floor and lower them slowly. Do a straddle version too, with the hands on the floor between the legs.", "benchmark": { "kind": "reps", "target": 10, "sets": 3, "from": "calym" }, "pose": "seated-leg-lifts" },
+      { "id": "press-handstand/1", "name": "Compression leg lifts", "how": "Sit with straight legs and the hands on the floor beside the hips, then lift both legs off the floor and lower them slowly. Do a straddle version too, with the hands on the floor between the legs.", "benchmark": { "kind": "reps", "target": 10, "sets": 3, "from": "calym" }, "pose": "compression-leg-lifts" },
       { "id": "press-handstand/2", "name": "Straddle lean", "how": "Stand in a wide straddle, fold forward and put the hands down shoulder width close to the feet, arms straight. Shift the shoulders forward over and past the hands until the hips rise and the feet go light.", "benchmark": { "kind": "hold", "target": 3, "sets": 3, "from": "calym", "note": "feet light or just off the floor" }, "pose": "straddle-lean" },
       { "id": "press-handstand/3", "name": "Momentum press", "how": "From the straddle lean, use a small jump or a fast leg swing to carry the hips up over the hands and find the handstand line. Once you reach the line reliably, cut the momentum a little each session.", "benchmark": { "kind": "reps", "target": 5, "sets": 1, "from": "calym" }, "pose": "momentum-press" },
       { "id": "press-handstand/4", "name": "Press negative", "how": "From a handstand, open into a straddle and lower slowly, keeping the hips over the hands and the shoulders leaning forward, until the feet touch down. This is the press path in reverse.", "benchmark": { "kind": "reps", "target": 3, "sets": 3, "from": "calym", "note": "3-5 s each" }, "pose": "press-negative" },
@@ -902,7 +902,7 @@
   },
 
   "one-arm-handstand": {
-    "pose": "one-arm-handstand",
+    "pose": "candlestick-one-arm-handstand",
     "summary": "Balancing on one hand with the other off the floor, first with the legs straddled and later with the legs together in a candlestick. It is mostly a skill of frequent practice and fine control through the fingers, wrist and side of the trunk.",
     "aka": ["Candlestick one-arm handstand"],
     "equipment": ["floor-mat", "bar"],

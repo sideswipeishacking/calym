@@ -188,9 +188,11 @@
 .how__step h3 a {
   text-decoration: none;
 }
-.how__step h3 a:hover {
-  text-decoration: underline;
-  text-underline-offset: 3px;
+@media (hover: hover) and (pointer: fine) {
+  .how__step h3 a:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
 }
 .how__step p {
   color: var(--ink-3);

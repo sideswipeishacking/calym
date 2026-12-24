@@ -29,6 +29,9 @@
   gap: var(--s-2) var(--s-5);
   width: min(360px, calc(100% - 2 * var(--s-4)));
   padding: var(--s-4) var(--s-5);
+  /* no blur here: it would be worked out again for every step of a pinch */
+  background: var(--glass-strong);
+  backdrop-filter: none;
 }
 .pathpage__rank {
   display: grid;
@@ -187,8 +190,10 @@
   background: var(--space-1);
   text-align: left;
 }
-.pathlist__skill:hover {
-  border-color: var(--path);
+@media (hover: hover) and (pointer: fine) {
+  .pathlist__skill:hover {
+    border-color: var(--path);
+  }
 }
 .pathlist__dot {
   width: 10px;
@@ -237,10 +242,19 @@
   z-index: 55;
   background: rgb(3 5 12 / 0.6);
 }
+/* the handle at the top of the sheet: drag it down to close */
 .drawer__grip {
+  display: grid;
+  place-items: center;
+  height: 28px;
+  margin-bottom: -10px;
+  touch-action: none;
+  cursor: grab;
+}
+.drawer__grip::before {
+  content: '';
   width: 44px;
   height: 4px;
-  margin: 10px auto 0;
   border-radius: 2px;
   background: var(--line-2);
 }
@@ -255,13 +269,13 @@
     max-height: 88dvh;
     border-radius: 14px 14px 0 0;
     border-bottom: 0;
-    padding-bottom: env(safe-area-inset-bottom);
+    padding-bottom: var(--safe-bottom);
   }
 }
 
 @media (max-width: 760px) {
   .pathpage__map {
-    height: calc(100dvh - var(--nav-h) - 64px - env(safe-area-inset-bottom));
+    height: calc(100dvh - var(--nav-h) - var(--tab-h));
     min-height: 420px;
   }
   .pathpage__hud {
@@ -287,7 +301,7 @@
   /* in the list the toggle stays reachable above the tab bar */
   .pathpage__tools.is-list {
     position: fixed;
-    bottom: calc(64px + env(safe-area-inset-bottom) + var(--s-3));
+    bottom: calc(var(--tab-h) + var(--s-3));
   }
   .legend {
     display: none;

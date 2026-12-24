@@ -19,8 +19,10 @@
   white-space: nowrap;
   transition: color var(--dur-fast) var(--ease-out);
 }
-.train-tabs__link:hover {
-  color: var(--ink);
+@media (hover: hover) and (pointer: fine) {
+  .train-tabs__link:hover {
+    color: var(--ink);
+  }
 }
 .train-tabs__link.active {
   color: var(--ready);

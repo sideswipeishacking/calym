@@ -162,7 +162,7 @@
       {
         "id": "front-split/4",
         "name": "Split slides on blocks",
-        "how": "On a smooth floor in socks, or with a towel under the front heel, put your hands on blocks or thick books. Slowly slide the front foot out to mild tension and draw it back in, keeping the hips square.",
+        "how": "On a smooth floor in socks, or with a towel under the front heel, start on your back knee with your hands on blocks or thick books. Slowly slide the front foot out to mild tension and draw it back in, keeping the hips square.",
         "benchmark": { "kind": "reps", "target": 6, "sets": 2, "perSide": true, "from": "calym", "note": "slow in and out, hands on blocks" },
         "pose": "split-slides"
       },

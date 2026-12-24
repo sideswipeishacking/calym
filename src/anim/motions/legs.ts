@@ -85,7 +85,7 @@ const HOLD_LOW: Pose = pose(DEEP_LOW, PRAYER, { sp: [10, 0, 0], ch: [4, 0, 0], n
 const squatHold: Motion = {
   id: 'squat-hold',
   name: 'Bottom squat hold',
-  view: 40,
+  view: 34,
   loop: 'cycle',
   speed: 0.6,
   still: 2,
@@ -93,14 +93,15 @@ const squatHold: Motion = {
     key(0, DEEP_TOP, { hold: 0.3 }),
     key(0.95, DEEP_MID),
     key(1.8, HOLD_LOW, { hold: 0.3 }),
-    // rock gently onto the left foot, then the right, breathing
-    key(2.9, HOLD_LOW, { pos: [0.055, 0.365, -0.085], rot: [0, 20, 4, 0], sp: [10, -3, 0], nk: [-12, 2, 0] }),
-    key(4.2, HOLD_LOW, { pos: [-0.055, 0.365, -0.085], rot: [0, 20, -4, 0], sp: [10, 3, 0], nk: [-12, -2, 0] }),
-    key(5.2, HOLD_LOW, { pos: [0, 0.36, -0.09], hold: 0.4 }),
-    key(6.4, DEEP_MID, { rot: [0, 22, 0, 0] }),
-    key(7.1, DEEP_TOP),
+    // rock well over the left foot, then the right, then forward over the toes and back, breathing
+    key(2.9, HOLD_LOW, { pos: [0.115, 0.375, -0.08], rot: [0, 20, 7, 0], sp: [10, -3, 0], nk: [-12, -2, 0], hold: 0.2 }),
+    key(4.2, HOLD_LOW, { pos: [-0.115, 0.375, -0.08], rot: [0, 20, -7, 0], sp: [10, 3, 0], nk: [-12, 2, 0], hold: 0.2 }),
+    key(5.3, HOLD_LOW, { pos: [0, 0.385, -0.02], rot: [0, 25, 0, 0], nk: [-17, 0, 0], hold: 0.15 }),
+    key(6.2, HOLD_LOW, { hold: 0.3 }),
+    key(7.4, DEEP_MID, { rot: [0, 22, 0, 0] }),
+    key(8.1, DEEP_TOP),
   ],
-  contacts: feet(0.17, 16, 0, 7.1),
+  contacts: feet(0.17, 16, 0, 8.1),
 };
 
 /** narrow stance: feet together, toes forward, torso upright, arms out in front */
@@ -893,44 +894,52 @@ const assistedDragonSquat: Motion = {
   ],
 };
 
-// dragon squat negative: four slow seconds down, the right toes touch the floor out to the side, both legs push back up
-const DRAGON_TOES: V3 = [0.74, 0.022, -0.36];
+// dragon squat negative: four slow seconds down with no hands, then the right hand takes light support from a box to stand up
+const DRAGON_BOX: V3 = [-0.47, 0, 0.28];
+const DN_HAND: V3 = [-0.38, 0.48, 0.22];
 const dragonNegative: Motion = {
   id: 'dragon-squat-negative',
   name: 'Dragon squat negative',
-  view: 30,
+  view: 24,
   tilt: 6,
   loop: 'cycle',
   speed: 0.6,
   still: 2,
+  props: [{ kind: 'box', x: DRAGON_BOX[0], z: DRAGON_BOX[2], w: 0.36, d: 0.36, h: 0.45 }],
   keys: [
     key(0, DRAGON_TOP, { hold: 0.4 }),
     key(2.0, DRAGON_MID),
-    key(4.0, DRAGON_LOW, { hold: 0.2 }),
-    key(4.6, DRAGON_LOW, { pos: [0.07, 0.32, -0.1], hpR: [76, 274.8, 0], knR: 38, anR: -36 }),
-    key(5.8, DRAGON_MID, { rot: [0, 16, 2, 0] }),
-    key(6.7, DRAGON_TOP),
+    key(4.0, DRAGON_LOW, { hold: 0.3 }),
+    // the hand comes over the box and rests on it
+    key(4.9, DRAGON_LOW, { shR: [62, 95, -39], elR: 110, prR: 1, wrR: [-6, -8], hdR: 0.1 }),
+    key(5.3, DRAGON_LOW, { shR: [53, 98, -17], elR: 95, prR: -1, wrR: [21, 23], hdR: 0.1, hold: 0.1 }),
+    key(6.6, DRAGON_MID, { rot: [0, 18, 0, 0], sp: [12, -4, 0], shR: [50, 75, 8], elR: 61, prR: 6, wrR: [20, 26], hdR: 0.1 }),
+    key(7.6, DRAGON_TOP),
   ],
-  contacts: [...dragonFoot(6.7), { limb: 'fR', from: 4.6, to: 5.2, at: DRAGON_TOES, y: 'floor', on: 'toes' }],
+  contacts: [...dragonFoot(7.6), { limb: 'hR', from: 5.3, to: 6.25, at: DN_HAND, y: 'surface', flat: true }],
 };
 
-// fingertip dragon squat: both hands' fingertips touch the floor beside the standing foot at the bottom
-const FT_ARMS: Pose = { ...sym({ el: 6, pr: 80, hd: 0 }), shL: [44.4, 20, 0], shR: [48.4, 20, 0], wrL: [94.4, 0], wrR: [90.4, 0] };
+// fingertip dragon squat: only the right fingertips rest on a wall beside the figure, down and up, the free leg never touching down
+const FT_WALL = -0.56;
+/** upper arm out to the side toward the wall, `sh` up from hanging, elbow and wrist easing the fingertips onto it */
+const FT_ARM = (sh: number, el: number, wr: number): Pose => ({ shR: [sh, 76, -20], elR: el, prR: 70, wrR: [wr, 0], hdR: 0.15 });
 const fingertipDragon: Motion = {
   id: 'fingertip-dragon-squat',
   name: 'Fingertip dragon squat',
-  view: 30,
+  view: 24,
   tilt: 6,
   loop: 'cycle',
   speed: 0.6,
   still: 2,
-  keys: dragonKeys(2.6, 2.4, pose(DRAGON_LOW, FT_ARMS, { rot: [0, 40, 2, 0], sp: [22, 0, 0], ch: [16, 0, 0], nk: [-6, 0, 0] })),
-  contacts: [
-    ...dragonFoot(5.0),
-    // fingertips only: the wrists stay a hand's height off the floor
-    { limb: 'hL', from: 2.5, to: 3.0, at: [0.379, 0.09, 0.0] },
-    { limb: 'hR', from: 2.5, to: 3.0, at: [-0.255, 0.09, 0.048] },
+  props: [{ kind: 'wall', x: FT_WALL }],
+  keys: [
+    key(0, DRAGON_TOP, FT_ARM(46, 14, 30), { hold: 0.4 }),
+    key(1.2, DRAGON_MID, FT_ARM(72, 40, 30)),
+    key(2.6, DRAGON_LOW, FT_ARM(96, 40, 30), { hold: 0.3 }),
+    key(3.8, DRAGON_MID, FT_ARM(72, 40, 30), { rot: [0, 16, 2, 0] }),
+    key(5.0, DRAGON_TOP, FT_ARM(46, 14, 30)),
   ],
+  contacts: [...dragonFoot(5.0), { limb: 'hR', from: 0, to: 5.0, at: [FT_WALL + 0.008, 0.95, 0.12], on: 'fingers' }],
 };
 
 // cossack squat: wide stance, sink onto one leg while the other stays long with its toes up, pass through the middle, other side
@@ -1050,13 +1059,15 @@ const goodMorning: Motion = {
 
 /** single-leg calf raise with the ball of the left foot on a step edge, heel hanging; right foot hooked behind, one hand on the wall */
 const CALF_BALL: V3 = [0.09, 0.172, 0.04];
-const CALF_BASE: Pose = pose(STAND, { pos: [0.075, 1.078, -0.02], rot: [0, 2, 2, 0], hpL: [-2, 90, -4], knL: 3, anL: 20, hpR: [8, 0, 0], knR: 72, anR: -20, shR: [62, 10, 0], elR: 40, prR: 60, hdR: 0.2, shL: [6, 14, 0], elL: 14 });
+const CALF_BASE: Pose = pose(STAND, { pos: [0.075, 1.045, -0.02], rot: [0, 2, 2, 0], hpL: [-2, 90, -4], knL: 3, anL: 32, hpR: [8, 0, 0], knR: 72, anR: -20, shR: [62, 10, 0], elR: 40, prR: 60, hdR: 0.2, shL: [6, 14, 0], elL: 14 });
 const CALF_UP: Pose = pose(CALF_BASE, { pos: [0.077, 1.2, 0.01], rot: [0, 0, 2, 0], anL: -36, shR: [70, 10, 0], elR: 48 });
 const calfRaiseStep: Motion = {
   id: 'calf-raise-step',
   name: 'Single-leg calf raise on a step',
   view: 84,
   tilt: 6,
+  // from the hips down: the heel sinks below the edge, then rises high
+  frame: { min: [-0.3, 0, -0.4], max: [0.3, 1.2, 0.45] },
   loop: 'cycle',
   speed: 0.6,
   still: 2,
@@ -1075,11 +1086,14 @@ const calfRaiseStep: Motion = {
 /** wall sit: back on the wall, thighs level; both heels rise and lower */
 const WS_BALL: V3 = [0.152, 0.022, 0.497];
 const WS_DOWN: Pose = pose(STAND, sym({ hp: [90, 6, -6], kn: 90, an: 0, sh: [8, 24, 0], el: 12, hd: 0.2 }), { pos: [0, 0.55, -0.07] });
-const WS_UP: Pose = pose(WS_DOWN, sym({ an: -30, kn: 84, hp: [84, 6, -6] }), { pos: [0, 0.61, -0.07] });
+const WS_UP: Pose = pose(WS_DOWN, sym({ an: -44, kn: 84, hp: [90, 6, -6] }), { pos: [0, 0.655, -0.07] });
 const wallSitCalfRaise: Motion = {
   id: 'wall-sit-calf-raise',
   name: 'Wall-sit calf raise',
   view: 80,
+  tilt: 4,
+  // close enough to see the heels lift
+  frame: { min: [-0.3, 0, -0.2], max: [0.3, 1.0, 0.7] },
   loop: 'cycle',
   speed: 0.6,
   still: 1,
@@ -1133,52 +1147,58 @@ const wallCalfStretch: Motion = {
 
 // ---------------------------------------------------------------- kneeling hip flexor and quad stretches (right knee down)
 
-const HF_FOOT: V3 = [0.092, 0.08, 0.42];
+const HF_FOOT: V3 = [0.092, 0.08, 0.5];
 const HF_SHIN: V3 = [-0.092, 0.062, -0.509];
 /** the right knee down on the mat, under the hip */
 const HF_KNEE: Contact = { limb: 'kR', from: 0, to: 0, at: [-0.092, 0, -0.094], y: 'surface' };
-/** half-kneeling, hips square, tailbone tucked; right arm reaches overhead, left hand on the hip */
-const HF_ARMS: Pose = { shR: [168, 20, 0], elR: 6, hdR: 0.1, shL: [43.4, 80, 93.3], elL: 93.5, prL: 0, hdL: 0.4 };
-const HF_BACK: Pose = pose(STAND, HF_ARMS, { pos: [0, 0.547, -0.05], rot: [0, -4, 0, 0], sp: [-2, 4, 0], ch: [-2, 3, 0], nk: [0, 0, 0], hpL: [88.4, 0, 0], knL: 87.4, anL: -5.1, hpR: [-10.4, 0, 0], knR: 84.6, anR: -59.6 });
-const HF_FWD: Pose = pose(HF_BACK, { pos: [0, 0.538, 0], rot: [0, -6, 0, 0], sp: [-4, 6, 0], ch: [-3, 5, 0], hpL: [87.8, 0, 0], knL: 95.8, anL: 2, hpR: [-19.4, 0, 0], knR: 76.6, anR: -60 });
+/** pelvis tipped back `tuck` degrees, the back thigh leaning `a` degrees forward over its planted knee: hips glide forward and sink */
+const hfHips = (a: number, tuck: number): Pose => {
+  const r = (a * Math.PI) / 180;
+  return { pos: [0, 0.12 + 0.43 * Math.cos(r), -0.094 + 0.43 * Math.sin(r)], rot: [0, -tuck, 0, 0], hpR: [-a - tuck, 0, 0], knR: 90 - a, anR: -60 };
+};
+/** half-kneeling, hips square and stacked over the back knee, both hands on the hips */
+const HF_ARMS: Pose = sym({ sh: [43.4, 80, 93.3], el: 93.5, pr: 0, hd: 0.4 });
+const HF_BACK: Pose = pose(STAND, HF_ARMS, hfHips(3, 2), { sp: [0, 0, 0], ch: [-2, 0, 0], nk: [0, 0, 0], hpL: [74, 0, 0], knL: 70, anL: 0 });
+/** tailbone tucked, the hips a hand further forward: the front of the back hip opens, chest tall */
+const HF_FWD: Pose = pose(HF_BACK, hfHips(30, 6), { sp: [2, 0, 0], ch: [-3, 0, 0], hpL: [92, 0, 0], knL: 100, anL: 12 });
 const HF_PROPS: Motion['props'] = [{ kind: 'mat', z: 0, w: 0.7, d: 1.4, h: 0.01 }];
 
 const hipFlexorStretch: Motion = {
   id: 'hip-flexor-stretch',
   name: 'Half-kneeling hip flexor stretch',
-  view: 84,
+  view: 80,
   loop: 'cycle',
   speed: 0.6,
   still: 2,
   props: HF_PROPS,
   keys: [
-    key(0, HF_BACK, { hold: 0.5 }),
-    // hips glide forward on the breath out, the arm lengthens up and a little over
-    key(2.0, HF_FWD, { hold: 1.2 }),
-    key(4.4, HF_FWD, { pos: [0, 0.535, 0.012], sp: [-4, 8, 0], ch: [-3, 7, 0], hold: 0.6 }),
-    key(6.4, HF_BACK),
+    key(0, HF_BACK, { hold: 0.4 }),
+    // the tailbone tucks under first
+    key(1.1, HF_BACK, hfHips(4, 9), { sp: [5, 0, 0], hold: 0.2 }),
+    // hips glide forward on the breath out, chest tall
+    key(3.1, HF_FWD, { hold: 1.0 }),
+    key(4.8, HF_FWD, hfHips(33, 6), { hold: 0.5 }),
+    key(6.8, HF_BACK),
   ],
   contacts: [
-    { limb: 'fL', from: 0, to: 6.4, at: HF_FOOT, y: 'surface', flat: true },
-    { ...HF_KNEE, to: 6.4 },
-    { limb: 'fR', from: 0, to: 6.4, at: HF_SHIN },
+    { limb: 'fL', from: 0, to: 6.8, at: HF_FOOT, y: 'surface', flat: true },
+    { ...HF_KNEE, to: 6.8 },
+    { limb: 'fR', from: 0, to: 6.8, at: HF_SHIN },
   ],
 };
 
-/** the right hand reaches back and draws the right heel toward the glute */
-const QUAD_HOLD: Pose = pose(HF_FWD, {
-  pos: [0, 0.539, 0],
-  rot: [0, -2, 0, 0],
+/** still in the low lunge, the right hand reaches back and draws the right heel toward the glute */
+const QUAD_HOLD: Pose = pose(HF_FWD, hfHips(26, 2), {
   sp: [0, 0, -12],
   ch: [0, 0, -10],
-  hpR: [-19.4, 0, 0],
-  knR: 150,
+  knR: 138,
   anR: -30,
   shR: [-37.9, 0, 0],
   elR: 43.1,
   prR: 20,
   hdR: 0.8,
 });
+const QUAD_REACH: Pose = pose(HF_FWD, hfHips(27, 3), { shR: [-26, 10, 0], elR: 30, prR: 20, hdR: 0.3, sp: [0, 0, -8], ch: [0, 0, -6], knR: 88, anR: -72 });
 const QUAD_FOOT: V3 = [-0.092, 0.455, -0.217];
 const kneelingQuadStretch: Motion = {
   id: 'kneeling-quad-stretch',
@@ -1190,22 +1210,23 @@ const kneelingQuadStretch: Motion = {
   props: HF_PROPS,
   keys: [
     key(0, HF_BACK, { hold: 0.4 }),
-    key(1.6, HF_FWD),
+    // tuck and shift forward into the low lunge: the hip opens first
+    key(1.9, HF_FWD, { hold: 0.9 }),
     // reach back, catch the foot and draw it in
-    key(2.6, HF_FWD, { shR: [-20, 10, 0], elR: 30, prR: 20, hdR: 0.3, sp: [0, 0, -8], ch: [0, 0, -6], knR: 100, anR: -72 }),
-    key(3.4, QUAD_HOLD, { hold: 1.0 }),
-    key(5.8, QUAD_HOLD, { pos: [0, 0.537, 0.01], hold: 0.6 }),
-    key(6.9, HF_FWD, { shR: [-20, 10, 0], elR: 30, prR: 20, hdR: 0.3, sp: [0, 0, -8], ch: [0, 0, -6], knR: 100, anR: -72 }),
-    key(7.8, HF_BACK),
+    key(3.7, QUAD_REACH),
+    key(4.5, QUAD_HOLD, { hold: 1.0 }),
+    key(6.7, QUAD_HOLD, hfHips(29, 2), { knR: 138, anR: -30, hold: 0.5 }),
+    key(7.9, QUAD_REACH),
+    key(9.2, HF_BACK),
   ],
   contacts: [
-    { limb: 'fL', from: 0, to: 7.8, at: HF_FOOT, y: 'surface', flat: true },
+    { limb: 'fL', from: 0, to: 9.2, at: HF_FOOT, y: 'surface', flat: true },
     // the knee stays planted while the hand draws the heel in
-    { ...HF_KNEE, to: 7.8 },
-    { limb: 'fR', from: 0, to: 2.3, at: HF_SHIN },
-    { limb: 'fR', from: 3.4, to: 6.5, at: QUAD_FOOT },
-    { limb: 'hR', from: 3.4, to: 6.5, at: [-0.112, 0.485, -0.217] },
-    { limb: 'fR', from: 7.3, to: 7.8, at: HF_SHIN },
+    { ...HF_KNEE, to: 9.2 },
+    { limb: 'fR', from: 0, to: 3.4, at: HF_SHIN },
+    { limb: 'fR', from: 4.5, to: 7.5, at: QUAD_FOOT },
+    { limb: 'hR', from: 4.5, to: 7.5, at: [-0.112, 0.485, -0.217] },
+    { limb: 'fR', from: 8.5, to: 9.2, at: HF_SHIN },
   ],
 };
 
@@ -1214,7 +1235,8 @@ const kneelingQuadStretch: Motion = {
 const ROPE_HOP = 0.36;
 const ROPE_ARMS = (a: number): Pose => {
   const r = (a * Math.PI) / 180;
-  return sym({ sh: [18 + 6 * Math.sin(r), 28, -10 + 8 * Math.cos(r)], el: 62, pr: 20, wr: [16 * Math.cos(r), 12 * Math.sin(r)], hd: 0.8 });
+  // elbows by the ribs, hands out beside the hips, the wrists turning small circles
+  return sym({ sh: [24 + 4 * Math.sin(r), 86, -28 + 8 * Math.cos(r)], el: 42, pr: 60, wr: [10 + 26 * Math.cos(r), 18 * Math.sin(r)], hd: 0.9 });
 };
 const ROPE_LAND: Pose = pose(STAND, sym({ hp: [8, 0, 0], kn: 10, an: -18, to: 26 }), { pos: [0, 1.03, 0.02], rot: [0, 2, 0, 0], sp: [0, 0, 0], ch: [0, 0, 0], nk: [0, 0, 0] });
 const ROPE_LOW: Pose = pose(ROPE_LAND, sym({ hp: [14, 0, 0], kn: 18, an: -6, to: 22 }), { pos: [0, 0.995, 0.012], rot: [0, 3, 0, 0] });
@@ -1236,7 +1258,7 @@ const ropeToes = (from: number, to: number): Contact[] => [
 const jumpRope: Motion = {
   id: 'jump-rope',
   name: 'Jump rope',
-  view: 66,
+  view: 38,
   tilt: 4,
   loop: 'cycle',
   speed: 0.5,
@@ -1720,17 +1742,25 @@ const STRAD = (s: number, hp: V3): Pose => {
 };
 const ST_TALL: Pose = pose(STAND, ARMS_UP, STRAD(0, [88.6, 50, -50]), { sp: [-2, 0, 0], ch: [-2, 0, 0], nk: [0, 0, 0] });
 const ST_CENTER: Pose = pose(STAND, FLOOR_PALMS, STRAD(30, [106.8, 55.3, -79.6]), sym({ sh: [89, 3, 26.7], el: 22.9, sc: [0, 14] }), { sp: [14, 0, 0], ch: [10, 0, 0], nk: [-6, 0, 0] });
-/** side reach over the left leg: chest turns to the leg, both hands slide along the shin */
-const ST_LEFT: Pose = pose(STAND, STRAD(15, [98.0, 51.6, -63.3]), sym({ pr: 60, hd: 0.5 }), {
-  sp: [16, 14, 22],
-  ch: [12, 12, 20],
-  nk: [6, 0, 0],
-  shL: [75.3, -6.9, 0],
-  elL: 40.3,
-  shR: [95.6, -22.5, 0],
-  elR: 2,
+/** side reach along the left leg: the chest stays open to the front, the left hand slides to the foot, the right arm arcs over the head */
+const ST_LEFT: Pose = pose(STAND, STRAD(12, [96.0, 51.4, -59.9]), {
+  sp: [4, 26, -4],
+  ch: [2, 26, -6],
+  nk: [0, 8, -8],
+  scR: [12, 0],
+  shL: [100, 78, -14],
+  elL: 65,
+  prL: -30,
+  wrL: [2, -7],
+  hdL: 0.3,
+  shR: [172, 92, 0],
+  elR: 22,
+  prR: 0,
+  hdR: 0.1,
 });
 const ST_RIGHT: Pose = pose(ST_LEFT, mirror(ST_LEFT));
+/** the left hand by the inside of the left foot */
+const ST_FOOT: V3 = [0.62, 0.19, 0.4];
 const STRAD_MAT: Motion['props'] = [{ kind: 'mat', z: 0.35, w: 1.9, d: 1.2, h: 0.01 }];
 const straddleReach: Motion = {
   id: 'straddle-reach',
@@ -1743,14 +1773,22 @@ const straddleReach: Motion = {
   props: STRAD_MAT,
   keys: [
     key(0, ST_TALL, { hold: 0.4 }),
-    key(1.9, ST_CENTER, { hold: 1.2 }),
-    key(4.0, ST_TALL, { hold: 0.3 }),
-    key(5.7, ST_LEFT, { hold: 1.2 }),
-    key(7.8, ST_TALL, { hold: 0.3 }),
-    key(9.5, ST_RIGHT, { hold: 1.2 }),
-    key(11.6, ST_TALL),
+    // toward the left foot, the right arm arcing over
+    key(1.9, ST_LEFT, { hold: 1.2 }),
+    key(4.0, ST_TALL, { hold: 0.2 }),
+    // fold toward the centre
+    key(5.8, ST_CENTER, { hold: 1.2 }),
+    key(7.9, ST_TALL, { hold: 0.2 }),
+    // and toward the right foot
+    key(9.7, ST_RIGHT, { hold: 1.2 }),
+    key(11.8, ST_TALL),
   ],
-  contacts: [SEATED(11.6), ...handsAt(1.9, 3.1, [0.16, 0.045, 0.72])],
+  contacts: [
+    SEATED(11.8),
+    { limb: 'hL', from: 1.9, to: 3.1, at: ST_FOOT },
+    ...handsAt(5.8, 7.0, [0.16, 0.045, 0.72]),
+    { limb: 'hR', from: 9.7, to: 10.9, at: [-ST_FOOT[0], ST_FOOT[1], ST_FOOT[2]] },
+  ],
 };
 
 /** pancake: wide straddle, the pelvis tips forward and the chest lowers toward the floor */
@@ -1878,7 +1916,8 @@ const middleSplit: Motion = {
 
 /** supported middle split: hands on two blocks, heels sliding out while the hips lower between them */
 const SMS_HI: Pose = pose(STAND, PALMS, FLOOR_PALMS, sym({ hp: [74.4, 77.9, -79.5], kn: 0, an: 6, sh: [60.4, 8, 9], el: 28.4 }), { pos: [0, 0.42, 0], rot: [0, 31, 0, 0], sp: [10, 0, 0], ch: [10, 0, 0], nk: [-8, 0, 0] });
-const SMS_MID: Pose = pose(SMS_HI, sym({ hp: [78.2, 82.9, -71.2], sh: [54.4, 8.5, 7], el: 33.5 }), { pos: [0, 0.34, 0], rot: [0, 24, 0, 0], sp: [8, 0, 0], ch: [8, 0, 0] });
+/** where the slide starts: feet well apart, hips high, hands already on the blocks */
+const SMS_START: Pose = pose(SMS_HI, sym({ hp: [80, 52, -82], an: 30, sh: [86, 22, 30], el: 46 }), { pos: [0, 0.64, -0.05], rot: [0, 64, 0, 0] });
 const SMS_LOW: Pose = pose(SMS_HI, sym({ hp: [81.8, 85.1, -68], sh: [47.7, 9.4, 3.6], el: 46.4 }), { pos: [0, 0.28, 0], rot: [0, 22, 0, 0], sp: [6, 0, 0], ch: [6, 0, 0] });
 const supportedMiddleSplit: Motion = {
   id: 'supported-middle-split',
@@ -1894,13 +1933,13 @@ const supportedMiddleSplit: Motion = {
     ...MS_MAT,
   ],
   keys: [
-    key(0, SMS_HI, { hold: 0.5 }),
-    key(1.8, SMS_MID),
+    key(0, SMS_START, { hold: 0.5 }),
+    key(1.6, SMS_HI),
     key(3.2, SMS_LOW, { hold: 1.6 }),
-    key(6.0, SMS_MID),
-    key(7.4, SMS_HI),
+    key(6.2, SMS_HI),
+    key(7.6, SMS_START),
   ],
-  contacts: handsAt(0, 7.4, [0.22, 0.275, 0.5]),
+  contacts: handsAt(0, 7.6, [0.22, 0.275, 0.5]),
 };
 
 /** frog: on the forearms, knees wide and bent square, shins parallel; the hips rock back toward the heels and forward again */
@@ -2008,18 +2047,19 @@ const wallStraddle: Motion = {
 
 // ---------------------------------------------------------------- short-lever Copenhagen plank (left forearm down, right knee on the bench)
 
-const CP_ARMS: Pose = { shL: [71.8, 90, 0], elL: 90, prL: -10, wrL: [0, 0], hdL: 0.55, shR: [90, 90, 0], elR: 6, prR: 0, wrR: [0, 0], hdR: 0.2 };
-const CP_UP: Pose = pose(STAND, CP_ARMS, { pos: [0.3, 0.369, 0], rot: [0, 0, 72, 0], sp: [0, 0, 0], ch: [0, 0, 0], nk: [0, -10, 0], hpL: [24.4, 346.9, 0], knL: 3, anL: -20, hpR: [21.5, 90, 0], knR: 4, anR: -10 });
-const CP_DOWN: Pose = pose(CP_UP, { pos: [0.286, 0.25, 0], rot: [0, 0, 69.4, 0], sp: [0, -13.9, 0], hpL: [28, 329.2, 0], hpR: [40.2, 90, 0], shL: [56, 90, 0] });
+const CP_ARMS: Pose = { shL: [71.8, 90, 0], elL: 90, prL: -10, wrL: [0, 0], hdL: 0.55, shR: [43.4, 80, 93.3], elR: 93.5, prR: 0, wrR: [0, 0], hdR: 0.4 };
+/** one line from the head to the knees; the top knee and shin lie on the bench, the bottom knee is lifted under it */
+const CP_UP: Pose = pose(STAND, CP_ARMS, { pos: [0.3, 0.369, 0], rot: [0, 0, 72, 0], sp: [0, 0, 0], ch: [0, 0, 0], nk: [0, -10, 0], hpL: [12, 0, 0], knL: 92, anL: -40, hpR: [21.5, 90, 0], knR: 88, anR: -40 });
+const CP_DOWN: Pose = pose(CP_UP, { pos: [0.286, 0.25, 0], rot: [0, 0, 69.4, 0], sp: [0, -13.9, 0], hpL: [22, -50, 0], hpR: [40.2, 90, 0], shL: [66, 89, 9], elL: 91, prL: 0 });
 const copenhagenPlank: Motion = {
   id: 'copenhagen-plank',
   name: 'Short-lever Copenhagen plank',
-  view: 10,
+  view: -34,
   tilt: 10,
   loop: 'cycle',
   speed: 0.6,
   still: 1,
-  props: [{ kind: 'box', x: -0.18, z: 0, w: 0.24, d: 0.24, h: 0.4 }],
+  props: [{ kind: 'bench', x: -0.2, z: -0.22, w: 0.3, d: 0.9, h: 0.4 }],
   keys: [key(0, CP_DOWN, { hold: 0.6 }), key(1.4, CP_UP, { hold: 2.6 }), key(5.2, CP_DOWN)],
   contacts: [{ limb: 'hL', from: 0, to: 5.2, at: [0.795, 0.045, 0.25] }],
 };
@@ -2159,44 +2199,58 @@ const SPL_36: Pose = pose(SPL_44, sym({ sh: [34.4, 12, 0] }), { pos: [0, 0.366, 
 const SPL_29: Pose = pose(SPL_44, sym({ sh: [40.6, 12, 0] }), { pos: [0, 0.296, -0.205], rot: [0, 6, 0, 0], hpL: [85.7, 0, 0], anL: -15.1, hpR: [71.3, 180, 0], anR: -75.4 });
 const SPL_25: Pose = pose(SPL_44, sym({ sh: [44, 12, 0] }), { pos: [0, 0.256, -0.233], rot: [0, 2, 0, 0], sp: [8, 0, 0], ch: [5, 0, 0], hpL: [84.4, 0, 0], anL: -17.9, hpR: [78.1, 180, 0], anR: -72.6 });
 const SPL_HANDS: V3 = [0.25, 0.255, 0.12];
-/** split slides: the back foot stays put and the front heel slides out on a towel, so the hips travel forward as they sink; the chest leans a little more to keep the arms long */
-const SLIDE_36: Pose = pose(SPL_36, { pos: [0, 0.366, -0.115], sp: [9, 0, 0], ch: [6, 0, 0] });
-const SLIDE_29: Pose = pose(SPL_29, { pos: [0, 0.296, -0.105], sp: [14, 0, 0], ch: [10, 0, 0] });
-/** the heel marker sits on the towel (towel top 0.024) */
-const SLIDE_HEEL = (z: number): V3 => [0.092, 0.028, z];
+/**
+ * split slides: from a half split on the right knee, the front heel slides a long way out over the smooth floor and back.
+ * `a` = degrees the back thigh leans forward over its planted knee, `lean` = pelvis tip, `b` = front leg from the vertical.
+ */
+const SPS_KNEE = -0.12;
+const slideHips = (a: number, lean: number, b: number): Pose => {
+  const r = (a * Math.PI) / 180;
+  const s = (lean * Math.PI) / 180;
+  return { pos: [0, 0.065 + 0.43 * Math.cos(r) + 0.055 * Math.cos(s), SPS_KNEE + 0.43 * Math.sin(r) + 0.055 * Math.sin(s)], rot: [0, lean, 0, 0], hpL: [lean + b, 0, 0], hpR: [lean - a, 0, 0], knR: 91.3 - a };
+};
+const SPS_IN: Pose = pose(HS_HALF, slideHips(0, 50, 62.2), sym({ sh: [43, 40, 12], el: 65, pr: 30, wr: [45, 15] }));
+const SPS_MID: Pose = pose(SPS_IN, slideHips(33, 34, 66.5), sym({ sh: [22, 40, 15], el: 40, pr: 45, wr: [55, 15] }), { sp: [13, 0, 0], ch: [10, 0, 0] });
+const SPS_OUT: Pose = pose(SPS_IN, slideHips(55, 14, 75.5), sym({ sh: [16, 55, 20], el: 42, pr: 45, wr: [55, 15] }), { sp: [4, 0, 0], ch: [2, 0, 0], nk: [-4, 0, 0] });
+/** heel on the floor `z` in front */
+const SLIDE_HEEL = (z: number): V3 => [0.092, 0.004, z];
 const splitSlides: Motion = {
   id: 'split-slides',
   name: 'Split slides on blocks',
-  view: 90,
+  view: 84,
   tilt: 8,
   loop: 'cycle',
   speed: 0.6,
   still: 2,
-  props: [...(SPL_BLOCKS ?? []), { kind: 'towel', from: [0.092, 0.017, 0.6], to: [0.092, 0.017, 0.86] }],
+  props: [
+    { kind: 'box', x: 0.24, z: 0.32, w: 0.1, d: 0.15, h: 0.24 },
+    { kind: 'box', x: -0.24, z: 0.32, w: 0.1, d: 0.15, h: 0.24 },
+    { kind: 'mat', z: -0.33, w: 0.7, d: 0.8, h: 0.01 },
+  ],
   keys: [
-    key(0, SPL_44, { hold: 0.4 }),
-    // the front heel slides out on the towel and the hips sink between the blocks, then the heel draws back in
-    key(1.6, SLIDE_36),
-    key(2.8, SLIDE_29, { hold: 0.8 }),
-    key(4.5, SLIDE_36),
-    key(5.8, SPL_44),
+    key(0, SPS_IN, { hold: 0.4 }),
+    // the front heel slides out along the floor and the hips sink forward between the blocks
+    key(1.8, SPS_MID),
+    key(3.2, SPS_OUT, { hold: 0.9 }),
+    // and the heel draws back in
+    key(5.4, SPS_MID),
+    key(6.8, SPS_IN),
   ],
   contacts: [
-    ...handsAt(0, 5.8, SPL_HANDS),
-    // the back instep stays where it starts
-    { limb: 'fR', from: 0, to: 5.8 },
+    ...handsAt(0, 6.8, [0.24, 0.275, 0.32]),
+    { limb: 'kR', from: 0, to: 6.8, at: [-0.092, 0, SPS_KNEE], y: 'surface' },
     {
       limb: 'fL',
       from: 0,
-      to: 5.8,
+      to: 6.8,
       on: 'heel',
       moves: [
-        [0.4, SLIDE_HEEL(0.673)],
-        [1.6, SLIDE_HEEL(0.734)],
-        [2.8, SLIDE_HEEL(0.769)],
-        [3.6, SLIDE_HEEL(0.769)],
-        [4.5, SLIDE_HEEL(0.734)],
-        [5.8, SLIDE_HEEL(0.673)],
+        [0.4, SLIDE_HEEL(0.672)],
+        [1.8, SLIDE_HEEL(0.925)],
+        [3.2, SLIDE_HEEL(1.09)],
+        [4.1, SLIDE_HEEL(1.09)],
+        [5.4, SLIDE_HEEL(0.925)],
+        [6.8, SLIDE_HEEL(0.672)],
       ],
     },
   ],
@@ -2409,6 +2463,8 @@ const fingertipRaise: Motion = {
   name: 'Fingertip raises',
   view: 70,
   tilt: 10,
+  // the hands and forearms: the heels of the hands peel off the floor
+  frame: { min: [-0.3, 0, -0.05], max: [0.3, 0.62, 0.75] },
   loop: 'cycle',
   speed: 0.6,
   still: 1,
@@ -2418,14 +2474,16 @@ const fingertipRaise: Motion = {
 
 /** arms straight out in front at shoulder height, palms down, as if holding the roller's pipe */
 const ROLL_ARMS: Pose = pose(STAND, sym({ sh: [85, 8, 0], el: 4, pr: 80, hd: 1, wr: [0, 0] }), { nk: [4, 0, 0] });
-/** one hand winds (wrist curls the knuckles up and over) while the other re-grips, then they swap */
-const ROLL_L: Pose = pose(ROLL_ARMS, { wrL: [38, 0], wrR: [-28, 0] });
-const ROLL_R: Pose = pose(ROLL_ARMS, { wrL: [-28, 0], wrR: [38, 0] });
+/** one hand winds (wrist curls the knuckles up and over) while the other re-grips, then they swap; the arms give a little so the pipe stays level */
+const ROLL_L: Pose = pose(ROLL_ARMS, { wrL: [38, 0], wrR: [-28, 0], shL: [80.5, 8, 0], shR: [88.5, 8, 0] });
+const ROLL_R: Pose = pose(ROLL_ARMS, mirror(ROLL_L));
 const wristRoller: Motion = {
   id: 'wrist-roller',
   name: 'Wrist roller',
   view: 60,
   tilt: 6,
+  // the forearms, the pipe and the hanging weight
+  frame: { min: [-0.35, 0.62, 0], max: [0.35, 1.62, 0.7] },
   loop: 'cycle',
   speed: 0.6,
   still: 1,
@@ -2434,35 +2492,42 @@ const wristRoller: Motion = {
   keys: [key(0, ROLL_L, { hold: 0.2 }), key(1.0, ROLL_R, { hold: 0.2 }), key(2.0, ROLL_L, { hold: 0.2 }), key(3.0, ROLL_R, { hold: 0.2 }), key(4.0, ROLL_L)],
 };
 
-/** hand-on-hand presses: the lower hand pushes up into the upper one, hold, then the hands swap */
-const PRESS_LBOT: Pose = pose(STAND, {
-  shL: [31.5, 9.5, 58.2],
-  elL: 52.4,
-  prL: 85,
-  wrL: [14, 0],
-  hdL: 0.1,
-  shR: [26.9, 11, 45.2],
-  elR: 66.6,
-  prR: 85,
-  wrR: [-10, 0],
-  hdR: 0.1,
-});
-const PRESS_APART: Pose = pose(STAND, sym({ sh: [17, 17.2, 16.6], el: 66, pr: 85, wr: [0, 0], hd: 0.1 }));
-const PRESS_RBOT: Pose = pose(PRESS_LBOT, mirror(PRESS_LBOT));
+/**
+ * hand-on-hand presses: the left wrist works, the right hand gives the resistance, the left hand never moves.
+ * One press per direction: back of the hand up, palm up, thumb side up, then little-finger side down.
+ */
+const PRESS_OVER: Pose = { shR: [30, 14, 43], elR: 62, prR: 65, wrR: [8, 30], hdR: 0.1 };
+const PRESS_UNDER: Pose = { shR: [28, -13, 25], elR: 30, prR: -80, wrR: [-34, -25], hdR: 0.1 };
+/** the right hand off to the side while the left forearm turns */
+const PRESS_OFF: Pose = { shR: [30, 26, 10], elR: 58, prR: 30, wrR: [0, 10], hdR: 0.1 };
+const PRESS_BACK: Pose = pose(STAND, PRESS_OVER, { nk: [16, 0, 0], shL: [26, 15, 42], elL: 55, prL: 66, wrL: [17, 15], hdL: 0.1 });
+const PRESS_PALM: Pose = pose(PRESS_BACK, { shL: [21, -4, 23], prL: -80, wrL: [-18, -21] });
+const PRESS_THUMB: Pose = pose(PRESS_BACK, { shL: [26, 14, 41], elL: 56, prL: -17, wrL: [-14, 16], shR: [31, 15, 42], elR: 66 });
+const PRESS_LITTLE: Pose = pose(PRESS_THUMB, PRESS_UNDER);
 const wristPress: Motion = {
   id: 'wrist-press',
   name: 'Hand-on-hand wrist presses',
-  view: 40,
-  tilt: 8,
+  view: 32,
+  tilt: 12,
   loop: 'cycle',
   speed: 0.6,
   still: 0,
+  // the forearms and hands
+  frame: { min: [-0.32, 0.92, 0], max: [0.32, 1.42, 0.5] },
   keys: [
-    key(0, PRESS_LBOT, { hold: 2.2 }),
-    key(3.0, PRESS_APART),
-    key(3.8, PRESS_RBOT, { hold: 2.2 }),
-    key(6.8, PRESS_APART),
-    key(7.6, PRESS_LBOT),
+    // palm down: the back of the left hand pushes up into the right
+    key(0, PRESS_BACK, { hold: 1.4 }),
+    key(2.0, pose(PRESS_BACK, { prL: -10 }), PRESS_OFF),
+    // palm up: the palm pushes up
+    key(2.6, PRESS_PALM, { hold: 1.4 }),
+    key(4.6, pose(PRESS_PALM, { prL: -50 }), PRESS_OFF),
+    // thumb on top: the thumb side pushes up
+    key(5.2, PRESS_THUMB, { hold: 1.4 }),
+    key(7.2, PRESS_THUMB, PRESS_OFF),
+    // the right hand comes underneath: the little-finger side pushes down
+    key(7.9, PRESS_LITTLE, { hold: 1.4 }),
+    key(9.9, pose(PRESS_THUMB, { prL: 20 }), PRESS_OFF),
+    key(10.6, PRESS_BACK),
   ],
 };
 

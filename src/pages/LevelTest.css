@@ -136,9 +136,11 @@
     color var(--dur-fast),
     background var(--dur-fast);
 }
-.tq__opt:hover {
-  border-color: var(--ink-3);
-  color: var(--ink);
+@media (hover: hover) and (pointer: fine) {
+  .tq__opt:hover {
+    border-color: var(--ink-3);
+    color: var(--ink);
+  }
 }
 .tq__opt input {
   position: absolute;
@@ -310,8 +312,10 @@
   text-decoration: none;
   font-weight: 500;
 }
-.ltest__next a:hover {
-  text-decoration: underline;
+@media (hover: hover) and (pointer: fine) {
+  .ltest__next a:hover {
+    text-decoration: underline;
+  }
 }
 .ltest__next .mono {
   font-size: var(--t-xs);

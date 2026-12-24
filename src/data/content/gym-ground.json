@@ -606,7 +606,7 @@
         "name": "Bail-outs",
         "how": "Learn your exits before you kick high. Move one hand forward and pivot out sideways so you come down like a cartwheel, and practise tucking the chin and rolling forward out of an overbalance. Start from half kick-ups and raise the height bit by bit.",
         "benchmark": { "kind": "clean", "target": 10, "sets": 1, "from": "creator", "note": "from full handstand height, on a mat" },
-        "pose": "kickup-pivot-bail"
+        "pose": "handstand-bail-outs"
       },
       {
         "id": "handstand-kickup/5",

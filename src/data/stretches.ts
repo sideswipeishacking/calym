@@ -8,6 +8,8 @@ export interface Stretch {
   secs: number;
   /** switch sides halfway */
   perSide?: boolean;
+  /** the side the clip shows first, then the other one, e.g. ["Right arm", "Left arm"] */
+  sides?: [string, string];
   /** what to do, in one or two short sentences */
   how: string;
   /** where you should feel it */
@@ -26,13 +28,13 @@ export interface StretchRoutine {
   moves: string[];
 }
 
-/** filled in by the stretching pass (see src/anim/AUTHORING.md) */
 export const STRETCHES: Stretch[] = [
   {
     id: 'neck-side',
     name: 'Neck side stretch',
     secs: 40,
     perSide: true,
+    sides: ['Left ear down', 'Right ear down'],
     how: 'Tilt one ear toward the shoulder and let the hand rest on your head without pulling. Keep the other shoulder heavy and breathe slowly.',
     feel: 'Along the side of the neck and the top of the shoulder.',
     muscles: ['neck', 'upper-traps'],
@@ -52,6 +54,7 @@ export const STRETCHES: Stretch[] = [
     name: 'Thread the needle',
     secs: 60,
     perSide: true,
+    sides: ['Right arm under', 'Left arm under'],
     how: 'From all fours, slide one arm under the other along the floor until that shoulder and the side of your head rest down. Stay long and breathe into the upper back.',
     feel: 'Between the shoulder blades and in the back of the shoulder.',
     muscles: ['rhomboids', 'rear-delts', 'upper-traps'],
@@ -62,6 +65,7 @@ export const STRETCHES: Stretch[] = [
     name: 'Cross-body shoulder stretch',
     secs: 40,
     perSide: true,
+    sides: ['Right arm across', 'Left arm across'],
     how: 'Bring one straight arm across your chest and hold it just above the elbow with the other hand. Keep the shoulder down, away from the ear.',
     feel: 'In the back of the shoulder.',
     muscles: ['rear-delts', 'rotator-cuff'],
@@ -81,10 +85,11 @@ export const STRETCHES: Stretch[] = [
     name: 'Kneeling hip flexor stretch',
     secs: 60,
     perSide: true,
+    sides: ['Right knee down', 'Left knee down'],
     how: 'Kneel on one knee with the other foot forward, tuck the pelvis under and shift gently forward. Keep the chest tall and stop at a mild stretch.',
     feel: 'In the front of the hip of the back leg.',
     muscles: ['hip-flexors', 'quads'],
-    pose: 'hip-flexor-stretch',
+    pose: 'kneeling-hip-shift',
   },
   {
     id: 'hamstring-fold',
@@ -100,10 +105,11 @@ export const STRETCHES: Stretch[] = [
     name: 'Pigeon stretch',
     secs: 60,
     perSide: true,
+    sides: ['Left leg in front', 'Right leg in front'],
     how: 'Bring one shin across in front of you with the other leg long behind, hips square. Stay upright or lower the chest toward the floor, breathing slowly.',
     feel: 'Deep in the hip and buttock of the front leg.',
     muscles: ['glutes', 'hip-flexors'],
-    pose: 'pigeon-lizard',
+    pose: 'pigeon-stretch',
   },
   {
     id: 'deep-squat',
@@ -112,7 +118,7 @@ export const STRETCHES: Stretch[] = [
     how: 'Sink into a deep squat with the heels down and the knees over the toes. Use the elbows to ease the knees out and keep the chest lifted.',
     feel: 'In the inner thighs, the ankles and the hips.',
     muscles: ['adductors', 'calves', 'glutes'],
-    pose: 'deep-squat',
+    pose: 'deep-squat-pry',
   },
   {
     id: 'butterfly',
@@ -121,7 +127,7 @@ export const STRETCHES: Stretch[] = [
     how: 'Sit tall with the soles of the feet together and hold the feet. Let the knees fall out slowly, without pushing them down.',
     feel: 'Along the inner thighs.',
     muscles: ['adductors'],
-    pose: 'butterfly',
+    pose: 'butterfly-tall',
   },
   {
     id: 'wrist-flexor',
@@ -146,6 +152,7 @@ export const STRETCHES: Stretch[] = [
     name: 'Wall chest stretch',
     secs: 60,
     perSide: true,
+    sides: ['Right arm', 'Left arm'],
     how: 'Stand side-on to a wall, put the palm on it just behind you at shoulder height and slowly turn the chest away. Keep the shoulder down and relaxed.',
     feel: 'Across the chest and the front of the shoulder.',
     muscles: ['pecs', 'front-delts', 'biceps'],
@@ -156,6 +163,7 @@ export const STRETCHES: Stretch[] = [
     name: 'Wall calf stretch',
     secs: 40,
     perSide: true,
+    sides: ['Left leg back', 'Right leg back'],
     how: 'Hands on the wall, step one foot back and press that heel down with the knee straight. Lean in slowly until the calf stretches.',
     feel: 'In the calf of the back leg.',
     muscles: ['calves'],
@@ -166,6 +174,7 @@ export const STRETCHES: Stretch[] = [
     name: 'Overhead triceps stretch',
     secs: 40,
     perSide: true,
+    sides: ['Right arm', 'Left arm'],
     how: 'Raise one arm, bend the elbow so the hand drops behind your head, and let the other hand ease the elbow back. Keep the ribs down.',
     feel: 'In the back of the upper arm and along the side of the back.',
     muscles: ['triceps', 'lats'],

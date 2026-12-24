@@ -15,6 +15,7 @@
 html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
 }
 
 body {
@@ -88,6 +89,20 @@ button {
   cursor: pointer;
 }
 
+/* controls answer a tap at once and are never selected by a long press */
+button,
+summary,
+label,
+a {
+  touch-action: manipulation;
+}
+button,
+summary {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
 :focus-visible {
   outline: 2px solid var(--ready);
   outline-offset: 3px;
@@ -119,6 +134,28 @@ button {
   white-space: nowrap;
 }
 
+/* ---------- inside the phone and tablet app ---------- */
+html[data-app] {
+  /* the bars are native there, outside this page */
+  --tab-h: 0px;
+  --safe-bottom: 0px;
+  overscroll-behavior: none;
+  scrollbar-width: none;
+}
+html[data-app] a {
+  -webkit-touch-callout: none;
+}
+/* with the side rail the page needs no header: its logo sits in the rail */
+html[data-app][data-rail] {
+  --nav-h: var(--safe-top);
+}
+html[data-app][data-rail] .topbar {
+  border-bottom: 0;
+}
+html[data-app][data-rail] .topbar__home {
+  display: none;
+}
+
 /* ---------- shared controls ---------- */
 .btn {
   --btn-c: var(--path);
@@ -141,9 +178,11 @@ button {
     color var(--dur-fast) var(--ease-out),
     box-shadow var(--dur) var(--ease-out);
 }
-.btn:hover {
-  background: color-mix(in srgb, var(--btn-c) 14%, transparent);
-  box-shadow: 0 0 24px -6px var(--btn-c);
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover {
+    background: color-mix(in srgb, var(--btn-c) 14%, transparent);
+    box-shadow: 0 0 24px -6px var(--btn-c);
+  }
 }
 .btn:active {
   transform: translateY(1px);
@@ -152,19 +191,23 @@ button {
   background: var(--btn-c);
   color: var(--space-0);
 }
-.btn--solid:hover {
-  background: color-mix(in srgb, var(--btn-c) 85%, white);
-  color: var(--space-0);
+@media (hover: hover) and (pointer: fine) {
+  .btn--solid:hover {
+    background: color-mix(in srgb, var(--btn-c) 85%, white);
+    color: var(--space-0);
+  }
 }
 .btn--ghost {
   border-color: var(--line-2);
   color: var(--ink-2);
 }
-.btn--ghost:hover {
-  color: var(--ink);
-  border-color: var(--ink-3);
-  background: rgb(255 255 255 / 0.03);
-  box-shadow: none;
+@media (hover: hover) and (pointer: fine) {
+  .btn--ghost:hover {
+    color: var(--ink);
+    border-color: var(--ink-3);
+    background: rgb(255 255 255 / 0.03);
+    box-shadow: none;
+  }
 }
 .btn:disabled {
   opacity: 0.4;
@@ -200,6 +243,12 @@ button {
   border: 1px solid var(--line-2);
   border-radius: var(--r-control);
   font-family: var(--font-mono);
+}
+/* the same dropdown everywhere: Safari and older Android draw their own grey one otherwise */
+select.input {
+  appearance: none;
+  padding-right: 40px;
+  background: var(--space-1) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23a9b6cc' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 6.5l4 4 4-4'/%3E%3C/svg%3E") no-repeat right 12px center / 16px;
 }
 .input:focus {
   border-color: var(--path);

@@ -116,7 +116,7 @@
     "conditioning": [
       { "name": "Wrist roller", "dose": "3-5 sets, start around 5 lb", "muscles": ["forearms", "wrist-flexors"], "why": "Strengthens the upper forearm and wrist tendons.", "pose": "wrist-roller" },
       { "name": "Fingertip raises", "dose": "2x10", "muscles": ["wrist-flexors", "forearms"], "why": "Finger strength that handstand balance relies on.", "pose": "fingertip-raise" },
-      { "name": "Hand-on-hand wrist presses", "dose": "10 s each direction, 2 rounds", "muscles": ["wrist-flexors", "forearms"], "why": "Gentle isometric strength in every direction.", "pose": "wrist-press" },
+      { "name": "Hand-on-hand wrist presses", "dose": "2x40 s per arm, 10 s for each press", "muscles": ["wrist-flexors", "forearms"], "why": "Press one hand against the other without moving: back of the hand, palm, thumb side, little-finger side. Then swap hands. Gentle strength in every direction.", "pose": "wrist-press" },
       { "name": "Plank shoulder taps", "dose": "30 taps", "muscles": ["wrist-flexors", "deep-core", "front-delts"], "why": "Shifts the load from hand to hand, like small handstand corrections.", "pose": "plank-shoulder-taps" }
     ],
     "cues": [

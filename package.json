@@ -6,6 +6,9 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
+    "build:app": "tsc -b && vite build -c vite.app.config.ts",
+    "preview:app": "npm run build:app && cd mobile && eas build --profile preview --platform",
+    "update:app": "npm run build:app && cd mobile && eas update --channel preview --environment preview --message",
     "lint": "oxlint",
     "preview": "vite preview"
   },

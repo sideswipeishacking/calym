@@ -1,5 +1,6 @@
 import { create } from 'zustand';
-import { persist } from 'zustand/middleware';
+import { createJSONStorage, persist } from 'zustand/middleware';
+import { deviceStore } from '../lib/native';
 import type { Workout } from '../lib/workout';
 
 export interface WorkoutLog {
@@ -37,6 +38,6 @@ export const useWorkouts = create<WorkoutState>()(
         set((s) => ({ log: [...s.log, { workoutId: w.id, name: w.name, minutes: w.minutes, at: now() }].slice(-500), changedAt: now() })),
       replace: (d) => set({ saved: d.saved.slice(0, 50), log: d.log.slice(-500), changedAt: d.changedAt ?? now() }),
     }),
-    { name: 'calym:workouts:v1', version: 1 },
+    { name: 'calym:workouts:v1', version: 1, storage: createJSONStorage(deviceStore) },
   ),
 );
